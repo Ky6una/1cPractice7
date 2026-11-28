@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Width>84</Width>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
@@ -593,6 +593,7 @@
 									<DataPath>Объект.ДанныеОрганизации.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДанныеОрганизацииНомерСтрокиКонтекстноеМеню" id="394"/>
@@ -609,6 +610,7 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>11</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДанныеОрганизацииНомерДокументаКонтекстноеМеню" id="397"/>
@@ -628,6 +630,7 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДанныеОрганизацииДатаДокументаКонтекстноеМеню" id="400"/>
@@ -639,6 +642,7 @@
 								<InputField name="ДанныеОрганизацииДоговор" id="569">
 									<DataPath>Объект.ДанныеОрганизации.Договор</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеОрганизацииДоговорКонтекстноеМеню" id="570"/>
 									<ExtendedTooltip name="ДанныеОрганизацииДоговорРасширеннаяПодсказка" id="571"/>
 									<Events>
@@ -648,6 +652,7 @@
 								<InputField name="ДанныеОрганизацииРасчетныйДокумент" id="402">
 									<DataPath>Объект.ДанныеОрганизации.РасчетныйДокумент</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеОрганизацииРасчетныйДокументКонтекстноеМеню" id="403"/>
 									<ExtendedTooltip name="ДанныеОрганизацииРасчетныйДокументExtendedTooltip" id="404"/>
 									<Events>
@@ -657,6 +662,7 @@
 								<InputField name="ДанныеОрганизацииОписаниеДокумента" id="405">
 									<DataPath>Объект.ДанныеОрганизации.ОписаниеДокумента</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>30</Width>
 									<OpenButton>true</OpenButton>
 									<ContextMenu name="ДанныеОрганизацииОписаниеДокументаКонтекстноеМеню" id="406"/>
@@ -669,6 +675,7 @@
 									<DataPath>Объект.ДанныеОрганизации.СуммаДолгОрганизации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FooterDataPath>Объект.ДанныеОрганизации.TotalСуммаДолгОрганизации</FooterDataPath>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеОрганизацииСуммаУвеличенияДолгаКонтрагентаКонтекстноеМеню" id="409"/>
 									<ExtendedTooltip name="ДанныеОрганизацииСуммаУвеличенияДолгаКонтрагентаExtendedTooltip" id="410"/>
 								</InputField>
@@ -676,6 +683,7 @@
 									<DataPath>Объект.ДанныеОрганизации.СуммаДолгКонтрагента</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FooterDataPath>Объект.ДанныеОрганизации.TotalСуммаДолгКонтрагента</FooterDataPath>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеОрганизацииСуммаУменьшенияДолгаКонтрагентаКонтекстноеМеню" id="412"/>
 									<ExtendedTooltip name="ДанныеОрганизацииСуммаУменьшенияДолгаКонтрагентаExtendedTooltip" id="413"/>
 								</InputField>
@@ -689,18 +697,21 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеОрганизацииВалютаПоДокументуКонтекстноеМеню" id="415"/>
 									<ExtendedTooltip name="ДанныеОрганизацииВалютаПоДокументуExtendedTooltip" id="416"/>
 								</InputField>
 								<InputField name="ДанныеОрганизацииДатаОперации" id="653">
 									<DataPath>Объект.ДанныеОрганизации.ДатаОперации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеОрганизацииДатаОперацииКонтекстноеМеню" id="654"/>
 									<ExtendedTooltip name="ДанныеОрганизацииДатаОперацииРасширеннаяПодсказка" id="655"/>
 								</InputField>
 								<InputField name="ДанныеОрганизацииНаименованиеОперации" id="656">
 									<DataPath>Объект.ДанныеОрганизации.НаименованиеОперации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеОрганизацииНаименованиеОперацииКонтекстноеМеню" id="657"/>
 									<ExtendedTooltip name="ДанныеОрганизацииНаименованиеОперацииРасширеннаяПодсказка" id="658"/>
 								</InputField>
@@ -958,6 +969,7 @@
 									<DataPath>Объект.ДанныеКонтрагента.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДанныеКонтрагентаНомерСтрокиКонтекстноеМеню" id="496"/>
@@ -967,6 +979,7 @@
 									<DataPath>Объект.ДанныеКонтрагента.Договор</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>15</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДанныеКонтрагентаДоговорКонтекстноеМеню" id="573"/>
@@ -986,6 +999,7 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДанныеКонтрагентаВхНомерКонтекстноеМеню" id="502"/>
@@ -1005,6 +1019,7 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>11</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДанныеКонтрагентаВхДатаКонтекстноеМеню" id="499"/>
@@ -1016,6 +1031,7 @@
 								<InputField name="ДанныеКонтрагентаРасчетныйДокумент" id="504">
 									<DataPath>Объект.ДанныеКонтрагента.РасчетныйДокумент</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеКонтрагентаРасчетныйДокументКонтекстноеМеню" id="505"/>
 									<ExtendedTooltip name="ДанныеКонтрагентаРасчетныйДокументExtendedTooltip" id="506"/>
 									<Events>
@@ -1025,6 +1041,7 @@
 								<InputField name="ДанныеКонтрагентаОписаниеДокумента" id="507">
 									<DataPath>Объект.ДанныеКонтрагента.ОписаниеДокумента</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>25</Width>
 									<OpenButton>true</OpenButton>
 									<ContextMenu name="ДанныеКонтрагентаОписаниеДокументаКонтекстноеМеню" id="508"/>
@@ -1037,6 +1054,7 @@
 									<DataPath>Объект.ДанныеКонтрагента.СуммаДолгОрганизации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FooterDataPath>Объект.ДанныеКонтрагента.TotalСуммаДолгОрганизации</FooterDataPath>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеКонтрагентаСуммаУвеличенияДолгаКонтрагентаКонтекстноеМеню" id="514"/>
 									<ExtendedTooltip name="ДанныеКонтрагентаСуммаУвеличенияДолгаКонтрагентаExtendedTooltip" id="515"/>
 								</InputField>
@@ -1044,6 +1062,7 @@
 									<DataPath>Объект.ДанныеКонтрагента.СуммаДолгКонтрагента</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FooterDataPath>Объект.ДанныеКонтрагента.TotalСуммаДолгКонтрагента</FooterDataPath>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеКонтрагентаСуммаУменьшенияДолгаКонтрагентаКонтекстноеМеню" id="511"/>
 									<ExtendedTooltip name="ДанныеКонтрагентаСуммаУменьшенияДолгаКонтрагентаExtendedTooltip" id="512"/>
 								</InputField>
@@ -1057,18 +1076,21 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеКонтрагентаВалютаПоДокументуКонтекстноеМеню" id="517"/>
 									<ExtendedTooltip name="ДанныеКонтрагентаВалютаПоДокументуExtendedTooltip" id="518"/>
 								</InputField>
 								<InputField name="ДанныеКонтрагентаДатаОперации" id="659">
 									<DataPath>Объект.ДанныеКонтрагента.ДатаОперации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеКонтрагентаДатаОперацииКонтекстноеМеню" id="660"/>
 									<ExtendedTooltip name="ДанныеКонтрагентаДатаОперацииРасширеннаяПодсказка" id="661"/>
 								</InputField>
 								<InputField name="ДанныеКонтрагентаНаименованиеОперации" id="662">
 									<DataPath>Объект.ДанныеКонтрагента.НаименованиеОперации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеКонтрагентаНаименованиеОперацииКонтекстноеМеню" id="663"/>
 									<ExtendedTooltip name="ДанныеКонтрагентаНаименованиеОперацииРасширеннаяПодсказка" id="664"/>
 								</InputField>
@@ -1200,7 +1222,6 @@
 							<DataPath>Объект.ВходящийНомерВПредставлениеПоступленияНаСчет</DataPath>
 							<Visible>false</Visible>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="БанковскийНомерВПредставлениеПоступленияНаСчетКонтекстноеМеню" id="618"/>
 							<ExtendedTooltip name="БанковскийНомерВПредставлениеПоступленияНаСчетРасширеннаяПодсказка" id="619"/>
 						</CheckBoxField>
@@ -1208,28 +1229,24 @@
 							<DataPath>Объект.ВходящийНомерВПредставлениеРасходаСоСчета</DataPath>
 							<Visible>false</Visible>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="БанковскийНомерВПредставлениеРасходаСоСчетаКонтекстноеМеню" id="621"/>
 							<ExtendedTooltip name="БанковскийНомерВПредставлениеРасходаСоСчетаРасширеннаяПодсказка" id="622"/>
 						</CheckBoxField>
 						<CheckBoxField name="ДобавлятьСчетФактуруПредставлениеДокумента" id="623">
 							<DataPath>Объект.ДобавлятьСчетФактуруВПредставлениеДокумента</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ДобавлятьСчетФактуруПредставлениеДокументаКонтекстноеМеню" id="624"/>
 							<ExtendedTooltip name="ДобавлятьСчетФактуруПредставлениеДокументаРасширеннаяПодсказка" id="625"/>
 						</CheckBoxField>
 						<CheckBoxField name="ДобавлятьОрганизациюВПредставлениеДокумента" id="582">
 							<DataPath>Объект.ДобавлятьОрганизациюВПредставлениеДокумента</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ДобавлятьОрганизациюВПредставлениеДокументаКонтекстноеМеню" id="583"/>
 							<ExtendedTooltip name="ДобавлятьОрганизациюВПредставлениеДокументаРасширеннаяПодсказка" id="584"/>
 						</CheckBoxField>
 						<CheckBoxField name="СортироватьПоДоговорам" id="680">
 							<DataPath>Объект.СортироватьПоДоговорам</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СортироватьПоДоговорамКонтекстноеМеню" id="681"/>
 							<ExtendedTooltip name="СортироватьПоДоговорамРасширеннаяПодсказка" id="682"/>
 							<Events>

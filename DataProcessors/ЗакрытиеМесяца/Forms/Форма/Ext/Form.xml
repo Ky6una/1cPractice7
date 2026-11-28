@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -403,7 +403,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей1КонтекстноеМеню" id="6973"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей1РасширеннаяПодсказка" id="6974"/>
 																			<Events>
@@ -497,7 +496,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам1КонтекстноеМеню" id="6991"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам1РасширеннаяПодсказка" id="6992"/>
 																			<Events>
@@ -591,7 +589,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры1КонтекстноеМеню" id="7009"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры1РасширеннаяПодсказка" id="7010"/>
 																			<Events>
@@ -685,7 +682,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС1КонтекстноеМеню" id="7027"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС1РасширеннаяПодсказка" id="7028"/>
 																			<Events>
@@ -785,7 +781,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения1КонтекстноеМеню" id="9527"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения1РасширеннаяПодсказка" id="9528"/>
 																			<Events>
@@ -932,7 +927,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации1КонтекстноеМеню" id="7057"/>
 																			<ExtendedTooltip name="НачислениеАмортизации1РасширеннаяПодсказка" id="7058"/>
 																			<Events>
@@ -1025,7 +1019,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат1КонтекстноеМеню" id="7075"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат1РасширеннаяПодсказка" id="7076"/>
 																			<Events>
@@ -1118,7 +1111,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат1КонтекстноеМеню" id="7093"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат1РасширеннаяПодсказка" id="7094"/>
 																			<Events>
@@ -1211,7 +1203,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости1КонтекстноеМеню" id="7111"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости1РасширеннаяПодсказка" id="7112"/>
 																			<Events>
@@ -1303,7 +1294,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице1КонтекстноеМеню" id="7129"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице1РасширеннаяПодсказка" id="7130"/>
 																			<Events>
@@ -1396,7 +1386,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц1КонтекстноеМеню" id="7147"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц1РасширеннаяПодсказка" id="7148"/>
 																			<Events>
@@ -1489,7 +1478,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата1КонтекстноеМеню" id="7165"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата1РасширеннаяПодсказка" id="7166"/>
 																			<Events>
@@ -1582,7 +1570,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету1КонтекстноеМеню" id="9716"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету1РасширеннаяПодсказка" id="9717"/>
 																			<Events>
@@ -1805,7 +1792,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей2КонтекстноеМеню" id="7206"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей2РасширеннаяПодсказка" id="7207"/>
 																			<Events>
@@ -1899,7 +1885,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам2КонтекстноеМеню" id="7224"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам2РасширеннаяПодсказка" id="7225"/>
 																			<Events>
@@ -1993,7 +1978,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры2КонтекстноеМеню" id="7242"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры2РасширеннаяПодсказка" id="7243"/>
 																			<Events>
@@ -2087,7 +2071,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС2КонтекстноеМеню" id="7260"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС2РасширеннаяПодсказка" id="7261"/>
 																			<Events>
@@ -2187,7 +2170,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения2КонтекстноеМеню" id="9542"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения2РасширеннаяПодсказка" id="9543"/>
 																			<Events>
@@ -2334,7 +2316,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации2КонтекстноеМеню" id="7290"/>
 																			<ExtendedTooltip name="НачислениеАмортизации2РасширеннаяПодсказка" id="7291"/>
 																			<Events>
@@ -2427,7 +2408,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат2КонтекстноеМеню" id="7308"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат2РасширеннаяПодсказка" id="7309"/>
 																			<Events>
@@ -2520,7 +2500,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат2КонтекстноеМеню" id="7326"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат2РасширеннаяПодсказка" id="7327"/>
 																			<Events>
@@ -2613,7 +2592,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости2КонтекстноеМеню" id="7344"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости2РасширеннаяПодсказка" id="7345"/>
 																			<Events>
@@ -2705,7 +2683,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице2КонтекстноеМеню" id="7362"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице2РасширеннаяПодсказка" id="7363"/>
 																			<Events>
@@ -2798,7 +2775,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц2КонтекстноеМеню" id="7380"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц2РасширеннаяПодсказка" id="7381"/>
 																			<Events>
@@ -2891,7 +2867,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата2КонтекстноеМеню" id="7398"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата2РасширеннаяПодсказка" id="7399"/>
 																			<Events>
@@ -2996,7 +2971,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету2КонтекстноеМеню" id="9723"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету2РасширеннаяПодсказка" id="9724"/>
 																			<Events>
@@ -3225,7 +3199,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей3КонтекстноеМеню" id="7439"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей3РасширеннаяПодсказка" id="7440"/>
 																			<Events>
@@ -3319,7 +3292,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам3КонтекстноеМеню" id="7457"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам3РасширеннаяПодсказка" id="7458"/>
 																			<Events>
@@ -3413,7 +3385,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры3КонтекстноеМеню" id="7475"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры3РасширеннаяПодсказка" id="7476"/>
 																			<Events>
@@ -3507,7 +3478,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС3КонтекстноеМеню" id="7493"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС3РасширеннаяПодсказка" id="7494"/>
 																			<Events>
@@ -3607,7 +3577,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения3КонтекстноеМеню" id="9557"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения3РасширеннаяПодсказка" id="9558"/>
 																			<Events>
@@ -3754,7 +3723,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации3КонтекстноеМеню" id="7523"/>
 																			<ExtendedTooltip name="НачислениеАмортизации3РасширеннаяПодсказка" id="7524"/>
 																			<Events>
@@ -3847,7 +3815,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат3КонтекстноеМеню" id="7541"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат3РасширеннаяПодсказка" id="7542"/>
 																			<Events>
@@ -3940,7 +3907,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат3КонтекстноеМеню" id="7559"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат3РасширеннаяПодсказка" id="7560"/>
 																			<Events>
@@ -4033,7 +3999,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости3КонтекстноеМеню" id="7577"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости3РасширеннаяПодсказка" id="7578"/>
 																			<Events>
@@ -4125,7 +4090,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице3КонтекстноеМеню" id="7595"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице3РасширеннаяПодсказка" id="7596"/>
 																			<Events>
@@ -4218,7 +4182,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц3КонтекстноеМеню" id="7613"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц3РасширеннаяПодсказка" id="7614"/>
 																			<Events>
@@ -4311,7 +4274,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата3КонтекстноеМеню" id="7631"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата3РасширеннаяПодсказка" id="7632"/>
 																			<Events>
@@ -4416,7 +4378,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету3КонтекстноеМеню" id="9736"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету3РасширеннаяПодсказка" id="9737"/>
 																			<Events>
@@ -4645,7 +4606,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей4КонтекстноеМеню" id="7672"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей4РасширеннаяПодсказка" id="7673"/>
 																			<Events>
@@ -4739,7 +4699,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам4КонтекстноеМеню" id="7690"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам4РасширеннаяПодсказка" id="7691"/>
 																			<Events>
@@ -4833,7 +4792,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры4КонтекстноеМеню" id="7708"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры4РасширеннаяПодсказка" id="7709"/>
 																			<Events>
@@ -4927,7 +4885,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС4КонтекстноеМеню" id="7726"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС4РасширеннаяПодсказка" id="7727"/>
 																			<Events>
@@ -5027,7 +4984,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения4КонтекстноеМеню" id="9572"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения4РасширеннаяПодсказка" id="9573"/>
 																			<Events>
@@ -5174,7 +5130,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации4КонтекстноеМеню" id="7756"/>
 																			<ExtendedTooltip name="НачислениеАмортизации4РасширеннаяПодсказка" id="7757"/>
 																			<Events>
@@ -5267,7 +5222,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат4КонтекстноеМеню" id="7774"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат4РасширеннаяПодсказка" id="7775"/>
 																			<Events>
@@ -5360,7 +5314,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат4КонтекстноеМеню" id="7792"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат4РасширеннаяПодсказка" id="7793"/>
 																			<Events>
@@ -5453,7 +5406,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости4КонтекстноеМеню" id="7810"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости4РасширеннаяПодсказка" id="7811"/>
 																			<Events>
@@ -5545,7 +5497,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице4КонтекстноеМеню" id="7828"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице4РасширеннаяПодсказка" id="7829"/>
 																			<Events>
@@ -5638,7 +5589,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц4КонтекстноеМеню" id="7846"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц4РасширеннаяПодсказка" id="7847"/>
 																			<Events>
@@ -5731,7 +5681,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата4КонтекстноеМеню" id="7864"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата4РасширеннаяПодсказка" id="7865"/>
 																			<Events>
@@ -5836,7 +5785,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету4КонтекстноеМеню" id="9749"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету4РасширеннаяПодсказка" id="9750"/>
 																			<Events>
@@ -6066,7 +6014,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей5КонтекстноеМеню" id="6783"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей5РасширеннаяПодсказка" id="6784"/>
 																			<Events>
@@ -6160,7 +6107,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам5КонтекстноеМеню" id="6817"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам5РасширеннаяПодсказка" id="6818"/>
 																			<Events>
@@ -6254,7 +6200,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры5КонтекстноеМеню" id="6826"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры5РасширеннаяПодсказка" id="6827"/>
 																			<Events>
@@ -6348,7 +6293,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС5КонтекстноеМеню" id="6847"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС5РасширеннаяПодсказка" id="6848"/>
 																			<Events>
@@ -6448,7 +6392,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения5КонтекстноеМеню" id="9587"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения5РасширеннаяПодсказка" id="9588"/>
 																			<Events>
@@ -6595,7 +6538,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации5КонтекстноеМеню" id="5432"/>
 																			<ExtendedTooltip name="НачислениеАмортизации5РасширеннаяПодсказка" id="5433"/>
 																			<Events>
@@ -6688,7 +6630,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат5КонтекстноеМеню" id="5450"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат5РасширеннаяПодсказка" id="5451"/>
 																			<Events>
@@ -6781,7 +6722,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат5КонтекстноеМеню" id="5468"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат5РасширеннаяПодсказка" id="5469"/>
 																			<Events>
@@ -6874,7 +6814,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости5КонтекстноеМеню" id="5486"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости5РасширеннаяПодсказка" id="5487"/>
 																			<Events>
@@ -6966,7 +6905,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице5КонтекстноеМеню" id="5504"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице5РасширеннаяПодсказка" id="5505"/>
 																			<Events>
@@ -7059,7 +6997,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц5КонтекстноеМеню" id="5522"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц5РасширеннаяПодсказка" id="5523"/>
 																			<Events>
@@ -7152,7 +7089,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата5КонтекстноеМеню" id="5540"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата5РасширеннаяПодсказка" id="5541"/>
 																			<Events>
@@ -7257,7 +7193,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету5КонтекстноеМеню" id="9762"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету5РасширеннаяПодсказка" id="9763"/>
 																			<Events>
@@ -7486,7 +7421,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей6КонтекстноеМеню" id="7905"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей6РасширеннаяПодсказка" id="7906"/>
 																			<Events>
@@ -7580,7 +7514,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам6КонтекстноеМеню" id="7923"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам6РасширеннаяПодсказка" id="7924"/>
 																			<Events>
@@ -7674,7 +7607,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры6КонтекстноеМеню" id="7941"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры6РасширеннаяПодсказка" id="7942"/>
 																			<Events>
@@ -7768,7 +7700,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС6КонтекстноеМеню" id="7959"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС6РасширеннаяПодсказка" id="7960"/>
 																			<Events>
@@ -7868,7 +7799,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения6КонтекстноеМеню" id="9602"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения6РасширеннаяПодсказка" id="9603"/>
 																			<Events>
@@ -8015,7 +7945,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации6КонтекстноеМеню" id="7989"/>
 																			<ExtendedTooltip name="НачислениеАмортизации6РасширеннаяПодсказка" id="7990"/>
 																			<Events>
@@ -8108,7 +8037,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат6КонтекстноеМеню" id="8007"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат6РасширеннаяПодсказка" id="8008"/>
 																			<Events>
@@ -8201,7 +8129,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат6КонтекстноеМеню" id="8025"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат6РасширеннаяПодсказка" id="8026"/>
 																			<Events>
@@ -8294,7 +8221,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости6КонтекстноеМеню" id="8043"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости6РасширеннаяПодсказка" id="8044"/>
 																			<Events>
@@ -8386,7 +8312,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице6КонтекстноеМеню" id="8061"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице6РасширеннаяПодсказка" id="8062"/>
 																			<Events>
@@ -8479,7 +8404,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц6КонтекстноеМеню" id="8079"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц6РасширеннаяПодсказка" id="8080"/>
 																			<Events>
@@ -8572,7 +8496,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата6КонтекстноеМеню" id="8097"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата6РасширеннаяПодсказка" id="8098"/>
 																			<Events>
@@ -8677,7 +8600,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету6КонтекстноеМеню" id="9775"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету6РасширеннаяПодсказка" id="9776"/>
 																			<Events>
@@ -8906,7 +8828,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей7КонтекстноеМеню" id="8138"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей7РасширеннаяПодсказка" id="8139"/>
 																			<Events>
@@ -9000,7 +8921,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам7КонтекстноеМеню" id="8156"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам7РасширеннаяПодсказка" id="8157"/>
 																			<Events>
@@ -9094,7 +9014,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры7КонтекстноеМеню" id="8174"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры7РасширеннаяПодсказка" id="8175"/>
 																			<Events>
@@ -9188,7 +9107,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС7КонтекстноеМеню" id="8192"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС7РасширеннаяПодсказка" id="8193"/>
 																			<Events>
@@ -9288,7 +9206,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения7КонтекстноеМеню" id="9617"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения7РасширеннаяПодсказка" id="9618"/>
 																			<Events>
@@ -9435,7 +9352,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации7КонтекстноеМеню" id="8222"/>
 																			<ExtendedTooltip name="НачислениеАмортизации7РасширеннаяПодсказка" id="8223"/>
 																			<Events>
@@ -9528,7 +9444,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат7КонтекстноеМеню" id="8240"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат7РасширеннаяПодсказка" id="8241"/>
 																			<Events>
@@ -9621,7 +9536,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат7КонтекстноеМеню" id="8258"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат7РасширеннаяПодсказка" id="8259"/>
 																			<Events>
@@ -9714,7 +9628,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости7КонтекстноеМеню" id="8276"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости7РасширеннаяПодсказка" id="8277"/>
 																			<Events>
@@ -9806,7 +9719,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице7КонтекстноеМеню" id="8294"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице7РасширеннаяПодсказка" id="8295"/>
 																			<Events>
@@ -9899,7 +9811,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц7КонтекстноеМеню" id="8312"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц7РасширеннаяПодсказка" id="8313"/>
 																			<Events>
@@ -9992,7 +9903,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата7КонтекстноеМеню" id="8330"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата7РасширеннаяПодсказка" id="8331"/>
 																			<Events>
@@ -10097,7 +10007,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету7КонтекстноеМеню" id="9788"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету7РасширеннаяПодсказка" id="9789"/>
 																			<Events>
@@ -10326,7 +10235,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей8КонтекстноеМеню" id="8371"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей8РасширеннаяПодсказка" id="8372"/>
 																			<Events>
@@ -10420,7 +10328,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам8КонтекстноеМеню" id="8389"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам8РасширеннаяПодсказка" id="8390"/>
 																			<Events>
@@ -10514,7 +10421,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры8КонтекстноеМеню" id="8407"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры8РасширеннаяПодсказка" id="8408"/>
 																			<Events>
@@ -10608,7 +10514,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС8КонтекстноеМеню" id="8425"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС8РасширеннаяПодсказка" id="8426"/>
 																			<Events>
@@ -10708,7 +10613,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения8КонтекстноеМеню" id="9632"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения8РасширеннаяПодсказка" id="9633"/>
 																			<Events>
@@ -10855,7 +10759,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации8КонтекстноеМеню" id="8455"/>
 																			<ExtendedTooltip name="НачислениеАмортизации8РасширеннаяПодсказка" id="8456"/>
 																			<Events>
@@ -10948,7 +10851,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат8КонтекстноеМеню" id="8473"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат8РасширеннаяПодсказка" id="8474"/>
 																			<Events>
@@ -11041,7 +10943,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат8КонтекстноеМеню" id="8491"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат8РасширеннаяПодсказка" id="8492"/>
 																			<Events>
@@ -11134,7 +11035,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости8КонтекстноеМеню" id="8509"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости8РасширеннаяПодсказка" id="8510"/>
 																			<Events>
@@ -11226,7 +11126,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице8КонтекстноеМеню" id="8527"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице8РасширеннаяПодсказка" id="8528"/>
 																			<Events>
@@ -11319,7 +11218,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц8КонтекстноеМеню" id="8545"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц8РасширеннаяПодсказка" id="8546"/>
 																			<Events>
@@ -11412,7 +11310,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата8КонтекстноеМеню" id="8563"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата8РасширеннаяПодсказка" id="8564"/>
 																			<Events>
@@ -11517,7 +11414,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету8КонтекстноеМеню" id="9801"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету8РасширеннаяПодсказка" id="9802"/>
 																			<Events>
@@ -11746,7 +11642,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей9КонтекстноеМеню" id="8604"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей9РасширеннаяПодсказка" id="8605"/>
 																			<Events>
@@ -11840,7 +11735,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам9КонтекстноеМеню" id="8622"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам9РасширеннаяПодсказка" id="8623"/>
 																			<Events>
@@ -11934,7 +11828,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры9КонтекстноеМеню" id="8640"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры9РасширеннаяПодсказка" id="8641"/>
 																			<Events>
@@ -12028,7 +11921,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС9КонтекстноеМеню" id="8658"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС9РасширеннаяПодсказка" id="8659"/>
 																			<Events>
@@ -12128,7 +12020,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения9КонтекстноеМеню" id="9647"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения9РасширеннаяПодсказка" id="9648"/>
 																			<Events>
@@ -12275,7 +12166,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации9КонтекстноеМеню" id="8688"/>
 																			<ExtendedTooltip name="НачислениеАмортизации9РасширеннаяПодсказка" id="8689"/>
 																			<Events>
@@ -12368,7 +12258,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат9КонтекстноеМеню" id="8706"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат9РасширеннаяПодсказка" id="8707"/>
 																			<Events>
@@ -12461,7 +12350,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат9КонтекстноеМеню" id="8724"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат9РасширеннаяПодсказка" id="8725"/>
 																			<Events>
@@ -12554,7 +12442,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости9КонтекстноеМеню" id="8742"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости9РасширеннаяПодсказка" id="8743"/>
 																			<Events>
@@ -12646,7 +12533,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице9КонтекстноеМеню" id="8760"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице9РасширеннаяПодсказка" id="8761"/>
 																			<Events>
@@ -12739,7 +12625,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц9КонтекстноеМеню" id="8778"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц9РасширеннаяПодсказка" id="8779"/>
 																			<Events>
@@ -12832,7 +12717,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата9КонтекстноеМеню" id="8796"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата9РасширеннаяПодсказка" id="8797"/>
 																			<Events>
@@ -12937,7 +12821,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету9КонтекстноеМеню" id="9814"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету9РасширеннаяПодсказка" id="9815"/>
 																			<Events>
@@ -13166,7 +13049,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей10КонтекстноеМеню" id="8837"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей10РасширеннаяПодсказка" id="8838"/>
 																			<Events>
@@ -13260,7 +13142,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам10КонтекстноеМеню" id="8855"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам10РасширеннаяПодсказка" id="8856"/>
 																			<Events>
@@ -13354,7 +13235,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры10КонтекстноеМеню" id="8873"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры10РасширеннаяПодсказка" id="8874"/>
 																			<Events>
@@ -13448,7 +13328,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС10КонтекстноеМеню" id="8891"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС10РасширеннаяПодсказка" id="8892"/>
 																			<Events>
@@ -13548,7 +13427,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения10КонтекстноеМеню" id="9662"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения10РасширеннаяПодсказка" id="9663"/>
 																			<Events>
@@ -13695,7 +13573,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации10КонтекстноеМеню" id="8921"/>
 																			<ExtendedTooltip name="НачислениеАмортизации10РасширеннаяПодсказка" id="8922"/>
 																			<Events>
@@ -13788,7 +13665,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат10КонтекстноеМеню" id="8939"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат10РасширеннаяПодсказка" id="8940"/>
 																			<Events>
@@ -13881,7 +13757,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат10КонтекстноеМеню" id="8957"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат10РасширеннаяПодсказка" id="8958"/>
 																			<Events>
@@ -13974,7 +13849,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости10КонтекстноеМеню" id="8975"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости10РасширеннаяПодсказка" id="8976"/>
 																			<Events>
@@ -14066,7 +13940,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице10КонтекстноеМеню" id="8993"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице10РасширеннаяПодсказка" id="8994"/>
 																			<Events>
@@ -14159,7 +14032,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц10КонтекстноеМеню" id="9011"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц10РасширеннаяПодсказка" id="9012"/>
 																			<Events>
@@ -14252,7 +14124,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата10КонтекстноеМеню" id="9029"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата10РасширеннаяПодсказка" id="9030"/>
 																			<Events>
@@ -14357,7 +14228,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету10КонтекстноеМеню" id="9827"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету10РасширеннаяПодсказка" id="9828"/>
 																			<Events>
@@ -14586,7 +14456,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей11КонтекстноеМеню" id="9070"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей11РасширеннаяПодсказка" id="9071"/>
 																			<Events>
@@ -14680,7 +14549,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам11КонтекстноеМеню" id="9088"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам11РасширеннаяПодсказка" id="9089"/>
 																			<Events>
@@ -14774,7 +14642,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры11КонтекстноеМеню" id="9106"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры11РасширеннаяПодсказка" id="9107"/>
 																			<Events>
@@ -14868,7 +14735,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС11КонтекстноеМеню" id="9124"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС11РасширеннаяПодсказка" id="9125"/>
 																			<Events>
@@ -14968,7 +14834,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения11КонтекстноеМеню" id="9677"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения11РасширеннаяПодсказка" id="9678"/>
 																			<Events>
@@ -15115,7 +14980,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации11КонтекстноеМеню" id="9154"/>
 																			<ExtendedTooltip name="НачислениеАмортизации11РасширеннаяПодсказка" id="9155"/>
 																			<Events>
@@ -15208,7 +15072,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат11КонтекстноеМеню" id="9172"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат11РасширеннаяПодсказка" id="9173"/>
 																			<Events>
@@ -15301,7 +15164,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат11КонтекстноеМеню" id="9190"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат11РасширеннаяПодсказка" id="9191"/>
 																			<Events>
@@ -15394,7 +15256,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости11КонтекстноеМеню" id="9208"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости11РасширеннаяПодсказка" id="9209"/>
 																			<Events>
@@ -15486,7 +15347,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице11КонтекстноеМеню" id="9226"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице11РасширеннаяПодсказка" id="9227"/>
 																			<Events>
@@ -15579,7 +15439,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц11КонтекстноеМеню" id="9244"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц11РасширеннаяПодсказка" id="9245"/>
 																			<Events>
@@ -15672,7 +15531,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата11КонтекстноеМеню" id="9262"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата11РасширеннаяПодсказка" id="9263"/>
 																			<Events>
@@ -15777,7 +15635,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету11КонтекстноеМеню" id="9840"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету11РасширеннаяПодсказка" id="9841"/>
 																			<Events>
@@ -16006,7 +15863,6 @@
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПокупателей12КонтекстноеМеню" id="9303"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПокупателей12РасширеннаяПодсказка" id="9304"/>
 																			<Events>
@@ -16100,7 +15956,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаАвансыПоставщикам12КонтекстноеМеню" id="9321"/>
 																			<ExtendedTooltip name="ПроверкаАвансыПоставщикам12РасширеннаяПодсказка" id="9322"/>
 																			<Events>
@@ -16194,7 +16049,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаОрганизацииИДоговоры12КонтекстноеМеню" id="9339"/>
 																			<ExtendedTooltip name="ПроверкаОрганизацииИДоговоры12РасширеннаяПодсказка" id="9340"/>
 																			<Events>
@@ -16288,7 +16142,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаСтатьиДДС12КонтекстноеМеню" id="9357"/>
 																			<ExtendedTooltip name="ПроверкаСтатьиДДС12РасширеннаяПодсказка" id="9358"/>
 																			<Events>
@@ -16388,7 +16241,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроверкаЕдиницИзмерения12КонтекстноеМеню" id="9692"/>
 																			<ExtendedTooltip name="ПроверкаЕдиницИзмерения12РасширеннаяПодсказка" id="9693"/>
 																			<Events>
@@ -16535,7 +16387,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислениеАмортизации12КонтекстноеМеню" id="9387"/>
 																			<ExtendedTooltip name="НачислениеАмортизации12РасширеннаяПодсказка" id="9388"/>
 																			<Events>
@@ -16628,7 +16479,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетПрямыхЗатрат12КонтекстноеМеню" id="9405"/>
 																			<ExtendedTooltip name="РасчетПрямыхЗатрат12РасширеннаяПодсказка" id="9406"/>
 																			<Events>
@@ -16721,7 +16571,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РаспределениеЗатрат12КонтекстноеМеню" id="9423"/>
 																			<ExtendedTooltip name="РаспределениеЗатрат12РасширеннаяПодсказка" id="9424"/>
 																			<Events>
@@ -16814,7 +16663,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФактическойСебестоимости12КонтекстноеМеню" id="9441"/>
 																			<ExtendedTooltip name="РасчетФактическойСебестоимости12РасширеннаяПодсказка" id="9442"/>
 																			<Events>
@@ -16906,7 +16754,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетСебестоимостиВРознице12КонтекстноеМеню" id="9459"/>
 																			<ExtendedTooltip name="РасчетСебестоимостиВРознице12РасширеннаяПодсказка" id="9460"/>
 																			<Events>
@@ -16999,7 +16846,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетКурсовыхРазниц12КонтекстноеМеню" id="9477"/>
 																			<ExtendedTooltip name="РасчетКурсовыхРазниц12РасширеннаяПодсказка" id="9478"/>
 																			<Events>
@@ -17092,7 +16938,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="РасчетФинансовогоРезультата12КонтекстноеМеню" id="9495"/>
 																			<ExtendedTooltip name="РасчетФинансовогоРезультата12РасширеннаяПодсказка" id="9496"/>
 																			<Events>
@@ -17197,7 +17042,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗачетАвансаПоЕдиномуНалоговомуСчету12КонтекстноеМеню" id="9853"/>
 																			<ExtendedTooltip name="ЗачетАвансаПоЕдиномуНалоговомуСчету12РасширеннаяПодсказка" id="9854"/>
 																			<Events>

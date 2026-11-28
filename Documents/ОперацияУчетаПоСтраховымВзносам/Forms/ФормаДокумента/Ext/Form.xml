@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -47,6 +47,7 @@
 						<InputField name="Организация" id="7">
 							<DataPath>Объект.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
 							<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="144"/>
 							<Events>
@@ -62,6 +63,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="10"/>
 							<ExtendedTooltip name="ФизическоеЛицоExtendedTooltip" id="146"/>
 						</InputField>
@@ -115,6 +117,7 @@
 								<InputField name="Дата" id="3">
 									<DataPath>Объект.Date</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
 									<ExtendedTooltip name="ДатаExtendedTooltip" id="149"/>
@@ -122,6 +125,7 @@
 								<InputField name="Номер" id="1">
 									<DataPath>Объект.Number</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 									<ExtendedTooltip name="НомерExtendedTooltip" id="150"/>
@@ -173,6 +177,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПФРСтраховаяКонтекстноеМеню" id="14"/>
 									<ExtendedTooltip name="ПФРСтраховаяExtendedTooltip" id="154"/>
 								</InputField>
@@ -185,6 +190,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПФРНакопительнаяКонтекстноеМеню" id="12"/>
 									<ExtendedTooltip name="ПФРНакопительнаяExtendedTooltip" id="155"/>
 								</InputField>
@@ -279,6 +285,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ФФОМСКонтекстноеМеню" id="16"/>
 											<ExtendedTooltip name="ФФОМСExtendedTooltip" id="162"/>
@@ -292,6 +299,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ФССКонтекстноеМеню" id="20"/>
 											<ExtendedTooltip name="ФССExtendedTooltip" id="164"/>
 										</InputField>
@@ -304,6 +312,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ФССНесчастныеСлучаиКонтекстноеМеню" id="22"/>
 											<ExtendedTooltip name="ФССНесчастныеСлучаиExtendedTooltip" id="165"/>
 										</InputField>
@@ -718,18 +727,21 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахНомерСтрокиКонтекстноеМеню" id="33"/>
 									<ExtendedTooltip name="СведенияОДоходахНомерСтрокиExtendedTooltip" id="174"/>
 								</LabelField>
 								<InputField name="СведенияОДоходахВидДохода" id="34">
 									<DataPath>Объект.СведенияОДоходах.ВидДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахВидДоходаКонтекстноеМеню" id="35"/>
 									<ExtendedTooltip name="СведенияОДоходахВидДоходаExtendedTooltip" id="175"/>
 								</InputField>
 								<InputField name="СведенияОДоходахРезультат" id="36">
 									<DataPath>Объект.СведенияОДоходах.Результат</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахРезультатКонтекстноеМеню" id="37"/>
 									<ExtendedTooltip name="СведенияОДоходахРезультатExtendedTooltip" id="176"/>
 								</InputField>
@@ -742,6 +754,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>9</Width>
 									<ContextMenu name="СведенияОДоходахКоличествоДетейКонтекстноеМеню" id="39"/>
 									<ExtendedTooltip name="СведенияОДоходахКоличествоДетейExtendedTooltip" id="177"/>
@@ -749,6 +762,7 @@
 								<InputField name="СведенияОДоходахСкидка" id="40">
 									<DataPath>Объект.СведенияОДоходах.Скидка</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахСкидкаКонтекстноеМеню" id="41"/>
 									<ExtendedTooltip name="СведенияОДоходахСкидкаExtendedTooltip" id="178"/>
 								</InputField>
@@ -761,46 +775,49 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахОблагаетсяЕНВДКонтекстноеМеню" id="116"/>
 									<ExtendedTooltip name="СведенияОДоходахОблагаетсяЕНВДExtendedTooltip" id="179"/>
 								</CheckBoxField>
 								<InputField name="СведенияОДоходахОблагаетсяВзносамиЗаЗанятыхНаРаботахСДосрочнойПенсией" id="131">
 									<DataPath>Объект.СведенияОДоходах.ОблагаетсяВзносамиЗаЗанятыхНаРаботахСДосрочнойПенсией</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахОблагаетсяВзносамиЗаЗанятыхНаРаботахСДосрочнойПенсиейКонтекстноеМеню" id="132"/>
 									<ExtendedTooltip name="СведенияОДоходахОблагаетсяВзносамиЗаЗанятыхНаРаботахСДосрочнойПенсиейExtendedTooltip" id="184"/>
 								</InputField>
 								<InputField name="СведенияОДоходахКлассУсловийТруда" id="216">
 									<DataPath>Объект.СведенияОДоходах.КлассУсловийТруда</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахКлассУсловийТрудаКонтекстноеМеню" id="217"/>
 									<ExtendedTooltip name="СведенияОДоходахКлассУсловийТрудаРасширеннаяПодсказка" id="218"/>
 								</InputField>
 								<CheckBoxField name="СведенияОДоходахЯвляетсяДоходомФармацевта" id="123">
 									<DataPath>Объект.СведенияОДоходах.ЯвляетсяДоходомФармацевта</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахЯвляетсяДоходомФармацевтаКонтекстноеМеню" id="124"/>
 									<ExtendedTooltip name="СведенияОДоходахЯвляетсяДоходомФармацевтаExtendedTooltip" id="180"/>
 								</CheckBoxField>
 								<CheckBoxField name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуЛетчикам" id="117">
 									<DataPath>Объект.СведенияОДоходах.ОблагаетсяВзносамиНаДоплатуЛетчикам</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуЛетчикамКонтекстноеМеню" id="118"/>
 									<ExtendedTooltip name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуЛетчикамExtendedTooltip" id="182"/>
 								</CheckBoxField>
 								<CheckBoxField name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуШахтерам" id="119">
 									<DataPath>Объект.СведенияОДоходах.ОблагаетсяВзносамиНаДоплатуШахтерам</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуШахтерамКонтекстноеМеню" id="120"/>
 									<ExtendedTooltip name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуШахтерамExtendedTooltip" id="183"/>
 								</CheckBoxField>
 								<InputField name="СведенияОДоходахЛьготныйТерриториальныйТариф" id="300">
 									<DataPath>Объект.СведенияОДоходах.ЛьготныйТерриториальныйТариф</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахЛьготныйТерриториальныйТарифКонтекстноеМеню" id="301"/>
 									<ExtendedTooltip name="СведенияОДоходахЛьготныйТерриториальныйТарифРасширеннаяПодсказка" id="302"/>
 									<Events>
@@ -810,7 +827,7 @@
 								<CheckBoxField name="СведенияОДоходахЯвляетсяДоходомЧленаЭкипажаСуднаПодФлагомРФ" id="125">
 									<DataPath>Объект.СведенияОДоходах.ЯвляетсяДоходомЧленаЭкипажаСуднаПодФлагомРФ</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахЯвляетсяДоходомЧленаЭкипажаСуднаПодФлагомРФКонтекстноеМеню" id="126"/>
 									<ExtendedTooltip name="СведенияОДоходахЯвляетсяДоходомЧленаЭкипажаСуднаПодФлагомРФExtendedTooltip" id="181"/>
 									<Events>
@@ -878,6 +895,7 @@
 								<LabelField name="ПособияПоСоциальномуСтрахованиюНомерСтроки" id="46">
 									<DataPath>Объект.ПособияПоСоциальномуСтрахованию.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПособияПоСоциальномуСтрахованиюНомерСтрокиКонтекстноеМеню" id="47"/>
 									<ExtendedTooltip name="ПособияПоСоциальномуСтрахованиюНомерСтрокиExtendedTooltip" id="187"/>
 								</LabelField>
@@ -890,6 +908,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ListChoiceMode>true</ListChoiceMode>
 									<ChoiceList>
 										<xr:Item>
@@ -979,6 +998,7 @@
 								<InputField name="ПособияПоСоциальномуСтрахованиюДатаСтраховогоСлучая" id="50">
 									<DataPath>Объект.ПособияПоСоциальномуСтрахованию.ДатаСтраховогоСлучая</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПособияПоСоциальномуСтрахованиюДатаСтраховогоСлучаяКонтекстноеМеню" id="51"/>
 									<ExtendedTooltip name="ПособияПоСоциальномуСтрахованиюДатаСтраховогоСлучаяExtendedTooltip" id="189"/>
 								</InputField>
@@ -991,13 +1011,14 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПособияПоСоциальномуСтрахованиюУчитыватьКакНовыйСтраховойСлучайКонтекстноеМеню" id="53"/>
 									<ExtendedTooltip name="ПособияПоСоциальномуСтрахованиюУчитыватьКакНовыйСтраховойСлучайExtendedTooltip" id="190"/>
 								</CheckBoxField>
 								<InputField name="ПособияПоСоциальномуСтрахованиюВидЗанятости" id="54">
 									<DataPath>Объект.ПособияПоСоциальномуСтрахованию.ВидЗанятости</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПособияПоСоциальномуСтрахованиюВидЗанятостиКонтекстноеМеню" id="55"/>
 									<ExtendedTooltip name="ПособияПоСоциальномуСтрахованиюВидЗанятостиExtendedTooltip" id="191"/>
 								</InputField>
@@ -1010,6 +1031,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>9</Width>
 									<ContextMenu name="ПособияПоСоциальномуСтрахованиюОплаченныеДниКонтекстноеМеню" id="57"/>
 									<ExtendedTooltip name="ПособияПоСоциальномуСтрахованиюОплаченныеДниExtendedTooltip" id="192"/>
@@ -1035,6 +1057,7 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>13</Width>
 											<ContextMenu name="ПособияПоСоциальномуСтрахованиюСуммаВсегоКонтекстноеМеню" id="59"/>
 											<ExtendedTooltip name="ПособияПоСоциальномуСтрахованиюСуммаВсегоExtendedTooltip" id="193"/>
@@ -1049,6 +1072,7 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>13</Width>
 											<ContextMenu name="ПособияПоСоциальномуСтрахованиюСуммаСверхНормКонтекстноеМеню" id="63"/>
 											<ExtendedTooltip name="ПособияПоСоциальномуСтрахованиюСуммаСверхНормExtendedTooltip" id="196"/>
@@ -1075,6 +1099,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПособияПоСоциальномуСтрахованиюФинансированиеФедеральнымБюджетомКонтекстноеМеню" id="61"/>
 									<ExtendedTooltip name="ПособияПоСоциальномуСтрахованиюФинансированиеФедеральнымБюджетомExtendedTooltip" id="195"/>
 								</InputField>
@@ -1139,6 +1164,7 @@
 								<LabelField name="ПособияПоУходуЗаРебенкомНомерСтроки" id="68">
 									<DataPath>Объект.ПособияПоУходуЗаРебенком.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПособияПоУходуЗаРебенкомНомерСтрокиКонтекстноеМеню" id="69"/>
 									<ExtendedTooltip name="ПособияПоУходуЗаРебенкомНомерСтрокиExtendedTooltip" id="199"/>
 								</LabelField>
@@ -1151,6 +1177,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<ContextMenu name="ПособияПоУходуЗаРебенкомНачалоОтпускаПоУходуКонтекстноеМеню" id="71"/>
 									<ExtendedTooltip name="ПособияПоУходуЗаРебенкомНачалоОтпускаПоУходуExtendedTooltip" id="200"/>
@@ -1158,6 +1185,7 @@
 								<InputField name="ПособияПоУходуЗаРебенкомВидЗанятости" id="72">
 									<DataPath>Объект.ПособияПоУходуЗаРебенком.ВидЗанятости</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>15</Width>
 									<ContextMenu name="ПособияПоУходуЗаРебенкомВидЗанятостиКонтекстноеМеню" id="73"/>
 									<ExtendedTooltip name="ПособияПоУходуЗаРебенкомВидЗанятостиExtendedTooltip" id="201"/>
@@ -1183,6 +1211,7 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>13</Width>
 											<ContextMenu name="ПособияПоУходуЗаРебенкомПособиеПоУходуЗаПервымРебенкомКонтекстноеМеню" id="75"/>
 											<ExtendedTooltip name="ПособияПоУходуЗаРебенкомПособиеПоУходуЗаПервымРебенкомExtendedTooltip" id="202"/>
@@ -1197,6 +1226,7 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>13</Width>
 											<ContextMenu name="ПособияПоУходуЗаРебенкомПособиеПоУходуЗаПервымРебенкомСверхНормКонтекстноеМеню" id="81"/>
 											<ExtendedTooltip name="ПособияПоУходуЗаРебенкомПособиеПоУходуЗаПервымРебенкомСверхНормExtendedTooltip" id="206"/>
@@ -1224,6 +1254,7 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>13</Width>
 											<ContextMenu name="ПособияПоУходуЗаРебенкомПособиеПоУходуЗаВторымРебенкомКонтекстноеМеню" id="77"/>
 											<ExtendedTooltip name="ПособияПоУходуЗаРебенкомПособиеПоУходуЗаВторымРебенкомExtendedTooltip" id="203"/>
@@ -1238,6 +1269,7 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>13</Width>
 											<ContextMenu name="ПособияПоУходуЗаРебенкомПособиеПоУходуЗаВторымРебенкомСверхНормКонтекстноеМеню" id="83"/>
 											<ExtendedTooltip name="ПособияПоУходуЗаРебенкомПособиеПоУходуЗаВторымРебенкомСверхНормExtendedTooltip" id="207"/>
@@ -1264,6 +1296,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПособияПоУходуЗаРебенкомФинансированиеФедеральнымБюджетомКонтекстноеМеню" id="79"/>
 									<ExtendedTooltip name="ПособияПоУходуЗаРебенкомФинансированиеФедеральнымБюджетомExtendedTooltip" id="205"/>
 								</InputField>
@@ -1302,6 +1335,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Height>1</Height>
 					<VerticalStretch>false</VerticalStretch>
 					<MultiLine>true</MultiLine>
@@ -1312,6 +1346,7 @@
 				<InputField name="Ответственный" id="134">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="135"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="151"/>

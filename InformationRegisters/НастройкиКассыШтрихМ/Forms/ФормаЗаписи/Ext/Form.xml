@@ -1,15 +1,16 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>тест</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<Customizable>false</Customizable>
 	<CommandBarLocation>None</CommandBarLocation>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -107,6 +108,7 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<InputHint>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -361,31 +363,26 @@
 								</UsualGroup>
 								<CheckBoxField name="ЗапроситьЧекиНаСервереШтрихМ" id="132">
 									<DataPath>Запись.ЗапроситьЧекиНаСервереШтрихМ</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗапроситьЧекиНаСервереШтрихМКонтекстноеМеню" id="133"/>
 									<ExtendedTooltip name="ЗапроситьЧекиНаСервереШтрихМРасширеннаяПодсказка" id="134"/>
 								</CheckBoxField>
 								<CheckBoxField name="ЗарегистрированНаСервереШтрихМ" id="135">
 									<DataPath>Запись.ЗарегистрированНаСервереШтрихМ</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗарегистрированНаСервереШтрихМКонтекстноеМеню" id="136"/>
 									<ExtendedTooltip name="ЗарегистрированНаСервереШтрихМРасширеннаяПодсказка" id="137"/>
 								</CheckBoxField>
 								<CheckBoxField name="ЗарегистрироватьТоварыНаСервереШтрихМ" id="138">
 									<DataPath>Запись.ЗарегистрироватьТоварыНаСервереШтрихМ</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗарегистрироватьТоварыНаСервереШтрихМКонтекстноеМеню" id="139"/>
 									<ExtendedTooltip name="ЗарегистрироватьТоварыНаСервереШтрихМРасширеннаяПодсказка" id="140"/>
 								</CheckBoxField>
 								<CheckBoxField name="ОчиститьТоварыНаСервереШтрихМ" id="144">
 									<DataPath>Запись.ОчиститьТоварыНаСервереШтрихМ</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ОчиститьТоварыНаСервереШтрихМКонтекстноеМеню" id="145"/>
 									<ExtendedTooltip name="ОчиститьТоварыНаСервереШтрихМРасширеннаяПодсказка" id="146"/>
 								</CheckBoxField>
 								<CheckBoxField name="ПроверитьРегистрациюТоваровНаСервереШтрихМ" id="147">
 									<DataPath>Запись.ПроверитьРегистрациюТоваровНаСервереШтрихМ</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПроверитьРегистрациюТоваровНаСервереШтрихМКонтекстноеМеню" id="148"/>
 									<ExtendedTooltip name="ПроверитьРегистрациюТоваровНаСервереШтрихМРасширеннаяПодсказка" id="149"/>
 								</CheckBoxField>

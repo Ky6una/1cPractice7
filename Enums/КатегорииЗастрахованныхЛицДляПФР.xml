@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Enum uuid="9e8bfc89-d02c-446e-ae9f-ec8914a9251e">
 		<InternalInfo>
 			<xr:GeneratedType name="EnumRef.КатегорииЗастрахованныхЛицДляПФР" category="Ref">
@@ -104,6 +104,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="fd83dd4f-882f-4fca-aed4-6b00c6826437">
@@ -116,6 +117,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="966a287e-d02f-400e-9d9c-3121bfabf164">
@@ -128,6 +130,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="e1a1b185-8b88-4860-ac35-fc40163849e0">
@@ -140,6 +143,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="1ca9b567-6ecb-4718-9a59-8ded8b108fdc">
@@ -152,6 +156,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="5912239e-3c7b-423e-8c43-c29419816a8c">
@@ -164,6 +169,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="96c5bcca-0b6a-464f-8437-3c23e43a5ceb">
@@ -176,6 +182,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="615ce2a4-d8e4-426b-a9f2-a7a1a7e73432">
@@ -188,6 +195,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="7df7f5c6-b476-43d7-a5c1-c7f7a82fa570">
@@ -200,6 +208,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="03eac2fc-1b98-4f24-8616-bb10c01b0fa8">
@@ -212,6 +221,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="a8d29d3c-5ed5-4663-aea1-9df310b7ded8">
@@ -224,6 +234,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="f34030b6-4b78-4e2d-ac37-cb1f46d655ef">
@@ -236,6 +247,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="b5247389-a33d-48dd-acf0-4449bfa79707">
@@ -248,6 +260,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="9705c682-ff85-41d3-970a-2140f0f99189">
@@ -260,6 +273,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="292cf4a6-231f-4a80-a404-d745a712a4bf">
@@ -272,6 +286,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="697f3906-f04e-4787-b181-acc2e4ff1a7e">
@@ -284,6 +299,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="2f3791fc-bfde-4197-9d9a-ff2cabec513e">
@@ -296,6 +312,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="5fea0c6e-7b86-448b-bdfb-68671b589e93">
@@ -308,6 +325,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="f750cfa0-d719-4955-9bca-111535f49825">
@@ -320,6 +338,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="03814773-90cf-4633-94e9-31970e15b651">
@@ -332,6 +351,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="2b010f5f-514e-4b4d-b6b6-b92ed59748e9">
@@ -344,6 +364,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="ff994e6f-cd29-4d69-94cf-f3163948068a">
@@ -356,6 +377,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="a5b6887f-edaf-4b62-b668-aa2d86ada114">
@@ -368,6 +390,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="b52a5795-1211-422c-b158-8d1798199d3f">
@@ -380,6 +403,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="87ddd114-512e-486c-b67f-1b538eedde98">
@@ -392,6 +416,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="dd2f5596-5114-4624-bebe-e9e45179b1fd">
@@ -404,6 +429,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="7125854e-b386-4e94-afed-fb12979494c6">
@@ -416,6 +442,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="779c67e9-c109-4f89-ab5d-092ed2dfc652">
@@ -428,6 +455,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="1c4aaa6b-e319-4be1-b06b-268f4ac68320">
@@ -440,6 +468,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="c4cf477b-0c89-4844-8e0e-9660674ed848">
@@ -452,6 +481,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="3d3cfe9c-2827-443b-ae5e-21dbcc9dd22d">
@@ -464,6 +494,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="34fc52c5-bba7-4fd0-8861-a80a318ace09">
@@ -476,6 +507,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="278228fa-0d50-40b7-9323-fcb5fb55f8a2">
@@ -488,6 +520,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="fe298894-fcae-430a-a35c-ec74ed131af1">
@@ -500,6 +533,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="27d4496c-1ac8-4a62-a618-b7edfff063f7">
@@ -512,6 +546,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="27043e01-6178-43f6-a0e1-0e79c8638968">
@@ -524,6 +559,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="72406964-cd18-4cf9-a1c1-627274305303">
@@ -536,6 +572,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="efa56b4f-eee9-4d01-ac1f-9381c108ff0f">
@@ -548,6 +585,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="50f9d65b-9bbf-4458-8839-4c6109c95542">
@@ -560,6 +598,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="0dc35ca4-7f93-42a4-a3a2-bf4a11ddc661">
@@ -572,6 +611,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="9c4353e9-b1f1-496d-902f-c5cfc629dff1">
@@ -584,6 +624,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="42cef085-4f46-4d56-836d-8079929a7d0b">
@@ -596,6 +637,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="35a395ee-6953-402e-b7ef-8e63397cfebc">
@@ -608,6 +650,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="f36f02c8-0fb0-4d6f-a375-bd8db8fd2163">
@@ -620,6 +663,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="b7d14140-2222-424a-bf42-d42ab7a65163">
@@ -632,6 +676,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="b56a4bfd-0d02-4d35-8518-10be584ef807">
@@ -644,6 +689,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="1f30c1d3-1b50-4baa-983f-01b0df33a98c">
@@ -656,6 +702,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="726c83d7-8d59-480e-967c-759791850700">
@@ -668,6 +715,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="8e215601-dad3-4ca3-84a7-1e89705c1de4">
@@ -680,6 +728,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="a29b6b86-ba70-4141-a7a2-9b970f9e10f6">
@@ -692,6 +741,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="83b50139-d53b-43f4-b3e1-25e42a548c30">
@@ -704,6 +754,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="8c0f5ccb-580d-4fe5-8f61-3bab24288d37">
@@ -716,6 +767,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="25760637-9d52-459c-8d54-b2192a00591d">
@@ -728,6 +780,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="75d23c06-ed0a-4cc4-96ef-722d308006ac">
@@ -740,6 +793,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="1aab8f77-41ef-4479-a0d7-61d5a6549ebe">
@@ -752,6 +806,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="db7bfc44-8b2f-41b2-ba03-2428245bf499">
@@ -764,6 +819,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="3e2919ef-dec8-4712-acac-59294c6d2fb1">
@@ -776,6 +832,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="7ae59493-bdf8-4326-b35a-03d4a36f03be">
@@ -788,6 +845,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="aaa7b330-4ed6-4f53-a433-07ebfc5e2e56">
@@ -800,6 +858,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="c756e52f-f8bb-484e-bd96-ad5e12270865">
@@ -812,6 +871,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="f39d19db-14a2-4664-9bbb-27ff88db354c">
@@ -824,6 +884,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="aa036902-fa15-476c-ab6f-023c8da1f25a">
@@ -836,6 +897,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="fc517b03-85a4-47d3-8bbd-8a6cbc514a72">
@@ -848,6 +910,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="6e3c7c44-2860-426f-92e7-8fb9ecbbdfeb">
@@ -860,6 +923,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="b15a7f0d-7d55-4593-bad2-8038520fb967">
@@ -872,6 +936,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="1c553f0a-64f2-4973-bded-b69adfb4c656">
@@ -884,6 +949,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="8eda3e1e-aa02-4242-ad74-5606701477da">
@@ -896,6 +962,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="b39e7541-c4b2-4e30-aa31-a9b7a0222e6c">
@@ -908,6 +975,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="f5490ad6-200e-4b1c-8d2e-884797ae79c4">
@@ -920,6 +988,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="db140f71-cdc6-4401-949e-f7f24e26ac2c">
@@ -932,6 +1001,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="4de99f61-5894-495f-8ea2-becf20870c50">
@@ -944,6 +1014,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="b9229da2-b327-46fd-a461-4e3798446054">
@@ -956,6 +1027,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="47983be3-23a4-4741-a17f-ecec67f87acc">
@@ -968,6 +1040,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="38847ea0-c2de-48a2-8ad9-cab2cb5417c0">
@@ -980,6 +1053,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="204c0694-fc93-4cec-b00d-7dacac366a00">
@@ -992,6 +1066,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="a2eca8d7-813d-41e3-952c-43f60d96e023">
@@ -1004,6 +1079,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="f3049453-3c0b-4075-8f54-d827e140624a">
@@ -1016,6 +1092,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="918d3142-47e0-4a5b-bada-c39fdf1ef6d9">
@@ -1028,6 +1105,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="594c30cd-9e6b-40c7-94b2-d67df9576aee">
@@ -1040,6 +1118,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="39a2a67b-99aa-47de-b577-398faf6b6269">
@@ -1052,6 +1131,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="c18f5743-3025-49e6-a345-b9271a5bc3f9">
@@ -1064,6 +1144,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="9be4ef84-eaaf-47be-b6f6-b6c62127bcdc">
@@ -1076,6 +1157,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="e6158779-c95d-43c1-8e87-eef9ab64d608">
@@ -1088,6 +1170,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="ea05b067-c979-42f6-9438-5792485d24c9">
@@ -1100,6 +1183,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="2cba873f-497c-4931-8dc1-b535f5261e4f">
@@ -1112,6 +1196,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="e130c431-5646-4ef9-913f-1f29ab44cc37">
@@ -1124,6 +1209,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="129fd839-46db-41b8-b07b-3361bc9c9e73">
@@ -1136,6 +1222,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="394ea536-1025-4b76-af43-7cb037c2092f">
@@ -1148,6 +1235,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="4a200f02-b3a5-4ab1-9cc7-9ca41746ce7c">
@@ -1160,6 +1248,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment>АПК:58 различия имени и синонима оправданы длиной</Comment>
+					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 		</ChildObjects>

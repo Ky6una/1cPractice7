@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -221,6 +221,7 @@
 								<InputField name="ДеревоВыбранныхТоваровНаименование" id="87">
 									<DataPath>ДеревоВыбранныхТоваров.Наименование</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоВыбранныхТоваровНаименованиеКонтекстноеМеню" id="88"/>
 									<ExtendedTooltip name="ДеревоВыбранныхТоваровНаименованиеРасширеннаяПодсказка" id="89"/>
 								</InputField>
@@ -228,6 +229,7 @@
 									<DataPath>ДеревоВыбранныхТоваров.Номенклатура</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоВыбранныхТоваровНоменклатураКонтекстноеМеню" id="73"/>
 									<ExtendedTooltip name="ДеревоВыбранныхТоваровНоменклатураРасширеннаяПодсказка" id="74"/>
 								</InputField>
@@ -235,6 +237,7 @@
 									<DataPath>ДеревоВыбранныхТоваров.Характеристика</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоВыбранныхТоваровХарактеристикаКонтекстноеМеню" id="76"/>
 									<ExtendedTooltip name="ДеревоВыбранныхТоваровХарактеристикаРасширеннаяПодсказка" id="77"/>
 								</InputField>
@@ -242,6 +245,7 @@
 									<DataPath>ДеревоВыбранныхТоваров.НомерКартинки</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоВыбранныхТоваровНомерКартинкиКонтекстноеМеню" id="82"/>
 									<ExtendedTooltip name="ДеревоВыбранныхТоваровНомерКартинкиРасширеннаяПодсказка" id="83"/>
 								</InputField>
@@ -249,6 +253,7 @@
 									<DataPath>ДеревоВыбранныхТоваров.Идентификатор</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоВыбранныхТоваровИдентификаторКонтекстноеМеню" id="85"/>
 									<ExtendedTooltip name="ДеревоВыбранныхТоваровИдентификаторРасширеннаяПодсказка" id="86"/>
 								</InputField>
@@ -396,6 +401,7 @@
 									<DataPath>ДеревоВиртуальныхКаталогов.Номенклатура</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоВиртуальныхКаталоговНоменклатураКонтекстноеМеню" id="143"/>
 									<ExtendedTooltip name="ДеревоВиртуальныхКаталоговНоменклатураРасширеннаяПодсказка" id="144"/>
 								</InputField>
@@ -403,6 +409,7 @@
 									<DataPath>ДеревоВиртуальныхКаталогов.Характеристика</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоВиртуальныхКаталоговХарактеристикаКонтекстноеМеню" id="146"/>
 									<ExtendedTooltip name="ДеревоВиртуальныхКаталоговХарактеристикаРасширеннаяПодсказка" id="147"/>
 								</InputField>
@@ -410,6 +417,7 @@
 									<DataPath>ДеревоВиртуальныхКаталогов.НомерКартинки</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоВиртуальныхКаталоговНомерКартинкиКонтекстноеМеню" id="149"/>
 									<ExtendedTooltip name="ДеревоВиртуальныхКаталоговНомерКартинкиРасширеннаяПодсказка" id="150"/>
 								</InputField>
@@ -417,12 +425,14 @@
 									<DataPath>ДеревоВиртуальныхКаталогов.Идентификатор</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоВиртуальныхКаталоговИдентификаторКонтекстноеМеню" id="152"/>
 									<ExtendedTooltip name="ДеревоВиртуальныхКаталоговИдентификаторРасширеннаяПодсказка" id="153"/>
 								</InputField>
 								<InputField name="ДеревоВиртуальныхКаталоговНаименование" id="154">
 									<DataPath>ДеревоВиртуальныхКаталогов.Наименование</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоВиртуальныхКаталоговНаименованиеКонтекстноеМеню" id="155"/>
 									<ExtendedTooltip name="ДеревоВиртуальныхКаталоговНаименованиеРасширеннаяПодсказка" id="156"/>
 								</InputField>

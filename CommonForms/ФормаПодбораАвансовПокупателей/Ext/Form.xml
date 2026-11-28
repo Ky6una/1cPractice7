@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -7,10 +7,11 @@
 		</v8:item>
 	</Title>
 	<Width>73</Width>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>Bottom</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -122,7 +123,7 @@
 					<HeightInTableRows>4</HeightInTableRows>
 					<ChoiceMode>true</ChoiceMode>
 					<RowSelectionMode>Row</RowSelectionMode>
-					<UseAlternationRowColor>true</UseAlternationRowColor>
+					<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 					<AutoInsertNewRow>true</AutoInsertNewRow>
 					<EnableStartDrag>true</EnableStartDrag>
 					<EnableDrag>true</EnableDrag>
@@ -176,6 +177,7 @@
 							<DataPath>СписокАвансов.Картинка</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>1</Width>
 							<ValuesPicture>
 								<xr:Ref>CommonPicture.КОплате</xr:Ref>
@@ -188,6 +190,7 @@
 						<InputField name="СписокАвансовДокумент" id="161">
 							<DataPath>СписокАвансов.Документ</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>20</Width>
 							<ContextMenu name="СписокАвансовДокументКонтекстноеМеню" id="162"/>
 							<ExtendedTooltip name="СписокАвансовДокументExtendedTooltip" id="193"/>
@@ -195,6 +198,7 @@
 						<InputField name="СписокАвансовЗаказ" id="163">
 							<DataPath>СписокАвансов.Заказ</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>20</Width>
 							<ContextMenu name="СписокАвансовЗаказКонтекстноеМеню" id="164"/>
 							<ExtendedTooltip name="СписокАвансовЗаказExtendedTooltip" id="194"/>
@@ -202,6 +206,7 @@
 						<InputField name="СписокАвансовСуммаРасчетов" id="165" DisplayImportance="VeryHigh">
 							<DataPath>СписокАвансов.СуммаРасчетов</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>13</Width>
 							<ContextMenu name="СписокАвансовСуммаРасчетовКонтекстноеМеню" id="166"/>
 							<ExtendedTooltip name="СписокАвансовСуммаРасчетовExtendedTooltip" id="195"/>
@@ -209,6 +214,7 @@
 						<InputField name="СписокАвансовКурс" id="177">
 							<DataPath>СписокАвансов.Курс</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>7</Width>
 							<ContextMenu name="СписокАвансовКурсКонтекстноеМеню" id="178"/>
 							<ExtendedTooltip name="СписокАвансовКурсExtendedTooltip" id="196"/>
@@ -219,6 +225,7 @@
 								<xr:Common>false</xr:Common>
 							</UserVisible>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>9</Width>
 							<ContextMenu name="СписокАвансовКратностьКонтекстноеМеню" id="180"/>
 							<ExtendedTooltip name="СписокАвансовКратностьExtendedTooltip" id="197"/>
@@ -347,6 +354,7 @@
 							<DataPath>Предоплата.Картинка</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>1</Width>
 							<ValuesPicture>
 								<xr:Ref>CommonPicture.КОплате</xr:Ref>

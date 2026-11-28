@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -297,6 +297,7 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>45</Width>
 					<HorizontalStretch>true</HorizontalStretch>
 					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="6"/>
@@ -314,6 +315,7 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>45</Width>
 					<DropListButton>false</DropListButton>
 					<ChoiceButton>true</ChoiceButton>
@@ -345,7 +347,6 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ДляВсехПодразделенийКонтекстноеМеню" id="12292"/>
 					<ExtendedTooltip name="ДляВсехПодразделенийРасширеннаяПодсказка" id="12293"/>
 					<Events>
@@ -361,7 +362,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЗаданиеЯвноРеквизитовПолучателяДокументовКонтекстноеМеню" id="12326"/>
 					<ExtendedTooltip name="ЗаданиеЯвноРеквизитовПолучателяДокументовРасширеннаяПодсказка" id="12327"/>
 					<Events>
@@ -694,24 +694,28 @@
 						<LabelField name="ДолжностныеЛицаПолучателяДокументовНомерСтроки" id="12307">
 							<DataPath>Объект.ДолжностныеЛицаПолучателяДокументов.LineNumber</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДолжностныеЛицаПолучателяДокументовНомерСтрокиКонтекстноеМеню" id="12308"/>
 							<ExtendedTooltip name="ДолжностныеЛицаПолучателяДокументовНомерСтрокиРасширеннаяПодсказка" id="12309"/>
 						</LabelField>
 						<InputField name="ДолжностныеЛицаПолучателяДокументовФамилия" id="12310">
 							<DataPath>Объект.ДолжностныеЛицаПолучателяДокументов.Фамилия</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДолжностныеЛицаПолучателяДокументовФамилияКонтекстноеМеню" id="12311"/>
 							<ExtendedTooltip name="ДолжностныеЛицаПолучателяДокументовФамилияРасширеннаяПодсказка" id="12312"/>
 						</InputField>
 						<InputField name="ДолжностныеЛицаПолучателяДокументовИмя" id="12313">
 							<DataPath>Объект.ДолжностныеЛицаПолучателяДокументов.Имя</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДолжностныеЛицаПолучателяДокументовИмяКонтекстноеМеню" id="12314"/>
 							<ExtendedTooltip name="ДолжностныеЛицаПолучателяДокументовИмяРасширеннаяПодсказка" id="12315"/>
 						</InputField>
 						<InputField name="ДолжностныеЛицаПолучателяДокументовОтчество" id="12316">
 							<DataPath>Объект.ДолжностныеЛицаПолучателяДокументов.Отчество</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДолжностныеЛицаПолучателяДокументовОтчествоКонтекстноеМеню" id="12317"/>
 							<ExtendedTooltip name="ДолжностныеЛицаПолучателяДокументовОтчествоРасширеннаяПодсказка" id="12318"/>
 						</InputField>

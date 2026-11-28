@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
@@ -286,6 +286,7 @@
 					<Enabled>false</Enabled>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>3</Width>
 					<HorizontalStretch>false</HorizontalStretch>
 					<TextColor>style:ЦветНедоступногоТекстаТабличнойЧасти</TextColor>
@@ -296,6 +297,7 @@
 					<DataPath>КалькуляцияНаФорме.Этап</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>12</Width>
 					<AutoMarkIncomplete>true</AutoMarkIncomplete>
 					<ContextMenu name="КалькуляцияНаФормеЭтапКонтекстноеМеню" id="232"/>
@@ -305,6 +307,7 @@
 					<DataPath>КалькуляцияНаФорме.Номенклатура</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<AutoMarkIncomplete>true</AutoMarkIncomplete>
 					<ChooseType>false</ChooseType>
@@ -346,6 +349,7 @@
 					<DataPath>КалькуляцияНаФорме.Характеристика</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<ChoiceParameterLinks>
 						<xr:Link>
@@ -364,6 +368,7 @@
 					<DataPath>КалькуляцияНаФорме.Партия</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<ChoiceParameterLinks>
 						<xr:Link>
@@ -378,6 +383,7 @@
 				<InputField name="КалькуляцияНаФормеСпецификация" id="30">
 					<DataPath>КалькуляцияНаФорме.Спецификация</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<DropListButton>false</DropListButton>
 					<ChoiceButton>true</ChoiceButton>
@@ -408,6 +414,7 @@
 				<InputField name="КалькуляцияНаФормеКоличество" id="33" DisplayImportance="VeryHigh">
 					<DataPath>КалькуляцияНаФорме.Количество</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>10</Width>
 					<ContextMenu name="КалькуляцияНаФормеКоличествоКонтекстноеМеню" id="34"/>
 					<ExtendedTooltip name="КалькуляцияНаФормеКоличествоРасширеннаяПодсказка" id="35"/>
@@ -418,6 +425,7 @@
 				<InputField name="КалькуляцияНаФормеНормаВремени" id="228">
 					<DataPath>КалькуляцияНаФорме.НормаВремени</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>10</Width>
 					<ContextMenu name="КалькуляцияНаФормеНормаВремениКонтекстноеМеню" id="229"/>
 					<ExtendedTooltip name="КалькуляцияНаФормеНормаВремениРасширеннаяПодсказка" id="230"/>
@@ -434,6 +442,7 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>6</Width>
 					<HorizontalStretch>false</HorizontalStretch>
 					<OpenButton>false</OpenButton>
@@ -454,6 +463,7 @@
 				<InputField name="КалькуляцияНаФормеПроцентСкидкиНаценки" id="78">
 					<DataPath>КалькуляцияНаФорме.ПроцентСкидкиНаценки</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>9</Width>
 					<ContextMenu name="КалькуляцияНаФормеПроцентСкидкиНаценкиКонтекстноеМеню" id="79"/>
 					<ExtendedTooltip name="КалькуляцияНаФормеПроцентСкидкиНаценкиРасширеннаяПодсказка" id="80"/>
@@ -465,6 +475,7 @@
 					<DataPath>КалькуляцияНаФорме.ПроцентАвтоматическойСкидки</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>9</Width>
 					<ContextMenu name="КалькуляцияНаФормеПроцентАвтоматическойСкидкиКонтекстноеМеню" id="157"/>
 					<ExtendedTooltip name="КалькуляцияНаФормеПроцентАвтоматическойСкидкиРасширеннаяПодсказка" id="158"/>
@@ -476,6 +487,7 @@
 					</UserVisible>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>16</Width>
 					<TextColor>style:ЦветНедоступногоТекстаТабличнойЧасти</TextColor>
 					<ContextMenu name="КалькуляцияНаФормеСпособРасчетаКонтекстноеМеню" id="201"/>
@@ -490,6 +502,7 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>10</Width>
 					<ContextMenu name="КалькуляцияНаФормеСебестоимостьЕдиницыКонтекстноеМеню" id="212"/>
 					<ExtendedTooltip name="КалькуляцияНаФормеСебестоимостьЕдиницыРасширеннаяПодсказка" id="213"/>
@@ -517,6 +530,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="КалькуляцияНаФормеСебестоимостьКонтекстноеМеню" id="40"/>
 							<ExtendedTooltip name="КалькуляцияНаФормеСебестоимостьРасширеннаяПодсказка" id="41"/>
@@ -528,6 +542,7 @@
 							<DataPath>КалькуляцияНаФорме.Сумма</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="КалькуляцияНаФормеСуммаКонтекстноеМеню" id="43"/>
 							<ExtendedTooltip name="КалькуляцияНаФормеСуммаРасширеннаяПодсказка" id="44"/>
@@ -536,6 +551,7 @@
 							<DataPath>КалькуляцияНаФорме.Прибыль</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<MarkNegatives>true</MarkNegatives>
 							<ContextMenu name="КалькуляцияНаФормеПрибыльКонтекстноеМеню" id="46"/>
@@ -563,6 +579,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="КалькуляцияНаФормеСебестоимостьЕдиницыФактКонтекстноеМеню" id="223"/>
 							<ExtendedTooltip name="КалькуляцияНаФормеСебестоимостьЕдиницыФактРасширеннаяПодсказка" id="224"/>
@@ -577,6 +594,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="КалькуляцияНаФормеСебестоимостьФактКонтекстноеМеню" id="86"/>
 							<ExtendedTooltip name="КалькуляцияНаФормеСебестоимостьФактРасширеннаяПодсказка" id="87"/>
@@ -591,6 +609,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="КалькуляцияНаФормеСтоимостьФактКонтекстноеМеню" id="89"/>
 							<ExtendedTooltip name="КалькуляцияНаФормеСтоимостьФактРасширеннаяПодсказка" id="90"/>
@@ -605,6 +624,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<MarkNegatives>true</MarkNegatives>
 							<ContextMenu name="КалькуляцияНаФормеПрибыльФактКонтекстноеМеню" id="92"/>
@@ -632,6 +652,7 @@
 					<DataPath>Комментарий</DataPath>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>50</MaxWidth>
 					<Height>2</Height>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -417,6 +417,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>20</Width>
 																			<Height>1</Height>
 																			<AutoMarkIncomplete>false</AutoMarkIncomplete>
@@ -462,6 +463,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>20</Width>
 																			<ContextMenu name="ТитулОформлениеНомерПутевогоЛистаКонтекстноеМеню" id="614"/>
 																			<ExtendedTooltip name="ТитулОформлениеНомерПутевогоЛистаРасширеннаяПодсказка" id="615"/>
@@ -506,6 +508,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<ContextMenu name="ТитулОформлениеДатаПутевогоЛистаКонтекстноеМеню" id="30"/>
 																			<ExtendedTooltip name="ТитулОформлениеДатаПутевогоЛистаРасширеннаяПодсказка" id="31"/>
@@ -996,6 +999,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>20</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<ContextMenu name="ПредставлениеТитулОформлениеАдресМестаОтправленияКонтекстноеМеню" id="89"/>
@@ -1162,6 +1166,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="СсылкаТитулОформлениеОформительКонтекстноеМеню" id="166"/>
@@ -1356,6 +1361,7 @@
 																						</v8:item>
 																					</ToolTip>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>30</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -1471,6 +1477,7 @@
 																						</v8:item>
 																					</ToolTip>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>30</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -1580,6 +1587,7 @@
 																						</v8:item>
 																					</ToolTip>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>30</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -1665,6 +1673,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -1941,6 +1950,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<ContextMenu name="ТитулОформлениеДатаВТечениеКоторойПутевойЛистМожетБытьИспользованКонтекстноеМеню" id="123"/>
 																			<ExtendedTooltip name="ТитулОформлениеДатаВТечениеКоторойПутевойЛистМожетБытьИспользованРасширеннаяПодсказка" id="124"/>
@@ -1987,6 +1997,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<ContextMenu name="ТитулОформлениеДатаНачалаСрокаИспользованияПутевогоЛистаКонтекстноеМеню" id="131"/>
 																			<ExtendedTooltip name="ТитулОформлениеДатаНачалаСрокаИспользованияПутевогоЛистаРасширеннаяПодсказка" id="132"/>
@@ -2033,6 +2044,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<ContextMenu name="ТитулОформлениеДатаОкончанияСрокаИспользованияПутевогоЛистаКонтекстноеМеню" id="139"/>
 																			<ExtendedTooltip name="ТитулОформлениеДатаОкончанияСрокаИспользованияПутевогоЛистаРасширеннаяПодсказка" id="140"/>
@@ -2181,6 +2193,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -2314,6 +2327,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -2368,6 +2382,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -2496,6 +2511,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулМедосмотрДатаИВремяПроведенияКонтекстноеМеню" id="548"/>
@@ -2648,6 +2664,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулВыпускДатаИВремяПредрейсовогоКонтроляКонтекстноеМеню" id="252"/>
@@ -2695,6 +2712,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<ContextMenu name="ТитулВыпускДатаИВремяВыпускаНаЛиниюКонтекстноеМеню" id="268"/>
 																			<ExtendedTooltip name="ТитулВыпускДатаИВремяВыпускаНаЛиниюРасширеннаяПодсказка" id="269"/>
@@ -2741,6 +2759,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -2795,6 +2814,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -3058,6 +3078,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулВыездДатаИВремяВыездаКонтекстноеМеню" id="307"/>
@@ -3105,6 +3126,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>10</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулВыездПоказанияОдометраПриВыездеКонтекстноеМеню" id="315"/>
@@ -3152,6 +3174,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулВыездДатаИВремяПриемаКонтекстноеМеню" id="323"/>
@@ -3199,6 +3222,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>10</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулВыездПоказанияОдометраПриПриемеКонтекстноеМеню" id="331"/>
@@ -3246,6 +3270,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -3435,6 +3460,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулЗаездДатаИВремяЗаездаКонтекстноеМеню" id="362"/>
@@ -3482,6 +3508,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>10</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулЗаездПоказанияОдометраПриЗаездеКонтекстноеМеню" id="370"/>
@@ -3529,6 +3556,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулЗаездДатаИВремяСдачиКонтекстноеМеню" id="378"/>
@@ -3576,6 +3604,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>10</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулЗаездПоказанияОдометраПриСдачеКонтекстноеМеню" id="386"/>
@@ -3623,6 +3652,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -3738,6 +3768,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -3865,6 +3896,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -3919,6 +3951,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<ChoiceButton>true</ChoiceButton>
 																			<OpenButton>true</OpenButton>
@@ -4048,6 +4081,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																			<ContextMenu name="ТитулМедосмотрПослеДатаИВремяПроведенияКонтекстноеМеню" id="572"/>

@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<CommandSet>
 		<ExcludedCommand>Copy</ExcludedCommand>
 	</CommandSet>
@@ -136,7 +136,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<ExtendedTooltip name="ИсходныйДокументГруппаРасширеннаяПодсказка" id="56"/>
 			<ChildItems>
 				<InputField name="ИсходящийДокумент" id="1">
@@ -170,7 +170,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="РезультатОтправкиГруппаРасширеннаяПодсказка" id="58"/>
 			<ChildItems>
@@ -185,7 +185,7 @@
 							<DataPath>Запись.ОтправленОператору</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОтправленОператоруКонтекстноеМеню" id="187"/>
 							<ExtendedTooltip name="ОтправленОператоруРасширеннаяПодсказка" id="188"/>
 						</CheckBoxField>
@@ -199,7 +199,7 @@
 							<DataPath>Запись.ДоставкаУспех</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДоставкаУспехКонтекстноеМеню" id="60"/>
 							<ExtendedTooltip name="ДоставкаУспехРасширеннаяПодсказка" id="61"/>
 						</CheckBoxField>
@@ -231,6 +231,7 @@
 						<InputField name="ИдентификаторСообщения" id="64">
 							<DataPath>Запись.ИдентификаторСообщения</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
 							<ContextMenu name="ИдентификаторСообщенияКонтекстноеМеню" id="65"/>
@@ -245,6 +246,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
 							<ContextMenu name="ДоставкаИдентификаторПакетаКонтекстноеМеню" id="196"/>
@@ -300,7 +302,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ОшибкиЛогическогоКонтроляГруппаРасширеннаяПодсказка" id="73"/>
 			<ChildItems>
@@ -308,7 +310,7 @@
 					<DataPath>Запись.ЕстьОшибкиФЛК</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<CheckBoxType>Auto</CheckBoxType>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ЕстьОшибкиФЛККонтекстноеМеню" id="75"/>
 					<ExtendedTooltip name="ЕстьОшибкиФЛКРасширеннаяПодсказка" id="76"/>
 				</CheckBoxField>
@@ -322,6 +324,7 @@
 					</Title>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Height>3</Height>
 					<MaxHeight>3</MaxHeight>
@@ -346,7 +349,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="РезультатРегистрацииГруппаРасширеннаяПодсказка" id="81"/>
 			<ChildItems>
@@ -403,7 +406,7 @@
 							<DataPath>Запись.РегистрацияУспех</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ЗарегистрированКонтекстноеМеню" id="95"/>
 							<ExtendedTooltip name="ЗарегистрированРасширеннаяПодсказка" id="96"/>
 						</CheckBoxField>
@@ -419,6 +422,7 @@
 					</Title>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Height>3</Height>
 					<MaxHeight>3</MaxHeight>
@@ -475,6 +479,7 @@
 							<DataPath>ОшибкиПоСтрокам.ИсходящийНомерСтроки</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>2</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="ОшибкиПоСтрокамНомерСтрокиКонтекстноеМеню" id="162"/>
@@ -491,6 +496,9 @@
 											<DataPath>ОшибкиПоСтрокам.Ребенок</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
+											<AutoEditMode>true</AutoEditMode>
+											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>12</MaxWidth>
 											<ContextMenu name="ОшибкиПоСтрокамРебенокКонтекстноеМеню" id="171"/>
@@ -500,6 +508,9 @@
 											<DataPath>ОшибкиПоСтрокам.Заявление</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
+											<AutoEditMode>true</AutoEditMode>
+											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>12</MaxWidth>
 											<ContextMenu name="ОшибкиПоСтрокамЗаявлениеКонтекстноеМеню" id="165"/>
@@ -509,6 +520,9 @@
 											<DataPath>ОшибкиПоСтрокам.ОтветНаЗапрос</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
+											<AutoEditMode>true</AutoEditMode>
+											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>12</MaxWidth>
 											<ContextMenu name="ОшибкиПоСтрокамОтветНаЗапросКонтекстноеМеню" id="168"/>
@@ -518,6 +532,9 @@
 											<DataPath>ОшибкиПоСтрокам.ИдентификаторСтроки</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
+											<AutoEditMode>true</AutoEditMode>
+											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>12</MaxWidth>
 											<ContextMenu name="ОшибкиПоСтрокамИдентификаторСтрокиКонтекстноеМеню" id="156"/>
@@ -532,6 +549,9 @@
 											<DataPath>ОшибкиПоСтрокам.ТекстОшибкиСтроки</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
+											<AutoEditMode>true</AutoEditMode>
+											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<MultiLine>true</MultiLine>
 											<ExtendedEdit>true</ExtendedEdit>
 											<ContextMenu name="ОшибкиПоСтрокамТекстОшибкиСтрокиКонтекстноеМеню" id="159"/>
@@ -558,7 +578,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<ExtendedTooltip name="ГруппаСлужебныеПоляРасширеннаяПодсказка" id="104"/>
 			<ChildItems>
 				<InputField name="Состояние" id="10">

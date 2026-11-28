@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -484,6 +484,7 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ПоляОтбораПредставлениеКонтекстноеМеню" id="347"/>
 																			<ExtendedTooltip name="ПоляОтбораПредставлениеРасширеннаяПодсказка" id="348"/>
 																		</InputField>
@@ -512,8 +513,8 @@
 																	<MaxWidth>50</MaxWidth>
 																	<HeightInTableRows>15</HeightInTableRows>
 																	<ChoiceMode>true</ChoiceMode>
-																	<HorizontalLines>false</HorizontalLines>
-																	<VerticalLines>false</VerticalLines>
+																	<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																	<VerticalLinesBWA>false</VerticalLinesBWA>
 																	<EnableStartDrag>true</EnableStartDrag>
 																	<EnableDrag>true</EnableDrag>
 																	<DataPath>КомпоновщикНастроек.Settings.Filter.FilterAvailableFields</DataPath>
@@ -686,7 +687,6 @@
 																					<Visible>false</Visible>
 																					<TitleLocation>None</TitleLocation>
 																					<EditMode>Directly</EditMode>
-																					<CheckBoxType>Auto</CheckBoxType>
 																					<ContextMenu name="КомпоновщикНастроекНастройкиОтборИспользованиеКонтекстноеМеню" id="489"/>
 																					<ExtendedTooltip name="КомпоновщикНастроекНастройкиОтборИспользованиеРасширеннаяПодсказка" id="490"/>
 																				</CheckBoxField>
@@ -729,6 +729,7 @@
 																										<InputField name="КомпоновщикНастроекНастройкиОтборЛевоеЗначение" id="508">
 																											<DataPath>КомпоновщикНастроек.Settings.Filter.LeftValue</DataPath>
 																											<EditMode>EnterOnInput</EditMode>
+																											<AutoEditMode>true</AutoEditMode>
 																											<Width>10</Width>
 																											<HorizontalStretch>true</HorizontalStretch>
 																											<ContextMenu name="КомпоновщикНастроекНастройкиОтборЛевоеЗначениеКонтекстноеМеню" id="509"/>
@@ -739,6 +740,7 @@
 																								<InputField name="КомпоновщикНастроекНастройкиОтборВидСравнения" id="511">
 																									<DataPath>КомпоновщикНастроек.Settings.Filter.ComparisonType</DataPath>
 																									<EditMode>EnterOnInput</EditMode>
+																									<AutoEditMode>true</AutoEditMode>
 																									<Width>5</Width>
 																									<HorizontalStretch>true</HorizontalStretch>
 																									<ContextMenu name="КомпоновщикНастроекНастройкиОтборВидСравненияКонтекстноеМеню" id="512"/>
@@ -764,6 +766,7 @@
 																										<InputField name="КомпоновщикНастроекНастройкиОтборПравоеЗначение" id="519">
 																											<DataPath>КомпоновщикНастроек.Settings.Filter.RightValue</DataPath>
 																											<EditMode>EnterOnInput</EditMode>
+																											<AutoEditMode>true</AutoEditMode>
 																											<Width>10</Width>
 																											<HorizontalStretch>true</HorizontalStretch>
 																											<ChoiceFoldersAndItems>FoldersAndItems</ChoiceFoldersAndItems>
@@ -775,6 +778,7 @@
 																								<InputField name="КомпоновщикНастроекНастройкиОтборДата" id="522">
 																									<DataPath>КомпоновщикНастроек.Settings.Filter.Date</DataPath>
 																									<EditMode>EnterOnInput</EditMode>
+																									<AutoEditMode>true</AutoEditMode>
 																									<Width>10</Width>
 																									<HorizontalStretch>true</HorizontalStretch>
 																									<ContextMenu name="КомпоновщикНастроекНастройкиОтборДатаКонтекстноеМеню" id="523"/>
@@ -785,6 +789,7 @@
 																						<InputField name="КомпоновщикНастроекНастройкиОтборТипГруппы" id="500">
 																							<DataPath>КомпоновщикНастроек.Settings.Filter.GroupType</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="КомпоновщикНастроекНастройкиОтборТипГруппыКонтекстноеМеню" id="501"/>
 																							<ExtendedTooltip name="КомпоновщикНастроекНастройкиОтборТипГруппыРасширеннаяПодсказка" id="502"/>
 																						</InputField>
@@ -802,6 +807,7 @@
 																						<InputField name="КомпоновщикНастроекНастройкиОтборПрименение" id="525">
 																							<DataPath>КомпоновщикНастроек.Settings.Filter.Application</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<Width>5</Width>
 																							<HorizontalStretch>true</HorizontalStretch>
 																							<ContextMenu name="КомпоновщикНастроекНастройкиОтборПрименениеКонтекстноеМеню" id="526"/>
@@ -810,6 +816,7 @@
 																						<InputField name="КомпоновщикНастроекНастройкиОтборРежимОтображения" id="528">
 																							<DataPath>КомпоновщикНастроек.Settings.Filter.ViewMode</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<Width>5</Width>
 																							<HorizontalStretch>true</HorizontalStretch>
 																							<ContextMenu name="КомпоновщикНастроекНастройкиОтборРежимОтображенияКонтекстноеМеню" id="529"/>
@@ -820,6 +827,7 @@
 																				<InputField name="КомпоновщикНастроекНастройкиОтборПредставление" id="495">
 																					<DataPath>КомпоновщикНастроек.Settings.Filter.Presentation</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="КомпоновщикНастроекНастройкиОтборПредставлениеКонтекстноеМеню" id="496"/>
 																					<ExtendedTooltip name="КомпоновщикНастроекНастройкиОтборПредставлениеРасширеннаяПодсказка" id="497"/>
 																				</InputField>
@@ -938,7 +946,6 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ОбновляемыйКонтекстноеМеню" id="570"/>
 															<ExtendedTooltip name="ОбновляемыйРасширеннаяПодсказка" id="571"/>
 															<Events>
@@ -993,6 +1000,7 @@
 														<InputField name="СоставКонтрагентовПоПравиламКонтрагент" id="562">
 															<DataPath>СоставКонтрагентовПоПравилам.Контрагент</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="СоставКонтрагентовПоПравиламКонтрагентКонтекстноеМеню" id="563"/>
 															<ExtendedTooltip name="СоставКонтрагентовПоПравиламКонтрагентРасширеннаяПодсказка" id="564"/>
 														</InputField>
@@ -1079,6 +1087,7 @@
 										<InputField name="СвоиКонтрагентыКонтрагент" id="385">
 											<DataPath>СвоиКонтрагенты.Контрагент</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СвоиКонтрагентыКонтрагентКонтекстноеМеню" id="386"/>
 											<ExtendedTooltip name="СвоиКонтрагентыКонтрагентРасширеннаяПодсказка" id="387"/>
 										</InputField>

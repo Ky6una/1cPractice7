@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Даша (ассистент УНФ)</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -369,6 +369,7 @@
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПлановыеДокументыПериодКонтекстноеМеню" id="48"/>
 													<ExtendedTooltip name="ПлановыеДокументыПериодРасширеннаяПодсказка" id="49"/>
 												</InputField>
@@ -377,6 +378,7 @@
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПлановыеДокументыДокументКонтекстноеМеню" id="42"/>
 													<ExtendedTooltip name="ПлановыеДокументыДокументРасширеннаяПодсказка" id="43"/>
 												</InputField>
@@ -386,6 +388,7 @@
 											<DataPath>ПлановыеДанные.Сумма</DataPath>
 											<TitleBackColor>style:FormBackColor</TitleBackColor>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ПлановыеДокументыСуммаКонтекстноеМеню" id="45"/>
 											<ExtendedTooltip name="ПлановыеДокументыСуммаРасширеннаяПодсказка" id="46"/>
 										</InputField>
@@ -405,6 +408,7 @@
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПлановыеДокументыСодержаниеКонтекстноеМеню" id="335"/>
 													<ExtendedTooltip name="ПлановыеДокументыСодержаниеРасширеннаяПодсказка" id="336"/>
 												</InputField>
@@ -413,6 +417,7 @@
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПлановыеДокументыАналитикаКонтекстноеМеню" id="338"/>
 													<ExtendedTooltip name="ПлановыеДокументыАналитикаРасширеннаяПодсказка" id="339"/>
 												</InputField>
@@ -503,6 +508,7 @@
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ФактическиеДанныеПериодКонтекстноеМеню" id="70"/>
 													<ExtendedTooltip name="ФактическиеДанныеПериодРасширеннаяПодсказка" id="71"/>
 												</InputField>
@@ -511,6 +517,7 @@
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ФактическиеДанныеДокументКонтекстноеМеню" id="64"/>
 													<ExtendedTooltip name="ФактическиеДанныеДокументРасширеннаяПодсказка" id="65"/>
 												</InputField>
@@ -520,6 +527,7 @@
 											<DataPath>ФактическиеДанные.Сумма</DataPath>
 											<TitleBackColor>style:FormBackColor</TitleBackColor>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ФактическиеДанныеСуммаКонтекстноеМеню" id="67"/>
 											<ExtendedTooltip name="ФактическиеДанныеСуммаРасширеннаяПодсказка" id="68"/>
 										</InputField>
@@ -539,6 +547,7 @@
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ФактическиеДанныеСодержаниеКонтекстноеМеню" id="325"/>
 													<ExtendedTooltip name="ФактическиеДанныеСодержаниеРасширеннаяПодсказка" id="326"/>
 												</InputField>
@@ -547,6 +556,7 @@
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ФактическиеДанныеАналитикаКонтекстноеМеню" id="328"/>
 													<ExtendedTooltip name="ФактическиеДанныеАналитикаРасширеннаяПодсказка" id="329"/>
 												</InputField>

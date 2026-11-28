@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
@@ -17,12 +17,14 @@
 				<xr:Common>false</xr:Common>
 			</UserVisible>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
 			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
 		</InputField>
 		<InputField name="Наименование" id="4">
 			<DataPath>Объект.Description</DataPath>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<AutoMaxWidth>false</AutoMaxWidth>
 			<MaxWidth>43</MaxWidth>
 			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
@@ -51,7 +53,6 @@
 							<DataPath>Объект.ЭтоИменнаяКарта</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЭтоИменнаяКартаКонтекстноеМеню" id="45"/>
 							<ExtendedTooltip name="ЭтоИменнаяКартаРасширеннаяПодсказка" id="46">
 								<AutoMaxWidth>false</AutoMaxWidth>
@@ -98,6 +99,7 @@
 							<DataPath>Объект.ТипКарты</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<RadioButtonType>Tumbler</RadioButtonType>
 							<ItemWidth>12</ItemWidth>
 							<EqualColumnsWidth>true</EqualColumnsWidth>
@@ -137,7 +139,6 @@
 							<DataPath>Объект.ГенерироватьНомер</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ГенерироватьНомерКонтекстноеМеню" id="214"/>
 							<ExtendedTooltip name="ГенерироватьНомерРасширеннаяПодсказка" id="215">
 								<AutoMaxWidth>false</AutoMaxWidth>
@@ -163,7 +164,6 @@
 							</Title>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПрисваиватьНомерКартыКНомеруТелефонаКонтекстноеМеню" id="235"/>
 							<ExtendedTooltip name="ПрисваиватьНомерКартыКНомеруТелефонаРасширеннаяПодсказка" id="236">
 								<AutoMaxWidth>false</AutoMaxWidth>
@@ -204,6 +204,7 @@
 									<DataPath>Объект.ВидСкидкиВДисконтныхКартах</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<RadioButtonType>Tumbler</RadioButtonType>
 									<ItemWidth>18</ItemWidth>
 									<EqualColumnsWidth>true</EqualColumnsWidth>
@@ -247,6 +248,7 @@
 							<DataPath>Объект.Скидка</DataPath>
 							<Visible>false</Visible>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СкидкаКонтекстноеМеню" id="8"/>
 							<ExtendedTooltip name="СкидкаРасширеннаяПодсказка" id="9"/>
 						</InputField>
@@ -533,6 +535,7 @@
 								<LabelField name="ПорогиНакопительныхСкидокНомерСтроки" id="32">
 									<DataPath>Объект.ПорогиНакопительныхСкидок.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>3</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ПорогиНакопительныхСкидокНомерСтрокиКонтекстноеМеню" id="33"/>
@@ -547,6 +550,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПорогиНакопительныхСкидокНижняяГраницаКонтекстноеМеню" id="36"/>
 									<ExtendedTooltip name="ПорогиНакопительныхСкидокНижняяГраницаРасширеннаяПодсказка" id="37"/>
 									<Events>
@@ -556,6 +560,7 @@
 								<InputField name="ПорогиНакопительныхСкидокСкидка" id="38">
 									<DataPath>Объект.ПорогиНакопительныхСкидок.Скидка</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>9</Width>
 									<ContextMenu name="ПорогиНакопительныхСкидокСкидкаКонтекстноеМеню" id="39"/>
 									<ExtendedTooltip name="ПорогиНакопительныхСкидокСкидкаРасширеннаяПодсказка" id="40"/>
@@ -564,6 +569,7 @@
 									<DataPath>Объект.ПорогиНакопительныхСкидок.ПредставлениеИнтервала</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПорогиНакопительныхСкидокПредставлениеИнтервалаКонтекстноеМеню" id="56"/>
 									<ExtendedTooltip name="ПорогиНакопительныхСкидокПредставлениеИнтервалаРасширеннаяПодсказка" id="57"/>
 								</InputField>
@@ -591,7 +597,7 @@
 									<DefaultItem>true</DefaultItem>
 									<Width>51</Width>
 									<HeightInTableRows>8</HeightInTableRows>
-									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 									<InitialTreeView>ExpandAllLevels</InitialTreeView>
 									<EnableStartDrag>true</EnableStartDrag>
 									<EnableDrag>true</EnableDrag>

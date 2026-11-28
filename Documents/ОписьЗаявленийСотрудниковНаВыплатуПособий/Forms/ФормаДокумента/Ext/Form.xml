@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -46,6 +46,7 @@
 						<InputField name="Организация" id="5">
 							<DataPath>Объект.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="6"/>
 							<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="81"/>
@@ -142,6 +143,7 @@
 								<InputField name="Дата" id="3">
 									<DataPath>Объект.Date</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
@@ -153,6 +155,7 @@
 								<InputField name="Номер" id="1">
 									<DataPath>Объект.Number</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 									<ExtendedTooltip name="НомерExtendedTooltip" id="86"/>
@@ -174,7 +177,6 @@
 			<DataPath>Объект.ОтдельнаяСтрокаПодКаждыйДокумент</DataPath>
 			<TitleLocation>Right</TitleLocation>
 			<ToolTipRepresentation>Button</ToolTipRepresentation>
-			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ОтдельнаяСтрокаПодКаждыйДокументКонтекстноеМеню" id="137"/>
 			<ExtendedTooltip name="ОтдельнаяСтрокаПодКаждыйДокументРасширеннаяПодсказка" id="138"/>
 			<Events>
@@ -240,12 +242,14 @@
 				<LabelField name="ЗаявленияНомерСтроки" id="34">
 					<DataPath>Объект.Заявления.LineNumber</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ЗаявленияНомерСтрокиКонтекстноеМеню" id="35"/>
 					<ExtendedTooltip name="ЗаявленияНомерСтрокиExtendedTooltip" id="101"/>
 				</LabelField>
 				<InputField name="ЗаявленияЗаявление" id="65">
 					<DataPath>Объект.Заявления.Заявление</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ЗаявленияЗаявлениеКонтекстноеМеню" id="66"/>
@@ -297,6 +301,7 @@
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
 									<ShowInFooter>false</ShowInFooter>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<MaxWidth>15</MaxWidth>
 									<HorizontalStretch>false</HorizontalStretch>
@@ -315,6 +320,7 @@
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
 									<ShowInFooter>false</ShowInFooter>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<MaxWidth>15</MaxWidth>
 									<HorizontalStretch>false</HorizontalStretch>
@@ -333,6 +339,7 @@
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
 									<ShowInFooter>false</ShowInFooter>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<MaxWidth>15</MaxWidth>
 									<HorizontalStretch>false</HorizontalStretch>
@@ -350,6 +357,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<MaxWidth>15</MaxWidth>
 							<HorizontalStretch>false</HorizontalStretch>
@@ -361,6 +369,7 @@
 				<LabelField name="ЗаявленияЗаявлениеВидПособия" id="73">
 					<DataPath>Объект.Заявления.Заявление.ВидПособия</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>7</Width>
 					<MaxWidth>11</MaxWidth>
 					<HorizontalStretch>false</HorizontalStretch>
@@ -370,6 +379,7 @@
 				<InputField name="ЗаявленияКраткоеНаименованиеДокументов" id="44">
 					<DataPath>Объект.Заявления.КраткоеНаименованиеДокументов</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ЗаявленияКраткоеНаименованиеДокументовКонтекстноеМеню" id="45"/>
 					<ExtendedTooltip name="ЗаявленияКраткоеНаименованиеДокументовExtendedTooltip" id="108"/>
 				</InputField>
@@ -382,6 +392,7 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>8</Width>
 					<MaxWidth>10</MaxWidth>
 					<HorizontalStretch>false</HorizontalStretch>
@@ -397,6 +408,7 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>8</Width>
 					<MaxWidth>10</MaxWidth>
 					<HorizontalStretch>false</HorizontalStretch>
@@ -435,6 +447,7 @@
 							<DataPath>Объект.НаименованиеОрганизации</DataPath>
 							<TitleLocation>Left</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НаименованиеСтрахователяКонтекстноеМеню" id="8"/>
 							<ExtendedTooltip name="НаименованиеСтрахователяExtendedTooltip" id="89"/>
 						</InputField>
@@ -460,6 +473,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РегистрационныйНомерФССКонтекстноеМеню" id="10"/>
 									<ExtendedTooltip name="РегистрационныйНомерФССExtendedTooltip" id="91"/>
 								</InputField>
@@ -490,6 +504,7 @@
 										<InputField name="ИНН" id="13">
 											<DataPath>Объект.ИНН</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ИННКонтекстноеМеню" id="14"/>
 											<ExtendedTooltip name="ИННExtendedTooltip" id="95"/>
@@ -497,6 +512,7 @@
 										<InputField name="КПП" id="15">
 											<DataPath>Объект.КПП</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КППКонтекстноеМеню" id="16"/>
 											<ExtendedTooltip name="КППExtendedTooltip" id="96"/>
 										</InputField>
@@ -520,6 +536,7 @@
 									<DataPath>Объект.НаименованиеТерриториальногоОрганаФСС</DataPath>
 									<TitleLocation>Left</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НаименованиеТерриториальногоОрганаФССКонтекстноеМеню" id="20"/>
 									<ExtendedTooltip name="НаименованиеТерриториальногоОрганаФССExtendedTooltip" id="98"/>
@@ -533,6 +550,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КодПодчиненностиФССКонтекстноеМеню" id="12"/>
 									<ExtendedTooltip name="КодПодчиненностиФССExtendedTooltip" id="93"/>
 								</InputField>
@@ -576,6 +594,7 @@
 							</Title>
 							<TitleLocation>Top</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>30</MaxWidth>
 							<ContextMenu name="УдалитьФИОУполномоченногоКонтекстноеМеню" id="28"/>
@@ -591,6 +610,7 @@
 							</Title>
 							<TitleLocation>Top</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="УдалитьДолжностьУполномоченногоКонтекстноеМеню" id="26"/>
 							<ExtendedTooltip name="УдалитьДолжностьУполномоченногоРасширеннаяПодсказка" id="111"/>
@@ -605,6 +625,7 @@
 							</Title>
 							<TitleLocation>Top</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>20</MaxWidth>
 							<ChoiceButton>true</ChoiceButton>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Width>90</Width>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
@@ -142,6 +142,7 @@
 							<DataPath>Объект.Owner</DataPath>
 							<SkipOnInput>true</SkipOnInput>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>44</MaxWidth>
 							<Wrap>false</Wrap>
@@ -154,6 +155,7 @@
 						<InputField name="Наименование" id="3">
 							<DataPath>Объект.Description</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>44</MaxWidth>
 							<Wrap>false</Wrap>
@@ -219,6 +221,7 @@
 							<DataPath>Объект.ХарактеристикаПродукции</DataPath>
 							<SkipOnInput>true</SkipOnInput>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>29</MaxWidth>
 							<Wrap>false</Wrap>
@@ -232,6 +235,7 @@
 								<xr:Common>false</xr:Common>
 							</UserVisible>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>10</MaxWidth>
 							<Wrap>false</Wrap>
@@ -471,7 +475,7 @@
 									<DataPath>Объект.Состав.Пометка</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СоставПометкаКонтекстноеМеню" id="257"/>
 									<ExtendedTooltip name="СоставПометкаРасширеннаяПодсказка" id="258"/>
 									<Events>
@@ -481,6 +485,7 @@
 								<LabelField name="СоставНомерСтроки" id="14">
 									<DataPath>Объект.Состав.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>4</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="СоставНомерСтрокиКонтекстноеМеню" id="15"/>
@@ -489,6 +494,7 @@
 								<InputField name="СоставТипСтрокиСостава" id="16">
 									<DataPath>Объект.Состав.ТипСтрокиСостава</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -501,6 +507,7 @@
 								<InputField name="СоставЭтап" id="143">
 									<DataPath>Объект.Состав.Этап</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
 									<CreateButton>false</CreateButton>
@@ -518,7 +525,7 @@
 										<xr:LoadTransparent>false</xr:LoadTransparent>
 									</HeaderPicture>
 									<ShowInFooter>false</ShowInFooter>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СоставИспользоватьФормулуНоменклатураКонтекстноеМеню" id="188"/>
 									<ExtendedTooltip name="СоставИспользоватьФормулуНоменклатураРасширеннаяПодсказка" id="189"/>
 									<Events>
@@ -550,6 +557,7 @@
 												<InputField name="СоставНоменклатура" id="18">
 													<DataPath>Объект.Состав.Номенклатура</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Wrap>false</Wrap>
@@ -572,6 +580,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MultiLine>false</MultiLine>
@@ -603,6 +612,7 @@
 												<InputField name="СоставХарактеристика" id="20">
 													<DataPath>Объект.Состав.Характеристика</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Wrap>false</Wrap>
@@ -622,6 +632,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -649,7 +660,7 @@
 										<xr:LoadTransparent>false</xr:LoadTransparent>
 									</HeaderPicture>
 									<ShowInFooter>false</ShowInFooter>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СоставИспользоватьФормулуКоличествоКонтекстноеМеню" id="191"/>
 									<ExtendedTooltip name="СоставИспользоватьФормулуКоличествоРасширеннаяПодсказка" id="192"/>
 									<Events>
@@ -673,6 +684,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<ShowInFooter>false</ShowInFooter>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<Wrap>false</Wrap>
 											<ContextMenu name="СоставКоличествоКонтекстноеМеню" id="27"/>
@@ -683,6 +695,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<ShowInFooter>false</ShowInFooter>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
@@ -701,6 +714,7 @@
 								<InputField name="СоставЕдиницаИзмерения" id="22">
 									<DataPath>Объект.Состав.ЕдиницаИзмерения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>6</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -715,6 +729,7 @@
 								<InputField name="СоставДоляСтоимости" id="46">
 									<DataPath>Объект.Состав.ДоляСтоимости</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<ContextMenu name="СоставДоляСтоимостиКонтекстноеМеню" id="47"/>
 									<ExtendedTooltip name="СоставДоляСтоимостиExtendedTooltip" id="63"/>
@@ -722,6 +737,7 @@
 								<InputField name="СоставКоличествоПродукции" id="28">
 									<DataPath>Объект.Состав.КоличествоПродукции</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>16</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -731,6 +747,7 @@
 								<InputField name="СоставСпецификация" id="24">
 									<DataPath>Объект.Состав.Спецификация</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="СоставСпецификацияКонтекстноеМеню" id="25"/>
@@ -924,7 +941,7 @@
 									<DataPath>Объект.Операции.Пометка</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОперацииПометкаКонтекстноеМеню" id="280"/>
 									<ExtendedTooltip name="ОперацииПометкаРасширеннаяПодсказка" id="281"/>
 									<Events>
@@ -934,6 +951,7 @@
 								<LabelField name="ОперацииНомерСтроки" id="34">
 									<DataPath>Объект.Операции.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>4</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ОперацииНомерСтрокиКонтекстноеМеню" id="35"/>
@@ -942,6 +960,7 @@
 								<InputField name="ОперацииЭтап" id="146">
 									<DataPath>Объект.Операции.Этап</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
 									<CreateButton>false</CreateButton>
@@ -959,7 +978,7 @@
 										<xr:LoadTransparent>false</xr:LoadTransparent>
 									</HeaderPicture>
 									<ShowInFooter>false</ShowInFooter>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОперацииИспользоватьФормулуОперацияКонтекстноеМеню" id="210"/>
 									<ExtendedTooltip name="ОперацииИспользоватьФормулуОперацияРасширеннаяПодсказка" id="211"/>
 									<Events>
@@ -981,6 +1000,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<ShowInFooter>false</ShowInFooter>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<Wrap>false</Wrap>
 											<ContextMenu name="ОперацииОперацияКонтекстноеМеню" id="37"/>
@@ -994,6 +1014,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<ShowInFooter>false</ShowInFooter>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
@@ -1019,7 +1040,7 @@
 										<xr:LoadTransparent>false</xr:LoadTransparent>
 									</HeaderPicture>
 									<ShowInFooter>false</ShowInFooter>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОперацииИспользоватьФормулуКоличествоКонтекстноеМеню" id="213"/>
 									<ExtendedTooltip name="ОперацииИспользоватьФормулуКоличествоРасширеннаяПодсказка" id="214"/>
 									<Events>
@@ -1038,6 +1059,7 @@
 										<InputField name="ОперацииНормаВремени" id="40">
 											<DataPath>Объект.Операции.НормаВремени</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<Wrap>false</Wrap>
@@ -1053,6 +1075,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<ChoiceButton>true</ChoiceButton>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -1087,6 +1110,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
 											<ContextMenu name="ОперацииКоличествоКонтекстноеМеню" id="170"/>
@@ -1101,6 +1125,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<ChoiceButton>true</ChoiceButton>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -1126,6 +1151,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>15</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1243,6 +1269,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>50</MaxWidth>
 					<Height>2</Height>
@@ -1286,7 +1313,6 @@
 							</Title>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="НедействителенКонтекстноеМеню" id="157"/>
 							<ExtendedTooltip name="НедействителенРасширеннаяПодсказка" id="158">
 								<Title formatted="true">

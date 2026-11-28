@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
@@ -19,13 +19,11 @@
 		</InputField>
 		<CheckBoxField name="ТребуетсяРеестрЭЛН" id="7">
 			<DataPath>Запись.ТребуетсяРеестрЭЛН</DataPath>
-			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ТребуетсяРеестрЭЛНКонтекстноеМеню" id="8"/>
 			<ExtendedTooltip name="ТребуетсяРеестрЭЛНРасширеннаяПодсказка" id="9"/>
 		</CheckBoxField>
 		<CheckBoxField name="ИзмененияПринятыФСС" id="10">
 			<DataPath>Запись.ИзмененияПринятыФСС</DataPath>
-			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ИзмененияПринятыФССКонтекстноеМеню" id="11"/>
 			<ExtendedTooltip name="ИзмененияПринятыФССРасширеннаяПодсказка" id="12"/>
 		</CheckBoxField>
@@ -61,13 +59,11 @@
 		</InputField>
 		<CheckBoxField name="ДоступенИсходныйXML" id="31">
 			<DataPath>Запись.ДоступенИсходныйXML</DataPath>
-			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ДоступенИсходныйXMLКонтекстноеМеню" id="32"/>
 			<ExtendedTooltip name="ДоступенИсходныйXMLРасширеннаяПодсказка" id="33"/>
 		</CheckBoxField>
 		<CheckBoxField name="Исправление" id="34">
 			<DataPath>Запись.Исправление</DataPath>
-			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ИсправлениеКонтекстноеМеню" id="35"/>
 			<ExtendedTooltip name="ИсправлениеРасширеннаяПодсказка" id="36"/>
 		</CheckBoxField>
@@ -118,7 +114,6 @@
 		</InputField>
 		<CheckBoxField name="БольничныйПроведен" id="64">
 			<DataPath>Запись.БольничныйПроведен</DataPath>
-			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="БольничныйПроведенКонтекстноеМеню" id="65"/>
 			<ExtendedTooltip name="БольничныйПроведенРасширеннаяПодсказка" id="66"/>
 		</CheckBoxField>

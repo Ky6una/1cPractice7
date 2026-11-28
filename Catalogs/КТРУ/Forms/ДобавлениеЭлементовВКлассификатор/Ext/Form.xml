@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<SaveDataInSettings>UseList</SaveDataInSettings>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -80,6 +80,7 @@
 								<xr:Ref>CommonPicture.ДлительнаяОперация16</xr:Ref>
 								<xr:LoadTransparent>false</xr:LoadTransparent>
 							</Picture>
+							<PictureColor>style:ПоясняющийТекст</PictureColor>
 							<ContextMenu name="КартинкаПолучениеДанныхИзФайлаКонтекстноеМеню" id="104"/>
 							<ExtendedTooltip name="КартинкаПолучениеДанныхИзФайлаРасширеннаяПодсказка" id="105"/>
 						</PictureDecoration>
@@ -161,6 +162,7 @@
 								<xr:Ref>CommonPicture.ДлительнаяОперация16</xr:Ref>
 								<xr:LoadTransparent>false</xr:LoadTransparent>
 							</Picture>
+							<PictureColor>style:ПоясняющийТекст</PictureColor>
 							<ContextMenu name="КартинкаЗагрузкиДанныхИзФайлаКонтекстноеМеню" id="127"/>
 							<ExtendedTooltip name="КартинкаЗагрузкиДанныхИзФайлаРасширеннаяПодсказка" id="128"/>
 						</PictureDecoration>
@@ -336,6 +338,7 @@
 										<InputField name="РубрикаторНаименование" id="167">
 											<DataPath>Рубрикатор.Наименование</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="РубрикаторНаименованиеКонтекстноеМеню" id="168"/>
 											<ExtendedTooltip name="РубрикаторНаименованиеРасширеннаяПодсказка" id="169"/>
 										</InputField>
@@ -403,6 +406,7 @@
 										<InputField name="КодОКПД2" id="183">
 											<DataPath>КодыОКПД2.КодОКПД2</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КодОКПД2КонтекстноеМеню" id="184"/>
 											<ExtendedTooltip name="КодОКПД2РасширеннаяПодсказка" id="185"/>
 										</InputField>
@@ -410,6 +414,7 @@
 											<DataPath>КодыОКПД2.НаименованиеПолное</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<AutoCellHeight>true</AutoCellHeight>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КодыОКПД2НаименованиеПолноеКонтекстноеМеню" id="187"/>
 											<ExtendedTooltip name="КодыОКПД2НаименованиеПолноеРасширеннаяПодсказка" id="188"/>
 										</InputField>
@@ -555,6 +560,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>3</MaxWidth>
@@ -565,18 +571,21 @@
 										<InputField name="КлассификаторКод" id="28">
 											<DataPath>Классификатор.Код</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КлассификаторКодКонтекстноеМеню" id="29"/>
 											<ExtendedTooltip name="КлассификаторКодРасширеннаяПодсказка" id="30"/>
 										</InputField>
 										<InputField name="КлассификаторПолноеНаименование" id="149">
 											<DataPath>Классификатор.ПолноеНаименование</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КлассификаторПолноеНаименованиеКонтекстноеМеню" id="150"/>
 											<ExtendedTooltip name="КлассификаторПолноеНаименованиеРасширеннаяПодсказка" id="151"/>
 										</InputField>
 										<InputField name="КлассификаторНаименование" id="31">
 											<DataPath>Классификатор.Наименование</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Height>2</Height>
 											<ContextMenu name="КлассификаторНаименованиеКонтекстноеМеню" id="32"/>
 											<ExtendedTooltip name="КлассификаторНаименованиеРасширеннаяПодсказка" id="33"/>
@@ -584,25 +593,28 @@
 										<InputField name="КлассификаторКодРодителя" id="22">
 											<DataPath>Классификатор.КодРодителя</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КлассификаторКодРодителяКонтекстноеМеню" id="23"/>
 											<ExtendedTooltip name="КлассификаторКодРодителяРасширеннаяПодсказка" id="24"/>
 										</InputField>
 										<InputField name="КлассификаторДатаИзменений" id="135">
 											<DataPath>Классификатор.ДатаИзменений</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КлассификаторДатаИзмененийКонтекстноеМеню" id="136"/>
 											<ExtendedTooltip name="КлассификаторДатаИзмененийРасширеннаяПодсказка" id="137"/>
 										</InputField>
 										<InputField name="КлассификаторПричинаОтмены" id="117">
 											<DataPath>Классификатор.ПричинаОтмены</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КлассификаторПричинаОтменыКонтекстноеМеню" id="118"/>
 											<ExtendedTooltip name="КлассификаторПричинаОтменыРасширеннаяПодсказка" id="119"/>
 										</InputField>
 										<CheckBoxField name="КлассификаторГрупповой" id="132">
 											<DataPath>Классификатор.Групповой</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КлассификаторГрупповойКонтекстноеМеню" id="133"/>
 											<ExtendedTooltip name="КлассификаторГрупповойРасширеннаяПодсказка" id="134"/>
 										</CheckBoxField>

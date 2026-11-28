@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<ReportFormType>Main</ReportFormType>
 	<AutoShowState>Auto</AutoShowState>
@@ -519,6 +519,7 @@
 													<DataPath>ДеревоПлатежей.ПредставлениеАналитики</DataPath>
 													<Visible>false</Visible>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДеревоПлатежейПредставлениеАналитикиКонтекстноеМеню" id="494"/>
 													<ExtendedTooltip name="ДеревоПлатежейПредставлениеАналитикиРасширеннаяПодсказка" id="495"/>
 												</InputField>
@@ -866,7 +867,7 @@
 											</Title>
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ShowLeftMargin>false</ShowLeftMargin>
 											<ExtendedTooltip name="ГруппаФильтрыРасширеннаяПодсказка" id="425"/>
 											<ChildItems>
@@ -1108,7 +1109,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ShowLeftMargin>false</ShowLeftMargin>
 											<ExtendedTooltip name="ГруппаСтрокиРасширеннаяПодсказка" id="404"/>
@@ -1183,7 +1184,7 @@
 															<Width>18</Width>
 															<Group>Vertical</Group>
 															<Behavior>Usual</Behavior>
-															<ControlRepresentation>Picture</ControlRepresentation>
+															<ControlRepresentation>Button</ControlRepresentation>
 															<Representation>None</Representation>
 															<ShowTitle>false</ShowTitle>
 															<ExtendedTooltip name="ГруппаСтрокиЭлементыРасширеннаяПодсказка" id="416"/>
@@ -1197,7 +1198,6 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ОтображатьОрганизациюКонтекстноеМеню" id="430"/>
 																	<ExtendedTooltip name="ОтображатьОрганизациюРасширеннаяПодсказка" id="431"/>
 																	<Events>
@@ -1207,7 +1207,6 @@
 																<CheckBoxField name="ОтображатьТипДС" id="438">
 																	<DataPath>Объект.ОтображатьТипДС</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ОтображатьТипДСКонтекстноеМеню" id="439"/>
 																	<ExtendedTooltip name="ОтображатьТипДСРасширеннаяПодсказка" id="440"/>
 																	<Events>
@@ -1217,7 +1216,6 @@
 																<CheckBoxField name="ОтображатьСчетКассу" id="435">
 																	<DataPath>Объект.ОтображатьСчетКассу</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ОтображатьСчетКассуКонтекстноеМеню" id="436"/>
 																	<ExtendedTooltip name="ОтображатьСчетКассуРасширеннаяПодсказка" id="437"/>
 																	<Events>
@@ -1227,7 +1225,6 @@
 																<CheckBoxField name="ОтображатьСтатью" id="432">
 																	<DataPath>Объект.ОтображатьСтатью</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ОтображатьСтатьюКонтекстноеМеню" id="433"/>
 																	<ExtendedTooltip name="ОтображатьСтатьюРасширеннаяПодсказка" id="434"/>
 																	<Events>
@@ -1237,7 +1234,6 @@
 																<CheckBoxField name="ОтображатьКонтрагента" id="524">
 																	<DataPath>Объект.ОтображатьКонтрагента</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ОтображатьКонтрагентаКонтекстноеМеню" id="525"/>
 																	<ExtendedTooltip name="ОтображатьКонтрагентаРасширеннаяПодсказка" id="526"/>
 																	<Events>
@@ -1259,7 +1255,7 @@
 											</Title>
 											<Group>Vertical</Group>
 											<Behavior>Usual</Behavior>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ТекущаяАналитикаРасширеннаяПодсказка" id="474"/>
 											<ChildItems>
 												<Table name="ПодробнаяИнформацияТекущейАналитики" id="451">
@@ -1272,8 +1268,8 @@
 													<Header>false</Header>
 													<HorizontalScrollBar>DontUse</HorizontalScrollBar>
 													<VerticalScrollBar>DontUse</VerticalScrollBar>
-													<HorizontalLines>false</HorizontalLines>
-													<VerticalLines>false</VerticalLines>
+													<HorizontalLinesBWA>false</HorizontalLinesBWA>
+													<VerticalLinesBWA>false</VerticalLinesBWA>
 													<AutoInsertNewRow>true</AutoInsertNewRow>
 													<EnableStartDrag>true</EnableStartDrag>
 													<EnableDrag>true</EnableDrag>
@@ -1339,12 +1335,14 @@
 														<InputField name="ПодробнаяИнформацияТекущейАналитикиВидПодробнойИнформации" id="499">
 															<DataPath>ПодробнаяИнформацияТекущейАналитики.ВидПодробнойИнформации</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПодробнаяИнформацияТекущейАналитикиВидПодробнойИнформацииКонтекстноеМеню" id="500"/>
 															<ExtendedTooltip name="ПодробнаяИнформацияТекущейАналитикиВидПодробнойИнформацииРасширеннаяПодсказка" id="501"/>
 														</InputField>
 														<InputField name="ПодробнаяИнформацияТекущейАналитикиПодробнаяИнформация" id="502">
 															<DataPath>ПодробнаяИнформацияТекущейАналитики.ПодробнаяИнформация</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Height>2</Height>
 															<Format>
 																<v8:item>

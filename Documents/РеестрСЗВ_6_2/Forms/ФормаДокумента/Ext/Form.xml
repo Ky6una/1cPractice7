@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<CommandSet>
 		<ExcludedCommand>Post</ExcludedCommand>
@@ -303,6 +303,7 @@
 					<DataPath>Объект.Сотрудники.LineNumber</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>1</Width>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="СотрудникиНомерСтрокиКонтекстноеМеню" id="174"/>
@@ -312,6 +313,7 @@
 					<DataPath>Объект.Сотрудники.Сотрудник</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>20</Width>
 					<ContextMenu name="СотрудникиФизическоеЛицоКонтекстноеМеню" id="53"/>
 					<ExtendedTooltip name="СотрудникиФизическоеЛицоExtendedTooltip" id="231"/>
@@ -332,6 +334,7 @@
 						<InputField name="СотрудникиФамилия" id="58">
 							<DataPath>Объект.Сотрудники.Фамилия</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>25</Width>
 							<ContextMenu name="СотрудникиФамилияКонтекстноеМеню" id="59"/>
 							<ExtendedTooltip name="СотрудникиФамилияExtendedTooltip" id="234"/>
@@ -349,6 +352,7 @@
 								<InputField name="СотрудникиИмя" id="60">
 									<DataPath>Объект.Сотрудники.Имя</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>25</Width>
 									<ContextMenu name="СотрудникиИмяКонтекстноеМеню" id="61"/>
 									<ExtendedTooltip name="СотрудникиИмяExtendedTooltip" id="236"/>
@@ -356,6 +360,7 @@
 								<InputField name="СотрудникиОтчество" id="62">
 									<DataPath>Объект.Сотрудники.Отчество</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>25</Width>
 									<ContextMenu name="СотрудникиОтчествоКонтекстноеМеню" id="63"/>
 									<ExtendedTooltip name="СотрудникиОтчествоExtendedTooltip" id="237"/>
@@ -387,6 +392,7 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<FooterDataPath>Объект.Сотрудники.TotalНачисленоСтраховая</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<Format>
 								<v8:item>
@@ -415,6 +421,7 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<FooterDataPath>Объект.Сотрудники.TotalДоначисленоСтраховая</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<Format>
 								<v8:item>
@@ -443,6 +450,7 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<FooterDataPath>Объект.Сотрудники.TotalУплаченоСтраховая</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<Format>
 								<v8:item>
@@ -471,6 +479,7 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<FooterDataPath>Объект.Сотрудники.TotalДоУплаченоСтраховая</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Format>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -511,6 +520,7 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<FooterDataPath>Объект.Сотрудники.TotalНачисленоНакопительная</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<Format>
 								<v8:item>
@@ -539,6 +549,7 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<FooterDataPath>Объект.Сотрудники.TotalУплаченоНакопительная</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<Format>
 								<v8:item>
@@ -567,6 +578,7 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<FooterDataPath>Объект.Сотрудники.TotalДоначисленоНакопительная</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<Format>
 								<v8:item>
@@ -595,6 +607,7 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<FooterDataPath>Объект.Сотрудники.TotalДоУплаченоНакопительная</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Format>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -734,6 +747,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<VerticalStretch>false</VerticalStretch>
 					<MultiLine>false</MultiLine>
 					<ExtendedEdit>false</ExtendedEdit>
@@ -744,6 +758,7 @@
 				<InputField name="Ответственный" id="194">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="195"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="217"/>
 				</InputField>

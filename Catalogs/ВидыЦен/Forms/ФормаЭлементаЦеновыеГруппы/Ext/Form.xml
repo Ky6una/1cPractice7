@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -146,6 +146,7 @@
 					<DataPath>Объект.ЦеновыеГруппы.LineNumber</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ЦеновыеГруппыНомерСтрокиКонтекстноеМеню" id="63"/>
 					<ExtendedTooltip name="ЦеновыеГруппыНомерСтрокиРасширеннаяПодсказка" id="64"/>
 				</LabelField>
@@ -153,6 +154,7 @@
 					<DataPath>Объект.ЦеновыеГруппы.ЦеноваяГруппа</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<ContextMenu name="ЦеновыеГруппыЦеноваяГруппаКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="ЦеновыеГруппыЦеноваяГруппаРасширеннаяПодсказка" id="19"/>
@@ -160,6 +162,7 @@
 				<InputField name="ЦеновыеГруппыФормула" id="20">
 					<DataPath>Объект.ЦеновыеГруппы.Формула</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<OpenButton>true</OpenButton>
 					<TextEdit>false</TextEdit>
 					<ContextMenu name="ЦеновыеГруппыФормулаКонтекстноеМеню" id="21"/>
@@ -172,12 +175,14 @@
 					<DataPath>Объект.ЦеновыеГруппы.БазовыйВидЦен</DataPath>
 					<SkipOnInput>true</SkipOnInput>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ЦеновыеГруппыБазовыйВидЦеныКонтекстноеМеню" id="24"/>
 					<ExtendedTooltip name="ЦеновыеГруппыБазовыйВидЦеныРасширеннаяПодсказка" id="25"/>
 				</InputField>
 				<InputField name="ЦеновыеГруппыНаценка" id="26">
 					<DataPath>Объект.ЦеновыеГруппы.Процент</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ЦеновыеГруппыНаценкаКонтекстноеМеню" id="27"/>
 					<ExtendedTooltip name="ЦеновыеГруппыНаценкаРасширеннаяПодсказка" id="28"/>
 				</InputField>

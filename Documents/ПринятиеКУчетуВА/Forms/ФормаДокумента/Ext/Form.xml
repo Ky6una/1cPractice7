@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -389,6 +389,7 @@
 									<DataPath>Объект.ВнеоборотныеАктивы.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>3</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -399,6 +400,7 @@
 									<DataPath>Объект.ВнеоборотныеАктивы.ВнеоборотныйАктив</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>25</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -417,6 +419,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>13</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -426,6 +429,7 @@
 								<InputField name="ВнеоборотныеАктивыВнеоборотныйАктивСпособАмортизации" id="130">
 									<DataPath>Объект.ВнеоборотныеАктивы.ВнеоборотныйАктив.СпособАмортизации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыВнеоборотныйАктивСпособАмортизацииКонтекстноеМеню" id="131"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыВнеоборотныйАктивСпособАмортизацииExtendedTooltip" id="167"/>
@@ -439,6 +443,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСрокИспользованияДляВычисленияАмортизацииКонтекстноеМеню" id="121"/>
@@ -456,6 +461,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыОбъемПродукцииРаботДляВычисленияАмортизацииКонтекстноеМеню" id="113"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыОбъемПродукцииРаботДляВычисленияАмортизацииExtendedTooltip" id="169"/>
@@ -466,7 +472,7 @@
 								<CheckBoxField name="ВнеоборотныеАктивыНачислятьАмортизацию" id="116">
 									<DataPath>Объект.ВнеоборотныеАктивы.НачислятьАмортизацию</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВнеоборотныеАктивыНачислятьАмортизациюКонтекстноеМеню" id="117"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыНачислятьАмортизациюExtendedTooltip" id="170"/>
 								</CheckBoxField>
@@ -479,13 +485,14 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВнеоборотныеАктивыНачислятьАмортизациюВТекущемМесяцеКонтекстноеМеню" id="119"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыНачислятьАмортизациюВТекущемМесяцеExtendedTooltip" id="171"/>
 								</CheckBoxField>
 								<InputField name="ВнеоборотныеАктивыСчетЗатрат" id="122">
 									<DataPath>Объект.ВнеоборотныеАктивы.СчетЗатрат</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСчетЗатратКонтекстноеМеню" id="123"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыСчетЗатратExtendedTooltip" id="172"/>
@@ -493,6 +500,7 @@
 								<InputField name="ВнеоборотныеАктивыСтруктурнаяЕдиница" id="124">
 									<DataPath>Объект.ВнеоборотныеАктивы.СтруктурнаяЕдиница</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСтруктурнаяЕдиницаКонтекстноеМеню" id="125"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыСтруктурнаяЕдиницаExtendedTooltip" id="173"/>
@@ -500,6 +508,7 @@
 								<InputField name="ВнеоборотныеАктивыНаправлениеДеятельности" id="126">
 									<DataPath>Объект.ВнеоборотныеАктивы.НаправлениеДеятельности</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыНаправлениеДеятельностиКонтекстноеМеню" id="127"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыНаправлениеДеятельностиExtendedTooltip" id="174"/>
@@ -507,6 +516,7 @@
 								<InputField name="ВнеоборотныеАктивыПроект" id="227">
 									<DataPath>Объект.ВнеоборотныеАктивы.Проект</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВнеоборотныеАктивыПроектКонтекстноеМеню" id="228"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыПроектРасширеннаяПодсказка" id="229"/>
 								</InputField>
@@ -595,25 +605,21 @@
 			<ChildItems>
 				<CheckBoxField name="ИспользоватьПартии" id="213">
 					<DataPath>ИспользоватьПартии</DataPath>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИспользоватьПартииКонтекстноеМеню" id="214"/>
 					<ExtendedTooltip name="ИспользоватьПартииРасширеннаяПодсказка" id="215"/>
 				</CheckBoxField>
 				<CheckBoxField name="ИспользоватьХарактеристики" id="216">
 					<DataPath>ИспользоватьХарактеристики</DataPath>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИспользоватьХарактеристикиКонтекстноеМеню" id="217"/>
 					<ExtendedTooltip name="ИспользоватьХарактеристикиРасширеннаяПодсказка" id="218"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПроверятьЗаполнениеПартий" id="219">
 					<DataPath>ПроверятьЗаполнениеПартий</DataPath>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПроверятьЗаполнениеПартийКонтекстноеМеню" id="220"/>
 					<ExtendedTooltip name="ПроверятьЗаполнениеПартийРасширеннаяПодсказка" id="221"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПроверятьЗаполнениеХарактеристики" id="222">
 					<DataPath>ПроверятьЗаполнениеХарактеристики</DataPath>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПроверятьЗаполнениеХарактеристикиКонтекстноеМеню" id="223"/>
 					<ExtendedTooltip name="ПроверятьЗаполнениеХарактеристикиРасширеннаяПодсказка" id="224"/>
 				</CheckBoxField>

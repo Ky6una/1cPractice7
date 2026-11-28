@@ -1,9 +1,10 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Width>82</Width>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<CommandBarLocation>Bottom</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -153,7 +154,7 @@
 					<SkipOnInput>false</SkipOnInput>
 					<HeightInTableRows>4</HeightInTableRows>
 					<ChoiceMode>true</ChoiceMode>
-					<UseAlternationRowColor>true</UseAlternationRowColor>
+					<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 					<AutoInsertNewRow>true</AutoInsertNewRow>
 					<EnableStartDrag>true</EnableStartDrag>
 					<EnableDrag>true</EnableDrag>
@@ -205,6 +206,7 @@
 							<DataPath>СписокДолгов.Картинка</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>1</Width>
 							<ValuesPicture>
 								<xr:Ref>CommonPicture.КОплате</xr:Ref>
@@ -217,18 +219,21 @@
 						<InputField name="СписокДолговЭквайринговыйТерминал" id="294">
 							<DataPath>СписокДолгов.ЭквайринговыйТерминал</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокДолговЭквайринговыйТерминалКонтекстноеМеню" id="295"/>
 							<ExtendedTooltip name="СписокДолговЭквайринговыйТерминалРасширеннаяПодсказка" id="296"/>
 						</InputField>
 						<InputField name="СписокДолговДокумент" id="233">
 							<DataPath>СписокДолгов.Документ</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокДолговДокументКонтекстноеМеню" id="234"/>
 							<ExtendedTooltip name="СписокДолговДокументРасширеннаяПодсказка" id="235"/>
 						</InputField>
 						<InputField name="СписокДолговДатаПлатежа" id="245">
 							<DataPath>СписокДолгов.ДатаПлатежа</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>13</Width>
 							<ContextMenu name="СписокДолговДатаПлатежаКонтекстноеМеню" id="246"/>
 							<ExtendedTooltip name="СписокДолговДатаПлатежаРасширеннаяПодсказка" id="247"/>
@@ -236,6 +241,7 @@
 						<InputField name="СписокДолговСуммаРасчетов" id="155" DisplayImportance="VeryHigh">
 							<DataPath>СписокДолгов.СуммаРасчетов</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>13</Width>
 							<ContextMenu name="СписокДолговСуммаРасчетовКонтекстноеМеню" id="156"/>
 							<ExtendedTooltip name="СписокДолговСуммаРасчетовExtendedTooltip" id="182"/>
@@ -243,6 +249,7 @@
 						<InputField name="СписокДолговСуммаРасчетовВозврата" id="251">
 							<DataPath>СписокДолгов.СуммаРасчетовВозврата</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>13</Width>
 							<ContextMenu name="СписокДолговСуммаРасчетовВозвратаКонтекстноеМеню" id="252"/>
 							<ExtendedTooltip name="СписокДолговСуммаРасчетовВозвратаРасширеннаяПодсказка" id="253"/>
@@ -250,6 +257,7 @@
 						<InputField name="СписокДолговСуммаРасчетовКомиссии" id="221">
 							<DataPath>СписокДолгов.СуммаРасчетовКомиссии</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>13</Width>
 							<ContextMenu name="СписокДолговСуммаРасчетовКомиссииКонтекстноеМеню" id="222"/>
 							<ExtendedTooltip name="СписокДолговСуммаРасчетовКомиссииРасширеннаяПодсказка" id="223"/>
@@ -257,6 +265,7 @@
 						<InputField name="СписокДолговСуммаРасчетовКомиссииВозврата" id="254">
 							<DataPath>СписокДолгов.СуммаРасчетовКомиссииВозврата</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>14</Width>
 							<ContextMenu name="СписокДолговСуммаРасчетовКомиссииВозвратаКонтекстноеМеню" id="255"/>
 							<ExtendedTooltip name="СписокДолговСуммаРасчетовКомиссииВозвратаРасширеннаяПодсказка" id="256"/>
@@ -265,6 +274,7 @@
 							<DataPath>СписокДолгов.Курс</DataPath>
 							<Visible>false</Visible>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>6</Width>
 							<ContextMenu name="СписокДолговКурсКонтекстноеМеню" id="160"/>
 							<ExtendedTooltip name="СписокДолговКурсExtendedTooltip" id="183"/>
@@ -276,6 +286,7 @@
 								<xr:Common>false</xr:Common>
 							</UserVisible>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>9</Width>
 							<ContextMenu name="СписокДолговКратностьКонтекстноеМеню" id="162"/>
 							<ExtendedTooltip name="СписокДолговКратностьExtendedTooltip" id="184"/>
@@ -283,6 +294,7 @@
 						<InputField name="СписокДолговЗаказ" id="266">
 							<DataPath>СписокДолгов.Заказ</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>32</Width>
 							<ContextMenu name="СписокДолговЗаказКонтекстноеМеню" id="267"/>
 							<ExtendedTooltip name="СписокДолговЗаказРасширеннаяПодсказка" id="268"/>
@@ -290,6 +302,7 @@
 						<InputField name="СписокДолговВидПлатежнойКарты" id="272">
 							<DataPath>СписокДолгов.ВидПлатежнойКарты</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>15</Width>
 							<ContextMenu name="СписокДолговВидПлатежнойКартыКонтекстноеМеню" id="273"/>
 							<ExtendedTooltip name="СписокДолговВидПлатежнойКартыРасширеннаяПодсказка" id="274"/>
@@ -298,12 +311,14 @@
 							<DataPath>СписокДолгов.НомерПлатежнойКарты</DataPath>
 							<HorizontalAlign>Left</HorizontalAlign>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокДолговНомерПлатежнойКартыКонтекстноеМеню" id="276"/>
 							<ExtendedTooltip name="СписокДолговНомерПлатежнойКартыРасширеннаяПодсказка" id="277"/>
 						</InputField>
 						<InputField name="СписокДолговВидОплаты" id="302">
 							<DataPath>СписокДолгов.ВидОплаты</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокДолговВидОплатыКонтекстноеМеню" id="303"/>
 							<ExtendedTooltip name="СписокДолговВидОплатыРасширеннаяПодсказка" id="304"/>
 						</InputField>
@@ -397,6 +412,7 @@
 							<DataPath>ОтобранныеДолги.Картинка</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>1</Width>
 							<ValuesPicture>
 								<xr:Ref>CommonPicture.КОплате</xr:Ref>
@@ -409,18 +425,21 @@
 						<InputField name="ОтобранныеДолгиЭквайринговыйТерминал" id="291">
 							<DataPath>ОтобранныеДолги.ЭквайринговыйТерминал</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОтобранныеДолгиЭквайринговыйТерминалКонтекстноеМеню" id="292"/>
 							<ExtendedTooltip name="ОтобранныеДолгиЭквайринговыйТерминалРасширеннаяПодсказка" id="293"/>
 						</InputField>
 						<InputField name="ОтобранныеДолгиДокумент" id="236">
 							<DataPath>ОтобранныеДолги.Документ</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОтобранныеДолгиДокументКонтекстноеМеню" id="237"/>
 							<ExtendedTooltip name="ОтобранныеДолгиДокументРасширеннаяПодсказка" id="238"/>
 						</InputField>
 						<InputField name="ОтобранныеДолгиДатаПлатежа" id="248">
 							<DataPath>ОтобранныеДолги.ДатаПлатежа</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>9</Width>
 							<ContextMenu name="ОтобранныеДолгиДатаПлатежаКонтекстноеМеню" id="249"/>
 							<ExtendedTooltip name="ОтобранныеДолгиДатаПлатежаРасширеннаяПодсказка" id="250"/>
@@ -435,6 +454,7 @@
 						<InputField name="ОтобранныеДолгиСуммаРасчетовВозврата" id="260">
 							<DataPath>ОтобранныеДолги.СуммаРасчетовВозврата</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>13</Width>
 							<ContextMenu name="ОтобранныеДолгиСуммаРасчетовВозвратаКонтекстноеМеню" id="261"/>
 							<ExtendedTooltip name="ОтобранныеДолгиСуммаРасчетовВозвратаРасширеннаяПодсказка" id="262"/>
@@ -442,6 +462,7 @@
 						<InputField name="ОтобранныеДолгиСуммаРасчетовКомиссии" id="224">
 							<DataPath>ОтобранныеДолги.СуммаРасчетовКомиссии</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>13</Width>
 							<ContextMenu name="ОтобранныеДолгиСуммаРасчетовКомиссииКонтекстноеМеню" id="225"/>
 							<ExtendedTooltip name="ОтобранныеДолгиСуммаРасчетовКомиссииРасширеннаяПодсказка" id="226"/>
@@ -449,6 +470,7 @@
 						<InputField name="ОтобранныеДолгиСуммаРасчетовКомиссииВозврата" id="263">
 							<DataPath>ОтобранныеДолги.СуммаРасчетовКомиссииВозврата</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>14</Width>
 							<ContextMenu name="ОтобранныеДолгиСуммаРасчетовКомиссииВозвратаКонтекстноеМеню" id="264"/>
 							<ExtendedTooltip name="ОтобранныеДолгиСуммаРасчетовКомиссииВозвратаРасширеннаяПодсказка" id="265"/>
@@ -475,6 +497,7 @@
 						<InputField name="ОтобранныеДолгиЗаказ" id="269">
 							<DataPath>ОтобранныеДолги.Заказ</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>32</Width>
 							<ContextMenu name="ОтобранныеДолгиЗаказКонтекстноеМеню" id="270"/>
 							<ExtendedTooltip name="ОтобранныеДолгиЗаказРасширеннаяПодсказка" id="271"/>
@@ -482,6 +505,7 @@
 						<InputField name="ОтобранныеДолгиВидПлатежнойКарты" id="278">
 							<DataPath>ОтобранныеДолги.ВидПлатежнойКарты</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>15</Width>
 							<ContextMenu name="ОтобранныеДолгиВидПлатежнойКартыКонтекстноеМеню" id="279"/>
 							<ExtendedTooltip name="ОтобранныеДолгиВидПлатежнойКартыРасширеннаяПодсказка" id="280"/>
@@ -490,12 +514,14 @@
 							<DataPath>ОтобранныеДолги.НомерПлатежнойКарты</DataPath>
 							<HorizontalAlign>Left</HorizontalAlign>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОтобранныеДолгиНомерПлатежнойКартыКонтекстноеМеню" id="282"/>
 							<ExtendedTooltip name="ОтобранныеДолгиНомерПлатежнойКартыРасширеннаяПодсказка" id="283"/>
 						</InputField>
 						<InputField name="ОтобранныеДолгиВидОплаты" id="299">
 							<DataPath>ОтобранныеДолги.ВидОплаты</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОтобранныеДолгиВидОплатыКонтекстноеМеню" id="300"/>
 							<ExtendedTooltip name="ОтобранныеДолгиВидОплатыРасширеннаяПодсказка" id="301"/>
 						</InputField>

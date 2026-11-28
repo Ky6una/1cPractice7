@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -15,6 +15,7 @@
 			<xr:Value xsi:type="xs:string">КоманднаяПанельНастройки</xr:Value>
 		</xr:Item>
 	</MobileDeviceCommandBarContent>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
@@ -584,7 +585,7 @@
 																			<ReadOnly>true</ReadOnly>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
-																			<CheckBoxType>Auto</CheckBoxType>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗапасыОтступКонтекстноеМеню" id="492"/>
 																			<ExtendedTooltip name="ЗапасыОтступРасширеннаяПодсказка" id="493"/>
 																		</CheckBoxField>
@@ -594,7 +595,6 @@
 																			<TitleLocation>None</TitleLocation>
 																			<EditMode>Directly</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗапасыПометкаКонтекстноеМеню" id="466"/>
 																			<ExtendedTooltip name="ЗапасыПометкаРасширеннаяПодсказка" id="467"/>
 																			<Events>
@@ -608,6 +608,7 @@
 																			<TitleLocation>None</TitleLocation>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>15</Width>
 																			<ContextMenu name="ЗапасыНоменклатураКонтекстноеМеню" id="15"/>
 																			<ExtendedTooltip name="ЗапасыНоменклатураExtendedTooltip" id="168"/>
@@ -619,6 +620,7 @@
 																			<TitleLocation>None</TitleLocation>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>10</Width>
 																			<ChoiceParameterLinks>
 																				<xr:Link>
@@ -636,6 +638,7 @@
 																			<SkipOnInput>true</SkipOnInput>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>7</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ЗапасыАртикулКонтекстноеМеню" id="495"/>
@@ -647,6 +650,7 @@
 																			<TitleLocation>None</TitleLocation>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>4</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<DropListButton>true</DropListButton>
@@ -681,6 +685,9 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<CellHyperlink>true</CellHyperlink>
 																	<ShowInHeader>false</ShowInHeader>
+																	<AutoEditMode>true</AutoEditMode>
+																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Width>2</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<VerticalStretch>false</VerticalStretch>
@@ -697,6 +704,7 @@
 																	<ReadOnly>true</ReadOnly>
 																	<TitleBackColor>style:FormBackColor</TitleBackColor>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>8</Width>
 																	<ContextMenu name="ЗапасыДефицитКонтекстноеМеню" id="19"/>
 																	<ExtendedTooltip name="ЗапасыДефицитExtendedTooltip" id="170"/>
@@ -718,7 +726,6 @@
 																			<TitleBackColor>style:FormBackColor</TitleBackColor>
 																			<EditMode>Directly</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗапасыВыбранКонтекстноеМеню" id="455"/>
 																			<ExtendedTooltip name="ЗапасыВыбранРасширеннаяПодсказка" id="456"/>
 																			<Events>
@@ -731,6 +738,7 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<ContextMenu name="ЗапасыЗаказатьКонтекстноеМеню" id="397"/>
 																			<ExtendedTooltip name="ЗапасыЗаказатьРасширеннаяПодсказка" id="398"/>
@@ -746,6 +754,7 @@
 																	<TitleTextColor>style:SpecialTextColor</TitleTextColor>
 																	<TitleBackColor>style:FormBackColor</TitleBackColor>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>8</Width>
 																	<ContextMenu name="ЗапасыПросроченоКонтекстноеМеню" id="21"/>
 																	<ExtendedTooltip name="ЗапасыПросроченоExtendedTooltip" id="171"/>
@@ -782,6 +791,7 @@
 																			<ReadOnly>true</ReadOnly>
 																			<TitleBackColor>style:FormBackColor</TitleBackColor>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>15</Width>
 																			<ContextMenu name="ЗапасыСпособПополненияКонтекстноеМеню" id="405"/>
 																			<ExtendedTooltip name="ЗапасыСпособПополненияРасширеннаяПодсказка" id="406"/>
@@ -796,6 +806,7 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<ContextMenu name="ЗапасыЛимитКонтекстноеМеню" id="517"/>
 																			<ExtendedTooltip name="ЗапасыЛимитРасширеннаяПодсказка" id="518"/>
@@ -805,6 +816,7 @@
 																			<ReadOnly>true</ReadOnly>
 																			<TitleBackColor>style:FormBackColor</TitleBackColor>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ЗапасыДатаПоступленияКонтекстноеМеню" id="444"/>
@@ -815,6 +827,7 @@
 																			<ReadOnly>true</ReadOnly>
 																			<TitleBackColor>style:FormBackColor</TitleBackColor>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>15</Width>
 																			<OpenButton>false</OpenButton>
 																			<CreateButton>false</CreateButton>
@@ -832,6 +845,7 @@
 																			<DataPath>Запасы.Цена</DataPath>
 																			<TitleBackColor>style:FormBackColor</TitleBackColor>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<ContextMenu name="ЗапасыЦенаКонтекстноеМеню" id="414"/>
 																			<ExtendedTooltip name="ЗапасыЦенаРасширеннаяПодсказка" id="415"/>
@@ -844,6 +858,7 @@
 																			<TitleBackColor>style:FormBackColor</TitleBackColor>
 																			<EditMode>EnterOnInput</EditMode>
 																			<FooterDataPath>ИтогоСумма</FooterDataPath>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<ContextMenu name="ЗапасыСуммаКонтекстноеМеню" id="417"/>
 																			<ExtendedTooltip name="ЗапасыСуммаРасширеннаяПодсказка" id="418"/>
@@ -856,6 +871,7 @@
 																			<ReadOnly>true</ReadOnly>
 																			<TitleBackColor>style:FormBackColor</TitleBackColor>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>6</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<OpenButton>false</OpenButton>
@@ -944,7 +960,7 @@
 																					<ReadOnly>true</ReadOnly>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
-																					<CheckBoxType>Auto</CheckBoxType>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ЗапасыСписокОтступКонтекстноеМеню" id="688"/>
 																					<ExtendedTooltip name="ЗапасыСписокОтступРасширеннаяПодсказка" id="689"/>
 																				</CheckBoxField>
@@ -953,7 +969,6 @@
 																					<TitleLocation>None</TitleLocation>
 																					<EditMode>Directly</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
-																					<CheckBoxType>Auto</CheckBoxType>
 																					<ContextMenu name="ЗапасыСписокПометкаКонтекстноеМеню" id="663"/>
 																					<ExtendedTooltip name="ЗапасыСписокПометкаРасширеннаяПодсказка" id="664"/>
 																				</CheckBoxField>
@@ -963,6 +978,7 @@
 																					<TitleLocation>None</TitleLocation>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ЗапасыСписокНоменклатураКонтекстноеМеню" id="612"/>
 																					<ExtendedTooltip name="ЗапасыСписокНоменклатураРасширеннаяПодсказка" id="613"/>
 																				</InputField>
@@ -972,6 +988,7 @@
 																					<TitleLocation>None</TitleLocation>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ChoiceParameterLinks>
 																						<xr:Link>
 																							<xr:Name>Отбор.Владелец</xr:Name>
@@ -988,6 +1005,7 @@
 																					<TitleLocation>None</TitleLocation>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>4</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<DropListButton>true</DropListButton>
@@ -1010,6 +1028,7 @@
 																			<DataPath>ЗапасыСписок.Потребность</DataPath>
 																			<ReadOnly>true</ReadOnly>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<ContextMenu name="ЗапасыСписокПотребностьКонтекстноеМеню" id="676"/>
 																			<ExtendedTooltip name="ЗапасыСписокПотребностьРасширеннаяПодсказка" id="677"/>
@@ -1024,6 +1043,7 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<ContextMenu name="ЗапасыСписокДефицитКонтекстноеМеню" id="694"/>
 																			<ExtendedTooltip name="ЗапасыСписокДефицитРасширеннаяПодсказка" id="695"/>
@@ -1043,7 +1063,6 @@
 																					<DataPath>ЗапасыСписок.Выбран</DataPath>
 																					<EditMode>Directly</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
-																					<CheckBoxType>Auto</CheckBoxType>
 																					<BackColor>style:ЦветФонаПотенциальныхВозможностей</BackColor>
 																					<ContextMenu name="ЗапасыСписокВыбранКонтекстноеМеню" id="657"/>
 																					<ExtendedTooltip name="ЗапасыСписокВыбранРасширеннаяПодсказка" id="658"/>
@@ -1055,6 +1074,7 @@
 																					<DataPath>ЗапасыСписок.Заказать</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>8</Width>
 																					<BackColor>style:ЦветФонаПотенциальныхВозможностей</BackColor>
 																					<ContextMenu name="ЗапасыСписокЗаказатьКонтекстноеМеню" id="624"/>
@@ -1074,6 +1094,7 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ChoiceParameters>
 																				<app:item name="Отбор.Поставщик">
 																					<app:value xsi:type="FormChoiceListDesTimeValue">
@@ -1092,6 +1113,7 @@
 																		<InputField name="ЗапасыСписокДатаПоступления" id="653">
 																			<DataPath>ЗапасыСписок.ДатаПоступления</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<BackColor>style:ЦветФонаПотенциальныхВозможностей</BackColor>
 																			<ContextMenu name="ЗапасыСписокДатаПоступленияКонтекстноеМеню" id="654"/>
 																			<ExtendedTooltip name="ЗапасыСписокДатаПоступленияРасширеннаяПодсказка" id="655"/>
@@ -1100,6 +1122,7 @@
 																			<DataPath>ЗапасыСписок.СтруктурнаяЕдиницаРезерв</DataPath>
 																			<ReadOnly>true</ReadOnly>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗапасыСписокСтруктурнаяЕдиницаРезервКонтекстноеМеню" id="691"/>
 																			<ExtendedTooltip name="ЗапасыСписокСтруктурнаяЕдиницаРезервРасширеннаяПодсказка" id="692"/>
 																		</InputField>
@@ -1242,6 +1265,7 @@
 																					</Title>
 																					<TitleBackColor>style:FormBackColor</TitleBackColor>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>15</Width>
 																					<ContextMenu name="ЗапасыРасшифровкаНоменклатураКонтекстноеМеню" id="722"/>
 																					<ExtendedTooltip name="ЗапасыРасшифровкаНоменклатураРасширеннаяПодсказка" id="723"/>
@@ -1257,6 +1281,7 @@
 																					</Title>
 																					<TitleBackColor>style:FormBackColor</TitleBackColor>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>8</Width>
 																					<ContextMenu name="ЗапасыРасшифровкаДефицитКонтекстноеМеню" id="737"/>
 																					<ExtendedTooltip name="ЗапасыРасшифровкаДефицитРасширеннаяПодсказка" id="738"/>
@@ -1428,6 +1453,7 @@
 													<ReadOnly>true</ReadOnly>
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЗаказыЗаказКонтекстноеМеню" id="98"/>
 													<ExtendedTooltip name="ЗаказыЗаказExtendedTooltip" id="193"/>
 												</InputField>
@@ -1778,7 +1804,6 @@
 																<CheckBoxField name="ПроизвольныйПериод" id="554">
 																	<DataPath>ПроизвольныйПериод</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПроизвольныйПериодКонтекстноеМеню" id="555"/>
 																	<ExtendedTooltip name="ПроизвольныйПериодРасширеннаяПодсказка" id="556"/>
 																	<Events>
@@ -2001,7 +2026,6 @@
 										<CheckBoxField name="ПоЗаказам" id="382">
 											<DataPath>ПоЗаказам</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПоЗаказамКонтекстноеМеню" id="383"/>
 											<ExtendedTooltip name="ПоЗаказамРасширеннаяПодсказка" id="384"/>
 											<Events>
@@ -2031,7 +2055,6 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ПоставкаОднойДатойКонтекстноеМеню" id="526"/>
 													<ExtendedTooltip name="ПоставкаОднойДатойРасширеннаяПодсказка" id="527">
 														<Title formatted="false">
@@ -2059,14 +2082,12 @@
 												<CheckBoxField name="ЗаказыПоставщикуРазнымиДатами" id="448">
 													<DataPath>ЗаказыПоставщикуРазнымиДатами</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЗаказыПоставщикуРазнымиДатамиКонтекстноеМеню" id="449"/>
 													<ExtendedTooltip name="ЗаказыПоставщикуРазнымиДатамиРасширеннаяПодсказка" id="450"/>
 												</CheckBoxField>
 												<CheckBoxField name="ОтдельныеДокументыПоЗаказамПокупателя" id="451">
 													<DataPath>ОтдельныеДокументыПоЗаказамПокупателя</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ОтдельныеДокументыПоЗаказамПокупателяКонтекстноеМеню" id="452"/>
 													<ExtendedTooltip name="ОтдельныеДокументыПоЗаказамПокупателяРасширеннаяПодсказка" id="453"/>
 												</CheckBoxField>
@@ -2074,7 +2095,6 @@
 													<DataPath>РезервироватьЗаказомНаПеремещение</DataPath>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="РезервироватьЗаказомНаПеремещениеКонтекстноеМеню" id="509"/>
 													<ExtendedTooltip name="РезервироватьЗаказомНаПеремещениеРасширеннаяПодсказка" id="510">
 														<Title formatted="false">
@@ -2240,7 +2260,6 @@
 												<CheckBoxField name="ТолькоДефицит" id="9">
 													<DataPath>ТолькоДефицит</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ТолькоДефицитКонтекстноеМеню" id="10"/>
 													<ExtendedTooltip name="ТолькоДефицитExtendedTooltip" id="165"/>
 												</CheckBoxField>

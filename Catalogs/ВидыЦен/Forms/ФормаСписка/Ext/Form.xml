@@ -1,7 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<CommandBarLocation>None</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -304,7 +305,7 @@
 							<CommandBarLocation>None</CommandBarLocation>
 							<SkipOnInput>false</SkipOnInput>
 							<DefaultItem>true</DefaultItem>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<EnableStartDrag>true</EnableStartDrag>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>Список</DataPath>
@@ -452,7 +453,6 @@
 													<v8:content>Авторасчет</v8:content>
 												</v8:item>
 											</Title>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="АвтоКонтекстноеМеню" id="51"/>
 											<ExtendedTooltip name="АвтоРасширеннаяПодсказка" id="52"/>
 										</CheckBoxField>
@@ -489,7 +489,6 @@
 											<v8:content>Вкл. НДС</v8:content>
 										</v8:item>
 									</Title>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЦенаВключаетНДСКонтекстноеМеню" id="11"/>
 									<ExtendedTooltip name="ЦенаВключаетНДСExtendedTooltip" id="24"/>
 								</CheckBoxField>
@@ -504,6 +503,8 @@
 									<EditMode>Directly</EditMode>
 									<CellHyperlink>true</CellHyperlink>
 									<AutoCellHeight>true</AutoCellHeight>
+									<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+									<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 									<Width>16</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="УстановитьЦеныКонтекстноеМеню" id="67"/>
@@ -534,7 +535,6 @@
 											<v8:content>Округлять в большую сторону</v8:content>
 										</v8:item>
 									</Title>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ОкруглятьВБольшуюСторонуКонтекстноеМеню" id="15"/>
 									<ExtendedTooltip name="ОкруглятьВБольшуюСторонуExtendedTooltip" id="26"/>
 								</CheckBoxField>
@@ -672,7 +672,7 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ShowLeftMargin>false</ShowLeftMargin>
 							<United>false</United>
 							<ExtendedTooltip name="ФильтрыНастройкиИДопИнфоРасширеннаяПодсказка" id="121"/>
@@ -688,8 +688,8 @@
 									<RowSelectionMode>Row</RowSelectionMode>
 									<Header>false</Header>
 									<HorizontalScrollBar>DontUse</HorizontalScrollBar>
-									<HorizontalLines>false</HorizontalLines>
-									<VerticalLines>false</VerticalLines>
+									<HorizontalLinesBWA>false</HorizontalLinesBWA>
+									<VerticalLinesBWA>false</VerticalLinesBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
 									<InitialTreeView>ExpandTopLevel</InitialTreeView>
 									<HorizontalStretch>false</HorizontalStretch>
@@ -771,7 +771,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<ShowInFooter>false</ShowInFooter>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОтборПрайсЛистыФлагКонтекстноеМеню" id="150"/>
 											<ExtendedTooltip name="ОтборПрайсЛистыФлагРасширеннаяПодсказка" id="151"/>
 											<Events>
@@ -783,6 +783,7 @@
 											<ReadOnly>true</ReadOnly>
 											<HorizontalAlign>Left</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<MultiLine>true</MultiLine>
 											<ContextMenu name="ОтборПрайсЛистыПрайсЛистКонтекстноеМеню" id="153"/>
 											<ExtendedTooltip name="ОтборПрайсЛистыПрайсЛистРасширеннаяПодсказка" id="154"/>
@@ -823,7 +824,7 @@
 									<GroupVerticalAlign>Bottom</GroupVerticalAlign>
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
-									<ControlRepresentation>Picture</ControlRepresentation>
+									<ControlRepresentation>Button</ControlRepresentation>
 									<ExtendedTooltip name="ГруппаОчисткаЦенРасширеннаяПодсказка" id="169"/>
 									<ChildItems>
 										<PictureDecoration name="ДекорацияКартинкаКоличестваЦен" id="170">

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
@@ -280,6 +280,7 @@
 						<InputField name="Наименование" id="3">
 							<DataPath>Объект.Description</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
 							<ExtendedTooltip name="НаименованиеExtendedTooltip" id="192"/>
 						</InputField>
@@ -287,6 +288,7 @@
 							<DataPath>Объект.Code</DataPath>
 							<WarningOnEditRepresentation>Show</WarningOnEditRepresentation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="КодКонтекстноеМеню" id="2"/>
 							<ExtendedTooltip name="КодExtendedTooltip" id="193"/>
 						</InputField>
@@ -407,7 +409,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОбменТоварамиКонтекстноеМеню" id="6"/>
 											<ExtendedTooltip name="ОбменТоварамиExtendedTooltip" id="197"/>
 											<Events>
@@ -423,7 +425,6 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОбменЗаписьНаУслугиКонтекстноеМеню" id="620"/>
 											<ExtendedTooltip name="ОбменЗаписьНаУслугиРасширеннаяПодсказка" id="621"/>
 											<Events>
@@ -434,7 +435,7 @@
 											<DataPath>Объект.ОбменЗаказами</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОбменЗаказамиКонтекстноеМеню" id="8"/>
 											<ExtendedTooltip name="ОбменЗаказамиExtendedTooltip" id="198"/>
 											<Events>
@@ -469,7 +470,6 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ПодчиненныеДокументыКонтекстноеМеню" id="525"/>
 													<ExtendedTooltip name="ПодчиненныеДокументыРасширеннаяПодсказка" id="526">
 														<Title formatted="false">
@@ -501,7 +501,6 @@
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ОнлайнОплатыКонтекстноеМеню" id="339"/>
 													<ExtendedTooltip name="ОнлайнОплатыРасширеннаяПодсказка" id="340">
 														<Title formatted="false">
@@ -696,6 +695,7 @@
 												<InputField name="КаталогВыгрузки" id="17">
 													<DataPath>Объект.КаталогВыгрузки</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>1</Width>
 													<ChoiceButton>true</ChoiceButton>
 													<OpenButton>true</OpenButton>
@@ -755,7 +755,6 @@
 								<CheckBoxField name="ИспользоватьРегламентныеЗадания" id="45">
 									<DataPath>Объект.ИспользоватьРегламентныеЗадания</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИспользоватьРегламентныеЗаданияКонтекстноеМеню" id="46"/>
 									<ExtendedTooltip name="ИспользоватьРегламентныеЗаданияExtendedTooltip" id="213"/>
 									<Events>
@@ -1015,7 +1014,7 @@
 							<Group>AlwaysHorizontal</Group>
 							<Behavior>Collapsible</Behavior>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>StrongSeparation</Representation>
 							<ExtendedTooltip name="ГруппаПорцииРасширеннаяПодсказка" id="547"/>
 							<ChildItems>
@@ -1117,7 +1116,6 @@
 										<CheckBoxField name="ВыгружатьТоварыТолькоСНеНулевойЦеной" id="823">
 											<DataPath>Объект.ВыгружатьТоварыТолькоСНеНулевойЦеной</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ВыгружатьТоварыТолькоСНеНулевойЦенойКонтекстноеМеню" id="824"/>
 											<ExtendedTooltip name="ВыгружатьТоварыТолькоСНеНулевойЦенойРасширеннаяПодсказка" id="825"/>
 										</CheckBoxField>
@@ -1144,7 +1142,6 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ВыгружатьОстаткиПоСкладамКонтекстноеМеню" id="240"/>
 											<ExtendedTooltip name="ВыгружатьОстаткиПоСкладамРасширеннаяПодсказка" id="241"/>
 										</CheckBoxField>
@@ -1333,7 +1330,6 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ВыгружатьКартинкиКонтекстноеМеню" id="78"/>
 															<ExtendedTooltip name="ВыгружатьКартинкиExtendedTooltip" id="221">
 																<Title formatted="false">
@@ -1356,7 +1352,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ОбязательноеНаличиеФотографийКонтекстноеМеню" id="819"/>
 															<ExtendedTooltip name="ОбязательноеНаличиеФотографийРасширеннаяПодсказка" id="820"/>
 														</CheckBoxField>
@@ -1369,7 +1364,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ИспользоватьОптимизированныйОбменКартинокКонтекстноеМеню" id="829"/>
 															<ExtendedTooltip name="ИспользоватьОптимизированныйОбменКартинокРасширеннаяПодсказка" id="830"/>
 														</CheckBoxField>
@@ -1393,7 +1387,7 @@
 							<Group>AlwaysHorizontal</Group>
 							<Behavior>Collapsible</Behavior>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаНастройкаСоответствийПолейРасширеннаяПодсказка" id="756">
 								<Title formatted="false">
 									<v8:item>
@@ -1470,6 +1464,7 @@
 											<DataPath>Объект.СоответствиеПолейНоменклатуры.LineNumber</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СоответствиеПолейНоменклатурыНомерСтрокиКонтекстноеМеню" id="774"/>
 											<ExtendedTooltip name="СоответствиеПолейНоменклатурыНомерСтрокиРасширеннаяПодсказка" id="775"/>
 										</LabelField>
@@ -1477,6 +1472,7 @@
 											<DataPath>Объект.СоответствиеПолейНоменклатуры.ПолеНоменклатуры</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СоответствиеПолейНоменклатурыПолеНоменклатурыКонтекстноеМеню" id="777"/>
 											<ExtendedTooltip name="СоответствиеПолейНоменклатурыПолеНоменклатурыРасширеннаяПодсказка" id="778"/>
 										</InputField>
@@ -1489,6 +1485,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ListChoiceMode>true</ListChoiceMode>
 											<QuickChoice>true</QuickChoice>
 											<TextEdit>false</TextEdit>
@@ -1508,6 +1505,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СоответствиеПолейНоменклатурыНаименованиеПоляXMLКонтекстноеМеню" id="780"/>
 											<ExtendedTooltip name="СоответствиеПолейНоменклатурыНаименованиеПоляXMLРасширеннаяПодсказка" id="781"/>
 										</InputField>
@@ -1525,7 +1523,7 @@
 							<Group>AlwaysHorizontal</Group>
 							<Behavior>Collapsible</Behavior>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаВыгрузкаДопРеквизитовРасширеннаяПодсказка" id="539"/>
 							<ChildItems>
 								<LabelField name="НастройкиВыгрузкиРеквизитовПредставление" id="540">
@@ -1651,6 +1649,7 @@
 												</v8:item>
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
 											<ContextMenu name="ТаблицаКаталоговКаталогКонтекстноеМеню" id="97"/>
 											<ExtendedTooltip name="ТаблицаКаталоговКаталогExtendedTooltip" id="226"/>
@@ -1670,6 +1669,7 @@
 												</v8:item>
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ChoiceFoldersAndItems>Folders</ChoiceFoldersAndItems>
 											<ChooseType>false</ChooseType>
 											<TextEdit>false</TextEdit>
@@ -1683,6 +1683,9 @@
 											<DataPath>ТаблицаКаталогов.РучнаяНастройкаКаталога</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
+											<AutoEditMode>true</AutoEditMode>
+											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>12</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<Format>
@@ -1711,6 +1714,7 @@
 												</v8:item>
 											</WarningOnEdit>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТаблицаКаталоговИдентификаторКаталогаКонтекстноеМеню" id="101"/>
 											<ExtendedTooltip name="ТаблицаКаталоговИдентификаторКаталогаExtendedTooltip" id="228"/>
 											<Events>
@@ -1732,7 +1736,7 @@
 							<VerticalSpacing>Single</VerticalSpacing>
 							<Behavior>Collapsible</Behavior>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаЗаполнениеНоменклатурыРасширеннаяПодсказка" id="811"/>
 							<ChildItems>
 								<InputField name="МетодОценкиДляПодстановкиВНоменклатуру" id="815">
@@ -1793,7 +1797,7 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>NormalSeparation</Representation>
 							<ExtendedTooltip name="ГруппаЗаполнениеРеквизитовНовыхЗаказовРасширеннаяПодсказка" id="454">
 								<AutoMaxWidth>false</AutoMaxWidth>
@@ -2017,7 +2021,7 @@
 								</v8:item>
 							</CollapsedRepresentationTitle>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>NormalSeparation</Representation>
 							<ExtendedTooltip name="ГруппаСоответствиеСтатусовExtendedTooltip" id="234">
 								<AutoMaxWidth>false</AutoMaxWidth>
@@ -2140,6 +2144,7 @@
 										<InputField name="СоответствиеСтатусовЗаказовСтатусЗаказаНаСайте" id="175">
 											<DataPath>Объект.СоответствиеСтатусовЗаказов.СтатусЗаказаНаСайте</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<ContextMenu name="СоответствиеСтатусовЗаказовСтатусЗаказаНаСайтеКонтекстноеМеню" id="176"/>
 											<ExtendedTooltip name="СоответствиеСтатусовЗаказовСтатусЗаказаНаСайтеExtendedTooltip" id="236"/>
@@ -2147,6 +2152,7 @@
 										<InputField name="СоответствиеСтатусовЗаказовИДСтатусаЗаказаНаСайте" id="335">
 											<DataPath>Объект.СоответствиеСтатусовЗаказов.ИДСтатусаЗаказаНаСайте</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="СоответствиеСтатусовЗаказовИДСтатусаЗаказаНаСайтеКонтекстноеМеню" id="336"/>
 											<ExtendedTooltip name="СоответствиеСтатусовЗаказовИДСтатусаЗаказаНаСайтеРасширеннаяПодсказка" id="337"/>
@@ -2154,6 +2160,7 @@
 										<InputField name="СоответствиеСтатусовЗаказовСтатусЗаказаКлиента" id="177">
 											<DataPath>Объект.СоответствиеСтатусовЗаказов.СостояниеЗаказаПокупателя</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<OpenButton>false</OpenButton>
 											<CreateButton>false</CreateButton>
 											<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
@@ -2166,13 +2173,14 @@
 										<CheckBoxField name="СоответствиеСтатусовЗаказовРезервироватьТовар" id="447">
 											<DataPath>Объект.СоответствиеСтатусовЗаказов.РезервироватьТовар</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СоответствиеСтатусовЗаказовРезервироватьТоварКонтекстноеМеню" id="448"/>
 											<ExtendedTooltip name="СоответствиеСтатусовЗаказовРезервироватьТоварРасширеннаяПодсказка" id="449"/>
 										</CheckBoxField>
 										<InputField name="СоответствиеСтатусовЗаказовСкладРезерв" id="441">
 											<DataPath>Объект.СоответствиеСтатусовЗаказов.СкладРезерв</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СоответствиеСтатусовЗаказовСкладРезервКонтекстноеМеню" id="442"/>
 											<ExtendedTooltip name="СоответствиеСтатусовЗаказовСкладРезервРасширеннаяПодсказка" id="443"/>
 										</InputField>
@@ -2182,7 +2190,6 @@
 									<DataPath>Объект.ОбновлятьТолькоНеПроведенныеЗаказыПриЗагрузке</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ОбновлятьТолькоНеПроведенныеЗаказыПриЗагрузкеКонтекстноеМеню" id="310"/>
 									<ExtendedTooltip name="ОбновлятьТолькоНеПроведенныеЗаказыПриЗагрузкеРасширеннаяПодсказка" id="311">
 										<AutoMaxWidth>false</AutoMaxWidth>
@@ -2212,7 +2219,7 @@
 								</v8:item>
 							</CollapsedRepresentationTitle>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>NormalSeparation</Representation>
 							<ExtendedTooltip name="ГруппаСоответствиеСлужбДоставкиРасширеннаяПодсказка" id="463">
 								<AutoMaxWidth>false</AutoMaxWidth>
@@ -2289,6 +2296,7 @@
 										<InputField name="СоответствиеСлужбаДоставкиНаСайте" id="510">
 											<DataPath>Объект.СоответствиеСлужбДоставки.СлужбаДоставкиНаСайте</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<ContextMenu name="СоответствиеСлужбаДоставкиНаСайтеКонтекстноеМеню" id="511"/>
 											<ExtendedTooltip name="СоответствиеСлужбаДоставкиНаСайтеРасширеннаяПодсказка" id="512"/>
@@ -2302,18 +2310,21 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СоответствиеИдСлужбыДоставкиНаСайтеКонтекстноеМеню" id="508"/>
 											<ExtendedTooltip name="СоответствиеИдСлужбыДоставкиНаСайтеРасширеннаяПодсказка" id="509"/>
 										</InputField>
 										<InputField name="СоответствиеСлужбаДоставки" id="513">
 											<DataPath>Объект.СоответствиеСлужбДоставки.СлужбаДоставки</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СоответствиеСлужбаДоставкиКонтекстноеМеню" id="514"/>
 											<ExtendedTooltip name="СоответствиеСлужбаДоставкиРасширеннаяПодсказка" id="515"/>
 										</InputField>
 										<InputField name="СоответствиеСпособДоставки" id="527">
 											<DataPath>Объект.СоответствиеСлужбДоставки.СпособДоставки</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СоответствиеСпособДоставкиКонтекстноеМеню" id="528"/>
 											<ExtendedTooltip name="СоответствиеСпособДоставкиРасширеннаяПодсказка" id="529"/>
 										</InputField>
@@ -2337,7 +2348,7 @@
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаВыгрузкаДопРеквизитовЗаказовРасширеннаяПодсказка" id="751"/>
 							<ChildItems>
 								<LabelField name="НастройкиВыгрузкиДопРеквизитовЗаказовПредставление" id="752">
@@ -2598,7 +2609,6 @@
 												<CheckBoxField name="ПробиватьЧекиПоОнлайнОплатам" id="744">
 													<DataPath>Объект.ПробиватьЧекиПоОнлайнОплатам</DataPath>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ПробиватьЧекиПоОнлайнОплатамКонтекстноеМеню" id="745"/>
 													<ExtendedTooltip name="ПробиватьЧекиПоОнлайнОплатамРасширеннаяПодсказка" id="746">
 														<Title formatted="false">
@@ -2706,6 +2716,7 @@
 											<DataPath>Объект.СоответствиеВидовОплат.LineNumber</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="НомерСтрокиКонтекстноеМеню" id="357"/>
 											<ExtendedTooltip name="НомерСтрокиРасширеннаяПодсказка" id="358"/>
 										</LabelField>
@@ -2718,6 +2729,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<ContextMenu name="СпособОплатыКонтекстноеМеню" id="363"/>
 											<ExtendedTooltip name="СпособОплатыРасширеннаяПодсказка" id="364"/>
@@ -2731,6 +2743,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -2746,6 +2759,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>5</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>5</MaxWidth>
@@ -2762,6 +2776,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<ChoiceParameterLinks>
 												<xr:Link>
@@ -2874,7 +2889,7 @@
 							</ChildItems>
 						</UsualGroup>
 						<Table name="НастройкиЗаписьНаУслуги" id="680">
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<EnableStartDrag>true</EnableStartDrag>
 							<DataPath>НастройкиЗаписьНаУслуги</DataPath>
 							<RowPictureDataPath>НастройкиЗаписьНаУслуги.Картинка</RowPictureDataPath>

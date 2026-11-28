@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
@@ -192,6 +192,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<BackColor>style:СветлыйСерый</BackColor>
 													<ContextMenu name="ДеревоКатегорийТоваровНаименованиеКонтекстноеМеню" id="15"/>
 													<ExtendedTooltip name="ДеревоКатегорийТоваровНаименованиеРасширеннаяПодсказка" id="16"/>
@@ -206,6 +207,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<BackColor>style:СветлыйСерый</BackColor>
 													<ContextMenu name="ДеревоКатегорийТоваровИдентификаторКонтекстноеМеню" id="243"/>
 													<ExtendedTooltip name="ДеревоКатегорийТоваровИдентификаторРасширеннаяПодсказка" id="244"/>
@@ -213,6 +215,7 @@
 												<InputField name="ДеревоКатегорийТоваровКатегорияНоменклатуры" id="20">
 													<DataPath>ДеревоКатегорийТоваров.КатегорияНоменклатуры</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<InputHint>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -225,6 +228,7 @@
 												<InputField name="ДеревоКатегорийТоваровГруппаНоменклатуры" id="23">
 													<DataPath>ДеревоКатегорийТоваров.ГруппаНоменклатуры</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ChoiceFoldersAndItems>Folders</ChoiceFoldersAndItems>
 													<InputHint>
 														<v8:item>
@@ -444,6 +448,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<MaxWidth>20</MaxWidth>
@@ -462,6 +467,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<MaxWidth>20</MaxWidth>
@@ -480,7 +486,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<CheckBoxType>Auto</CheckBoxType>
+															<AutoEditMode>true</AutoEditMode>
 															<BackColor>style:СветлыйСерый</BackColor>
 															<ContextMenu name="ТаблицаНоменклатурЕстьХарактеристикиКонтекстноеМеню" id="246"/>
 															<ExtendedTooltip name="ТаблицаНоменклатурЕстьХарактеристикиРасширеннаяПодсказка" id="247"/>
@@ -490,13 +496,14 @@
 															<Visible>false</Visible>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<CheckBoxType>Auto</CheckBoxType>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ТаблицаНоменклатурСоответствиеЗаполненоКонтекстноеМеню" id="266"/>
 															<ExtendedTooltip name="ТаблицаНоменклатурСоответствиеЗаполненоРасширеннаяПодсказка" id="267"/>
 														</CheckBoxField>
 														<InputField name="ТаблицаНоменклатурНоменклатура" id="61">
 															<DataPath>ТаблицаНоменклатур.Номенклатура</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ТаблицаНоменклатурНоменклатураКонтекстноеМеню" id="62"/>
 															<ExtendedTooltip name="ТаблицаНоменклатурНоменклатураРасширеннаяПодсказка" id="63"/>
 															<Events>
@@ -513,6 +520,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<BackColor>style:СветлыйСерый</BackColor>
@@ -529,6 +537,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<BackColor>style:СветлыйСерый</BackColor>
@@ -539,6 +548,7 @@
 															<DataPath>ТаблицаНоменклатур.НаименованиеКатегории</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<BackColor>style:СветлыйСерый</BackColor>
 															<ContextMenu name="ТаблицаНоменклатурНаименованиеКатегорииКонтекстноеМеню" id="249"/>
@@ -549,6 +559,7 @@
 															<Visible>false</Visible>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<BackColor>style:СветлыйСерый</BackColor>
 															<ContextMenu name="ТаблицаНоменклатурИдентификаторыКатегорийОтборКонтекстноеМеню" id="258"/>
 															<ExtendedTooltip name="ТаблицаНоменклатурИдентификаторыКатегорийОтборРасширеннаяПодсказка" id="259"/>
@@ -685,6 +696,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>20</Width>
 																	<AutoMaxWidth>false</AutoMaxWidth>
 																	<MaxWidth>20</MaxWidth>
@@ -703,6 +715,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>20</Width>
 																	<AutoMaxWidth>false</AutoMaxWidth>
 																	<MaxWidth>20</MaxWidth>
@@ -714,6 +727,7 @@
 																<InputField name="ТаблицаХарактеристикХарактеристика" id="96">
 																	<DataPath>ТаблицаХарактеристик.Характеристика</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ChoiceParameterLinks>
 																		<xr:Link>
 																			<xr:Name>Отбор.Владелец</xr:Name>
@@ -731,7 +745,7 @@
 																	<DataPath>ТаблицаХарактеристик.Определен</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
-																	<CheckBoxType>Auto</CheckBoxType>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ТаблицаХарактеристикОпределенКонтекстноеМеню" id="106"/>
 																	<ExtendedTooltip name="ТаблицаХарактеристикОпределенРасширеннаяПодсказка" id="107"/>
 																</CheckBoxField>
@@ -745,6 +759,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<BackColor>style:СветлыйСерый</BackColor>
 																	<ContextMenu name="ТаблицаХарактеристикИдентификаторКонтекстноеМеню" id="91"/>
 																	<ExtendedTooltip name="ТаблицаХарактеристикИдентификаторРасширеннаяПодсказка" id="92"/>
@@ -819,12 +834,14 @@
 								<InputField name="ИсключеннаяНоменклатураНоменклатура" id="143">
 									<DataPath>ИсключеннаяНоменклатура.Номенклатура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИсключеннаяНоменклатураНоменклатураКонтекстноеМеню" id="144"/>
 									<ExtendedTooltip name="ИсключеннаяНоменклатураНоменклатураРасширеннаяПодсказка" id="145"/>
 								</InputField>
 								<InputField name="ИсключеннаяНоменклатураХарактеристика" id="146">
 									<DataPath>ИсключеннаяНоменклатура.Характеристика</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИсключеннаяНоменклатураХарактеристикаКонтекстноеМеню" id="147"/>
 									<ExtendedTooltip name="ИсключеннаяНоменклатураХарактеристикаРасширеннаяПодсказка" id="148"/>
 								</InputField>
@@ -924,6 +941,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>20</MaxWidth>
@@ -935,6 +953,7 @@
 										<InputField name="ТаблицаДополнительныхРеквизитовДополнительныйРеквизит" id="166">
 											<DataPath>ТаблицаДополнительныхРеквизитов.ДополнительныйРеквизит</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<InputHint>
 												<v8:item>
 													<v8:lang>ru</v8:lang>
@@ -1020,6 +1039,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>20</MaxWidth>
@@ -1031,6 +1051,7 @@
 										<InputField name="ТаблицаЗначенийДополнительныхРеквизитовЗначениеДополнительногоРеквизита" id="188">
 											<DataPath>ТаблицаЗначенийДополнительныхРеквизитов.ЗначениеДополнительногоРеквизита</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ChoiceParameterLinks>
 												<xr:Link>
 													<xr:Name>Отбор.Владелец</xr:Name>
@@ -1128,6 +1149,7 @@
 									<DataPath>ТаблицаВиртуальныеКаталоги.Идентификатор</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТаблицаВиртуальныеКаталогиИдентификаторКонтекстноеМеню" id="234"/>
 									<ExtendedTooltip name="ТаблицаВиртуальныеКаталогиИдентификаторРасширеннаяПодсказка" id="235"/>
 								</InputField>
@@ -1141,6 +1163,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<BackColor>style:СветлыйСерый</BackColor>
 									<ContextMenu name="ТаблицаВиртуальныеКаталогиНаименованиеКонтекстноеМеню" id="240"/>
 									<ExtendedTooltip name="ТаблицаВиртуальныеКаталогиНаименованиеРасширеннаяПодсказка" id="241"/>
@@ -1154,6 +1177,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<InputHint>
 										<v8:item>
 											<v8:lang>ru</v8:lang>

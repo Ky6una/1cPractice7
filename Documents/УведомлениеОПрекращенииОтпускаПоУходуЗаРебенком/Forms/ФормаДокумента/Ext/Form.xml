@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -570,6 +570,7 @@
 								<InputField name="Дата" id="63">
 									<DataPath>Объект.Date</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="64"/>
@@ -581,6 +582,7 @@
 								<InputField name="Номер" id="66">
 									<DataPath>Объект.Number</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерКонтекстноеМеню" id="67"/>
 									<ExtendedTooltip name="НомерExtendedTooltip" id="68"/>
@@ -602,7 +604,7 @@
 							</ToolTip>
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="СпособОтправкиГруппаРасширеннаяПодсказка" id="278"/>
@@ -676,7 +678,6 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОтправлятьЧерезСЭДОКонтекстноеМеню" id="269"/>
 											<ExtendedTooltip name="ОтправлятьЧерезСЭДОРасширеннаяПодсказка" id="270"/>
 											<Events>
@@ -692,7 +693,6 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОтправлятьЧерезПрямыеВыплатыКонтекстноеМеню" id="272"/>
 											<ExtendedTooltip name="ОтправлятьЧерезПрямыеВыплатыРасширеннаяПодсказка" id="273"/>
 											<Events>
@@ -722,7 +722,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="ПодтверждающийДокументГруппаРасширеннаяПодсказка" id="243"/>
 			<ChildItems>
@@ -735,6 +735,7 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДокументОснованиеКонтекстноеМеню" id="14"/>
 					<ExtendedTooltip name="ДокументОснованиеРасширеннаяПодсказка" id="15"/>
 					<Events>
@@ -773,6 +774,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>15</MaxWidth>
 							<ContextMenu name="НомерПриказаКонтекстноеМеню" id="17"/>
@@ -790,6 +792,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="ДатаПриказаКонтекстноеМеню" id="11"/>
@@ -846,7 +849,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="СотрудникГруппаРасширеннаяПодсказка" id="248"/>
 			<ChildItems>
@@ -879,6 +882,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
@@ -901,6 +905,7 @@
 							</Title>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
@@ -923,6 +928,7 @@
 							</Title>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
@@ -1023,7 +1029,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>None</Representation>
 			<ThroughAlign>DontUse</ThroughAlign>
 			<ExtendedTooltip name="АдресРегистрацииГруппаРасширеннаяПодсказка" id="361"/>
@@ -1083,7 +1089,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>None</Representation>
 			<ThroughAlign>DontUse</ThroughAlign>
 			<ExtendedTooltip name="УдостоверениеЛичностиГруппаРасширеннаяПодсказка" id="337"/>
@@ -1215,7 +1221,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="РазрешениеНаПроживаниеГруппаРасширеннаяПодсказка" id="371"/>
 			<ChildItems>
@@ -1247,6 +1253,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>32</MaxWidth>
 							<ListChoiceMode>true</ListChoiceMode>
@@ -1266,6 +1273,7 @@
 							</Title>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>15</MaxWidth>
@@ -1282,6 +1290,7 @@
 							</Title>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>20</MaxWidth>
@@ -1318,6 +1327,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>7</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<ContextMenu name="РазрешениеНаПроживаниеДатаВыдачиКонтекстноеМеню" id="386"/>
@@ -1357,7 +1367,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="ПрекращаемыеОтпускаГруппаРасширеннаяПодсказка" id="70"/>
 			<ChildItems>
@@ -1379,6 +1389,7 @@
 						<InputField name="ДатаПрекращенияОплаты" id="7">
 							<DataPath>Объект.ДатаПрекращенияОплаты</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="ДатаПрекращенияОплатыКонтекстноеМеню" id="8"/>
@@ -1392,8 +1403,8 @@
 				<Table name="ПрекращаемыеЗаявления" id="28">
 					<Representation>List</Representation>
 					<HeightInTableRows>4</HeightInTableRows>
-					<HorizontalLines>false</HorizontalLines>
-					<VerticalLines>false</VerticalLines>
+					<HorizontalLinesBWA>false</HorizontalLinesBWA>
+					<VerticalLinesBWA>false</VerticalLinesBWA>
 					<AutoInsertNewRow>true</AutoInsertNewRow>
 					<EnableStartDrag>true</EnableStartDrag>
 					<EnableDrag>true</EnableDrag>
@@ -1456,12 +1467,14 @@
 						<LabelField name="ПрекращаемыеЗаявленияНомерСтроки" id="41">
 							<DataPath>Объект.ПрекращаемыеЗаявления.LineNumber</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПрекращаемыеЗаявленияНомерСтрокиКонтекстноеМеню" id="42"/>
 							<ExtendedTooltip name="ПрекращаемыеЗаявленияНомерСтрокиРасширеннаяПодсказка" id="43"/>
 						</LabelField>
 						<InputField name="ПрекращаемыеЗаявленияРебенок" id="322">
 							<DataPath>Объект.ПрекращаемыеЗаявления.Ребенок</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПрекращаемыеЗаявленияРебенокКонтекстноеМеню" id="323"/>
 							<ExtendedTooltip name="ПрекращаемыеЗаявленияРебенокРасширеннаяПодсказка" id="324"/>
 						</InputField>
@@ -1480,6 +1493,7 @@
 									<DataPath>Объект.ПрекращаемыеЗаявления.РебенокФамилия</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>25</MaxWidth>
@@ -1490,6 +1504,7 @@
 									<DataPath>Объект.ПрекращаемыеЗаявления.РебенокИмя</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>25</MaxWidth>
@@ -1500,6 +1515,7 @@
 									<DataPath>Объект.ПрекращаемыеЗаявления.РебенокОтчество</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>25</MaxWidth>
@@ -1511,12 +1527,14 @@
 						<InputField name="ПрекращаемыеЗаявленияИдентификаторСтрокиРеестра" id="325">
 							<DataPath>Объект.ПрекращаемыеЗаявления.ИдентификаторСтрокиРеестра</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПрекращаемыеЗаявленияИдентификаторСтрокиРеестраКонтекстноеМеню" id="326"/>
 							<ExtendedTooltip name="ПрекращаемыеЗаявленияИдентификаторСтрокиРеестраРасширеннаяПодсказка" id="327"/>
 						</InputField>
 						<InputField name="ПрекращаемыеЗаявленияЗаявление" id="44">
 							<DataPath>Объект.ПрекращаемыеЗаявления.Заявление</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПрекращаемыеЗаявленияЗаявлениеКонтекстноеМеню" id="45"/>
 							<ExtendedTooltip name="ПрекращаемыеЗаявленияЗаявлениеРасширеннаяПодсказка" id="46"/>
 							<Events>
@@ -1526,12 +1544,14 @@
 						<InputField name="ПрекращаемыеЗаявленияОтветНаЗапрос" id="319">
 							<DataPath>Объект.ПрекращаемыеЗаявления.ОтветНаЗапрос</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПрекращаемыеЗаявленияОтветНаЗапросКонтекстноеМеню" id="320"/>
 							<ExtendedTooltip name="ПрекращаемыеЗаявленияОтветНаЗапросРасширеннаяПодсказка" id="321"/>
 						</InputField>
 						<InputField name="ПрекращаемыеЗаявленияРебенокСНИЛС" id="236">
 							<DataPath>Объект.ПрекращаемыеЗаявления.РебенокСНИЛС</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПрекращаемыеЗаявленияРебенокСНИЛСКонтекстноеМеню" id="237"/>
 							<ExtendedTooltip name="ПрекращаемыеЗаявленияРебенокСНИЛСРасширеннаяПодсказка" id="238"/>
 						</InputField>
@@ -1544,6 +1564,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПрекращаемыеЗаявленияРебенокДатаРожденияКонтекстноеМеню" id="240"/>
 							<ExtendedTooltip name="ПрекращаемыеЗаявленияРебенокДатаРожденияРасширеннаяПодсказка" id="241"/>
 						</InputField>
@@ -1568,7 +1589,7 @@
 			<HorizontalStretch>true</HorizontalStretch>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="СтраховательГруппаРасширеннаяПодсказка" id="107"/>
 			<ChildItems>
@@ -1597,6 +1618,7 @@
 									</Title>
 									<TitleLocation>Left</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<MaxWidth>27</MaxWidth>
 									<ContextMenu name="НаименованиеСтрахователяКонтекстноеМеню" id="109"/>
@@ -1618,6 +1640,7 @@
 										<InputField name="ИНН" id="124">
 											<DataPath>Объект.ИНН</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ИННКонтекстноеМеню" id="125"/>
 											<ExtendedTooltip name="ИННExtendedTooltip" id="126"/>
@@ -1625,6 +1648,7 @@
 										<InputField name="КПП" id="127">
 											<DataPath>Объект.КПП</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КППКонтекстноеМеню" id="128"/>
 											<ExtendedTooltip name="КППExtendedTooltip" id="129"/>
 										</InputField>
@@ -1648,6 +1672,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ChoiceButton>true</ChoiceButton>
@@ -1710,6 +1735,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РегистрационныйНомерФССКонтекстноеМеню" id="114"/>
 									<ExtendedTooltip name="РегистрационныйНомерФССExtendedTooltip" id="115"/>
 								</InputField>
@@ -1738,6 +1764,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КодПодчиненностиФССКонтекстноеМеню" id="120"/>
 									<ExtendedTooltip name="КодПодчиненностиФССExtendedTooltip" id="121"/>
 								</InputField>
@@ -1753,6 +1780,7 @@
 							</Title>
 							<TitleLocation>Left</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<ContextMenu name="НаименованиеТерриториальногоОрганаФССКонтекстноеМеню" id="133"/>
 							<ExtendedTooltip name="НаименованиеТерриториальногоОрганаФССExtendedTooltip" id="134"/>
@@ -1799,7 +1827,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<ExtendedTooltip name="СлужебныеПоляГруппаРасширеннаяПодсказка" id="261"/>
 			<ChildItems>
 				<InputField name="ГоловнаяОрганизация" id="262">
@@ -1908,6 +1936,7 @@
 						<InputField name="ИдентификаторСообщения" id="460">
 							<DataPath>Объект.ИдентификаторСообщения</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ИдентификаторСообщенияКонтекстноеМеню" id="461"/>
 							<ExtendedTooltip name="ИдентификаторСообщенияРасширеннаяПодсказка" id="462"/>
 						</InputField>

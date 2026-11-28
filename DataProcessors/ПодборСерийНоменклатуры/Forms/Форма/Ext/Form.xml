@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Подбор серий номенклатуры</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
@@ -189,7 +189,6 @@
 												<CheckBoxField name="ПоказатьПроданные" id="182">
 													<DataPath>ПоказатьПроданные</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ПоказатьПроданныеКонтекстноеМеню" id="183"/>
 													<ExtendedTooltip name="ПоказатьПроданныеРасширеннаяПодсказка" id="184"/>
 													<Events>
@@ -308,7 +307,6 @@
 												<CheckBoxField name="СерииОстаткиПродан" id="187">
 													<DataPath>СерииНоменклатурыОстатки.Продан</DataPath>
 													<Visible>false</Visible>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СерииОстаткиПроданКонтекстноеМеню" id="188"/>
 													<ExtendedTooltip name="СерииОстаткиПроданРасширеннаяПодсказка" id="189"/>
 												</CheckBoxField>
@@ -594,6 +592,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ChoiceParameterLinks>
 														<xr:Link>
 															<xr:Name>Отбор.Владелец</xr:Name>
@@ -615,6 +614,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<OpenButton>true</OpenButton>
 													<ContextMenu name="СерииВыбранныеНовыйНомерКонтекстноеМеню" id="196"/>
 													<ExtendedTooltip name="СерииВыбранныеНовыйНомерРасширеннаяПодсказка" id="197"/>
@@ -631,6 +631,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СерииНоменклатурыВыбранныеКоличествоКонтекстноеМеню" id="289"/>
 													<ExtendedTooltip name="СерииНоменклатурыВыбранныеКоличествоРасширеннаяПодсказка" id="290"/>
 												</InputField>
@@ -910,7 +911,7 @@
 											<DataPath>Объект.СерииНоменклатуры.НужноЗаписатьМетку</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СерииНоменклатурыНовыеНужноЗаписатьМеткуКонтекстноеМеню" id="254"/>
 											<ExtendedTooltip name="СерииНоменклатурыНовыеНужноЗаписатьМеткуРасширеннаяПодсказка" id="255"/>
 										</CheckBoxField>
@@ -918,6 +919,7 @@
 											<DataPath>Объект.СерииНоменклатуры.LineNumber</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СерииНоменклатурыСтрокиКонтекстноеМеню" id="15"/>
 											<ExtendedTooltip name="СерииНоменклатурыСтрокиРасширеннаяПодсказка" id="16"/>
 										</LabelField>
@@ -931,6 +933,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>1</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="СерииСерияКонтекстноеМеню" id="18"/>
@@ -945,6 +948,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<ContextMenu name="СерииНоменклатурыНовыеНомерГИСМКонтекстноеМеню" id="257"/>
 											<ExtendedTooltip name="СерииНоменклатурыНовыеНомерГИСМРасширеннаяПодсказка" id="258"/>
@@ -952,6 +956,7 @@
 										<InputField name="СерииНоменклатурыНовыеНомерКИЗГИСМ" id="259" DisplayImportance="VeryHigh">
 											<DataPath>Объект.СерииНоменклатуры.НомерКИЗГИСМ</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<ContextMenu name="СерииНоменклатурыНовыеНомерКИЗГИСМКонтекстноеМеню" id="260"/>
 											<ExtendedTooltip name="СерииНоменклатурыНовыеНомерКИЗГИСМРасширеннаяПодсказка" id="261"/>
@@ -968,6 +973,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<ChoiceButton>true</ChoiceButton>
 											<OpenButton>true</OpenButton>
@@ -982,6 +988,7 @@
 										<InputField name="СерииНоменклатурыНовыеДатаПроизводства" id="291">
 											<DataPath>Объект.СерииНоменклатуры.ДатаПроизводства</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>1</Width>
 											<Format>
 												<v8:item>
@@ -1004,6 +1011,7 @@
 										<InputField name="СерииНоменклатурыНовыеГоденДо" id="294">
 											<DataPath>Объект.СерииНоменклатуры.ГоденДо</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<Format>
 												<v8:item>
@@ -1032,6 +1040,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СерииНоменклатурыНовыеКоличествоКонтекстноеМеню" id="298"/>
 											<ExtendedTooltip name="СерииНоменклатурыНовыеКоличествоРасширеннаяПодсказка" id="299"/>
 										</InputField>

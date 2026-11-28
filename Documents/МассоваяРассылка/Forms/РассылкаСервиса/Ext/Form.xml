@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -229,7 +229,6 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗапланироватьРассылкуКонтекстноеМеню" id="555"/>
 									<ExtendedTooltip name="ЗапланироватьРассылкуРасширеннаяПодсказка" id="556"/>
 									<Events>
@@ -335,6 +334,7 @@
 				<InputField name="Тема" id="366">
 					<DataPath>Объект.Тема</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ChoiceButton>true</ChoiceButton>
 					<AutoMarkIncomplete>true</AutoMarkIncomplete>
 					<ContextMenu name="ТемаКонтекстноеМеню" id="367"/>
@@ -534,6 +534,7 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТемаПросмотрКонтекстноеМеню" id="389"/>
 					<ExtendedTooltip name="ТемаПросмотрРасширеннаяПодсказка" id="390"/>
 				</LabelField>
@@ -1016,7 +1017,7 @@
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолучателиВыбранКонтекстноеМеню" id="708"/>
 									<ExtendedTooltip name="ПолучателиВыбранРасширеннаяПодсказка" id="709"/>
 									<Events>
@@ -1032,6 +1033,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>3</Width>
 									<ContextMenu name="ПолучателиНомерСтрокиКонтекстноеМеню" id="711"/>
 									<ExtendedTooltip name="ПолучателиНомерСтрокиРасширеннаяПодсказка" id="712"/>
@@ -1039,6 +1041,7 @@
 								<InputField name="ПолучателиКонтакт" id="668">
 									<DataPath>Получатели.Контакт</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ChoiceButton>true</ChoiceButton>
 									<OpenButton>true</OpenButton>
 									<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
@@ -1054,6 +1057,7 @@
 								<InputField name="ПолучателиКакСвязаться" id="671">
 									<DataPath>Получатели.КакСвязаться</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолучателиКакСвязатьсяКонтекстноеМеню" id="672"/>
 									<ExtendedTooltip name="ПолучателиКакСвязатьсяРасширеннаяПодсказка" id="673"/>
 								</InputField>
@@ -1071,6 +1075,7 @@
 											<DataPath>Получатели.СтатусДоставкиИндикатор</DataPath>
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ValuesPicture>
 												<xr:Ref>CommonPicture.КоллекцияСостоянийОбъекта</xr:Ref>
 												<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -1081,6 +1086,7 @@
 										<InputField name="ПолучателиСтатусДоставки" id="674">
 											<DataPath>Получатели.СтатусДоставки</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>60</Width>
 											<ContextMenu name="ПолучателиСтатусДоставкиКонтекстноеМеню" id="675"/>
 											<ExtendedTooltip name="ПолучателиСтатусДоставкиРасширеннаяПодсказка" id="676"/>
@@ -1090,6 +1096,7 @@
 								<InputField name="ПолучателиПромокод" id="723">
 									<DataPath>Получатели.Промокод</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<DropListButton>true</DropListButton>
 									<TextEdit>false</TextEdit>
 									<ContextMenu name="ПолучателиПромокодКонтекстноеМеню" id="724"/>
@@ -1246,6 +1253,7 @@
 								<InputField name="ВложенияПредставление" id="142">
 									<DataPath>Вложения.Представление</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВложенияПредставлениеКонтекстноеМеню" id="143"/>
 									<ExtendedTooltip name="ВложенияПредставлениеРасширеннаяПодсказка" id="144"/>
 								</InputField>
@@ -1287,6 +1295,7 @@
 								<InputField name="Ответственный" id="229">
 									<DataPath>Объект.Ответственный</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОтветственныйКонтекстноеМеню" id="230"/>
 									<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="231"/>
 								</InputField>
@@ -1328,6 +1337,7 @@
 								<LabelField name="Автор" id="272">
 									<DataPath>Объект.Автор</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="АвторКонтекстноеМеню" id="273"/>
 									<ExtendedTooltip name="АвторРасширеннаяПодсказка" id="274"/>
 								</LabelField>
@@ -1356,6 +1366,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>50</MaxWidth>
 					<MultiLine>true</MultiLine>

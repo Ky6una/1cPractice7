@@ -1,6 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<CommandBarLocation>Bottom</CommandBarLocation>
+	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -175,30 +176,35 @@
 								<InputField name="ЧленыЛетныхЭкипажейВидСтажа" id="70">
 									<DataPath>ЧленыЛетныхЭкипажей.ВидСтажа</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЧленыЛетныхЭкипажейВидСтажаКонтекстноеМеню" id="71"/>
 									<ExtendedTooltip name="ЧленыЛетныхЭкипажейВидСтажаРасширеннаяПодсказка" id="72"/>
 								</InputField>
 								<InputField name="ЧленыЛетныхЭкипажейДатаНачалаПериода" id="64">
 									<DataPath>ЧленыЛетныхЭкипажей.ДатаНачалаПериода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЧленыЛетныхЭкипажейДатаНачалаПериодаКонтекстноеМеню" id="65"/>
 									<ExtendedTooltip name="ЧленыЛетныхЭкипажейДатаНачалаПериодаРасширеннаяПодсказка" id="66"/>
 								</InputField>
 								<InputField name="ЧленыЛетныхЭкипажейДатаОкончанияПериода" id="67">
 									<DataPath>ЧленыЛетныхЭкипажей.ДатаОкончанияПериода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЧленыЛетныхЭкипажейДатаОкончанияПериодаКонтекстноеМеню" id="68"/>
 									<ExtendedTooltip name="ЧленыЛетныхЭкипажейДатаОкончанияПериодаРасширеннаяПодсказка" id="69"/>
 								</InputField>
 								<InputField name="ЧленыЛетныхЭкипажейЧасы" id="73">
 									<DataPath>ЧленыЛетныхЭкипажей.Часы</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЧленыЛетныхЭкипажейЧасыКонтекстноеМеню" id="74"/>
 									<ExtendedTooltip name="ЧленыЛетныхЭкипажейЧасыРасширеннаяПодсказка" id="75"/>
 								</InputField>
 								<InputField name="ЧленыЛетныхЭкипажейМинуты" id="76">
 									<DataPath>ЧленыЛетныхЭкипажей.Минуты</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЧленыЛетныхЭкипажейМинутыКонтекстноеМеню" id="77"/>
 									<ExtendedTooltip name="ЧленыЛетныхЭкипажейМинутыРасширеннаяПодсказка" id="78"/>
 								</InputField>
@@ -247,18 +253,21 @@
 								<InputField name="ШахтерыВидСтажа" id="98">
 									<DataPath>Шахтеры.ВидСтажа</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ШахтерыВидСтажаКонтекстноеМеню" id="99"/>
 									<ExtendedTooltip name="ШахтерыВидСтажаРасширеннаяПодсказка" id="100"/>
 								</InputField>
 								<InputField name="ШахтерыДатаНачалаПериода" id="92">
 									<DataPath>Шахтеры.ДатаНачалаПериода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ШахтерыДатаНачалаПериодаКонтекстноеМеню" id="93"/>
 									<ExtendedTooltip name="ШахтерыДатаНачалаПериодаРасширеннаяПодсказка" id="94"/>
 								</InputField>
 								<InputField name="ШахтерыДатаОкончанияПериода" id="95">
 									<DataPath>Шахтеры.ДатаОкончанияПериода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ШахтерыДатаОкончанияПериодаКонтекстноеМеню" id="96"/>
 									<ExtendedTooltip name="ШахтерыДатаОкончанияПериодаРасширеннаяПодсказка" id="97"/>
 								</InputField>
@@ -318,12 +327,14 @@
 								<InputField name="СведенияОЗаработкеКодМесяца" id="45">
 									<DataPath>СведенияОЗаработке.КодМесяца</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОЗаработкеКодМесяцаКонтекстноеМеню" id="46"/>
 									<ExtendedTooltip name="СведенияОЗаработкеКодМесяцаРасширеннаяПодсказка" id="47"/>
 								</InputField>
 								<InputField name="СведенияОЗаработкеЗаработок" id="48">
 									<DataPath>СведенияОЗаработке.Заработок</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОЗаработкеЗаработокКонтекстноеМеню" id="49"/>
 									<ExtendedTooltip name="СведенияОЗаработкеЗаработокРасширеннаяПодсказка" id="50"/>
 								</InputField>

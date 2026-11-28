@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -44,6 +44,7 @@
 				<xr:LoadTransparent>false</xr:LoadTransparent>
 			</Picture>
 			<FileDragMode>AsFile</FileDragMode>
+			<PictureColor>style:ВидДняПроизводственногоКалендаряСубботаЦвет</PictureColor>
 			<ContextMenu name="ДекорацияПодписьУжеИспользуетсяКонтекстноеМеню" id="100"/>
 			<ExtendedTooltip name="ДекорацияПодписьУжеИспользуетсяРасширеннаяПодсказка" id="101">
 				<Height>4</Height>
@@ -79,6 +80,7 @@
 				<xr:LoadTransparent>false</xr:LoadTransparent>
 			</Picture>
 			<FileDragMode>AsFile</FileDragMode>
+			<PictureColor>style:ВидДняПроизводственногоКалендаряСубботаЦвет</PictureColor>
 			<ContextMenu name="ДекорацияПравоОтозваноКонтекстноеМеню" id="94"/>
 			<ExtendedTooltip name="ДекорацияПравоОтозваноРасширеннаяПодсказка" id="95"/>
 		</PictureDecoration>
@@ -273,6 +275,7 @@
 							</NonselectedPictureText>
 							<TextColor>style:BorderColor</TextColor>
 							<FileDragMode>AsFile</FileDragMode>
+							<PictureColor>style:BorderColor</PictureColor>
 							<ContextMenu name="ФаксимилеПодписиКонтекстноеМеню" id="36">
 								<ChildItems>
 									<Button name="ФаксимилеПодписиКонтекстноеМенюУдалитьФаксимилеПодписи" id="148">
@@ -460,6 +463,7 @@
 											</NonselectedPictureText>
 											<TextColor>style:BorderColor</TextColor>
 											<FileDragMode>AsFile</FileDragMode>
+											<PictureColor>style:BorderColor</PictureColor>
 											<ContextMenu name="Плашка1КонтекстноеМеню" id="48">
 												<ChildItems>
 													<Button name="Плашка1КонтекстноеМенюУдалитьФаксимилеПодписиИзПлажки" id="154">
@@ -528,6 +532,7 @@
 											</NonselectedPictureText>
 											<TextColor>style:BorderColor</TextColor>
 											<FileDragMode>AsFile</FileDragMode>
+											<PictureColor>style:BorderColor</PictureColor>
 											<ContextMenu name="Плашка2КонтекстноеМеню" id="56">
 												<ChildItems>
 													<Button name="Плашка2КонтекстноеМенюУдалитьФаксимилеПодписиИзПлажки" id="152">
@@ -596,6 +601,7 @@
 											</NonselectedPictureText>
 											<TextColor>style:BorderColor</TextColor>
 											<FileDragMode>AsFile</FileDragMode>
+											<PictureColor>style:BorderColor</PictureColor>
 											<ContextMenu name="Плашка3КонтекстноеМеню" id="64">
 												<ChildItems>
 													<Button name="Плашка3КонтекстноеМенюУдалитьФаксимилеПодписиИзПлажки" id="150">

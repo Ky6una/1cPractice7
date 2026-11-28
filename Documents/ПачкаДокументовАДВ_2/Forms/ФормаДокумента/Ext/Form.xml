@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<CommandSet>
 		<ExcludedCommand>Post</ExcludedCommand>
@@ -367,7 +367,6 @@
 								<CheckBoxField name="ФлагБлокировкиДокумента" id="298">
 									<DataPath>ФлагБлокировкиДокумента</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ФлагБлокировкиДокументаКонтекстноеМеню" id="299"/>
 									<ExtendedTooltip name="ФлагБлокировкиДокументаРасширеннаяПодсказка" id="300"/>
 									<Events>
@@ -533,6 +532,7 @@
 								<InputField name="СотрудникиСотрудник" id="33">
 									<DataPath>Объект.Сотрудники.Сотрудник</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СотрудникиСотрудникКонтекстноеМеню" id="34"/>
 									<ExtendedTooltip name="СотрудникиСотрудникExtendedTooltip" id="194"/>
 									<Events>
@@ -544,6 +544,7 @@
 									<TitleHeight>2</TitleHeight>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInFooter>false</ShowInFooter>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>25</Width>
 									<ContextMenu name="ОбъектДатаВыдачиСвидетельстваКонтекстноеМеню" id="36"/>
 									<ExtendedTooltip name="ОбъектДатаВыдачиСвидетельстваExtendedTooltip" id="195"/>
@@ -817,7 +818,6 @@
 																<CheckBoxField name="ФамилияПризнакИзменения" id="63">
 																	<DataPath>ФамилияПризнакИзменения</DataPath>
 																	<TitleLocation>None</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ФамилияПризнакИзмененияКонтекстноеМеню" id="64"/>
 																	<ExtendedTooltip name="ФамилияПризнакИзмененияExtendedTooltip" id="211"/>
 																	<Events>
@@ -868,7 +868,6 @@
 																<CheckBoxField name="ПризнакОтменыФамилии" id="441">
 																	<DataPath>ПризнакОтменыФамилии</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПризнакОтменыФамилииКонтекстноеМеню" id="442"/>
 																	<ExtendedTooltip name="ПризнакОтменыФамилииРасширеннаяПодсказка" id="443"/>
 																	<Events>
@@ -908,7 +907,6 @@
 																<CheckBoxField name="ИмяПризнакИзменения" id="68">
 																	<DataPath>ИмяПризнакИзменения</DataPath>
 																	<TitleLocation>None</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИмяПризнакИзмененияКонтекстноеМеню" id="69"/>
 																	<ExtendedTooltip name="ИмяПризнакИзмененияExtendedTooltip" id="214"/>
 																	<Events>
@@ -959,7 +957,6 @@
 																<CheckBoxField name="ПризнакОтменыИмени" id="451">
 																	<DataPath>ПризнакОтменыИмени</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПризнакОтменыИмениКонтекстноеМеню" id="452"/>
 																	<ExtendedTooltip name="ПризнакОтменыИмениРасширеннаяПодсказка" id="453"/>
 																	<Events>
@@ -1000,7 +997,6 @@
 																<CheckBoxField name="ОтчествоПризнакИзменения" id="74">
 																	<DataPath>ОтчествоПризнакИзменения</DataPath>
 																	<TitleLocation>None</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ОтчествоПризнакИзмененияКонтекстноеМеню" id="75"/>
 																	<ExtendedTooltip name="ОтчествоПризнакИзмененияExtendedTooltip" id="218"/>
 																	<Events>
@@ -1045,7 +1041,6 @@
 																<CheckBoxField name="ПризнакОтменыОтчества" id="79">
 																	<DataPath>ПризнакОтменыОтчества</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПризнакОтменыОтчестваКонтекстноеМеню" id="80"/>
 																	<ExtendedTooltip name="ПризнакОтменыОтчестваExtendedTooltip" id="221"/>
 																	<Events>
@@ -1072,7 +1067,6 @@
 														<CheckBoxField name="ПолПризнакИзменения" id="82">
 															<DataPath>ПолПризнакИзменения</DataPath>
 															<TitleLocation>None</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПолПризнакИзмененияКонтекстноеМеню" id="83"/>
 															<ExtendedTooltip name="ПолПризнакИзмененияExtendedTooltip" id="223"/>
 															<Events>
@@ -1112,7 +1106,6 @@
 														<CheckBoxField name="ДатаРожденияПризнакИзменения" id="87">
 															<DataPath>ДатаРожденияПризнакИзменения</DataPath>
 															<TitleLocation>None</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ДатаРожденияПризнакИзмененияКонтекстноеМеню" id="88"/>
 															<ExtendedTooltip name="ДатаРожденияПризнакИзмененияExtendedTooltip" id="226"/>
 															<Events>
@@ -1158,7 +1151,6 @@
 														<CheckBoxField name="ГражданствоПризнакИзменения" id="92">
 															<DataPath>ГражданствоПризнакИзменения</DataPath>
 															<TitleLocation>None</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ГражданствоПризнакИзмененияКонтекстноеМеню" id="93"/>
 															<ExtendedTooltip name="ГражданствоПризнакИзмененияExtendedTooltip" id="229"/>
 															<Events>
@@ -1211,7 +1203,6 @@
 																<CheckBoxField name="ИННПризнакИзменения" id="367">
 																	<DataPath>ИННПризнакИзменения</DataPath>
 																	<TitleLocation>None</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИННПризнакИзмененияКонтекстноеМеню" id="368"/>
 																	<ExtendedTooltip name="ИННПризнакИзмененияРасширеннаяПодсказка" id="369"/>
 																	<Events>
@@ -1247,7 +1238,6 @@
 																<CheckBoxField name="ПризнакОтменыИНН" id="461">
 																	<DataPath>ПризнакОтменыИНН</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПризнакОтменыИННКонтекстноеМеню" id="462"/>
 																	<ExtendedTooltip name="ПризнакОтменыИННРасширеннаяПодсказка" id="463"/>
 																	<Events>
@@ -1275,7 +1265,6 @@
 															<DataPath>ТелефоныПризнакИзменения</DataPath>
 															<SkipOnInput>false</SkipOnInput>
 															<TitleLocation>None</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ТелефоныПризнакИзмененияКонтекстноеМеню" id="117"/>
 															<ExtendedTooltip name="ТелефоныПризнакИзмененияExtendedTooltip" id="244"/>
 															<Events>
@@ -1343,7 +1332,6 @@
 																	<DataPath>МестоРожденияПредставлениеПризнакИзменения</DataPath>
 																	<TitleLocation>None</TitleLocation>
 																	<TitleHeight>2</TitleHeight>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="МестоРожденияПредставлениеПризнакИзмененияКонтекстноеМеню" id="99"/>
 																	<ExtendedTooltip name="МестоРожденияПредставлениеПризнакИзмененияExtendedTooltip" id="233"/>
 																	<Events>
@@ -1392,7 +1380,6 @@
 																<CheckBoxField name="ПризнакОтменыМестаРождения" id="103">
 																	<DataPath>ПризнакОтменыМестаРождения</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПризнакОтменыМестаРожденияКонтекстноеМеню" id="104"/>
 																	<ExtendedTooltip name="ПризнакОтменыМестаРожденияExtendedTooltip" id="236"/>
 																	<Events>
@@ -1432,7 +1419,6 @@
 																<CheckBoxField name="АдресРегистрацииПредставлениеПризнакИзменения" id="106">
 																	<DataPath>АдресРегистрацииПредставлениеПризнакИзменения</DataPath>
 																	<TitleLocation>None</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="АдресРегистрацииПредставлениеПризнакИзмененияКонтекстноеМеню" id="107"/>
 																	<ExtendedTooltip name="АдресРегистрацииПредставлениеПризнакИзмененияExtendedTooltip" id="238"/>
 																	<Events>
@@ -1477,7 +1463,6 @@
 																<CheckBoxField name="ПризнакОтменыАдресаРегистрации" id="481">
 																	<DataPath>ПризнакОтменыАдресаРегистрации</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПризнакОтменыАдресаРегистрацииКонтекстноеМеню" id="482"/>
 																	<ExtendedTooltip name="ПризнакОтменыАдресаРегистрацииРасширеннаяПодсказка" id="483"/>
 																	<Events>
@@ -1517,7 +1502,6 @@
 																<CheckBoxField name="АдресФактическийПредставлениеПризнакИзменения" id="111">
 																	<DataPath>АдресФактическийПредставлениеПризнакИзменения</DataPath>
 																	<TitleLocation>None</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="АдресФактическийПредставлениеПризнакИзмененияКонтекстноеМеню" id="112"/>
 																	<ExtendedTooltip name="АдресФактическийПредставлениеПризнакИзмененияExtendedTooltip" id="241"/>
 																	<Events>
@@ -1569,7 +1553,6 @@
 																<CheckBoxField name="ПризнакОтменыАдресаФактического" id="471">
 																	<DataPath>ПризнакОтменыАдресаФактического</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПризнакОтменыАдресаФактическогоКонтекстноеМеню" id="472"/>
 																	<ExtendedTooltip name="ПризнакОтменыАдресаФактическогоРасширеннаяПодсказка" id="473"/>
 																	<Events>
@@ -1596,7 +1579,6 @@
 														<CheckBoxField name="ПризнакИзмененияУдостоверяющегоДокумента" id="431">
 															<DataPath>ПризнакИзмененияУдостоверяющегоДокумента</DataPath>
 															<TitleLocation>None</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПризнакИзмененияУдостоверяющегоДокументаКонтекстноеМеню" id="432"/>
 															<ExtendedTooltip name="ПризнакИзмененияУдостоверяющегоДокументаРасширеннаяПодсказка" id="433"/>
 															<Events>
@@ -1644,7 +1626,6 @@
 																<CheckBoxField name="ПризнакИзмененияАктовойЗаписи" id="423">
 																	<DataPath>ПризнакИзмененияАктовойЗаписи</DataPath>
 																	<TitleLocation>None</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПризнакИзмененияАктовойЗаписиКонтекстноеМеню" id="424"/>
 																	<ExtendedTooltip name="ПризнакИзмененияАктовойЗаписиРасширеннаяПодсказка" id="425"/>
 																	<Events>
@@ -1684,7 +1665,6 @@
 																<CheckBoxField name="ПризнакОтменыАктовойЗаписи" id="491">
 																	<DataPath>ПризнакОтменыАктовойЗаписи</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПризнакОтменыАктовойЗаписиКонтекстноеМеню" id="492"/>
 																	<ExtendedTooltip name="ПризнакОтменыАктовойЗаписиРасширеннаяПодсказка" id="493"/>
 																	<Events>
@@ -1715,7 +1695,6 @@
 															<Visible>false</Visible>
 															<ReadOnly>true</ReadOnly>
 															<TitleLocation>None</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ДокументУдостоверяющийЛичностьПризнакИзмененияКонтекстноеМеню" id="122"/>
 															<ExtendedTooltip name="ДокументУдостоверяющийЛичностьПризнакИзмененияExtendedTooltip" id="247"/>
 														</CheckBoxField>
@@ -2042,6 +2021,7 @@
 				<InputField name="Ответственный" id="150">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="151"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="181"/>
 				</InputField>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -10,6 +10,7 @@
 	<Group>AlwaysHorizontal</Group>
 	<CommandBarLocation>Bottom</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -139,7 +140,6 @@
 								<CheckBoxField name="ТолькоДействителеные" id="1062">
 									<DataPath>ТолькоДействителеные</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ТолькоДействителеныеКонтекстноеМеню" id="1063"/>
 									<ExtendedTooltip name="ТолькоДействителеныеРасширеннаяПодсказка" id="1064"/>
 									<Events>
@@ -150,7 +150,7 @@
 						</UsualGroup>
 						<Table name="Номенклатура" id="734">
 							<Representation>List</Representation>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<InitialTreeView>ExpandTopLevel</InitialTreeView>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -215,7 +215,6 @@
 											<v8:content>Выбран</v8:content>
 										</v8:item>
 									</Title>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВыбранКонтекстноеМеню" id="1021"/>
 									<ExtendedTooltip name="ВыбранРасширеннаяПодсказка" id="1022"/>
 								</CheckBoxField>
@@ -336,8 +335,8 @@
 											<RowSelectionMode>Row</RowSelectionMode>
 											<Header>false</Header>
 											<HorizontalScrollBar>DontUse</HorizontalScrollBar>
-											<HorizontalLines>false</HorizontalLines>
-											<VerticalLines>false</VerticalLines>
+											<HorizontalLinesBWA>false</HorizontalLinesBWA>
+											<VerticalLinesBWA>false</VerticalLinesBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
 											<EnableStartDrag>true</EnableStartDrag>
 											<EnableDrag>true</EnableDrag>
@@ -414,6 +413,7 @@
 												<InputField name="ОтборИерархияПредставление" id="1003">
 													<DataPath>ОтборИерархия.Представление</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ОтборИерархияПредставлениеКонтекстноеМеню" id="1004"/>
 													<ExtendedTooltip name="ОтборИерархияПредставлениеРасширеннаяПодсказка" id="1005"/>
 												</InputField>
@@ -439,8 +439,8 @@
 											<RowSelectionMode>Row</RowSelectionMode>
 											<Header>false</Header>
 											<HorizontalScrollBar>DontUse</HorizontalScrollBar>
-											<HorizontalLines>false</HorizontalLines>
-											<VerticalLines>false</VerticalLines>
+											<HorizontalLinesBWA>false</HorizontalLinesBWA>
+											<VerticalLinesBWA>false</VerticalLinesBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
 											<EnableStartDrag>true</EnableStartDrag>
 											<EnableDrag>true</EnableDrag>
@@ -494,6 +494,7 @@
 												<InputField name="ОтборКатегорииПредставление" id="997">
 													<DataPath>ОтборКатегории.Представление</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ОтборКатегорииПредставлениеКонтекстноеМеню" id="998"/>
 													<ExtendedTooltip name="ОтборКатегорииПредставлениеРасширеннаяПодсказка" id="999"/>
 												</InputField>
@@ -648,7 +649,7 @@
 							<DataPath>ДеревоНаСайте.ЭтоГруппа</DataPath>
 							<Visible>false</Visible>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДеревоЭтоГруппаКонтекстноеМеню" id="1060"/>
 							<ExtendedTooltip name="ДеревоЭтоГруппаРасширеннаяПодсказка" id="1061"/>
 						</CheckBoxField>
@@ -661,6 +662,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДеревоГруппаКаталогаКонтекстноеМеню" id="794"/>
 							<ExtendedTooltip name="ДеревоГруппаКаталогаРасширеннаяПодсказка" id="795"/>
 						</InputField>
@@ -678,12 +680,14 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДеревоНоменклатураКонтекстноеМеню" id="785"/>
 							<ExtendedTooltip name="ДеревоНоменклатураРасширеннаяПодсказка" id="786"/>
 						</InputField>
 						<InputField name="ДеревоИдентификатор" id="787">
 							<DataPath>ДеревоНаСайте.Идентификатор</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДеревоИдентификаторКонтекстноеМеню" id="788"/>
 							<ExtendedTooltip name="ДеревоИдентификаторРасширеннаяПодсказка" id="789"/>
 						</InputField>
@@ -694,6 +698,7 @@
 							</UserVisible>
 							<Enabled>false</Enabled>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДеревоГруппаКонтекстноеМеню" id="782"/>
 							<ExtendedTooltip name="ДеревоГруппаРасширеннаяПодсказка" id="783"/>
 						</InputField>

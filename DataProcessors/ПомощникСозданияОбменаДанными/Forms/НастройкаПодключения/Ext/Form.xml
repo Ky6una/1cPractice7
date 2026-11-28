@@ -1,8 +1,9 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>None</CommandBarLocation>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnOpen">ПриОткрытии</Event>
@@ -68,7 +69,7 @@
 													</Title>
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<ShowTitle>false</ShowTitle>
 													<ExtendedTooltip name="ГруппаМоиПриложенияРасширеннаяПодсказка" id="648"/>
 													<ChildItems>
@@ -259,6 +260,7 @@
 																<InputField name="ПриложенияВСервисеНаименованиеПриложения" id="79">
 																	<DataPath>ПриложенияВСервисе.НаименованиеПриложения</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ПриложенияВСервисеНаименованиеПриложенияКонтекстноеМеню" id="80"/>
 																	<ExtendedTooltip name="ПриложенияВСервисеНаименованиеПриложенияРасширеннаяПодсказка" id="81"/>
 																</InputField>
@@ -266,12 +268,14 @@
 																	<DataPath>ПриложенияВСервисе.Префикс</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ПриложенияВСервисеПрефиксКонтекстноеМеню" id="83"/>
 																	<ExtendedTooltip name="ПриложенияВСервисеПрефиксРасширеннаяПодсказка" id="84"/>
 																</InputField>
 																<InputField name="ПриложенияВСервисеОбластьДанных" id="584">
 																	<DataPath>ПриложенияВСервисе.ОбластьДанных</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ПриложенияВСервисеОбластьДанныхКонтекстноеМеню" id="585"/>
 																	<ExtendedTooltip name="ПриложенияВСервисеОбластьДанныхРасширеннаяПодсказка" id="586"/>
 																</InputField>
@@ -451,7 +455,7 @@
 													</Title>
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<ShowTitle>false</ShowTitle>
 													<ExtendedTooltip name="ГруппаВидыПодключенияРасширеннаяПодсказка" id="2"/>
 													<ChildItems>
@@ -716,7 +720,6 @@
 																				<CheckBoxField name="ЗагрузитьПараметрыПодключенияИзФайла" id="666">
 																					<DataPath>ЗагрузитьПараметрыПодключенияИзФайла</DataPath>
 																					<TitleLocation>Right</TitleLocation>
-																					<CheckBoxType>Auto</CheckBoxType>
 																					<ContextMenu name="ЗагрузитьПараметрыПодключенияИзФайлаКонтекстноеМеню" id="667"/>
 																					<ExtendedTooltip name="ЗагрузитьПараметрыПодключенияИзФайлаРасширеннаяПодсказка" id="668"/>
 																					<Events>
@@ -864,7 +867,6 @@
 												<CheckBoxField name="ИнтернетЗапомнитьПароль" id="193">
 													<DataPath>ИнтернетЗапомнитьПароль</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИнтернетЗапомнитьПарольКонтекстноеМеню" id="194"/>
 													<ExtendedTooltip name="ИнтернетЗапомнитьПарольРасширеннаяПодсказка" id="195"/>
 												</CheckBoxField>
@@ -927,7 +929,7 @@
 											</Title>
 											<Group>AlwaysHorizontal</Group>
 											<Behavior>Usual</Behavior>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<Representation>None</Representation>
 											<ExtendedTooltip name="ГруппаПараметрыРасположенияВнешнееСоединениеРасширеннаяПодсказка" id="150"/>
 											<ChildItems>
@@ -1149,13 +1151,12 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаСинхронизацияЧерезКаталогРасширеннаяПодсказка" id="238"/>
 							<ChildItems>
 								<CheckBoxField name="ОбычныеКаналыСвязиFILEИспользование" id="268">
 									<DataPath>ОбычныеКаналыСвязиFILEИспользование</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ОбычныеКаналыСвязиFILEИспользованиеКонтекстноеМеню" id="269"/>
 									<ExtendedTooltip name="ОбычныеКаналыСвязиFILEИспользованиеРасширеннаяПодсказка" id="270"/>
 									<Events>
@@ -1199,13 +1200,12 @@
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаСинхронизацияЧерезFTPРасширеннаяПодсказка" id="240"/>
 							<ChildItems>
 								<CheckBoxField name="ОбычныеКаналыСвязиFTPИспользование" id="271">
 									<DataPath>ОбычныеКаналыСвязиFTPИспользование</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ОбычныеКаналыСвязиFTPИспользованиеКонтекстноеМеню" id="272"/>
 									<ExtendedTooltip name="ОбычныеКаналыСвязиFTPИспользованиеРасширеннаяПодсказка" id="273"/>
 									<Events>
@@ -1298,7 +1298,6 @@
 												<CheckBoxField name="ОбычныеКаналыСвязиFTPИспользоватьОграничениеРазмераФайла" id="344">
 													<DataPath>ОбычныеКаналыСвязиFTPИспользоватьОграничениеРазмераФайла</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ОбычныеКаналыСвязиFTPИспользоватьОграничениеРазмераФайлаКонтекстноеМеню" id="345"/>
 													<ExtendedTooltip name="ОбычныеКаналыСвязиFTPИспользоватьОграничениеРазмераФайлаРасширеннаяПодсказка" id="346"/>
 													<Events>
@@ -1328,7 +1327,6 @@
 										<CheckBoxField name="ОбычныеКаналыСвязиFTPПассивныйРежим" id="334">
 											<DataPath>ОбычныеКаналыСвязиFTPПассивныйРежим</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОбычныеКаналыСвязиFTPПассивныйРежимКонтекстноеМеню" id="335"/>
 											<ExtendedTooltip name="ОбычныеКаналыСвязиFTPПассивныйРежимРасширеннаяПодсказка" id="336"/>
 										</CheckBoxField>
@@ -1351,13 +1349,12 @@
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаСинхронизацияЧерезEMAILРасширеннаяПодсказка" id="242"/>
 							<ChildItems>
 								<CheckBoxField name="ОбычныеКаналыСвязиEMAILИспользование" id="279">
 									<DataPath>ОбычныеКаналыСвязиEMAILИспользование</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ОбычныеКаналыСвязиEMAILИспользованиеКонтекстноеМеню" id="280"/>
 									<ExtendedTooltip name="ОбычныеКаналыСвязиEMAILИспользованиеРасширеннаяПодсказка" id="281"/>
 									<Events>
@@ -1399,7 +1396,6 @@
 												<CheckBoxField name="ОбычныеКаналыСвязиEMAILИспользоватьОграничениеРазмераВложения" id="306">
 													<DataPath>ОбычныеКаналыСвязиEMAILИспользоватьОграничениеРазмераВложения</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ОбычныеКаналыСвязиEMAILИспользоватьОграничениеРазмераВложенияКонтекстноеМеню" id="307"/>
 													<ExtendedTooltip name="ОбычныеКаналыСвязиEMAILИспользоватьОграничениеРазмераВложенияРасширеннаяПодсказка" id="308"/>
 													<Events>
@@ -1438,14 +1434,13 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаДополнительныеПараметрыПередачиДанныхРасширеннаяПодсказка" id="630"/>
 							<ChildItems>
 								<CheckBoxField name="ОбычныеКаналыСвязиТранслитерироватьИменаФайлов" id="243">
 									<DataPath>ОбычныеКаналыСвязиТранслитерироватьИменаФайлов</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ОбычныеКаналыСвязиТранслитерироватьИменаФайловКонтекстноеМеню" id="244"/>
 									<ExtendedTooltip name="ОбычныеКаналыСвязиТранслитерироватьИменаФайловРасширеннаяПодсказка" id="245">
 										<Title formatted="false">
@@ -1460,7 +1455,6 @@
 								<CheckBoxField name="ОбычныеКаналыСвязиАрхивироватьФайлы" id="214">
 									<DataPath>ОбычныеКаналыСвязиАрхивироватьФайлы</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ОбычныеКаналыСвязиАрхивироватьФайлыКонтекстноеМеню" id="215"/>
 									<ExtendedTooltip name="ОбычныеКаналыСвязиАрхивироватьФайлыРасширеннаяПодсказка" id="216"/>
 									<Events>
@@ -1487,7 +1481,6 @@
 										<CheckBoxField name="ОбычныеКаналыСвязиИспользоватьПарольАрхива" id="263">
 											<DataPath>ОбычныеКаналыСвязиИспользоватьПарольДляАрхива</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОбычныеКаналыСвязиИспользоватьПарольАрхиваКонтекстноеМеню" id="264"/>
 											<ExtendedTooltip name="ОбычныеКаналыСвязиИспользоватьПарольАрхиваРасширеннаяПодсказка" id="265"/>
 											<Events>
@@ -1654,7 +1647,7 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаОбщиеНастройкиСинхронизацииРасширеннаяПодсказка" id="477"/>
 							<ChildItems>
 								<UsualGroup name="ГруппаНастройкиПрограммыПредставление" id="514">
@@ -1666,7 +1659,7 @@
 									</Title>
 									<Group>AlwaysHorizontal</Group>
 									<Behavior>Usual</Behavior>
-									<ControlRepresentation>Picture</ControlRepresentation>
+									<ControlRepresentation>Button</ControlRepresentation>
 									<Representation>None</Representation>
 									<ExtendedTooltip name="ГруппаНастройкиПрограммыПредставлениеРасширеннаяПодсказка" id="515"/>
 									<ChildItems>
@@ -1697,7 +1690,7 @@
 									</Title>
 									<Group>AlwaysHorizontal</Group>
 									<Behavior>Usual</Behavior>
-									<ControlRepresentation>Picture</ControlRepresentation>
+									<ControlRepresentation>Button</ControlRepresentation>
 									<Representation>None</Representation>
 									<ExtendedTooltip name="ГруппаНастройкиПрограммыКорреспондентаПредставлениеРасширеннаяПодсказка" id="517"/>
 									<ChildItems>
@@ -1728,7 +1721,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
-									<ControlRepresentation>Picture</ControlRepresentation>
+									<ControlRepresentation>Button</ControlRepresentation>
 									<Representation>None</Representation>
 									<ExtendedTooltip name="ГруппаФайлНастроекПодключенияДляКорреспондентаРасширеннаяПодсказка" id="632"/>
 									<ChildItems>
@@ -1819,7 +1812,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ИсправитьДублированиеНастроекСинхронизацииКонтекстноеМеню" id="824"/>
 															<ExtendedTooltip name="ИсправитьДублированиеНастроекСинхронизацииРасширеннаяПодсказка" id="825"/>
 															<Events>

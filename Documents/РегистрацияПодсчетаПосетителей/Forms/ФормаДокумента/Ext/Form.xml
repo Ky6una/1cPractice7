@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -153,6 +153,7 @@
 								<InputField name="Номер" id="37">
 									<DataPath>Объект.Number</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>8</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерКонтекстноеМеню" id="38"/>
@@ -167,6 +168,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>14</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="40"/>
@@ -198,6 +200,7 @@
 						<InputField name="СчетчикПодсчетаПосетителей" id="5">
 							<DataPath>Объект.СчетчикПодсчетаПосетителей</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<ChoiceParameterLinks>
 								<xr:Link>
@@ -297,12 +300,14 @@
 								<LabelField name="ДанныеПодсчетаНомерСтроки" id="16">
 									<DataPath>Объект.ДанныеПодсчета.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДанныеПодсчетаНомерСтрокиКонтекстноеМеню" id="17"/>
 									<ExtendedTooltip name="ДанныеПодсчетаНомерСтрокиExtendedTooltip" id="69"/>
 								</LabelField>
 								<InputField name="ДанныеПодсчетаВремяРегистрации" id="18">
 									<DataPath>Объект.ДанныеПодсчета.ВремяРегистрации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>14</Width>
 									<ContextMenu name="ДанныеПодсчетаВремяРегистрацииКонтекстноеМеню" id="19"/>
 									<ExtendedTooltip name="ДанныеПодсчетаВремяРегистрацииExtendedTooltip" id="70"/>
@@ -310,6 +315,7 @@
 								<InputField name="ДанныеПодсчетаКоличествоВходящих" id="20">
 									<DataPath>Объект.ДанныеПодсчета.КоличествоВходящих</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>18</Width>
 									<ContextMenu name="ДанныеПодсчетаКоличествоВходящихКонтекстноеМеню" id="21"/>
 									<ExtendedTooltip name="ДанныеПодсчетаКоличествоВходящихExtendedTooltip" id="71"/>
@@ -317,6 +323,7 @@
 								<InputField name="ДанныеПодсчетаКоличествоВыходящих" id="22">
 									<DataPath>Объект.ДанныеПодсчета.КоличествоВыходящих</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>18</Width>
 									<ContextMenu name="ДанныеПодсчетаКоличествоВыходящихКонтекстноеМеню" id="23"/>
 									<ExtendedTooltip name="ДанныеПодсчетаКоличествоВыходящихExtendedTooltip" id="72"/>
@@ -401,12 +408,14 @@
 								<LabelField name="СтатистикаПодсчетаСотрудниковНомерСтроки" id="28">
 									<DataPath>Объект.СтатистикаПодсчетаСотрудников.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СтатистикаПодсчетаСотрудниковНомерСтрокиКонтекстноеМеню" id="29"/>
 									<ExtendedTooltip name="СтатистикаПодсчетаСотрудниковНомерСтрокиExtendedTooltip" id="76"/>
 								</LabelField>
 								<InputField name="СтатистикаПодсчетаСотрудниковВремяРегистрации" id="30">
 									<DataPath>Объект.СтатистикаПодсчетаСотрудников.ВремяРегистрации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>14</Width>
 									<ContextMenu name="СтатистикаПодсчетаСотрудниковВремяРегистрацииКонтекстноеМеню" id="31"/>
 									<ExtendedTooltip name="СтатистикаПодсчетаСотрудниковВремяРегистрацииExtendedTooltip" id="77"/>
@@ -414,6 +423,7 @@
 								<InputField name="СтатистикаПодсчетаСотрудниковКоличествоПроходов" id="32">
 									<DataPath>Объект.СтатистикаПодсчетаСотрудников.КоличествоПроходов</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>18</Width>
 									<ContextMenu name="СтатистикаПодсчетаСотрудниковКоличествоПроходовКонтекстноеМеню" id="33"/>
 									<ExtendedTooltip name="СтатистикаПодсчетаСотрудниковКоличествоПроходовExtendedTooltip" id="78"/>
@@ -435,6 +445,7 @@
 							<DataPath>Объект.Комментарий</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MultiLine>true</MultiLine>
 							<ContextMenu name="КомментарийКонтекстноеМеню" id="131"/>
@@ -463,6 +474,7 @@
 				<InputField name="Ответственный" id="133">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Wrap>false</Wrap>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="134"/>

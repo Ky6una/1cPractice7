@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -173,6 +173,7 @@
 						<InputField name="Сотрудник" id="13">
 							<DataPath>Объект.Сотрудник</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СотрудникКонтекстноеМеню" id="14"/>
 							<ExtendedTooltip name="СотрудникExtendedTooltip" id="577"/>
 							<Events>
@@ -301,7 +302,7 @@
 									<TitleLocation>Right</TitleLocation>
 									<TitleHeight>1</TitleHeight>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЯвляетсяПродолжениемБолезниКонтекстноеМеню" id="22"/>
 									<ExtendedTooltip name="ЯвляетсяПродолжениемБолезниExtendedTooltip" id="587"/>
 									<Events>
@@ -382,6 +383,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="28"/>
 															<ExtendedTooltip name="ДатаНачалаExtendedTooltip" id="582"/>
 															<Events>
@@ -397,6 +399,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="32"/>
 															<ExtendedTooltip name="ДатаОкончанияExtendedTooltip" id="583"/>
 															<Events>
@@ -486,7 +489,6 @@
 																<CheckBoxField name="КарантинПоКоронавирусу" id="928">
 																	<DataPath>Объект.ЭЛНКарантинПоКоронавирусу</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="КарантинПоКоронавирусуКонтекстноеМеню" id="929"/>
 																	<ExtendedTooltip name="КарантинПоКоронавирусуРасширеннаяПодсказка" id="930"/>
 																	<Events>
@@ -693,6 +695,7 @@
 								<InputField name="ПроцентОплаты" id="19">
 									<DataPath>Объект.ПроцентОплаты</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПроцентОплатыКонтекстноеМеню" id="20"/>
 									<ExtendedTooltip name="ПроцентОплатыExtendedTooltip" id="614"/>
 									<Events>
@@ -915,7 +918,6 @@
 								<CheckBoxField name="НазначитьПособие" id="887">
 									<DataPath>Объект.НазначитьПособие</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НазначитьПособиеКонтекстноеМеню" id="888"/>
 									<ExtendedTooltip name="НазначитьПособиеРасширеннаяПодсказка" id="889"/>
 									<Events>
@@ -1344,7 +1346,6 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<GroupHorizontalAlign>Right</GroupHorizontalAlign>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПрименятьЛьготыПриНачисленииПособияКонтекстноеМеню" id="558"/>
 															<ExtendedTooltip name="ПрименятьЛьготыПриНачисленииПособияExtendedTooltip" id="622"/>
 															<Events>
@@ -1510,18 +1511,21 @@
 									<DataPath>Объект.Начисления.Начисление</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НачисленияНачислениеКонтекстноеМеню" id="816"/>
 									<ExtendedTooltip name="НачисленияНачислениеРасширеннаяПодсказка" id="817"/>
 								</InputField>
 								<InputField name="НачисленияРезультат" id="821">
 									<DataPath>Объект.Начисления.Результат</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НачисленияРезультатКонтекстноеМеню" id="822"/>
 									<ExtendedTooltip name="НачисленияРезультатРасширеннаяПодсказка" id="823"/>
 								</InputField>
 								<InputField name="НачисленияРезультатВТомЧислеЗаСчетФБ" id="857">
 									<DataPath>Объект.Начисления.РезультатВТомЧислеЗаСчетФБ</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НачисленияРезультатВТомЧислеЗаСчетФБКонтекстноеМеню" id="858"/>
 									<ExtendedTooltip name="НачисленияРезультатВТомЧислеЗаСчетФБРасширеннаяПодсказка" id="859"/>
 								</InputField>
@@ -1544,6 +1548,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="НачисленияДатаНачалаКонтекстноеМеню" id="819"/>
 											<ExtendedTooltip name="НачисленияДатаНачалаРасширеннаяПодсказка" id="820"/>
@@ -1553,6 +1558,7 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="НачисленияДатаОкончанияКонтекстноеМеню" id="843"/>
 											<ExtendedTooltip name="НачисленияДатаОкончанияРасширеннаяПодсказка" id="844"/>
 										</InputField>
@@ -1751,7 +1757,6 @@
 								<CheckBoxField name="ПособиеВыплачиваетсяФСС" id="1267">
 									<DataPath>Объект.ПособиеВыплачиваетсяФСС</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПособиеВыплачиваетсяФССКонтекстноеМеню" id="1268"/>
 									<ExtendedTooltip name="ПособиеВыплачиваетсяФССРасширеннаяПодсказка" id="1269"/>
 									<Events>
@@ -1775,7 +1780,7 @@
 							</ToolTip>
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="СЭДОГруппаРасширеннаяПодсказка" id="1298"/>
 							<ChildItems>
 								<LabelField name="СообщениеОСтраховомСлучае" id="1299">
@@ -2041,7 +2046,7 @@
 							<HorizontalStretch>true</HorizontalStretch>
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаПрямыеВыплатыФССРасширеннаяПодсказка" id="1009"/>
 							<ChildItems>
 								<LabelDecoration name="СсылкиПрямыхВыплатФСС" id="1270">
@@ -2077,7 +2082,7 @@
 							</ToolTip>
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>NormalSeparation</Representation>
 							<ExtendedTooltip name="ГруппаЭЛНРасширеннаяПодсказка" id="1011"/>
 							<ChildItems>
@@ -2178,7 +2183,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ОтправитьЭЛНКонтекстноеМеню" id="1165"/>
 													<ExtendedTooltip name="ОтправитьЭЛНРасширеннаяПодсказка" id="1166"/>
 													<Events>
@@ -2282,7 +2286,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИсправлениеЭЛНКонтекстноеМеню" id="1187"/>
 													<ExtendedTooltip name="ИсправлениеЭЛНРасширеннаяПодсказка" id="1188"/>
 													<Events>

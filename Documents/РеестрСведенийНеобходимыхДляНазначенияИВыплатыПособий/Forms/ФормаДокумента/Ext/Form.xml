@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -411,6 +411,7 @@
 						<InputField name="Организация" id="5">
 							<DataPath>Объект.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="6"/>
@@ -422,6 +423,7 @@
 						<InputField name="Дата" id="3">
 							<DataPath>Объект.Date</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
@@ -430,6 +432,7 @@
 						<InputField name="Номер" id="1">
 							<DataPath>Объект.Number</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 							<ExtendedTooltip name="НомерExtendedTooltip" id="382"/>
@@ -459,6 +462,7 @@
 								</v8:item>
 							</WarningOnEdit>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>35</MaxWidth>
 							<ContextMenu name="ВидПособияКонтекстноеМеню" id="8"/>
@@ -470,6 +474,7 @@
 						<InputField name="СтатусДокумента" id="9">
 							<DataPath>Объект.СтатусДокумента</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ListChoiceMode>true</ListChoiceMode>
 							<ChoiceList>
@@ -719,6 +724,7 @@
 										<LabelField name="СведенияНеобходимыеДляНазначенияПособийНомерСтроки" id="34">
 											<DataPath>Объект.СведенияНеобходимыеДляНазначенияПособий.LineNumber</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="СведенияНеобходимыеДляНазначенияПособийНомерСтрокиКонтекстноеМеню" id="35"/>
@@ -728,6 +734,8 @@
 											<DataPath>Объект.СведенияНеобходимыеДляНазначенияПособий.Сотрудник</DataPath>
 											<SkipOnInput>true</SkipOnInput>
 											<CellHyperlink>true</CellHyperlink>
+											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>20</MaxWidth>
@@ -753,6 +761,9 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<CellHyperlink>true</CellHyperlink>
+													<AutoEditMode>true</AutoEditMode>
+													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>20</Width>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>60</MaxWidth>
@@ -768,6 +779,9 @@
 													<EditMode>EnterOnInput</EditMode>
 													<CellHyperlink>true</CellHyperlink>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
+													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Hiperlink>true</Hiperlink>
 													<ContextMenu name="СведенияПервичныйДокументКонтекстноеМеню" id="39"/>
 													<ExtendedTooltip name="СведенияПервичныйДокументРасширеннаяПодсказка" id="400"/>
@@ -922,7 +936,6 @@
 																					<v8:content>Рекомендуется изменять признак флагом "Продолжение больничного" на закладке "Основное".</v8:content>
 																				</v8:item>
 																			</WarningOnEdit>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЯвляетсяПервичнымЛисткомНетрудоспособностиКонтекстноеМеню" id="973"/>
 																			<ExtendedTooltip name="ЯвляетсяПервичнымЛисткомНетрудоспособностиРасширеннаяПодсказка" id="974"/>
 																		</CheckBoxField>
@@ -935,7 +948,6 @@
 																				</v8:item>
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПредоставленДубликатЛисткаНетрудоспособностиКонтекстноеМеню" id="976"/>
 																			<ExtendedTooltip name="ПредоставленДубликатЛисткаНетрудоспособностиExtendedTooltip" id="977"/>
 																		</CheckBoxField>
@@ -944,7 +956,6 @@
 																<CheckBoxField name="ЭтоЭЛН" id="978">
 																	<DataPath>Items.СведенияНеобходимыеДляНазначенияПособий.CurrentData.ЭтоЭЛН</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ЭтоЭЛНКонтекстноеМеню" id="979"/>
 																	<ExtendedTooltip name="ЭтоЭЛНРасширеннаяПодсказка" id="980"/>
 																</CheckBoxField>
@@ -2460,7 +2471,6 @@
 														<CheckBoxField name="ОдновременныйУходЗаНесколькимиДетьми" id="1282">
 															<DataPath>Items.СведенияНеобходимыеДляНазначенияПособий.CurrentData.ОдновременныйУходЗаНесколькимиДетьми</DataPath>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ОдновременныйУходЗаНесколькимиДетьмиКонтекстноеМеню" id="1283"/>
 															<ExtendedTooltip name="ОдновременныйУходЗаНесколькимиДетьмиExtendedTooltip" id="1284"/>
 														</CheckBoxField>
@@ -2602,7 +2612,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НаличиеРешенияСудаОЛишенииПравКонтекстноеМеню" id="1307"/>
 													<ExtendedTooltip name="НаличиеРешенияСудаОЛишенииПравExtendedTooltip" id="1308"/>
 												</CheckBoxField>
@@ -2828,7 +2837,6 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<VerticalAlign>Center</VerticalAlign>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИзвещениеИзФССИспользованиеКонтекстноеМеню" id="1372"/>
 													<ExtendedTooltip name="ИзвещениеИзФССИспользованиеРасширеннаяПодсказка" id="1373"/>
 													<Events>
@@ -2927,7 +2935,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СведенияНеобходимыеДляНазначенияПособийАвтозаполнениеПриостановленийТДКонтекстноеМеню" id="1522"/>
 													<ExtendedTooltip name="СведенияНеобходимыеДляНазначенияПособийАвтозаполнениеПриостановленийТДРасширеннаяПодсказка" id="1523"/>
 													<Events>
@@ -3031,18 +3038,21 @@
 														<InputField name="ПриостановленияТрудовыхДоговоровДатаНачала" id="1512">
 															<DataPath>Объект.ПриостановленияТрудовыхДоговоров.ДатаНачала</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПриостановленияТрудовыхДоговоровДатаНачалаКонтекстноеМеню" id="1513"/>
 															<ExtendedTooltip name="ПриостановленияТрудовыхДоговоровДатаНачалаРасширеннаяПодсказка" id="1514"/>
 														</InputField>
 														<InputField name="ПриостановленияТрудовыхДоговоровДатаОкончания" id="1515">
 															<DataPath>Объект.ПриостановленияТрудовыхДоговоров.ДатаОкончания</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПриостановленияТрудовыхДоговоровДатаОкончанияКонтекстноеМеню" id="1516"/>
 															<ExtendedTooltip name="ПриостановленияТрудовыхДоговоровДатаОкончанияРасширеннаяПодсказка" id="1517"/>
 														</InputField>
 														<InputField name="ПриостановленияТрудовыхДоговоровОснованиеНПА" id="1518">
 															<DataPath>Объект.ПриостановленияТрудовыхДоговоров.ОснованиеНПА</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПриостановленияТрудовыхДоговоровОснованиеНПАКонтекстноеМеню" id="1519"/>
 															<ExtendedTooltip name="ПриостановленияТрудовыхДоговоровОснованиеНПАРасширеннаяПодсказка" id="1520"/>
 														</InputField>
@@ -3181,7 +3191,6 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="СведенияНеобходимыеДляНазначенияПособийIsDeliveryКонтекстноеМеню" id="1487"/>
 															<ExtendedTooltip name="СведенияНеобходимыеДляНазначенияПособийIsDeliveryРасширеннаяПодсказка" id="1488">
 																<AutoMaxWidth>false</AutoMaxWidth>
@@ -3314,6 +3323,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="РегистрационныйНомерФССКонтекстноеМеню" id="16"/>
@@ -3339,6 +3349,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>8</Width>
 											<ContextMenu name="КодПодчиненностиФССКонтекстноеМеню" id="20"/>
 											<ExtendedTooltip name="КодПодчиненностиФССExtendedTooltip" id="389"/>
@@ -3368,6 +3379,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ИННКонтекстноеМеню" id="24"/>
@@ -3382,6 +3394,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КППКонтекстноеМеню" id="22"/>
@@ -3390,6 +3403,7 @@
 										<InputField name="ОГРН" id="17">
 											<DataPath>Объект.ОГРН</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ОГРНКонтекстноеМеню" id="18"/>
@@ -3492,7 +3506,7 @@
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>None</Representation>
 							<ThroughAlign>DontUse</ThroughAlign>
 							<ExtendedTooltip name="ГруппаСлужебныеПоляРасширеннаяПодсказка" id="1434"/>
@@ -3543,6 +3557,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<VerticalStretch>false</VerticalStretch>
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
 					<ExtendedTooltip name="КомментарийExtendedTooltip" id="594"/>
@@ -3550,6 +3565,7 @@
 				<InputField name="Ответственный" id="11">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="12"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="383"/>

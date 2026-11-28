@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<CommandSet>
 		<ExcludedCommand>Delete</ExcludedCommand>
 	</CommandSet>
@@ -148,6 +148,7 @@
 										<InputField name="Наименование" id="4">
 											<DataPath>Объект.Description</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<DropListButton>true</DropListButton>
 											<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
 											<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
@@ -168,6 +169,7 @@
 											</ToolTip>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ПрефиксДляДанныхМобильногоУстройстваКонтекстноеМеню" id="17"/>
 											<ExtendedTooltip name="ПрефиксДляДанныхМобильногоУстройстваРасширеннаяПодсказка" id="18"/>
 										</InputField>
@@ -198,6 +200,7 @@
 									</ToolTip>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПользовательКонтекстноеМеню" id="14"/>
 									<ExtendedTooltip name="ПользовательРасширеннаяПодсказка" id="15"/>
 									<Events>
@@ -311,6 +314,7 @@
 												<xr:Ref>CommonPicture.ВниманиеКрасный</xr:Ref>
 												<xr:LoadTransparent>false</xr:LoadTransparent>
 											</Picture>
+											<PictureColor>style:FieldSelectionBackColor</PictureColor>
 											<ContextMenu name="ДекорацияQRКодКартинкаКонтекстноеМеню" id="196"/>
 											<ExtendedTooltip name="ДекорацияQRКодКартинкаРасширеннаяПодсказка" id="197"/>
 										</PictureDecoration>
@@ -449,6 +453,7 @@
 												<xr:Ref>CommonPicture.ВниманиеКрасный</xr:Ref>
 												<xr:LoadTransparent>false</xr:LoadTransparent>
 											</Picture>
+											<PictureColor>style:FieldSelectionBackColor</PictureColor>
 											<ContextMenu name="ДекорацияПроверкаВебСервисаКонтекстноеМеню" id="233"/>
 											<ExtendedTooltip name="ДекорацияПроверкаВебСервисаРасширеннаяПодсказка" id="234"/>
 										</PictureDecoration>
@@ -583,6 +588,7 @@
 												<xr:Ref>CommonPicture.ВниманиеКрасный</xr:Ref>
 												<xr:LoadTransparent>false</xr:LoadTransparent>
 											</Picture>
+											<PictureColor>style:FieldSelectionBackColor</PictureColor>
 											<ContextMenu name="ДекорацияПроверкаРолейКонтекстноеМеню" id="256"/>
 											<ExtendedTooltip name="ДекорацияПроверкаРолейРасширеннаяПодсказка" id="257"/>
 										</PictureDecoration>
@@ -669,6 +675,7 @@
 												<xr:Ref>CommonPicture.ВниманиеКрасный</xr:Ref>
 												<xr:LoadTransparent>false</xr:LoadTransparent>
 											</Picture>
+											<PictureColor>style:FieldSelectionBackColor</PictureColor>
 											<ContextMenu name="ДекорацияПросьбаЗначокКонтекстноеМеню" id="301"/>
 											<ExtendedTooltip name="ДекорацияПросьбаЗначокРасширеннаяПодсказка" id="302"/>
 										</PictureDecoration>
@@ -795,6 +802,7 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТаблицаНастроекФормыВидДокументаКонтекстноеМеню" id="281"/>
 									<ExtendedTooltip name="ТаблицаНастроекФормыВидДокументаРасширеннаяПодсказка" id="282"/>
 								</InputField>
@@ -835,6 +843,7 @@
 									<ViewStatusLocation>None</ViewStatusLocation>
 									<SearchControlLocation>None</SearchControlLocation>
 									<ViewMode>All</ViewMode>
+									<ComplexSettingsViewMode>Show</ComplexSettingsViewMode>
 									<ContextMenu name="ТаблицаНастроекКомпоновкиКонтекстноеМеню" id="27"/>
 									<AutoCommandBar name="ТаблицаНастроекКомпоновкиКоманднаяПанель" id="28">
 										<Autofill>false</Autofill>
@@ -1005,6 +1014,7 @@
 								</v8:item>
 							</NonselectedPictureText>
 							<TextColor>style:BorderColor</TextColor>
+							<PictureColor>style:BorderColor</PictureColor>
 							<ContextMenu name="QRКодКонтекстноеМеню" id="148">
 								<ChildItems>
 									<Button name="QRКодКонтекстноеМенюСодержимоеQRКода" id="204">

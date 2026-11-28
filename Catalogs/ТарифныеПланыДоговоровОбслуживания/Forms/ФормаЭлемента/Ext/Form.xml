@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
@@ -11,6 +11,7 @@
 			<DataPath>Объект.Description</DataPath>
 			<ToolTipRepresentation>Button</ToolTipRepresentation>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
 			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
 		</InputField>
@@ -121,6 +122,7 @@
 															<DataPath>Объект.УчетНоменклатуры.LineNumber</DataPath>
 															<EditMode>EnterOnInput</EditMode>
 															<FixingInTable>Left</FixingInTable>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>4</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="УчетНоменклатурыНомерСтрокиКонтекстноеМеню" id="156"/>
@@ -129,6 +131,7 @@
 														<InputField name="УчетНоменклатурыНоменклатура" id="158">
 															<DataPath>Объект.УчетНоменклатуры.Номенклатура</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<ContextMenu name="УчетНоменклатурыНоменклатураКонтекстноеМеню" id="159"/>
 															<ExtendedTooltip name="УчетНоменклатурыНоменклатураРасширеннаяПодсказка" id="160"/>
@@ -139,6 +142,7 @@
 														<InputField name="УчетНоменклатурыХарактеристика" id="217">
 															<DataPath>Объект.УчетНоменклатуры.Характеристика</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="УчетНоменклатурыХарактеристикаКонтекстноеМеню" id="218"/>
 															<ExtendedTooltip name="УчетНоменклатурыХарактеристикаРасширеннаяПодсказка" id="219"/>
 														</InputField>
@@ -159,7 +163,7 @@
 															</ToolTip>
 															<HorizontalAlign>Center</HorizontalAlign>
 															<EditMode>EnterOnInput</EditMode>
-															<CheckBoxType>Auto</CheckBoxType>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="УчетНоменклатурыВключатьВСчетКонтекстноеМеню" id="162"/>
 															<ExtendedTooltip name="УчетНоменклатурыВключатьВСчетРасширеннаяПодсказка" id="163"/>
 															<Events>
@@ -183,6 +187,7 @@
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="УчетНоменклатурыКоличествоКонтекстноеМеню" id="165"/>
@@ -194,6 +199,7 @@
 														<InputField name="УчетНоменклатурыЕдиницаИзмерения" id="167">
 															<DataPath>Объект.УчетНоменклатуры.ЕдиницаИзмерения</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>6</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<DropListButton>true</DropListButton>
@@ -206,6 +212,7 @@
 														<InputField name="УчетНоменклатурыПредставлениеЦены" id="170">
 															<DataPath>Объект.УчетНоменклатуры.ПредставлениеЦены</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>22</Width>
 															<DropListButton>false</DropListButton>
 															<ChoiceButton>true</ChoiceButton>
@@ -221,6 +228,7 @@
 															<DataPath>Объект.УчетНоменклатуры.ФормированиеЦены</DataPath>
 															<Visible>false</Visible>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="УчетНоменклатурыФормированиеЦеныКонтекстноеМеню" id="223"/>
 															<ExtendedTooltip name="УчетНоменклатурыФормированиеЦеныРасширеннаяПодсказка" id="224"/>
 														</InputField>
@@ -230,6 +238,7 @@
 													<DataPath>Объект.УчетНоменклатуры.НоменклатураСодержаниеПример</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<Font ref="style:NormalTextFont" bold="false" italic="true" underline="false" strikeout="false" kind="StyleItem"/>
 													<ContextMenu name="УчетНоменклатурыНоменклатураСодержаниеПримерКонтекстноеМеню" id="249"/>
 													<ExtendedTooltip name="УчетНоменклатурыНоменклатураСодержаниеПримерРасширеннаяПодсказка" id="250"/>
@@ -262,7 +271,7 @@
 														</v8:item>
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
-													<CheckBoxType>Auto</CheckBoxType>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="УчетНоменклатурыДобавлятьПериодВСодержаниеКонтекстноеМеню" id="246"/>
 													<ExtendedTooltip name="УчетНоменклатурыДобавлятьПериодВСодержаниеРасширеннаяПодсказка" id="247"/>
 													<Events>
@@ -287,6 +296,7 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<ContextMenu name="УчетНоменклатурыПредставлениеВСчетеКонтекстноеМеню" id="174"/>
 													<ExtendedTooltip name="УчетНоменклатурыПредставлениеВСчетеРасширеннаяПодсказка" id="175"/>
@@ -319,7 +329,6 @@
 											<v8:content>Выдавать ошибку</v8:content>
 										</v8:item>
 									</Title>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НезапланированныеПозицииЗапрещатьКонтекстноеМеню" id="123"/>
 									<ExtendedTooltip name="НезапланированныеПозицииЗапрещатьРасширеннаяПодсказка" id="124"/>
 									<Events>
@@ -328,7 +337,6 @@
 								</CheckBoxField>
 								<CheckBoxField name="НезапланированныеПозицииВключатьВСчет" id="119">
 									<DataPath>Объект.НезапланированныеПозицииВключатьВСчет</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НезапланированныеПозицииВключатьВСчетКонтекстноеМеню" id="120"/>
 									<ExtendedTooltip name="НезапланированныеПозицииВключатьВСчетРасширеннаяПодсказка" id="121"/>
 									<Events>
@@ -431,6 +439,7 @@
 														<LabelField name="УчетЗатратНомерСтроки" id="209">
 															<DataPath>Объект.УчетЗатрат.LineNumber</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>4</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="УчетЗатратНомерСтрокиКонтекстноеМеню" id="210"/>
@@ -439,6 +448,7 @@
 														<InputField name="УчетЗатратСтатьяЗатрат" id="102">
 															<DataPath>Объект.УчетЗатрат.СтатьяЗатрат</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<ContextMenu name="УчетЗатратСтатьяЗатратКонтекстноеМеню" id="103"/>
 															<ExtendedTooltip name="УчетЗатратСтатьяЗатратРасширеннаяПодсказка" id="104"/>
@@ -462,7 +472,7 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<CheckBoxType>Auto</CheckBoxType>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="УчетЗатратВключатьВСчетКонтекстноеМеню" id="106"/>
 															<ExtendedTooltip name="УчетЗатратВключатьВСчетРасширеннаяПодсказка" id="107"/>
 															<Events>
@@ -472,6 +482,7 @@
 														<InputField name="УчетЗатратПредставлениеЦены" id="225">
 															<DataPath>Объект.УчетЗатрат.ПредставлениеЦены</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>22</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<DropListButton>false</DropListButton>
@@ -485,6 +496,7 @@
 														<InputField name="УчетЗатратНаценка" id="228">
 															<DataPath>Объект.УчетЗатрат.Наценка</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>8</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="УчетЗатратНаценкаКонтекстноеМеню" id="229"/>
@@ -494,6 +506,7 @@
 															<DataPath>Объект.УчетЗатрат.ФормированиеЦены</DataPath>
 															<Visible>false</Visible>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="УчетЗатратФормированиеЦеныКонтекстноеМеню" id="112"/>
 															<ExtendedTooltip name="УчетЗатратФормированиеЦеныРасширеннаяПодсказка" id="113"/>
 														</InputField>
@@ -503,6 +516,7 @@
 													<DataPath>Объект.УчетЗатрат.НоменклатураСодержаниеПример</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<Font ref="style:NormalTextFont" bold="false" italic="true" underline="false" strikeout="false" kind="StyleItem"/>
 													<ContextMenu name="УчетЗатратНоменклатураСодержаниеПримерКонтекстноеМеню" id="261"/>
 													<ExtendedTooltip name="УчетЗатратНоменклатураСодержаниеПримерРасширеннаяПодсказка" id="262"/>
@@ -535,7 +549,7 @@
 														</v8:item>
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
-													<CheckBoxType>Auto</CheckBoxType>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="УчетЗатратДобавлятьПериодВСодержаниеКонтекстноеМеню" id="258"/>
 													<ExtendedTooltip name="УчетЗатратДобавлятьПериодВСодержаниеРасширеннаяПодсказка" id="259"/>
 													<Events>
@@ -553,6 +567,7 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="УчетЗатратПредставлениеВСчетеКонтекстноеМеню" id="115"/>
 													<ExtendedTooltip name="УчетЗатратПредставлениеВСчетеРасширеннаяПодсказка" id="116"/>
 													<Events>
@@ -584,7 +599,6 @@
 											<v8:content>Выдавать ошибку</v8:content>
 										</v8:item>
 									</Title>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НезапланированныеЗатратыЗапрещатьКонтекстноеМеню" id="134"/>
 									<ExtendedTooltip name="НезапланированныеЗатратыЗапрещатьРасширеннаяПодсказка" id="135"/>
 									<Events>
@@ -593,7 +607,6 @@
 								</CheckBoxField>
 								<CheckBoxField name="НезапланированныеЗатратыВключатьВСчет" id="130">
 									<DataPath>Объект.НезапланированныеЗатратыВключатьВСчет</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НезапланированныеЗатратыВключатьВСчетКонтекстноеМеню" id="131"/>
 									<ExtendedTooltip name="НезапланированныеЗатратыВключатьВСчетРасширеннаяПодсказка" id="132"/>
 									<Events>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -135,6 +135,7 @@
 									<DataPath>ОтображениеПериодаРегистрации</DataPath>
 									<SkipOnInput>true</SkipOnInput>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>23</MaxWidth>
 									<Wrap>false</Wrap>
@@ -160,6 +161,7 @@
 									<TitleLocation>None</TitleLocation>
 									<GroupHorizontalAlign>Right</GroupHorizontalAlign>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<RadioButtonType>Tumbler</RadioButtonType>
 									<ChoiceList>
 										<xr:Item>
@@ -257,6 +259,7 @@
 							<DataPath>Объект.СтруктурнаяЕдиница</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<InputHint>
 								<v8:item>
@@ -546,6 +549,7 @@
 													<DataPath>Объект.ОтработанноеВремяПоДням.LineNumber</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<FixingInTable>Left</FixingInTable>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>2</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Wrap>false</Wrap>
@@ -569,6 +573,7 @@
 																<InputField name="ОтработанноеВремяПоДнямСотрудник" id="19">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.Сотрудник</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>20</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -581,6 +586,7 @@
 																<InputField name="ОтработанноеВремяПоДнямСотрудникКод" id="1701">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.Сотрудник.Code</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>7</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -592,6 +598,7 @@
 														<InputField name="ОтработанноеВремяПоДнямДолжность" id="21">
 															<DataPath>Объект.ОтработанноеВремяПоДням.Должность</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяПоДнямДолжностьКонтекстноеМеню" id="22"/>
@@ -629,6 +636,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -642,6 +650,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы1" id="1057">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы1</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -671,6 +680,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -686,6 +696,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -719,6 +730,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -738,6 +750,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -784,6 +797,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -797,6 +811,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы2" id="1073">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы2</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -826,6 +841,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -841,6 +857,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -874,6 +891,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -893,6 +911,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -939,6 +958,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -952,6 +972,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы3" id="1089">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы3</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -981,6 +1002,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -996,6 +1018,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1029,6 +1052,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1048,6 +1072,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1094,6 +1119,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1107,6 +1133,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы4" id="1105">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы4</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1136,6 +1163,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1151,6 +1179,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1184,6 +1213,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1203,6 +1233,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1249,6 +1280,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1262,6 +1294,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы5" id="1121">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы5</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1291,6 +1324,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1306,6 +1340,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1339,6 +1374,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1358,6 +1394,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1404,6 +1441,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1417,6 +1455,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы6" id="1137">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы6</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1446,6 +1485,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1461,6 +1501,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1494,6 +1535,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1513,6 +1555,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1559,6 +1602,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1572,6 +1616,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы7" id="1153">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы7</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1601,6 +1646,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1616,6 +1662,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1649,6 +1696,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1668,6 +1716,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1714,6 +1763,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1727,6 +1777,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы8" id="1169">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы8</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1756,6 +1807,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1771,6 +1823,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1804,6 +1857,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1823,6 +1877,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1869,6 +1924,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1882,6 +1938,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы9" id="1185">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы9</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1911,6 +1968,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1926,6 +1984,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1959,6 +2018,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -1978,6 +2038,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2024,6 +2085,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2037,6 +2099,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы10" id="1201">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы10</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2066,6 +2129,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2081,6 +2145,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2114,6 +2179,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2133,6 +2199,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2179,6 +2246,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2192,6 +2260,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы11" id="1217">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы11</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2221,6 +2290,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2236,6 +2306,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2269,6 +2340,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2288,6 +2360,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2334,6 +2407,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2347,6 +2421,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы12" id="1233">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы12</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2376,6 +2451,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2391,6 +2467,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2424,6 +2501,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2443,6 +2521,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2489,6 +2568,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2502,6 +2582,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы13" id="1249">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы13</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2531,6 +2612,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2546,6 +2628,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2579,6 +2662,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2598,6 +2682,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2644,6 +2729,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2657,6 +2743,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы14" id="1265">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы14</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2686,6 +2773,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2701,6 +2789,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2734,6 +2823,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2753,6 +2843,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2793,6 +2884,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2806,6 +2898,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы15" id="1281">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы15</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2835,6 +2928,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2850,6 +2944,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2883,6 +2978,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2902,6 +2998,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2942,6 +3039,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2955,6 +3053,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы16" id="1297">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы16</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2984,6 +3083,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -2999,6 +3099,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3032,6 +3133,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3051,6 +3153,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3091,6 +3194,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3104,6 +3208,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы17" id="1313">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы17</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3133,6 +3238,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3148,6 +3254,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3181,6 +3288,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3200,6 +3308,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3240,6 +3349,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3253,6 +3363,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы18" id="1329">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы18</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3282,6 +3393,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3297,6 +3409,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3330,6 +3443,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3349,6 +3463,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3389,6 +3504,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3402,6 +3518,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы19" id="1345">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы19</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3431,6 +3548,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3446,6 +3564,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3479,6 +3598,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3498,6 +3618,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3544,6 +3665,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3557,6 +3679,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы20" id="1361">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы20</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3586,6 +3709,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3601,6 +3725,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3634,6 +3759,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3653,6 +3779,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3699,6 +3826,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3712,6 +3840,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы21" id="1553">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы21</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3741,6 +3870,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3756,6 +3886,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3789,6 +3920,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3808,6 +3940,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3854,6 +3987,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3867,6 +4001,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы22" id="1569">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы22</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3896,6 +4031,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3911,6 +4047,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3944,6 +4081,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -3963,6 +4101,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4009,6 +4148,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4022,6 +4162,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы23" id="1585">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы23</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4051,6 +4192,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4066,6 +4208,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4099,6 +4242,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4118,6 +4262,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4164,6 +4309,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4177,6 +4323,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы24" id="1601">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы24</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4206,6 +4353,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4221,6 +4369,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4254,6 +4403,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4273,6 +4423,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4319,6 +4470,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4332,6 +4484,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы25" id="1617">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы25</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4361,6 +4514,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4376,6 +4530,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4409,6 +4564,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4428,6 +4584,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4474,6 +4631,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4487,6 +4645,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы26" id="1633">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы26</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4516,6 +4675,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4531,6 +4691,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4564,6 +4725,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4583,6 +4745,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4629,6 +4792,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4642,6 +4806,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы27" id="1649">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы27</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4671,6 +4836,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4686,6 +4852,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4719,6 +4886,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4735,6 +4903,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4784,6 +4953,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4797,6 +4967,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы28" id="1665">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы28</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4826,6 +4997,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4841,6 +5013,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4874,6 +5047,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4893,6 +5067,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4939,6 +5114,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4952,6 +5128,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы29" id="1681">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы29</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4981,6 +5158,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -4996,6 +5174,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5029,6 +5208,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5048,6 +5228,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5094,6 +5275,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5107,6 +5289,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы30" id="1537">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы30</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5136,6 +5319,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5151,6 +5335,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5184,6 +5369,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5203,6 +5389,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5249,6 +5436,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
 																	<FooterHorizontalAlign>Left</FooterHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5262,6 +5450,7 @@
 																<InputField name="ОтработанноеВремяПоДнямПервыйЧасы31" id="1521">
 																	<DataPath>Объект.ОтработанноеВремяПоДням.ПервыйЧасы31</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>5</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5291,6 +5480,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5306,6 +5496,7 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5339,6 +5530,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5358,6 +5550,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>4</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5610,6 +5803,7 @@
 												<InputField name="ОтработанноеВремяЗаПериодНомерСтроки" id="399">
 													<DataPath>Объект.ОтработанноеВремяЗаПериод.LineNumber</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>2</Width>
 													<Wrap>false</Wrap>
 													<ContextMenu name="ОтработанноеВремяЗаПериодНомерСтрокиКонтекстноеМеню" id="400"/>
@@ -5637,6 +5831,7 @@
 																<InputField name="ОтработанноеВремяЗаПериодСотрудник" id="401">
 																	<DataPath>Объект.ОтработанноеВремяЗаПериод.Сотрудник</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>20</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5649,6 +5844,7 @@
 																<InputField name="ОтработанноеВремяЗаПериодСотрудникКод" id="1704">
 																	<DataPath>Объект.ОтработанноеВремяЗаПериод.Сотрудник.Code</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>7</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Wrap>false</Wrap>
@@ -5660,6 +5856,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодДолжность" id="403">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Должность</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<Wrap>false</Wrap>
@@ -5674,6 +5871,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодВидВремени1" id="405">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.ВидВремени1</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодВидВремени1КонтекстноеМеню" id="406"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодВидВремени1ExtendedTooltip" id="2059"/>
@@ -5684,6 +5882,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодДней1" id="407">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Дней1</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодДней1КонтекстноеМеню" id="408"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодДней1ExtendedTooltip" id="2060"/>
@@ -5691,6 +5890,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодЧасов1" id="409">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Часов1</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодЧасов1КонтекстноеМеню" id="410"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодЧасов1ExtendedTooltip" id="2061"/>
@@ -5703,6 +5903,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодВидВремени2" id="411">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.ВидВремени2</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодВидВремени2КонтекстноеМеню" id="412"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодВидВремени2ExtendedTooltip" id="2063"/>
@@ -5713,6 +5914,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодДней2" id="413">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Дней2</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодДней2КонтекстноеМеню" id="414"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодДней2ExtendedTooltip" id="2064"/>
@@ -5720,6 +5922,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодЧасов2" id="415">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Часов2</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодЧасов2КонтекстноеМеню" id="416"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодЧасов2ExtendedTooltip" id="2065"/>
@@ -5732,6 +5935,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодВидВремени3" id="417">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.ВидВремени3</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодВидВремени3КонтекстноеМеню" id="418"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодВидВремени3ExtendedTooltip" id="2067"/>
@@ -5742,6 +5946,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодДней3" id="419">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Дней3</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодДней3КонтекстноеМеню" id="420"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодДней3ExtendedTooltip" id="2068"/>
@@ -5749,6 +5954,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодЧасов3" id="421">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Часов3</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодЧасов3КонтекстноеМеню" id="422"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодЧасов3ExtendedTooltip" id="2069"/>
@@ -5761,6 +5967,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодВидВремени4" id="423">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.ВидВремени4</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодВидВремени4КонтекстноеМеню" id="424"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодВидВремени4ExtendedTooltip" id="2071"/>
@@ -5771,6 +5978,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодДней4" id="425">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Дней4</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодДней4КонтекстноеМеню" id="426"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодДней4ExtendedTooltip" id="2072"/>
@@ -5778,6 +5986,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодЧасов4" id="427">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Часов4</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодЧасов4КонтекстноеМеню" id="428"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодЧасов4ExtendedTooltip" id="2073"/>
@@ -5796,6 +6005,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодВидВремени5" id="429">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.ВидВремени5</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодВидВремени5КонтекстноеМеню" id="430"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодВидВремени5ExtendedTooltip" id="2075"/>
@@ -5806,6 +6016,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодДней5" id="431">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Дней5</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодДней5КонтекстноеМеню" id="432"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодДней5ExtendedTooltip" id="2076"/>
@@ -5813,6 +6024,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодЧасов5" id="433">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Часов5</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодЧасов5КонтекстноеМеню" id="434"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодЧасов5ExtendedTooltip" id="2077"/>
@@ -5825,6 +6037,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодВидВремени6" id="435">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.ВидВремени6</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодВидВремени6КонтекстноеМеню" id="436"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодВидВремени6ExtendedTooltip" id="2079"/>
@@ -5835,6 +6048,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодДней6" id="437">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Дней6</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодДней6КонтекстноеМеню" id="438"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодДней6ExtendedTooltip" id="2080"/>
@@ -5842,6 +6056,7 @@
 														<InputField name="ОтработанноеВремяЗаПериодЧасов6" id="439">
 															<DataPath>Объект.ОтработанноеВремяЗаПериод.Часов6</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ОтработанноеВремяЗаПериодЧасов6КонтекстноеМеню" id="440"/>
 															<ExtendedTooltip name="ОтработанноеВремяЗаПериодЧасов6ExtendedTooltip" id="2081"/>
@@ -5932,6 +6147,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>53</MaxWidth>
 					<Height>1</Height>

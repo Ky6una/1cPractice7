@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Width>110</Width>
 	<VerticalScroll>use</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
@@ -52,6 +52,7 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 									<ExtendedTooltip name="НомерExtendedTooltip" id="98"/>
 								</InputField>
@@ -64,6 +65,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ChoiceButton>false</ChoiceButton>
 									<SpinButton>true</SpinButton>
 									<TextEdit>false</TextEdit>
@@ -156,6 +158,7 @@
 													<DataPath>Объект.ЗаписиКУДиР.LineNumber</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>1</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="СтрокиНомерСтрокиКонтекстноеМеню" id="14"/>
@@ -190,6 +193,7 @@
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInFooter>false</ShowInFooter>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="СтрокиДатаПервичногоДокументаКонтекстноеМеню" id="40"/>
@@ -213,6 +217,7 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="СтрокиНомерПервичногоДокументаКонтекстноеМеню" id="42"/>
@@ -238,6 +243,7 @@
 													</UserVisible>
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.ЗаписиКУДиР.TotalДоходБаза</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СтрокиДоходБазаКонтекстноеМеню" id="22"/>
 													<ExtendedTooltip name="СтрокиДоходБазаExtendedTooltip" id="109"/>
@@ -253,6 +259,7 @@
 													</UserVisible>
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.ЗаписиКУДиР.TotalДоходВсего</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СтрокиДоходВсегоКонтекстноеМеню" id="20"/>
 													<ExtendedTooltip name="СтрокиДоходВсегоExtendedTooltip" id="110"/>
@@ -265,6 +272,7 @@
 													</UserVisible>
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.ЗаписиКУДиР.TotalРасходБаза</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СтрокиРасходБазаКонтекстноеМеню" id="26"/>
 													<ExtendedTooltip name="СтрокиРасходБазаExtendedTooltip" id="111"/>
@@ -280,6 +288,7 @@
 													</UserVisible>
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.ЗаписиКУДиР.TotalРасходВсего</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СтрокиРасходыВсегоКонтекстноеМеню" id="24"/>
 													<ExtendedTooltip name="СтрокиРасходыВсегоExtendedTooltip" id="112"/>
@@ -287,6 +296,7 @@
 												<InputField name="СтрокиНДС" id="166">
 													<DataPath>Объект.ЗаписиКУДиР.НДС</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СтрокиНДСКонтекстноеМеню" id="167"/>
 													<ExtendedTooltip name="СтрокиНДСРасширеннаяПодсказка" id="168"/>
 												</InputField>
@@ -294,6 +304,7 @@
 													<DataPath>Объект.ЗаписиКУДиР.Содержание</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<Height>2</Height>
 													<ContextMenu name="СтрокиСодержаниеКонтекстноеМеню" id="18"/>
@@ -303,6 +314,9 @@
 													<DataPath>Объект.ЗаписиКУДиР.ПервичныйДокумент</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<CellHyperlink>true</CellHyperlink>
+													<AutoEditMode>true</AutoEditMode>
+													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<ContextMenu name="СтрокиПервичныйДокументКонтекстноеМеню" id="32"/>
 													<ExtendedTooltip name="СтрокиПервичныйДокументExtendedTooltip" id="114"/>
 												</LabelField>
@@ -367,6 +381,7 @@
 												<LabelField name="ГрафикПоОСНомерСтроки" id="56">
 													<DataPath>Объект.ГрафикПоОС.LineNumber</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>1</Width>
 													<ContextMenu name="ГрафикПоОСНомерСтрокиКонтекстноеМеню" id="57"/>
 													<ExtendedTooltip name="ГрафикПоОСНомерСтрокиExtendedTooltip" id="117"/>
@@ -374,6 +389,7 @@
 												<InputField name="ГрафикПоОСПериодПризнания" id="58">
 													<DataPath>Объект.ГрафикПоОС.ПериодПризнания</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Format>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -386,12 +402,14 @@
 												<InputField name="ГрафикПоОСОсновноеСредство" id="60">
 													<DataPath>Объект.ГрафикПоОС.ОсновноеСредство</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ГрафикПоОСОсновноеСредствоКонтекстноеМеню" id="61"/>
 													<ExtendedTooltip name="ГрафикПоОСОсновноеСредствоExtendedTooltip" id="119"/>
 												</InputField>
 												<InputField name="ГрафикПоОССумма" id="62">
 													<DataPath>Объект.ГрафикПоОС.Сумма</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ГрафикПоОССуммаКонтекстноеМеню" id="63"/>
 													<ExtendedTooltip name="ГрафикПоОССуммаExtendedTooltip" id="120"/>
 												</InputField>
@@ -401,6 +419,7 @@
 													<ReadOnly>true</ReadOnly>
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ГрафикПоОСРеквизитОтступКонтекстноеМеню" id="164"/>
 													<ExtendedTooltip name="ГрафикПоОСРеквизитОтступРасширеннаяПодсказка" id="165"/>
 												</LabelField>

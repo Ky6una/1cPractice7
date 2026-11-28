@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
@@ -24,6 +24,7 @@
 				<InputField name="Наименование" id="4">
 					<DataPath>Объект.Description</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
 					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
 				</InputField>
@@ -33,6 +34,7 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
 					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
 				</InputField>
@@ -68,7 +70,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
-					<ControlRepresentation>Picture</ControlRepresentation>
+					<ControlRepresentation>Button</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="ГруппаЦеныРасширеннаяПодсказка" id="173"/>
 					<ChildItems>
@@ -154,7 +156,7 @@
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
 					<Collapsed>true</Collapsed>
-					<ControlRepresentation>Picture</ControlRepresentation>
+					<ControlRepresentation>Button</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="ГруппаОтборВидовЦенКонтрагентовРасширеннаяПодсказка" id="79"/>
 					<ChildItems>
@@ -208,18 +210,21 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОтборВидовЦенКонтрагентовНомерСтрокиКонтекстноеМеню" id="94"/>
 									<ExtendedTooltip name="ОтборВидовЦенКонтрагентовНомерСтрокиРасширеннаяПодсказка" id="95"/>
 								</LabelField>
 								<InputField name="ОтборВидовЦенКонтрагентовВидЦенКонтрагента" id="96">
 									<DataPath>Объект.ОтборВидовЦенКонтрагентов.ВидЦенКонтрагента</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОтборВидовЦенКонтрагентовВидЦенКонтрагентаКонтекстноеМеню" id="97"/>
 									<ExtendedTooltip name="ОтборВидовЦенКонтрагентовВидЦенКонтрагентаРасширеннаяПодсказка" id="98"/>
 								</InputField>
 								<LabelField name="ОтборВидовЦенКонтрагентовВидЦенКонтрагентаВладелец" id="188">
 									<DataPath>Объект.ОтборВидовЦенКонтрагентов.ВидЦенКонтрагента.Owner</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОтборВидовЦенКонтрагентовВидЦенКонтрагентаВладелецКонтекстноеМеню" id="189"/>
 									<ExtendedTooltip name="ОтборВидовЦенКонтрагентовВидЦенКонтрагентаВладелецРасширеннаяПодсказка" id="190"/>
 								</LabelField>
@@ -228,7 +233,6 @@
 						<CheckBoxField name="ИсключитьПустыеВидыЦен" id="196">
 							<DataPath>Объект.ИсключитьПустыеВидыЦен</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИсключитьПустыеВидыЦенКонтекстноеМеню" id="197"/>
 							<ExtendedTooltip name="ИсключитьПустыеВидыЦенРасширеннаяПодсказка" id="198"/>
 						</CheckBoxField>
@@ -244,7 +248,7 @@
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
 					<Collapsed>true</Collapsed>
-					<ControlRepresentation>Picture</ControlRepresentation>
+					<ControlRepresentation>Button</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="ГруппаНастройкиОтборовРасширеннаяПодсказка" id="46"/>
 					<ChildItems>
@@ -257,7 +261,7 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ГруппаФильтрыРасширеннаяПодсказка" id="123"/>
@@ -266,7 +270,6 @@
 									<DataPath>Объект.НоменклатураБезЦен</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НоменклатураБезЦенКонтекстноеМеню" id="125"/>
 									<ExtendedTooltip name="НоменклатураБезЦенРасширеннаяПодсказка" id="126">
 										<Title formatted="false">
@@ -281,7 +284,6 @@
 									<DataPath>Объект.ФормироватьПоОтсутствию</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ФормироватьПоОтсутствиюКонтекстноеМеню" id="161"/>
 									<ExtendedTooltip name="ФормироватьПоОтсутствиюРасширеннаяПодсказка" id="162">
 										<Title formatted="true">
@@ -295,7 +297,6 @@
 								<CheckBoxField name="ВидЦенКонтрагентаСравнить" id="127">
 									<DataPath>Объект.ВидЦенКонтрагентаСравнить</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВидЦенКонтрагентаСравнитьКонтекстноеМеню" id="128"/>
 									<ExtendedTooltip name="ВидЦенКонтрагентаСравнитьРасширеннаяПодсказка" id="129"/>
 								</CheckBoxField>
@@ -446,7 +447,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
-					<ControlRepresentation>Picture</ControlRepresentation>
+					<ControlRepresentation>Button</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="ГруппаВыделениеРасширеннаяПодсказка" id="104"/>
 					<ChildItems>
@@ -455,7 +456,6 @@
 							<TitleTextColor>#963232</TitleTextColor>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="МаксимальнаяЦенаКонтекстноеМеню" id="106"/>
 							<ExtendedTooltip name="МаксимальнаяЦенаРасширеннаяПодсказка" id="107">
 								<Title formatted="true">
@@ -471,7 +471,6 @@
 							<TitleTextColor>#6464FA</TitleTextColor>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="МинимальнаяЦенаКонтекстноеМеню" id="109"/>
 							<ExtendedTooltip name="МинимальнаяЦенаРасширеннаяПодсказка" id="110">
 								<Title formatted="true">
@@ -486,7 +485,6 @@
 							<DataPath>Объект.УсловнаяЦена</DataPath>
 							<TitleTextColor>#969600</TitleTextColor>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="УсловнаяЦенаКонтекстноеМеню" id="112"/>
 							<ExtendedTooltip name="УсловнаяЦенаРасширеннаяПодсказка" id="113"/>
 						</CheckBoxField>
@@ -636,7 +634,6 @@
 					<DataPath>Объект.Недействителен</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="НедействителенКонтекстноеМеню" id="192"/>
 					<ExtendedTooltip name="НедействителенРасширеннаяПодсказка" id="193">
 						<Title formatted="false">

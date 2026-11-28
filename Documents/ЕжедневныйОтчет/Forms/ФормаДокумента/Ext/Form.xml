@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -112,6 +112,7 @@
 										<InputField name="Номер" id="1">
 											<DataPath>Объект.Number</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<InputHint>
 												<v8:item>
@@ -131,6 +132,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
 											<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
@@ -400,18 +402,21 @@
 								<LabelField name="ОтработанноеВремяНомерСтроки" id="49">
 									<DataPath>Объект.ОтработанноеВремя.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОтработанноеВремяНомерСтрокиКонтекстноеМеню" id="50"/>
 									<ExtendedTooltip name="ОтработанноеВремяНомерСтрокиРасширеннаяПодсказка" id="51"/>
 								</LabelField>
 								<InputField name="ОтработанноеВремяСотрудник" id="52">
 									<DataPath>Объект.ОтработанноеВремя.Сотрудник</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОтработанноеВремяСотрудникКонтекстноеМеню" id="53"/>
 									<ExtendedTooltip name="ОтработанноеВремяСотрудникРасширеннаяПодсказка" id="54"/>
 								</InputField>
 								<InputField name="ОтработанноеВремяНачалоРаботы" id="55">
 									<DataPath>Объект.ОтработанноеВремя.НачалоРаботы</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ChoiceButton>false</ChoiceButton>
 									<ClearButton>true</ClearButton>
 									<OpenButton>false</OpenButton>
@@ -424,6 +429,7 @@
 								<InputField name="ОтработанноеВремяОкончаниеРаботы" id="58">
 									<DataPath>Объект.ОтработанноеВремя.ОкончаниеРаботы</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ChoiceButton>false</ChoiceButton>
 									<ClearButton>true</ClearButton>
 									<SpinButton>false</SpinButton>
@@ -444,6 +450,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОтработанноеВремяПродолжительностьДняКонтекстноеМеню" id="62"/>
 									<ExtendedTooltip name="ОтработанноеВремяПродолжительностьДняРасширеннаяПодсказка" id="63"/>
 								</InputField>
@@ -451,6 +458,7 @@
 									<DataPath>Объект.ОтработанноеВремя.Всего</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОтработанноеВремяВсегоКонтекстноеМеню" id="101"/>
 									<ExtendedTooltip name="ОтработанноеВремяВсегоРасширеннаяПодсказка" id="102"/>
 								</InputField>
@@ -570,7 +578,7 @@
 				</v8:item>
 			</CollapsedRepresentationTitle>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаИсторияСообщенийРасширеннаяПодсказка" id="160"/>
 			<ChildItems>
@@ -651,12 +659,14 @@
 						<LabelField name="СписокСообщенийДата" id="180">
 							<DataPath>СписокСообщений.Дата</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокСообщенийДатаКонтекстноеМеню" id="181"/>
 							<ExtendedTooltip name="СписокСообщенийДатаРасширеннаяПодсказка" id="182"/>
 						</LabelField>
 						<LabelField name="СписокСообщенийСообщение" id="174">
 							<DataPath>СписокСообщений.Сообщение</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СписокСообщенийСообщениеКонтекстноеМеню" id="175"/>
 							<ExtendedTooltip name="СписокСообщенийСообщениеРасширеннаяПодсказка" id="176"/>
 						</LabelField>
@@ -666,6 +676,9 @@
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
 							<CellHyperlink>true</CellHyperlink>
+							<AutoEditMode>true</AutoEditMode>
+							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<ContextMenu name="СписокСообщенийСсылкаНаСообщениеКонтекстноеМеню" id="178"/>
 							<ExtendedTooltip name="СписокСообщенийСсылкаНаСообщениеРасширеннаяПодсказка" id="179"/>
 						</InputField>

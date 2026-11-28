@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
@@ -28,6 +28,7 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ВладелецКонтекстноеМеню" id="6"/>
 					<ExtendedTooltip name="ВладелецExtendedTooltip" id="233"/>
 					<Events>
@@ -174,7 +175,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЗаверенаНотариальноКонтекстноеМеню" id="17"/>
 					<ExtendedTooltip name="ЗаверенаНотариальноExtendedTooltip" id="240"/>
 					<Events>
@@ -263,7 +263,6 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПредставительЯвляетсяСотрудникомКонтекстноеМеню" id="27"/>
 									<ExtendedTooltip name="ПредставительЯвляетсяСотрудникомExtendedTooltip" id="245"/>
 									<Events>
@@ -666,7 +665,6 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ДоверительИмеетУЛКонтекстноеМеню" id="77"/>
 									<ExtendedTooltip name="ДоверительИмеетУЛExtendedTooltip" id="276"/>
 									<Events>
@@ -1463,12 +1461,14 @@
 						<InputField name="ПолномочияПредставителяОбластьПолномочий" id="219">
 							<DataPath>Объект.ПолномочияПредставителя.ОбластьПолномочий</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПолномочияПредставителяОбластьПолномочийКонтекстноеМеню" id="220"/>
 							<ExtendedTooltip name="ПолномочияПредставителяОбластьПолномочийExtendedTooltip" id="331"/>
 						</InputField>
 						<InputField name="ПолномочияПредставителяОКАТО" id="215">
 							<DataPath>Объект.ПолномочияПредставителя.ОКАТО</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>5</Width>
 							<ContextMenu name="ПолномочияПредставителяОКАТОКонтекстноеМеню" id="216"/>
 							<ExtendedTooltip name="ПолномочияПредставителяОКАТОExtendedTooltip" id="332"/>
@@ -1476,6 +1476,7 @@
 						<InputField name="ПолномочияПредставителяКПП" id="217">
 							<DataPath>Объект.ПолномочияПредставителя.КПП</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>11</Width>
 							<ContextMenu name="ПолномочияПредставителяКППКонтекстноеМеню" id="218"/>
 							<ExtendedTooltip name="ПолномочияПредставителяКППExtendedTooltip" id="333"/>

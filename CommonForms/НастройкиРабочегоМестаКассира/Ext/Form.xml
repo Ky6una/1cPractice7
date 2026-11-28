@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -204,7 +204,7 @@
 											</ToolTip>
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаОсобенностиПродажРасширеннаяПодсказка" id="249"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаПродажиСНесколькихКассККМ" id="304">
@@ -365,7 +365,6 @@
 															<Enabled>false</Enabled>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКИспользоватьКассираКакПродавцаКонтекстноеМеню" id="1034"/>
 															<ExtendedTooltip name="НастройкаРМКИспользоватьКассираКакПродавцаРасширеннаяПодсказка" id="1035">
 																<Title formatted="false">
@@ -907,7 +906,7 @@
 													<Group>AlwaysHorizontal</Group>
 													<Behavior>Usual</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
 													<ExtendedTooltip name="ГруппаПодтверждениеВозрастаПокупателяРасширеннаяПодсказка" id="271"/>
@@ -1100,7 +1099,6 @@
 															<Visible>false</Visible>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКЗавершатьСессиюКассираПослеПродажиКонтекстноеМеню" id="474"/>
 															<ExtendedTooltip name="НастройкаРМКЗавершатьСессиюКассираПослеПродажиРасширеннаяПодсказка" id="475">
 																<Width>43</Width>
@@ -1118,7 +1116,6 @@
 													<DataPath>НастройкаРМК.ЗапретитьСопоставлениеТовара</DataPath>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаРМКЗапретитьСопоставлениеТовараКонтекстноеМеню" id="1475"/>
 													<ExtendedTooltip name="НастройкаРМКЗапретитьСопоставлениеТовараРасширеннаяПодсказка" id="1476">
 														<Title formatted="false">
@@ -1148,7 +1145,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаЗаказыРасширеннаяПодсказка" id="915"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаСоздаватьЗаказы" id="916">
@@ -1168,7 +1165,6 @@
 															<DataPath>НастройкаРМК.СоздаватьЗаказы</DataPath>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКСоздаватьЗаказыКонтекстноеМеню" id="919"/>
 															<ExtendedTooltip name="НастройкаРМКСоздаватьЗаказыРасширеннаяПодсказка" id="920">
 																<Width>43</Width>
@@ -1255,7 +1251,6 @@
 																	<DataPath>НастройкаРМК.ЗапретитьЧастичнуюОтгрузкуЗаказа</DataPath>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКЗапретитьЧастичнуюОтгрузкуЗаказаКонтекстноеМеню" id="1041"/>
 																	<ExtendedTooltip name="НастройкаРМКЗапретитьЧастичнуюОтгрузкуЗаказаРасширеннаяПодсказка" id="1042">
 																		<Width>43</Width>
@@ -1271,7 +1266,6 @@
 																	<DataPath>НастройкаРМК.РазрешитьПродажуСверхЗаказа</DataPath>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКРазрешитьПродажуСверхЗаказаКонтекстноеМеню" id="1044"/>
 																	<ExtendedTooltip name="НастройкаРМКРазрешитьПродажуСверхЗаказаРасширеннаяПодсказка" id="1045">
 																		<Title formatted="false">
@@ -1296,7 +1290,7 @@
 												</v8:item>
 											</Title>
 											<Behavior>Collapsible</Behavior>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаСкупкаРасширеннаяПодсказка" id="380"/>
 											<ChildItems>
 												<CheckBoxField name="НастройкаРМКИспользоватьРежимСкупки" id="369">
@@ -1330,7 +1324,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаСкидкиИОкруглениеРасширеннаяПодсказка" id="142"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаСерверЛояльности" id="202">
@@ -1348,7 +1342,7 @@
 														</v8:item>
 													</CollapsedRepresentationTitle>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
 													<ExtendedTooltip name="ГруппаСерверЛояльностиРасширеннаяПодсказка" id="203"/>
@@ -1420,7 +1414,6 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКНапоминатьПроВводКартыЛояльностиКонтекстноеМеню" id="1308"/>
 																	<ExtendedTooltip name="НастройкаРМКНапоминатьПроВводКартыЛояльностиРасширеннаяПодсказка" id="1309">
 																		<Title formatted="false">
@@ -1559,7 +1552,7 @@
 														</v8:item>
 													</CollapsedRepresentationTitle>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ExtendedTooltip name="ГруппаSMSПодтверждениеРасширеннаяПодсказка" id="315"/>
 													<ChildItems>
@@ -1767,7 +1760,7 @@
 														</v8:item>
 													</CollapsedRepresentationTitle>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ExtendedTooltip name="ГруппаРасчетСкидокРасширеннаяПодсказка" id="431"/>
 													<ChildItems>
@@ -1795,7 +1788,6 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКПроизводитьПолныйРасчетСкидокКонтекстноеМеню" id="1485"/>
 																	<ExtendedTooltip name="НастройкаРМКПроизводитьПолныйРасчетСкидокРасширеннаяПодсказка" id="1486">
 																		<Title formatted="false">
@@ -1911,7 +1903,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаОплатыРасширеннаяПодсказка" id="398"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаПлатежныеКарты" id="521">
@@ -1949,7 +1941,6 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКИспользоватьОплатуПлатежнымиКартамиКонтекстноеМеню" id="524"/>
 																	<ExtendedTooltip name="НастройкаРМКИспользоватьОплатуПлатежнымиКартамиРасширеннаяПодсказка" id="525">
 																		<Width>43</Width>
@@ -1997,7 +1988,6 @@
 																				</v8:item>
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НастройкаРМКСкрыватьQRОплатыКартойКонтекстноеМеню" id="1515"/>
 																			<ExtendedTooltip name="НастройкаРМКСкрыватьQRОплатыКартойРасширеннаяПодсказка" id="1516"/>
 																		</CheckBoxField>
@@ -2015,7 +2005,6 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ИспользоватьОплатуНесколькимиКартамиКонтекстноеМеню" id="1508"/>
 															<ExtendedTooltip name="ИспользоватьОплатуНесколькимиКартамиРасширеннаяПодсказка" id="1509">
 																<Title formatted="false">
@@ -2064,7 +2053,6 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКИспользоватьОплатуНаличнымиКонтекстноеМеню" id="555"/>
 																	<ExtendedTooltip name="НастройкаРМКИспользоватьОплатуНаличнымиРасширеннаяПодсказка" id="556">
 																		<Width>43</Width>
@@ -2101,7 +2089,6 @@
 																			<DataPath>НастройкаРМК.КонтролироватьОстатокНаличных</DataPath>
 																			<TitleLocation>Right</TitleLocation>
 																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НастройкаРМККонтролироватьОстатокНаличныхКонтекстноеМеню" id="1472"/>
 																			<ExtendedTooltip name="НастройкаРМККонтролироватьОстатокНаличныхРасширеннаяПодсказка" id="1473">
 																				<Title formatted="false">
@@ -2136,7 +2123,6 @@
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
 																			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НастройкаРМКИспользоватьПанельВводаНаличныхКупюрКонтекстноеМеню" id="558"/>
 																			<ExtendedTooltip name="НастройкаРМКИспользоватьПанельВводаНаличныхКупюрРасширеннаяПодсказка" id="559">
 																				<Title formatted="false">
@@ -2182,7 +2168,6 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКВыдаватьНаличныеНаКассеКонтекстноеМеню" id="464"/>
 																	<ExtendedTooltip name="НастройкаРМКВыдаватьНаличныеНаКассеРасширеннаяПодсказка" id="465">
 																		<Width>43</Width>
@@ -2203,7 +2188,6 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКСкрыватьQRОплатыНаличнымиКонтекстноеМеню" id="1523"/>
 																	<ExtendedTooltip name="НастройкаРМКСкрыватьQRОплатыНаличнымиРасширеннаяПодсказка" id="1524"/>
 																</CheckBoxField>
@@ -2248,7 +2232,6 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКИспользоватьОплатуБонусамиКонтекстноеМеню" id="538"/>
 															<ExtendedTooltip name="НастройкаРМКИспользоватьОплатуБонусамиРасширеннаяПодсказка" id="539">
 																<Width>43</Width>
@@ -2270,7 +2253,6 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКИспользоватьОплатуСертификатамиКонтекстноеМеню" id="541"/>
 															<ExtendedTooltip name="НастройкаРМКИспользоватьОплатуСертификатамиРасширеннаяПодсказка" id="542">
 																<Title formatted="false">
@@ -2293,7 +2275,7 @@
 													<HorizontalStretch>true</HorizontalStretch>
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
 													<ExtendedTooltip name="БИПГруппаИнтеграцияСПлатежнымиСистемамиРасширеннаяПодсказка" id="1491"/>
@@ -2307,7 +2289,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКИспользоватьОплатуПлатежнымиСистемамиКонтекстноеМеню" id="1493"/>
 															<ExtendedTooltip name="НастройкаРМКИспользоватьОплатуПлатежнымиСистемамиРасширеннаяПодсказка" id="1494"/>
 															<Events>
@@ -2409,7 +2390,7 @@
 													<Group>AlwaysHorizontal</Group>
 													<Behavior>Usual</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
 													<ExtendedTooltip name="ГруппаНастройкиФССРасширеннаяПодсказка" id="353"/>
@@ -2496,7 +2477,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаШаблоныШтрихкодовРасширеннаяПодсказка" id="80">
 												<AutoMaxWidth>false</AutoMaxWidth>
 											</ExtendedTooltip>
@@ -2649,7 +2630,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаДействияСистемыРасширеннаяПодсказка" id="18"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаПечатьЧека" id="381">
@@ -2792,7 +2773,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 													<Group>AlwaysHorizontal</Group>
 													<Behavior>Usual</Behavior>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
 													<ExtendedTooltip name="ШаблоныЧекаККТРасширеннаяПодсказка" id="235"/>
@@ -2966,7 +2947,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																	<DataPath>НастройкаРМК.ДобавлятьВсеТоварыОтдельнойСтрокой</DataPath>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКДобавлятьВсеТоварыОтдельнойСтрокойКонтекстноеМеню" id="510"/>
 																	<ExtendedTooltip name="НастройкаРМКДобавлятьВсеТоварыОтдельнойСтрокойРасширеннаяПодсказка" id="511">
 																		<Title formatted="false">
@@ -3030,7 +3010,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 															<DataPath>НастройкаРМК.РазрешитьВводКомментарияКЧеку</DataPath>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКРазрешитьВводКомментарияКЧекуКонтекстноеМеню" id="900"/>
 															<ExtendedTooltip name="НастройкаРМКРазрешитьВводКомментарияКЧекуРасширеннаяПодсказка" id="901"/>
 														</CheckBoxField>
@@ -3258,7 +3237,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаНастройкиПечатиРасширеннаяПодсказка" id="1220"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаПечататьКопиюЧека" id="1221">
@@ -3289,7 +3268,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКПечатьКопииЧекаКонтекстноеМеню" id="1224"/>
 															<ExtendedTooltip name="НастройкаРМКПечатьКопииЧекаРасширеннаяПодсказка" id="1225"/>
 														</CheckBoxField>
@@ -3404,7 +3382,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																				</v8:item>
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НастройкаРМКПечатьЗаказаПриПробитииЧекаКонтекстноеМеню" id="1236"/>
 																			<ExtendedTooltip name="НастройкаРМКПечатьЗаказаПриПробитииЧекаРасширеннаяПодсказка" id="1237"/>
 																		</CheckBoxField>
@@ -3419,7 +3396,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКПечататьЗаказПриСозданииКонтекстноеМеню" id="1239"/>
 																	<ExtendedTooltip name="НастройкаРМКПечататьЗаказПриСозданииРасширеннаяПодсказка" id="1240"/>
 																</CheckBoxField>
@@ -3512,7 +3488,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКПечатьТоварногоЧекаКонтекстноеМеню" id="1247"/>
 																	<ExtendedTooltip name="НастройкаРМКПечатьТоварногоЧекаРасширеннаяПодсказка" id="1248"/>
 																</CheckBoxField>
@@ -3532,7 +3507,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаИнтерфейсРасширеннаяПодсказка" id="153"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаНастройкаОкнаИБыстроеДобавлениеПакета" id="1444">
@@ -3661,7 +3636,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																<CheckBoxField name="ИспользоватьРасширеннуюФормуПодбора" id="427">
 																	<DataPath>ИспользоватьРасширеннуюФормуПодбора</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИспользоватьРасширеннуюФормуПодбораКонтекстноеМеню" id="428"/>
 																	<ExtendedTooltip name="ИспользоватьРасширеннуюФормуПодбораРасширеннаяПодсказка" id="429"/>
 																	<Events>
@@ -3677,7 +3651,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКРазрешитьБыстроеДобавлениеПакетаКонтекстноеМеню" id="909"/>
 																	<ExtendedTooltip name="НастройкаРМКРазрешитьБыстроеДобавлениеПакетаРасширеннаяПодсказка" id="910"/>
 																	<Events>
@@ -3722,7 +3695,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																	<DataPath>НастройкаРМК.ИспользоватьСтрокуБыстрогоДобавленияТовара</DataPath>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКИспользоватьСтрокуБыстрогоДобавленияТовараКонтекстноеМеню" id="498"/>
 																	<ExtendedTooltip name="НастройкаРМКИспользоватьСтрокуБыстрогоДобавленияТовараРасширеннаяПодсказка" id="499">
 																		<Title formatted="false">
@@ -3849,7 +3821,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																				</v8:item>
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НастройкаРМКОтображатьНумерациюСтрокКонтекстноеМеню" id="850"/>
 																			<ExtendedTooltip name="НастройкаРМКОтображатьНумерациюСтрокРасширеннаяПодсказка" id="851"/>
 																		</CheckBoxField>
@@ -3862,7 +3833,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																				</v8:item>
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НастройкаРМКОтображатьОстатокКонтекстноеМеню" id="903"/>
 																			<ExtendedTooltip name="НастройкаРМКОтображатьОстатокРасширеннаяПодсказка" id="904"/>
 																		</CheckBoxField>
@@ -4269,6 +4239,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																	<DataPath>ДеревоОбластейФормыРМК.ИмяОбласти</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 																	<ContextMenu name="ДеревоОбластейФормыРМКИмяОбластиКонтекстноеМеню" id="1462"/>
 																	<ExtendedTooltip name="ДеревоОбластейФормыРМКИмяОбластиРасширеннаяПодсказка" id="1463"/>
@@ -4282,6 +4253,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 																	<ChooseType>false</ChooseType>
@@ -5023,6 +4995,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 												<InputField name="УстройстваРаспознаванияЭлектронныхВесовЭлектронныеВесы" id="1136">
 													<DataPath>УстройстваРаспознаванияЭлектронныхВесов.ЭлектронныеВесы</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<DropListButton>true</DropListButton>
 													<ChoiceButton>false</ChoiceButton>
 													<ListChoiceMode>true</ListChoiceMode>
@@ -5037,6 +5010,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 												<InputField name="УстройстваРаспознаванияЭлектронныхВесовУстройствоРаспознавания" id="1139">
 													<DataPath>УстройстваРаспознаванияЭлектронныхВесов.УстройствоРаспознавания</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<DropListButton>true</DropListButton>
 													<ChoiceButton>false</ChoiceButton>
 													<ListChoiceMode>true</ListChoiceMode>
@@ -5087,7 +5061,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаРМКОбучатьУстройствоРаспознаванияВоВремяПродажиКонтекстноеМеню" id="1205"/>
 													<ExtendedTooltip name="НастройкаРМКОбучатьУстройствоРаспознаванияВоВремяПродажиРасширеннаяПодсказка" id="1206"/>
 												</CheckBoxField>
@@ -5257,6 +5230,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДеревоГорячиеКлавишиНомерСтрокиКонтекстноеМеню" id="955"/>
 													<ExtendedTooltip name="ДеревоГорячиеКлавишиНомерСтрокиРасширеннаяПодсказка" id="956"/>
 												</InputField>
@@ -5264,6 +5238,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 													<DataPath>ДеревоГорячиеКлавиши.ИмяРаздела</DataPath>
 													<Visible>false</Visible>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДеревоГорячиеКлавишиИмяРазделаКонтекстноеМеню" id="958"/>
 													<ExtendedTooltip name="ДеревоГорячиеКлавишиИмяРазделаРасширеннаяПодсказка" id="959"/>
 												</InputField>
@@ -5271,12 +5246,14 @@ K - контрольная цифра. Штрихкод всегда начин�
 													<DataPath>ДеревоГорячиеКлавиши.Действие</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДеревоГорячиеКлавишиДействиеКонтекстноеМеню" id="961"/>
 													<ExtendedTooltip name="ДеревоГорячиеКлавишиДействиеРасширеннаяПодсказка" id="962"/>
 												</InputField>
 												<InputField name="ДеревоГорячиеКлавишиКлавиша" id="963">
 													<DataPath>ДеревоГорячиеКлавиши.Клавиша</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ClearButton>true</ClearButton>
 													<ListChoiceMode>true</ListChoiceMode>
 													<ContextMenu name="ДеревоГорячиеКлавишиКлавишаКонтекстноеМеню" id="964"/>
@@ -5294,7 +5271,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<CheckBoxType>Auto</CheckBoxType>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДеревоГорячиеКлавишиАкселераторAltКонтекстноеМеню" id="967"/>
 													<ExtendedTooltip name="ДеревоГорячиеКлавишиАкселераторAltРасширеннаяПодсказка" id="968"/>
 													<Events>
@@ -5310,7 +5287,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<CheckBoxType>Auto</CheckBoxType>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДеревоГорячиеКлавишиАкселераторCtrlКонтекстноеМеню" id="970"/>
 													<ExtendedTooltip name="ДеревоГорячиеКлавишиАкселераторCtrlРасширеннаяПодсказка" id="971"/>
 													<Events>
@@ -5326,7 +5303,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<CheckBoxType>Auto</CheckBoxType>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДеревоГорячиеКлавишиАкселераторShiftКонтекстноеМеню" id="973"/>
 													<ExtendedTooltip name="ДеревоГорячиеКлавишиАкселераторShiftРасширеннаяПодсказка" id="974"/>
 													<Events>
@@ -5411,12 +5388,14 @@ K - контрольная цифра. Штрихкод всегда начин�
 												<LabelField name="НастройкаРМКБыстрыеТоварыНомерСтроки" id="169">
 													<DataPath>НастройкаРМК.БыстрыеТовары.LineNumber</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="НастройкаРМКБыстрыеТоварыНомерСтрокиКонтекстноеМеню" id="170"/>
 													<ExtendedTooltip name="НастройкаРМКБыстрыеТоварыНомерСтрокиРасширеннаяПодсказка" id="171"/>
 												</LabelField>
 												<InputField name="НастройкаРМКБыстрыеТоварыНоменклатура" id="172">
 													<DataPath>НастройкаРМК.БыстрыеТовары.Номенклатура</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<DropListButton>false</DropListButton>
 													<ChoiceButton>true</ChoiceButton>
 													<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
@@ -5439,6 +5418,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 												<InputField name="НастройкаРМКБыстрыеТоварыХарактеристика" id="175">
 													<DataPath>НастройкаРМК.БыстрыеТовары.Характеристика</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<DropListButton>false</DropListButton>
 													<ChoiceButton>true</ChoiceButton>
 													<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
@@ -5462,7 +5442,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 													<DataPath>НастройкаРМК.БыстрыеТовары.ХарактеристикиИспользуются</DataPath>
 													<Visible>false</Visible>
 													<EditMode>EnterOnInput</EditMode>
-													<CheckBoxType>Auto</CheckBoxType>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="НастройкаРМКБыстрыеТоварыХарактеристикиИспользуютсяКонтекстноеМеню" id="179"/>
 													<ExtendedTooltip name="НастройкаРМКБыстрыеТоварыХарактеристикиИспользуютсяРасширеннаяПодсказка" id="180"/>
 												</CheckBoxField>
@@ -5475,6 +5455,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ClearButton>true</ClearButton>
 													<ContextMenu name="НастройкаРМКБыстрыеТоварыЗначениеЦветаФонаКонтекстноеМеню" id="516"/>
 													<ExtendedTooltip name="НастройкаРМКБыстрыеТоварыЗначениеЦветаФонаРасширеннаяПодсказка" id="517"/>
@@ -5486,6 +5467,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 													<DataPath>НастройкаРМК.БыстрыеТовары.ЦветФона</DataPath>
 													<Visible>false</Visible>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="НастройкаРМКБыстрыеТоварыЦветФонаКонтекстноеМеню" id="513"/>
 													<ExtendedTooltip name="НастройкаРМКБыстрыеТоварыЦветФонаРасширеннаяПодсказка" id="514"/>
 												</InputField>
@@ -5830,12 +5812,14 @@ K - контрольная цифра. Штрихкод всегда начин�
 																<InputField name="ИерархияТоваровИмяЭлемента" id="797">
 																	<DataPath>ИерархияТоваров.ИмяЭлемента</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровИмяЭлементаКонтекстноеМеню" id="798"/>
 																	<ExtendedTooltip name="ИерархияТоваровИмяЭлементаРасширеннаяПодсказка" id="799"/>
 																</InputField>
 																<InputField name="ИерархияТоваровНоменклатура" id="800">
 																	<DataPath>ИерархияТоваров.Номенклатура</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровНоменклатураКонтекстноеМеню" id="801"/>
 																	<ExtendedTooltip name="ИерархияТоваровНоменклатураРасширеннаяПодсказка" id="802"/>
 																	<Events>
@@ -5845,6 +5829,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																<InputField name="ИерархияТоваровХарактеристика" id="803">
 																	<DataPath>ИерархияТоваров.Характеристика</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровХарактеристикаКонтекстноеМеню" id="804"/>
 																	<ExtendedTooltip name="ИерархияТоваровХарактеристикаРасширеннаяПодсказка" id="805"/>
 																	<Events>
@@ -5855,6 +5840,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																<InputField name="ИерархияТоваровУпаковка" id="1063">
 																	<DataPath>ИерархияТоваров.Упаковка</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровУпаковкаКонтекстноеМеню" id="1064"/>
 																	<ExtendedTooltip name="ИерархияТоваровУпаковкаРасширеннаяПодсказка" id="1065"/>
 																	<Events>
@@ -5871,6 +5857,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ListChoiceMode>true</ListChoiceMode>
 																	<ChoiceList>
 																		<xr:Item>
@@ -5896,6 +5883,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																<LabelField name="ИерархияТоваровИзображениеЭлемента" id="809">
 																	<DataPath>ИерархияТоваров.ИзображениеЭлемента</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровИзображениеЭлементаКонтекстноеМеню" id="810"/>
 																	<ExtendedTooltip name="ИерархияТоваровИзображениеЭлементаРасширеннаяПодсказка" id="811"/>
 																	<Events>
@@ -5906,18 +5894,21 @@ K - контрольная цифра. Штрихкод всегда начин�
 																	<DataPath>ИерархияТоваров.Шрифт</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровШрифтКонтекстноеМеню" id="825"/>
 																	<ExtendedTooltip name="ИерархияТоваровШрифтРасширеннаяПодсказка" id="826"/>
 																</InputField>
 																<InputField name="ИерархияТоваровЦветШрифта" id="827">
 																	<DataPath>ИерархияТоваров.ЦветШрифта</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровЦветШрифтаКонтекстноеМеню" id="828"/>
 																	<ExtendedTooltip name="ИерархияТоваровЦветШрифтаРасширеннаяПодсказка" id="829"/>
 																</InputField>
 																<InputField name="ИерархияТоваровЦветФона" id="830">
 																	<DataPath>ИерархияТоваров.ЦветФона</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровЦветФонаКонтекстноеМеню" id="831"/>
 																	<ExtendedTooltip name="ИерархияТоваровЦветФонаРасширеннаяПодсказка" id="832"/>
 																</InputField>
@@ -5925,7 +5916,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																	<DataPath>ИерархияТоваров.ХарактеристикиИспользуются</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
-																	<CheckBoxType>Auto</CheckBoxType>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровХарактеристикиИспользуютсяКонтекстноеМеню" id="822"/>
 																	<ExtendedTooltip name="ИерархияТоваровХарактеристикиИспользуютсяРасширеннаяПодсказка" id="823"/>
 																</CheckBoxField>
@@ -5933,7 +5924,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 																	<DataPath>ИерархияТоваров.ЭтоКатегория</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
-																	<CheckBoxType>Auto</CheckBoxType>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровЭтоКатегорияКонтекстноеМеню" id="789"/>
 																	<ExtendedTooltip name="ИерархияТоваровЭтоКатегорияРасширеннаяПодсказка" id="790"/>
 																</CheckBoxField>
@@ -5941,13 +5932,14 @@ K - контрольная цифра. Штрихкод всегда начин�
 																	<DataPath>ИерархияТоваров.НомерИзображения</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровНомерИзображенияКонтекстноеМеню" id="837"/>
 																	<ExtendedTooltip name="ИерархияТоваровНомерИзображенияРасширеннаяПодсказка" id="838"/>
 																</InputField>
 																<CheckBoxField name="ИерархияТоваровСкрыватьОстаток" id="1066">
 																	<DataPath>ИерархияТоваров.СкрыватьОстаток</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<CheckBoxType>Auto</CheckBoxType>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИерархияТоваровСкрыватьОстатокКонтекстноеМеню" id="1067"/>
 																	<ExtendedTooltip name="ИерархияТоваровСкрыватьОстатокРасширеннаяПодсказка" id="1068"/>
 																</CheckBoxField>
@@ -5965,7 +5957,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 													</Title>
 													<Group>AlwaysHorizontal</Group>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
 													<ExtendedTooltip name="ПанельИзбранныхТоваровРасширеннаяПодсказка" id="696"/>
@@ -6137,7 +6129,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>None</ToolTipRepresentation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НастройкаРМКЗапускатьОбменИзИнтерфейсаРМККонтекстноеМеню" id="479"/>
 											<ExtendedTooltip name="НастройкаРМКЗапускатьОбменИзИнтерфейсаРМКРасширеннаяПодсказка" id="480"/>
 										</CheckBoxField>
@@ -6302,7 +6293,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																<CheckBoxField name="НастройкаРМКРаботаВРежимеМедленногоСоединения" id="1178">
 																	<DataPath>НастройкаРМК.РаботаВРежимеМедленногоСоединения</DataPath>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкаРМКРаботаВРежимеМедленногоСоединенияКонтекстноеМеню" id="1179"/>
 																	<ExtendedTooltip name="НастройкаРМКРаботаВРежимеМедленногоСоединенияРасширеннаяПодсказка" id="1180"/>
 																	<Events>
@@ -6364,7 +6354,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаРМКЗапретитьПробитиеЧекаБезРасчетаСкидокКонтекстноеМеню" id="1189"/>
 													<ExtendedTooltip name="НастройкаРМКЗапретитьПробитиеЧекаБезРасчетаСкидокРасширеннаяПодсказка" id="1190">
 														<Width>49</Width>
@@ -6492,7 +6481,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКВводНаличныхАкселераторAltКонтекстноеМеню" id="986"/>
 															<ExtendedTooltip name="НастройкаРМКВводНаличныхАкселераторAltРасширеннаяПодсказка" id="987"/>
 															<Events>
@@ -6508,7 +6496,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКВводНаличныхАкселераторCtrlКонтекстноеМеню" id="989"/>
 															<ExtendedTooltip name="НастройкаРМКВводНаличныхАкселераторCtrlРасширеннаяПодсказка" id="990"/>
 															<Events>
@@ -6524,7 +6511,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаРМКВводНаличныхАкселераторShiftКонтекстноеМеню" id="992"/>
 															<ExtendedTooltip name="НастройкаРМКВводНаличныхАкселераторShiftРасширеннаяПодсказка" id="993"/>
 															<Events>
@@ -6598,6 +6584,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 													<DataPath>НастройкаРМК.ВводНаличных.LineNumber</DataPath>
 													<Visible>false</Visible>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="НастройкаРМКВводНаличныхНомерСтрокиКонтекстноеМеню" id="578"/>
 													<ExtendedTooltip name="НастройкаРМКВводНаличныхНомерСтрокиРасширеннаяПодсказка" id="579"/>
 												</LabelField>
@@ -6617,7 +6604,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
-													<CheckBoxType>Auto</CheckBoxType>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="НастройкаРМКВводНаличныхИспользованиеКонтекстноеМеню" id="581"/>
 													<ExtendedTooltip name="НастройкаРМКВводНаличныхИспользованиеРасширеннаяПодсказка" id="582"/>
 												</CheckBoxField>
@@ -6625,6 +6612,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 													<DataPath>НастройкаРМК.ВводНаличных.Номинал</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>true</HorizontalStretch>
 													<ContextMenu name="НастройкаРМКВводНаличныхНоминалКонтекстноеМеню" id="584"/>
 													<ExtendedTooltip name="НастройкаРМКВводНаличныхНоминалРасширеннаяПодсказка" id="585"/>
@@ -6632,6 +6620,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 												<InputField name="НастройкаРМКВводНаличныхКлавиша" id="977">
 													<DataPath>НастройкаРМК.ВводНаличных.Клавиша</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>11</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ClearButton>true</ClearButton>
@@ -6663,7 +6652,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 										<CheckBoxField name="НастройкаРМКРазрешитьЗапускатьРезервноеКопированиеИзФормыРМК" id="891">
 											<DataPath>НастройкаРМК.РазрешитьЗапускРезервногоКопированияИзФормыРМК</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НастройкаРМКРазрешитьЗапускатьРезервноеКопированиеИзФормыРМККонтекстноеМеню" id="892"/>
 											<ExtendedTooltip name="НастройкаРМКРазрешитьЗапускатьРезервноеКопированиеИзФормыРМКРасширеннаяПодсказка" id="893"/>
 										</CheckBoxField>
@@ -6689,7 +6677,6 @@ K - контрольная цифра. Штрихкод всегда начин�
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НастройкаРМКНастроитьКассировДляВходаКонтекстноеМеню" id="997"/>
 											<ExtendedTooltip name="НастройкаРМКНастроитьКассировДляВходаРасширеннаяПодсказка" id="998">
 												<AutoMaxWidth>false</AutoMaxWidth>
@@ -6705,7 +6692,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 											</Events>
 										</CheckBoxField>
 										<Table name="КассирыДляВхода" id="999">
-											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>КассирыДляВхода</DataPath>
 											<RowPictureDataPath>~КассирыДляВхода.DefaultPicture</RowPictureDataPath>
@@ -6878,7 +6865,7 @@ K - контрольная цифра. Штрихкод всегда начин�
 							<HeightInTableRows>6</HeightInTableRows>
 							<SelectionMode>SingleRow</SelectionMode>
 							<RowSelectionMode>Row</RowSelectionMode>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<EnableStartDrag>true</EnableStartDrag>
 							<DataPath>СписокНастроек</DataPath>
 							<RowPictureDataPath>СписокНастроек.DefaultPicture</RowPictureDataPath>

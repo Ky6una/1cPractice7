@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -16,6 +16,7 @@
 			<xr:Value xsi:type="xs:string">КоманднаяПанель</xr:Value>
 		</xr:Item>
 	</MobileDeviceCommandBarContent>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
@@ -508,7 +509,7 @@
 							<CommandBarLocation>None</CommandBarLocation>
 							<SkipOnInput>false</SkipOnInput>
 							<DefaultItem>true</DefaultItem>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<EnableStartDrag>true</EnableStartDrag>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>Список</DataPath>
@@ -1239,7 +1240,6 @@
 									<UserVisible>
 										<xr:Common>false</xr:Common>
 									</UserVisible>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПроведенКонтекстноеМеню" id="501"/>
 									<ExtendedTooltip name="ПроведенРасширеннаяПодсказка" id="502"/>
 								</CheckBoxField>
@@ -1351,6 +1351,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>3</Width>
 													<ContextMenu name="СодержаниеДокументаНомерСтрокиКонтекстноеМеню" id="706"/>
 													<ExtendedTooltip name="СодержаниеДокументаНомерСтрокиРасширеннаяПодсказка" id="707"/>
@@ -1358,6 +1359,7 @@
 												<InputField name="СодержаниеДокументаНоменклатура" id="702">
 													<DataPath>СодержаниеДокумента.Номенклатура</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<ContextMenu name="СодержаниеДокументаНоменклатураКонтекстноеМеню" id="703"/>
 													<ExtendedTooltip name="СодержаниеДокументаНоменклатураРасширеннаяПодсказка" id="704"/>
@@ -1365,6 +1367,7 @@
 												<InputField name="СодержаниеДокументаХарактеристика" id="714">
 													<DataPath>СодержаниеДокумента.Характеристика</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<ContextMenu name="СодержаниеДокументаХарактеристикаКонтекстноеМеню" id="715"/>
 													<ExtendedTooltip name="СодержаниеДокументаХарактеристикаРасширеннаяПодсказка" id="716"/>
@@ -1372,6 +1375,7 @@
 												<InputField name="СодержаниеДокументаПартия" id="708">
 													<DataPath>СодержаниеДокумента.Партия</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>17</Width>
 													<ContextMenu name="СодержаниеДокументаПартияКонтекстноеМеню" id="709"/>
 													<ExtendedTooltip name="СодержаниеДокументаПартияРасширеннаяПодсказка" id="710"/>
@@ -1379,6 +1383,7 @@
 												<InputField name="СодержаниеДокументаКоличество" id="699">
 													<DataPath>СодержаниеДокумента.Количество</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СодержаниеДокументаКоличествоКонтекстноеМеню" id="700"/>
 													<ExtendedTooltip name="СодержаниеДокументаКоличествоРасширеннаяПодсказка" id="701"/>
@@ -1386,6 +1391,7 @@
 												<InputField name="СодержаниеДокументаЕдиницаИзмерения" id="696">
 													<DataPath>СодержаниеДокумента.ЕдиницаИзмерения</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<ContextMenu name="СодержаниеДокументаЕдиницаИзмеренияКонтекстноеМеню" id="697"/>
 													<ExtendedTooltip name="СодержаниеДокументаЕдиницаИзмеренияРасширеннаяПодсказка" id="698"/>
@@ -1393,6 +1399,7 @@
 												<InputField name="СодержаниеДокументаЦена" id="717">
 													<DataPath>СодержаниеДокумента.Цена</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СодержаниеДокументаЦенаКонтекстноеМеню" id="718"/>
 													<ExtendedTooltip name="СодержаниеДокументаЦенаРасширеннаяПодсказка" id="719"/>
@@ -1403,6 +1410,7 @@
 														<xr:Common>false</xr:Common>
 													</UserVisible>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СодержаниеДокументаСкидкаКонтекстноеМеню" id="712"/>
 													<ExtendedTooltip name="СодержаниеДокументаСкидкаРасширеннаяПодсказка" id="713"/>
@@ -1410,6 +1418,7 @@
 												<InputField name="СодержаниеДокументаВсего" id="693">
 													<DataPath>СодержаниеДокумента.Всего</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СодержаниеДокументаВсегоКонтекстноеМеню" id="694"/>
 													<ExtendedTooltip name="СодержаниеДокументаВсегоРасширеннаяПодсказка" id="695"/>

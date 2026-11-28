@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -8,6 +8,7 @@
 	</Title>
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>None</CommandBarLocation>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
@@ -226,19 +227,16 @@
 									<ChildItems>
 										<CheckBoxField name="РежимНалогообложенияОСНО" id="29">
 											<DataPath>РежимНалогообложенияОСНО</DataPath>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="РежимНалогообложенияОСНОКонтекстноеМеню" id="30"/>
 											<ExtendedTooltip name="РежимНалогообложенияОСНОРасширеннаяПодсказка" id="31"/>
 										</CheckBoxField>
 										<CheckBoxField name="РежимНалогообложенияУСН" id="32">
 											<DataPath>РежимНалогообложенияУСН</DataPath>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="РежимНалогообложенияУСНКонтекстноеМеню" id="33"/>
 											<ExtendedTooltip name="РежимНалогообложенияУСНРасширеннаяПодсказка" id="34"/>
 										</CheckBoxField>
 										<CheckBoxField name="РежимНалогообложенияЕНВД" id="35">
 											<DataPath>РежимНалогообложенияЕНВД</DataPath>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="РежимНалогообложенияЕНВДКонтекстноеМеню" id="36"/>
 											<ExtendedTooltip name="РежимНалогообложенияЕНВДРасширеннаяПодсказка" id="37"/>
 										</CheckBoxField>
@@ -254,19 +252,16 @@
 									<ChildItems>
 										<CheckBoxField name="РежимНалогообложенияПатент" id="38">
 											<DataPath>РежимНалогообложенияПатент</DataPath>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="РежимНалогообложенияПатентКонтекстноеМеню" id="39"/>
 											<ExtendedTooltip name="РежимНалогообложенияПатентРасширеннаяПодсказка" id="40"/>
 										</CheckBoxField>
 										<CheckBoxField name="РежимНалогообложенияТорговыйСбор" id="41">
 											<DataPath>РежимНалогообложенияТорговыйСбор</DataPath>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="РежимНалогообложенияТорговыйСборКонтекстноеМеню" id="42"/>
 											<ExtendedTooltip name="РежимНалогообложенияТорговыйСборРасширеннаяПодсказка" id="43"/>
 										</CheckBoxField>
 										<CheckBoxField name="РежимНалогообложенияНдс" id="49">
 											<DataPath>РежимНалогообложенияНдс</DataPath>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="РежимНалогообложенияНдсКонтекстноеМеню" id="50"/>
 											<ExtendedTooltip name="РежимНалогообложенияНдсРасширеннаяПодсказка" id="51"/>
 										</CheckBoxField>
@@ -274,7 +269,6 @@
 								</UsualGroup>
 								<CheckBoxField name="ИмеютсяСотрудники" id="54">
 									<DataPath>ИмеютсяСотрудники</DataPath>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИмеютсяСотрудникиКонтекстноеМеню" id="55"/>
 									<ExtendedTooltip name="ИмеютсяСотрудникиРасширеннаяПодсказка" id="56"/>
 								</CheckBoxField>

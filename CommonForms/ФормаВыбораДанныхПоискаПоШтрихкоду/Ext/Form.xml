@@ -1,6 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<CommandBarLocation>None</CommandBarLocation>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -103,7 +104,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>Directly</EditMode>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ТаблицаВыбораВыбранаКонтекстноеМеню" id="32"/>
 					<ExtendedTooltip name="ТаблицаВыбораВыбранаРасширеннаяПодсказка" id="33"/>
 					<Events>
@@ -113,6 +113,7 @@
 				<InputField name="ТаблицаВыбораКодПоиска" id="34">
 					<DataPath>ДеревоВыбора.КодПоиска</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаВыбораКодПоискаКонтекстноеМеню" id="35"/>
 					<ExtendedTooltip name="ТаблицаВыбораКодПоискаРасширеннаяПодсказка" id="36"/>
 				</InputField>
@@ -125,18 +126,21 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаВыбораПредставлениеВладельцаКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="ТаблицаВыбораПредставлениеВладельцаРасширеннаяПодсказка" id="19"/>
 				</InputField>
 				<InputField name="ТаблицаВыбораТипОбъекта" id="53">
 					<DataPath>ДеревоВыбора.ТипОбъекта</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаВыбораТипОбъектаКонтекстноеМеню" id="54"/>
 					<ExtendedTooltip name="ТаблицаВыбораТипОбъектаРасширеннаяПодсказка" id="55"/>
 				</InputField>
 				<InputField name="ТаблицаВыбораШаблонШтрихкода" id="56">
 					<DataPath>ДеревоВыбора.ШаблонШтрихкода</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаВыбораШаблонШтрихкодаКонтекстноеМеню" id="57"/>
 					<ExtendedTooltip name="ТаблицаВыбораШаблонШтрихкодаРасширеннаяПодсказка" id="58"/>
 				</InputField>
@@ -153,12 +157,14 @@
 						<InputField name="ТаблицаВыбораОстаток" id="47">
 							<DataPath>ДеревоВыбора.Остаток</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ТаблицаВыбораОстатокКонтекстноеМеню" id="48"/>
 							<ExtendedTooltip name="ТаблицаВыбораОстатокРасширеннаяПодсказка" id="49"/>
 						</InputField>
 						<InputField name="ТаблицаВыбораРезерв" id="50">
 							<DataPath>ДеревоВыбора.Резерв</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ТаблицаВыбораРезервКонтекстноеМеню" id="51"/>
 							<ExtendedTooltip name="ТаблицаВыбораРезервРасширеннаяПодсказка" id="52"/>
 						</InputField>
@@ -168,6 +174,7 @@
 					<DataPath>ДеревоВыбора.Цена</DataPath>
 					<Visible>false</Visible>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаВыбораЦенаКонтекстноеМеню" id="69"/>
 					<ExtendedTooltip name="ТаблицаВыбораЦенаРасширеннаяПодсказка" id="70"/>
 				</InputField>
@@ -183,7 +190,6 @@
 				<CheckBoxField name="ПоказыватьОстатокНоменклатуры" id="37">
 					<DataPath>ПоказыватьОстатокНоменклатуры</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьОстатокНоменклатурыКонтекстноеМеню" id="38"/>
 					<ExtendedTooltip name="ПоказыватьОстатокНоменклатурыРасширеннаяПодсказка" id="39"/>
 					<Events>

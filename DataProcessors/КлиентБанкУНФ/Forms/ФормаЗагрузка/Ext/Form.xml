@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -120,6 +120,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ЗагрузкаНачПериодаКонтекстноеМеню" id="550"/>
 															<ExtendedTooltip name="ЗагрузкаНачПериодаРасширеннаяПодсказка" id="551"/>
 														</InputField>
@@ -139,6 +140,7 @@
 															<DataPath>Объект.КонПериода</DataPath>
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ЗагрузкаКонПериодаКонтекстноеМеню" id="553"/>
 															<ExtendedTooltip name="ЗагрузкаКонПериодаРасширеннаяПодсказка" id="554"/>
 														</InputField>
@@ -475,7 +477,7 @@
 									<VerticalStretch>true</VerticalStretch>
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
-									<ControlRepresentation>Picture</ControlRepresentation>
+									<ControlRepresentation>Button</ControlRepresentation>
 									<Representation>None</Representation>
 									<ShowLeftMargin>false</ShowLeftMargin>
 									<ShowTitle>false</ShowTitle>
@@ -486,7 +488,7 @@
 											<SkipOnInput>false</SkipOnInput>
 											<ChangeRowSet>false</ChangeRowSet>
 											<ChangeRowOrder>false</ChangeRowOrder>
-											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 											<AutoInsertNewRow>true</AutoInsertNewRow>
 											<FileDragMode>AsFile</FileDragMode>
 											<DataPath>Объект.Загрузка</DataPath>
@@ -708,7 +710,6 @@
 																			<FixingInTable>Left</FixingInTable>
 																			<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
 																			<ShowInFooter>false</ShowInFooter>
-																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ЗагрузкаЗагружатьКонтекстноеМеню" id="194"/>
 																			<ExtendedTooltip name="ЗагрузкаЗагружатьExtendedTooltip" id="469"/>
 																			<Events>
@@ -815,6 +816,7 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>2</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ValuesPicture>
@@ -832,6 +834,9 @@
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<Width>14</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ЗагрузкаДокументНайденКонтекстноеМеню" id="787"/>
@@ -846,6 +851,9 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<CellHyperlink>true</CellHyperlink>
 																	<ShowInHeader>false</ShowInHeader>
+																	<AutoEditMode>true</AutoEditMode>
+																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Width>19</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="ЗагрузкаДокументКонтекстноеМеню" id="615"/>
@@ -856,6 +864,7 @@
 																	<ReadOnly>true</ReadOnly>
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>19</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="ЗагрузкаДокументНеЗагруженКонтекстноеМеню" id="622"/>
@@ -930,6 +939,7 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ValuesPicture>
@@ -971,6 +981,7 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>11</Width>
 																			<TextColor>style:NegativeTextColor</TextColor>
 																			<Font ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
@@ -1013,6 +1024,8 @@
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ValuesPicture>
 																				<xr:Ref>CommonPicture.ВниманиеВВидеТреугольника</xr:Ref>
@@ -1037,6 +1050,8 @@
 																			</Title>
 																			<EditMode>Directly</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<Width>25</Width>
 																			<ContextMenu name="ЗагрузкаКонтрагентКонтекстноеМеню" id="380"/>
 																			<ExtendedTooltip name="ЗагрузкаКонтрагентExtendedTooltip" id="478"/>
@@ -1059,6 +1074,7 @@
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗагрузкаПлательщикИННКонтекстноеМеню" id="903"/>
 																			<ExtendedTooltip name="ЗагрузкаПлательщикИННРасширеннаяПодсказка" id="904"/>
 																		</InputField>
@@ -1068,6 +1084,7 @@
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗагрузкаПлательщикКППКонтекстноеМеню" id="906"/>
 																			<ExtendedTooltip name="ЗагрузкаПлательщикКППРасширеннаяПодсказка" id="907"/>
 																		</InputField>
@@ -1077,6 +1094,7 @@
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗагрузкаПолучательИННКонтекстноеМеню" id="909"/>
 																			<ExtendedTooltip name="ЗагрузкаПолучательИННРасширеннаяПодсказка" id="910"/>
 																		</InputField>
@@ -1086,6 +1104,7 @@
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗагрузкаПолучательКППКонтекстноеМеню" id="912"/>
 																			<ExtendedTooltip name="ЗагрузкаПолучательКППРасширеннаяПодсказка" id="913"/>
 																		</InputField>
@@ -1119,6 +1138,7 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>2</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<Hyperlink>true</Hyperlink>
@@ -1169,6 +1189,7 @@
 																			<DataPath>Объект.Загрузка.СтатьяДДС</DataPath>
 																			<SkipOnInput>true</SkipOnInput>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Wrap>false</Wrap>
 																			<AutoChoiceIncomplete>false</AutoChoiceIncomplete>
 																			<ContextMenu name="ЗагрузкаСтатьяДДСКонтекстноеМеню" id="364"/>
@@ -1178,6 +1199,7 @@
 																			<DataPath>Объект.Загрузка.Корреспонденция</DataPath>
 																			<SkipOnInput>true</SkipOnInput>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ChoiceParameters>
 																				<app:item name="ЗаголовокСчета">
 																					<app:value xsi:type="FormChoiceListDesTimeValue">
@@ -1213,12 +1235,14 @@
 																		<InputField name="ЗагрузкаПроект" id="1005">
 																			<DataPath>Объект.Загрузка.Проект</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗагрузкаПроектКонтекстноеМеню" id="1006"/>
 																			<ExtendedTooltip name="ЗагрузкаПроектРасширеннаяПодсказка" id="1007"/>
 																		</InputField>
 																		<InputField name="ЗагрузкаПодразделение" id="1011">
 																			<DataPath>Объект.Загрузка.Подразделение</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗагрузкаПодразделениеКонтекстноеМеню" id="1012"/>
 																			<ExtendedTooltip name="ЗагрузкаПодразделениеРасширеннаяПодсказка" id="1013"/>
 																		</InputField>
@@ -1241,6 +1265,7 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
+																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ValuesPicture>
 																				<xr:Ref>CommonPicture.ВниманиеВВидеТреугольника</xr:Ref>
@@ -1255,6 +1280,8 @@
 																			<ReadOnly>true</ReadOnly>
 																			<SkipOnInput>true</SkipOnInput>
 																			<CellHyperlink>true</CellHyperlink>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<Width>15</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<Wrap>false</Wrap>
@@ -1269,6 +1296,7 @@
 																<InputField name="ЗагрузкаСпособЗачета" id="992">
 																	<DataPath>Объект.Загрузка.СпособЗачетаТЧ</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>9</Width>
 																	<ContextMenu name="ЗагрузкаСпособЗачетаКонтекстноеМеню" id="993"/>
 																	<ExtendedTooltip name="ЗагрузкаСпособЗачетаРасширеннаяПодсказка" id="994"/>
@@ -1287,7 +1315,6 @@
 																	</Title>
 																	<HorizontalAlign>Center</HorizontalAlign>
 																	<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ЗагрузкаПризнакАвансаКонтекстноеМеню" id="389"/>
 																	<ExtendedTooltip name="ЗагрузкаПризнакАвансаExtendedTooltip" id="483"/>
 																</CheckBoxField>
@@ -1307,6 +1334,7 @@
 																			<DataPath>Объект.Загрузка.Заказ</DataPath>
 																			<SkipOnInput>true</SkipOnInput>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>28</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<OpenButton>true</OpenButton>
@@ -1349,6 +1377,7 @@
 																			<DataPath>Объект.Загрузка.ДокументРасчетов</DataPath>
 																			<SkipOnInput>true</SkipOnInput>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<OpenButton>true</OpenButton>
 																			<ContextMenu name="ЗагрузкаДокументРасчетовКонтекстноеМеню" id="795"/>
@@ -1362,6 +1391,7 @@
 																			<DataPath>Объект.Загрузка.ПлатежноеПоручение</DataPath>
 																			<SkipOnInput>true</SkipOnInput>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>25</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ChoiceButton>true</ChoiceButton>
@@ -1402,6 +1432,9 @@
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ValuesPicture>
 																				<xr:Ref>CommonPicture.ВниманиеВВидеТреугольника</xr:Ref>
@@ -1419,6 +1452,9 @@
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<Width>24</Width>
 																			<ContextMenu name="ЗагрузкаСчетКонтрагентаКонтекстноеМеню" id="627"/>
 																			<ExtendedTooltip name="ЗагрузкаСчетКонтрагентаРасширеннаяПодсказка" id="628"/>
@@ -1434,6 +1470,7 @@
 														<InputField name="ЗагрузкаКасса" id="970">
 															<DataPath>Объект.Загрузка.Касса</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<MaxWidth>10</MaxWidth>
 															<ContextMenu name="ЗагрузкаКассаКонтекстноеМеню" id="971"/>
 															<ExtendedTooltip name="ЗагрузкаКассаРасширеннаяПодсказка" id="972"/>
@@ -1444,6 +1481,7 @@
 																<xr:Common>false</xr:Common>
 															</UserVisible>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<MaxWidth>14</MaxWidth>
 															<ContextMenu name="ЗагрузкаОперацияКонтекстноеМеню" id="858"/>
@@ -1465,6 +1503,8 @@
 																<xr:Ref>CommonPicture.ВниманиеВВидеТреугольника</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
+															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Height>1</Height>
 															<Hyperlink>true</Hyperlink>
@@ -1995,7 +2035,7 @@
 													<DataPath>ТаблицаКонтрагентов.Загружать</DataPath>
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
-													<CheckBoxType>Auto</CheckBoxType>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаКонтрагентовЗагружатьКонтекстноеМеню" id="452"/>
 													<ExtendedTooltip name="ТаблицаКонтрагентовЗагружатьExtendedTooltip" id="492"/>
 												</CheckBoxField>
@@ -2009,6 +2049,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаКонтрагентовПредставлениеКонтекстноеМеню" id="412"/>
 													<ExtendedTooltip name="ТаблицаКонтрагентовПредставлениеExtendedTooltip" id="493"/>
 												</InputField>
@@ -2016,6 +2057,7 @@
 													<DataPath>ТаблицаКонтрагентов.Значение</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаКонтрагентовЗначениеКонтекстноеМеню" id="414"/>
 													<ExtendedTooltip name="ТаблицаКонтрагентовЗначениеExtendedTooltip" id="494"/>
 												</InputField>
@@ -2023,6 +2065,7 @@
 													<DataPath>ТаблицаКонтрагентов.Реквизит</DataPath>
 													<Visible>false</Visible>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаКонтрагентовРеквизитКонтекстноеМеню" id="416"/>
 													<ExtendedTooltip name="ТаблицаКонтрагентовРеквизитExtendedTooltip" id="495"/>
 												</InputField>
@@ -2030,6 +2073,7 @@
 													<DataPath>ТаблицаКонтрагентов.НомСтроки</DataPath>
 													<Visible>false</Visible>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаКонтрагентовНомСтрокиКонтекстноеМеню" id="418"/>
 													<ExtendedTooltip name="ТаблицаКонтрагентовНомСтрокиExtendedTooltip" id="496"/>
 												</InputField>

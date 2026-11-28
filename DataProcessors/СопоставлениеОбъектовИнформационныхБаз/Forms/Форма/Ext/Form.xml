@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<Customizable>false</Customizable>
 	<CommandBarLocation>None</CommandBarLocation>
@@ -16,6 +16,7 @@
 		<ExcludedCommand>SaveValues</ExcludedCommand>
 		<ExcludedCommand>Yes</ExcludedCommand>
 	</CommandSet>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
@@ -247,7 +248,7 @@
 							<ReadOnly>true</ReadOnly>
 							<SkipOnInput>false</SkipOnInput>
 							<RowSelectionMode>Row</RowSelectionMode>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -423,6 +424,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<ShowInFooter>false</ShowInFooter>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>2</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ValuesPicture>
@@ -436,30 +438,35 @@
 												<InputField name="ТаблицаСопоставленияПриемникПоле1" id="48">
 													<DataPath>ТаблицаСопоставления.ПриемникПоле1</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаСопоставленияПриемникПоле1КонтекстноеМеню" id="49"/>
 													<ExtendedTooltip name="ТаблицаСопоставленияПриемникПоле1ExtendedTooltip" id="377"/>
 												</InputField>
 												<InputField name="ТаблицаСопоставленияПриемникПоле2" id="50">
 													<DataPath>ТаблицаСопоставления.ПриемникПоле2</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаСопоставленияПриемникПоле2КонтекстноеМеню" id="51"/>
 													<ExtendedTooltip name="ТаблицаСопоставленияПриемникПоле2ExtendedTooltip" id="378"/>
 												</InputField>
 												<InputField name="ТаблицаСопоставленияПриемникПоле3" id="52">
 													<DataPath>ТаблицаСопоставления.ПриемникПоле3</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаСопоставленияПриемникПоле3КонтекстноеМеню" id="53"/>
 													<ExtendedTooltip name="ТаблицаСопоставленияПриемникПоле3ExtendedTooltip" id="379"/>
 												</InputField>
 												<InputField name="ТаблицаСопоставленияПриемникПоле4" id="54">
 													<DataPath>ТаблицаСопоставления.ПриемникПоле4</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаСопоставленияПриемникПоле4КонтекстноеМеню" id="55"/>
 													<ExtendedTooltip name="ТаблицаСопоставленияПриемникПоле4ExtendedTooltip" id="380"/>
 												</InputField>
 												<InputField name="ТаблицаСопоставленияПриемникПоле5" id="56">
 													<DataPath>ТаблицаСопоставления.ПриемникПоле5</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаСопоставленияПриемникПоле5КонтекстноеМеню" id="57"/>
 													<ExtendedTooltip name="ТаблицаСопоставленияПриемникПоле5ExtendedTooltip" id="381"/>
 												</InputField>
@@ -493,6 +500,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<ShowInFooter>false</ShowInFooter>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>2</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ValuesPicture>
@@ -506,30 +514,35 @@
 												<InputField name="ТаблицаСопоставленияИсточникПоле1" id="58">
 													<DataPath>ТаблицаСопоставления.ИсточникПоле1</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаСопоставленияИсточникПоле1КонтекстноеМеню" id="59"/>
 													<ExtendedTooltip name="ТаблицаСопоставленияИсточникПоле1ExtendedTooltip" id="385"/>
 												</InputField>
 												<InputField name="ТаблицаСопоставленияИсточникПоле2" id="60">
 													<DataPath>ТаблицаСопоставления.ИсточникПоле2</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаСопоставленияИсточникПоле2КонтекстноеМеню" id="61"/>
 													<ExtendedTooltip name="ТаблицаСопоставленияИсточникПоле2ExtendedTooltip" id="386"/>
 												</InputField>
 												<InputField name="ТаблицаСопоставленияИсточникПоле3" id="62">
 													<DataPath>ТаблицаСопоставления.ИсточникПоле3</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаСопоставленияИсточникПоле3КонтекстноеМеню" id="63"/>
 													<ExtendedTooltip name="ТаблицаСопоставленияИсточникПоле3ExtendedTooltip" id="387"/>
 												</InputField>
 												<InputField name="ТаблицаСопоставленияИсточникПоле4" id="64">
 													<DataPath>ТаблицаСопоставления.ИсточникПоле4</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаСопоставленияИсточникПоле4КонтекстноеМеню" id="65"/>
 													<ExtendedTooltip name="ТаблицаСопоставленияИсточникПоле4ExtendedTooltip" id="388"/>
 												</InputField>
 												<InputField name="ТаблицаСопоставленияИсточникПоле5" id="66">
 													<DataPath>ТаблицаСопоставления.ИсточникПоле5</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаСопоставленияИсточникПоле5КонтекстноеМеню" id="67"/>
 													<ExtendedTooltip name="ТаблицаСопоставленияИсточникПоле5ExtendedTooltip" id="389"/>
 												</InputField>

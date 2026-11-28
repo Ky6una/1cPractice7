@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTitle>false</AutoTitle>
 	<CommandSet>
 		<ExcludedCommand>Abort</ExcludedCommand>
@@ -116,6 +116,7 @@
 									<TitleTextColor>#808080</TitleTextColor>
 									<TitleLocation>Top</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<EditFormat>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -150,6 +151,7 @@
 									<TitleLocation>Top</TitleLocation>
 									<HorizontalAlign>Left</HorizontalAlign>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<InputHint>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -172,6 +174,7 @@
 									<TitleLocation>Top</TitleLocation>
 									<HorizontalAlign>Left</HorizontalAlign>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<InputHint>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -269,9 +272,9 @@
 							<ChoiceMode>true</ChoiceMode>
 							<RowSelectionMode>Row</RowSelectionMode>
 							<Header>false</Header>
-							<HorizontalLines>false</HorizontalLines>
-							<VerticalLines>false</VerticalLines>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<HorizontalLinesBWA>false</HorizontalLinesBWA>
+							<VerticalLinesBWA>false</VerticalLinesBWA>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>Объект.Товары</DataPath>
 							<Title>
@@ -372,6 +375,7 @@
 											<TitleLocation>Top</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<OpenButton>true</OpenButton>
 											<Font ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
 											<ContextMenu name="ТоварыТоварКонтекстноеМеню" id="42"/>
@@ -393,6 +397,7 @@
 												<InputField name="ТоварыНомерПоСтроке" id="184">
 													<DataPath>Объект.Товары.НомерПоСтроке</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<TextColor>#808080</TextColor>
 													<ContextMenu name="ТоварыНомерПоСтрокеКонтекстноеМеню" id="185"/>
 													<ExtendedTooltip name="ТоварыНомерПоСтрокеРасширеннаяПодсказка" id="186"/>
@@ -400,6 +405,7 @@
 												<InputField name="ТоварыЗаписьПоСтроке" id="187">
 													<DataPath>Объект.Товары.ЗаписьПоСтроке</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<TextColor>#808080</TextColor>
 													<ContextMenu name="ТоварыЗаписьПоСтрокеКонтекстноеМеню" id="188"/>
 													<ExtendedTooltip name="ТоварыЗаписьПоСтрокеРасширеннаяПодсказка" id="189"/>
@@ -408,6 +414,7 @@
 													<DataPath>Объект.Товары.СуммаПоСтроке</DataPath>
 													<HorizontalAlign>Right</HorizontalAlign>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
 													<ContextMenu name="ТоварыСуммаПоСтрокеКонтекстноеМеню" id="191"/>
 													<ExtendedTooltip name="ТоварыСуммаПоСтрокеРасширеннаяПодсказка" id="192"/>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTitle>false</AutoTitle>
 	<Customizable>false</Customizable>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
@@ -381,6 +381,7 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>true</HorizontalStretch>
 											<ContextMenu name="СписокДокументовПредставлениеДокументаКонтекстноеМеню" id="2712"/>
@@ -392,6 +393,9 @@
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
+											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>23</Width>
 											<HorizontalStretch>true</HorizontalStretch>
 											<ContextMenu name="СписокДокументовПредставлениеРСВ_1КонтекстноеМеню" id="3077"/>
@@ -408,6 +412,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>6</Width>
 									<Format>
 										<v8:item>
@@ -433,6 +438,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="СписокДокументовТипСведенийСЗВКонтекстноеМеню" id="2716"/>
 									<ExtendedTooltip name="СписокДокументовТипСведенийСЗВExtendedTooltip" id="2879"/>
@@ -451,6 +457,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>15</Width>
 									<ChoiceButton>true</ChoiceButton>
 									<SpinButton>true</SpinButton>
@@ -471,6 +478,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="СписокДокументовКатегорияЗастрахованныхЛицКонтекстноеМеню" id="2722"/>
 									<ExtendedTooltip name="СписокДокументовКатегорияЗастрахованныхЛицExtendedTooltip" id="2881"/>
@@ -484,6 +492,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="СписокДокументовТипДоговораКонтекстноеМеню" id="2724"/>
 									<ExtendedTooltip name="СписокДокументовТипДоговораExtendedTooltip" id="2882"/>
@@ -498,6 +507,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>22</Width>
 									<ContextMenu name="СписокДокументовНачисленоСтраховаяКонтекстноеМеню" id="3060"/>
 									<ExtendedTooltip name="СписокДокументовНачисленоСтраховаяРасширеннаяПодсказка" id="3061"/>
@@ -512,6 +522,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СписокДокументовНачисленоНакопительнаяКонтекстноеМеню" id="3051"/>
 									<ExtendedTooltip name="СписокДокументовНачисленоНакопительнаяРасширеннаяПодсказка" id="3052"/>
 								</InputField>
@@ -525,6 +536,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СписокДокументовОблагаетсяВзносамиДоПредельнойВеличиныКонтекстноеМеню" id="3054"/>
 									<ExtendedTooltip name="СписокДокументовОблагаетсяВзносамиДоПредельнойВеличиныРасширеннаяПодсказка" id="3055"/>
 								</InputField>
@@ -538,6 +550,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СписокДокументовОблагаетсяВзносамиСвышеПредельнойВеличиныКонтекстноеМеню" id="3057"/>
 									<ExtendedTooltip name="СписокДокументовОблагаетсяВзносамиСвышеПредельнойВеличиныРасширеннаяПодсказка" id="3058"/>
 								</InputField>
@@ -705,6 +718,7 @@
 															<DataPath>Объект.Сотрудники.LineNumber</DataPath>
 															<EditMode>EnterOnInput</EditMode>
 															<FixingInTable>Left</FixingInTable>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>1</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="СотрудникиНомерСтрокиКонтекстноеМеню" id="2582"/>
@@ -715,6 +729,7 @@
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
 															<FixingInTable>Left</FixingInTable>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="СотрудникиСотрудникКонтекстноеМеню" id="2584"/>
@@ -735,6 +750,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>7</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -762,6 +778,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>9</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -789,6 +806,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>9</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -816,6 +834,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>9</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -850,6 +869,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>9</Width>
 																	<Format>
 																		<v8:item>
@@ -876,6 +896,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>9</Width>
 																	<Format>
 																		<v8:item>
@@ -902,6 +923,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>9</Width>
 																	<Format>
 																		<v8:item>
@@ -928,6 +950,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>9</Width>
 																	<Format>
 																		<v8:item>
@@ -950,6 +973,7 @@
 															<DataPath>Объект.Сотрудники.Заработок</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<Format>
 																<v8:item>
@@ -976,6 +1000,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<Format>
 																<v8:item>
@@ -1007,6 +1032,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>8</Width>
 																	<Format>
 																		<v8:item>
@@ -1033,6 +1059,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>11</Width>
 																	<Format>
 																		<v8:item>
@@ -1066,6 +1093,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>13</Width>
 																	<Format>
 																		<v8:item>
@@ -1091,6 +1119,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -1116,6 +1145,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>13</Width>
 																	<Format>
 																		<v8:item>
@@ -1142,6 +1172,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -1174,6 +1205,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>13</Width>
 																	<Format>
 																		<v8:item>
@@ -1199,6 +1231,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -1224,6 +1257,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>13</Width>
 																	<Format>
 																		<v8:item>
@@ -1250,6 +1284,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -1341,6 +1376,7 @@
 																<InputField name="ДанныеРСВИтогиПоТарифамКодТарифа" id="2316">
 																	<DataPath>Объект.РСВ_1ИтогиПоТарифам.КодТарифа</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ДанныеРСВИтогиПоТарифамКодТарифаКонтекстноеМеню" id="2317"/>
 																	<ExtendedTooltip name="ДанныеРСВИтогиПоТарифамКодТарифаExtendedTooltip" id="2934"/>
 																</InputField>
@@ -1359,6 +1395,7 @@
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -1384,6 +1421,7 @@
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -1416,6 +1454,7 @@
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -1441,6 +1480,7 @@
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -1473,6 +1513,7 @@
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -1498,6 +1539,7 @@
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -1523,6 +1565,7 @@
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДанныеРСВИтогиПоТарифамБазаСверхПредельнойРСВ1КонтекстноеМеню" id="3199"/>
 																			<ExtendedTooltip name="ДанныеРСВИтогиПоТарифамБазаСверхПредельнойРСВ1РасширеннаяПодсказка" id="3200"/>
 																		</InputField>
@@ -2247,6 +2290,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>5</Width>
 															<ContextMenu name="ИтогиПоКатегориямКатегорияЗастрахованныхЛицКонтекстноеМеню" id="2475"/>
 															<ExtendedTooltip name="ИтогиПоКатегориямКатегорияЗастрахованныхЛицExtendedTooltip" id="2978"/>
@@ -2265,6 +2309,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -2289,6 +2334,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -2320,6 +2366,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -2344,6 +2391,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -2368,6 +2416,7 @@
 																<InputField name="ИтогиПоКатегориямЗаработок" id="2484">
 																	<DataPath>Объект.ИтогиПоКатегориям.Заработок</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -2386,6 +2435,7 @@
 																<InputField name="ИтогиПоКатегориямОблагаетсяВзносами" id="2486">
 																	<DataPath>Объект.ИтогиПоКатегориям.ОблагаетсяВзносами</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -2417,6 +2467,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -2441,6 +2492,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -2473,6 +2525,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИтогиПоКатегориямКоличествоЗастрахованныхЛицСЗВ_6КонтекстноеМеню" id="2503"/>
 																	<ExtendedTooltip name="ИтогиПоКатегориямКоличествоЗастрахованныхЛицСЗВ_6ExtendedTooltip" id="2992"/>
 																</InputField>
@@ -2485,6 +2538,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИтогиПоКатегориямКоличествоЗастрахованныхЛицСЗВ_6_3КонтекстноеМеню" id="2505"/>
 																	<ExtendedTooltip name="ИтогиПоКатегориямКоличествоЗастрахованныхЛицСЗВ_6_3ExtendedTooltip" id="2993"/>
 																</InputField>

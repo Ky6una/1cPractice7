@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>None</CommandBarLocation>
 	<CommandSet>
@@ -7,6 +7,7 @@
 		<ExcludedCommand>PostAndClose</ExcludedCommand>
 		<ExcludedCommand>Write</ExcludedCommand>
 	</CommandSet>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>false</RepostOnWrite>
@@ -165,6 +166,7 @@
 								</v8:item>
 							</WarningOnEdit>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
 							<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="474"/>
 							<Events>
@@ -216,6 +218,7 @@
 								<InputField name="Дата" id="3">
 									<DataPath>Объект.Date</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>13</Width>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
 									<ExtendedTooltip name="ДатаExtendedTooltip" id="478"/>
@@ -223,6 +226,7 @@
 								<InputField name="Номер" id="1">
 									<DataPath>Объект.Number</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 									<ExtendedTooltip name="НомерExtendedTooltip" id="479"/>
@@ -238,6 +242,7 @@
 								</v8:item>
 							</WarningOnEdit>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>35</MaxWidth>
 							<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="10"/>
@@ -269,7 +274,7 @@
 									</Title>
 									<TitleLocation>Right</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОбязательстваОтраженыВБухучетеКонтекстноеМеню" id="2115"/>
 									<ExtendedTooltip name="ОбязательстваОтраженыВБухучетеРасширеннаяПодсказка" id="2116"/>
 									<Events>
@@ -431,7 +436,7 @@
 							<Height>2</Height>
 							<HeightInTableRows>2</HeightInTableRows>
 							<Footer>true</Footer>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<SearchOnInput>Use</SearchOnInput>
 							<EnableStartDrag>true</EnableStartDrag>
@@ -501,6 +506,7 @@
 									<DataPath>Объект.Начисления.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInFooter>false</ShowInFooter>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НачисленияНомерСтрокиКонтекстноеМеню" id="29"/>
 									<ExtendedTooltip name="НачисленияНомерСтрокиExtendedTooltip" id="490"/>
 								</LabelField>
@@ -517,6 +523,7 @@
 								<InputField name="НачисленияПодразделение" id="2154">
 									<DataPath>Объект.Начисления.Подразделение</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>30</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НачисленияПодразделениеКонтекстноеМеню" id="2155"/>
@@ -548,6 +555,7 @@
 													<v8:content>БУ:</v8:content>
 												</v8:item>
 											</FooterText>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -565,6 +573,7 @@
 													<v8:content>НУ:</v8:content>
 												</v8:item>
 											</FooterText>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -591,6 +600,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.Начисления.TotalРезультат</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НачисленияРезультатКонтекстноеМеню" id="51"/>
@@ -601,6 +611,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.Начисления.TotalРезультатНУ</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<ContextMenu name="НачисленияРезультатНУКонтекстноеМеню" id="1951"/>
 											<ExtendedTooltip name="НачисленияРезультатНУРасширеннаяПодсказка" id="1952"/>
@@ -634,6 +645,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<ShowInFooter>false</ShowInFooter>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Font ref="style:NormalTextFont" bold="false" italic="true" underline="false" strikeout="false" kind="StyleItem"/>
@@ -654,6 +666,7 @@
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
 															<ShowInFooter>false</ShowInFooter>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>8</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<MarkNegatives>true</MarkNegatives>
@@ -692,6 +705,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<ShowInFooter>false</ShowInFooter>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Font ref="style:NormalTextFont" bold="false" italic="true" underline="false" strikeout="false" kind="StyleItem"/>
@@ -712,6 +726,7 @@
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
 															<ShowInFooter>false</ShowInFooter>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>8</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<MarkNegatives>true</MarkNegatives>
@@ -752,6 +767,7 @@
 											<DataPath>Объект.Начисления.ФондОплатыТруда</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -773,6 +789,7 @@
 												</v8:item>
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>5</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -792,7 +809,7 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInFooter>false</ShowInFooter>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НачисленияАвторасчетКонтекстноеМеню" id="77"/>
 									<ExtendedTooltip name="НачисленияАвторасчетExtendedTooltip" id="491"/>
 								</CheckBoxField>
@@ -801,6 +818,7 @@
 									<ReadOnly>true</ReadOnly>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="НачисленияОтступКонтекстноеМеню" id="1994"/>
 									<ExtendedTooltip name="НачисленияОтступРасширеннаяПодсказка" id="1995"/>
@@ -822,7 +840,7 @@
 							<Height>2</Height>
 							<HeightInTableRows>2</HeightInTableRows>
 							<Footer>true</Footer>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<SearchOnInput>Use</SearchOnInput>
 							<EnableStartDrag>true</EnableStartDrag>
@@ -891,6 +909,7 @@
 								<LabelField name="ВзносыНомерСтроки" id="329">
 									<DataPath>Объект.Взносы.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыНомерСтрокиКонтекстноеМеню" id="330"/>
 									<ExtendedTooltip name="ВзносыНомерСтрокиExtendedTooltip" id="569"/>
 								</LabelField>
@@ -929,6 +948,7 @@
 													<v8:content>БУ:</v8:content>
 												</v8:item>
 											</FooterText>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -946,6 +966,7 @@
 													<v8:content>НУ:</v8:content>
 												</v8:item>
 											</FooterText>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -982,6 +1003,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.Взносы.TotalСуммаСтраховыхВзносов</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -993,6 +1015,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.Взносы.TotalСуммаСтраховыхВзносовНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1017,6 +1040,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.Взносы.TotalСуммаФССНесчастныеСлучаи</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1028,6 +1052,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.Взносы.TotalСуммаФССНесчастныеСлучаиНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1082,6 +1107,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1103,6 +1129,7 @@
 															<DataPath>Объект.Взносы.НормативОтчисленийВРезервСтраховыеВзносы</DataPath>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>5</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<MarkNegatives>true</MarkNegatives>
@@ -1121,6 +1148,7 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>5</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1155,6 +1183,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1176,6 +1205,7 @@
 															<DataPath>Объект.Взносы.НормативОтчисленийВРезервФССНесчастныеСлучаи</DataPath>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>5</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<MarkNegatives>true</MarkNegatives>
@@ -1194,6 +1224,7 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>5</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1208,7 +1239,7 @@
 									<DataPath>Объект.Взносы.ФиксРасчет</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыФиксРасчетКонтекстноеМеню" id="2101"/>
 									<ExtendedTooltip name="ВзносыФиксРасчетРасширеннаяПодсказка" id="2102"/>
 								</CheckBoxField>
@@ -1217,6 +1248,7 @@
 									<Enabled>false</Enabled>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ВзносыОтступКонтекстноеМеню" id="2037"/>
 									<ExtendedTooltip name="ВзносыОтступРасширеннаяПодсказка" id="2038"/>
@@ -1242,7 +1274,7 @@
 					<ChildItems>
 						<Table name="РасчетРезервов" id="1493">
 							<Footer>true</Footer>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -1313,12 +1345,14 @@
 								<LabelField name="РасчетРезервовНомерСтроки" id="1637">
 									<DataPath>Объект.РасчетРезервов.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РасчетРезервовНомерСтрокиКонтекстноеМеню" id="1638"/>
 									<ExtendedTooltip name="РасчетРезервовНомерСтрокиРасширеннаяПодсказка" id="1639"/>
 								</LabelField>
 								<InputField name="РасчетРезервовСотрудник" id="1640">
 									<DataPath>Объект.РасчетРезервов.Сотрудник</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="РасчетРезервовСотрудникКонтекстноеМеню" id="1641"/>
 									<ExtendedTooltip name="РасчетРезервовСотрудникРасширеннаяПодсказка" id="1642"/>
@@ -1349,6 +1383,7 @@
 													<v8:content>БУ:</v8:content>
 												</v8:item>
 											</FooterText>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -1366,6 +1401,7 @@
 													<v8:content>НУ:</v8:content>
 												</v8:item>
 											</FooterText>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -1406,6 +1442,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваИсчислено</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1417,6 +1454,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваИсчисленоНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1443,6 +1481,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваНакоплено</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1454,6 +1493,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваНакопленоНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1480,6 +1520,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерва</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1491,6 +1532,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1533,6 +1575,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваСтраховыхВзносовИсчислено</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1544,6 +1587,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваСтраховыхВзносовИсчисленоНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1570,6 +1614,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваСтраховыхВзносовНакоплено</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1581,6 +1626,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваСтраховыхВзносовНакопленоНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1607,6 +1653,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваСтраховыхВзносов</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1618,6 +1665,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваСтраховыхВзносовНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1660,6 +1708,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваФССНесчастныеСлучаиИсчислено</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1671,6 +1720,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваФССНесчастныеСлучаиИсчисленоНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1697,6 +1747,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваФССНесчастныеСлучаиНакоплено</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1708,6 +1759,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваФССНесчастныеСлучаиНакопленоНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1734,6 +1786,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваФССНесчастныеСлучаи</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1745,6 +1798,7 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<FooterDataPath>Объект.РасчетРезервов.TotalСуммаРезерваФССНесчастныеСлучаиНУ</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<MarkNegatives>true</MarkNegatives>
@@ -1759,7 +1813,7 @@
 									<DataPath>Объект.РасчетРезервов.ФиксРасчет</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РасчетРезервовФиксРасчетКонтекстноеМеню" id="2098"/>
 									<ExtendedTooltip name="РасчетРезервовФиксРасчетРасширеннаяПодсказка" id="2099"/>
 								</CheckBoxField>
@@ -1768,6 +1822,7 @@
 									<ReadOnly>true</ReadOnly>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="РасчетРезервовОтступКонтекстноеМеню" id="1704"/>
 									<ExtendedTooltip name="РасчетРезервовОтступРасширеннаяПодсказка" id="1705"/>
@@ -1848,12 +1903,14 @@
 								<LabelField name="ОценочныеОбязательстваПоСотрудникамНомерСтроки" id="1784">
 									<DataPath>Объект.ОценочныеОбязательстваПоСотрудникам.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОценочныеОбязательстваПоСотрудникамНомерСтрокиКонтекстноеМеню" id="1785"/>
 									<ExtendedTooltip name="ОценочныеОбязательстваПоСотрудникамНомерСтрокиРасширеннаяПодсказка" id="1786"/>
 								</LabelField>
 								<InputField name="ОценочныеОбязательстваПоСотрудникамСотрудник" id="1790">
 									<DataPath>Объект.ОценочныеОбязательстваПоСотрудникам.Сотрудник</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ОценочныеОбязательстваПоСотрудникамСотрудникКонтекстноеМеню" id="1791"/>
 									<ExtendedTooltip name="ОценочныеОбязательстваПоСотрудникамСотрудникРасширеннаяПодсказка" id="1792"/>
@@ -1861,6 +1918,7 @@
 								<InputField name="ОценочныеОбязательстваПоСотрудникамПодразделение" id="1793">
 									<DataPath>Объект.ОценочныеОбязательстваПоСотрудникам.Подразделение</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ОценочныеОбязательстваПоСотрудникамПодразделениеКонтекстноеМеню" id="1794"/>
 									<ExtendedTooltip name="ОценочныеОбязательстваПоСотрудникамПодразделениеРасширеннаяПодсказка" id="1795"/>
@@ -1878,6 +1936,7 @@
 										<InputField name="ОценочныеОбязательстваПоСотрудникамСпособОтраженияЗарплатыВБухучете" id="1799">
 											<DataPath>Объект.ОценочныеОбязательстваПоСотрудникам.СпособОтраженияЗарплатыВБухучете</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ОценочныеОбязательстваПоСотрудникамСпособОтраженияЗарплатыВБухучетеКонтекстноеМеню" id="1800"/>
@@ -1886,6 +1945,7 @@
 										<InputField name="ОценочныеОбязательстваПоСотрудникамСтатьяФинансирования" id="1796">
 											<DataPath>Объект.ОценочныеОбязательстваПоСотрудникам.СтатьяФинансирования</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ОценочныеОбязательстваПоСотрудникамСтатьяФинансированияКонтекстноеМеню" id="1797"/>
@@ -1919,6 +1979,7 @@
 													<v8:content>БУ:</v8:content>
 												</v8:item>
 											</FooterText>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -1936,6 +1997,7 @@
 													<v8:content>НУ:</v8:content>
 												</v8:item>
 											</FooterText>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -1962,6 +2024,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательстваПоСотрудникам.TotalСуммаРезерва</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -1973,6 +2036,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательстваПоСотрудникам.TotalСуммаРезерваНУ</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -1999,6 +2063,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательстваПоСотрудникам.TotalСуммаРезерваСтраховыхВзносов</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -2010,6 +2075,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательстваПоСотрудникам.TotalСуммаРезерваСтраховыхВзносовНУ</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -2036,6 +2102,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательстваПоСотрудникам.TotalСуммаРезерваФССНесчастныеСлучаи</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -2047,6 +2114,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательстваПоСотрудникам.TotalСуммаРезерваФССНесчастныеСлучаиНУ</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -2064,7 +2132,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОценочныеОбязательстваПоСотрудникамКорректировкаОбязательствКонтекстноеМеню" id="1824"/>
 									<ExtendedTooltip name="ОценочныеОбязательстваПоСотрудникамКорректировкаОбязательствРасширеннаяПодсказка" id="1825"/>
 								</CheckBoxField>
@@ -2072,7 +2140,7 @@
 									<DataPath>Объект.ОценочныеОбязательстваПоСотрудникам.ФиксРасчет</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОценочныеОбязательстваПоСотрудникамФиксРасчетКонтекстноеМеню" id="2106"/>
 									<ExtendedTooltip name="ОценочныеОбязательстваПоСотрудникамФиксРасчетРасширеннаяПодсказка" id="2107"/>
 								</CheckBoxField>
@@ -2081,6 +2149,7 @@
 									<ReadOnly>true</ReadOnly>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ОценочныеОбязательстваПоСотрудникамОтступКонтекстноеМеню" id="1938"/>
 									<ExtendedTooltip name="ОценочныеОбязательстваПоСотрудникамОтступРасширеннаяПодсказка" id="1939"/>
@@ -2113,7 +2182,7 @@
 					<ChildItems>
 						<Table name="ОценочныеОбязательства" id="1828">
 							<Footer>true</Footer>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -2174,12 +2243,14 @@
 								<LabelField name="ОценочныеОбязательстваНомерСтроки" id="1895">
 									<DataPath>Объект.ОценочныеОбязательства.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОценочныеОбязательстваНомерСтрокиКонтекстноеМеню" id="1896"/>
 									<ExtendedTooltip name="ОценочныеОбязательстваНомерСтрокиРасширеннаяПодсказка" id="1897"/>
 								</LabelField>
 								<InputField name="ОценочныеОбязательстваПодразделение" id="1901">
 									<DataPath>Объект.ОценочныеОбязательства.Подразделение</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ОценочныеОбязательстваПодразделениеКонтекстноеМеню" id="1902"/>
 									<ExtendedTooltip name="ОценочныеОбязательстваПодразделениеРасширеннаяПодсказка" id="1903"/>
@@ -2197,6 +2268,7 @@
 										<InputField name="ОценочныеОбязательстваСпособОтраженияЗарплатыВБухучете" id="1904">
 											<DataPath>Объект.ОценочныеОбязательства.СпособОтраженияЗарплатыВБухучете</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ОценочныеОбязательстваСпособОтраженияЗарплатыВБухучетеКонтекстноеМеню" id="1905"/>
@@ -2205,6 +2277,7 @@
 										<InputField name="ОценочныеОбязательстваСтатьяФинансирования" id="1925">
 											<DataPath>Объект.ОценочныеОбязательства.СтатьяФинансирования</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ОценочныеОбязательстваСтатьяФинансированияКонтекстноеМеню" id="1926"/>
@@ -2232,6 +2305,7 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -2243,6 +2317,7 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>3</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -2269,6 +2344,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательства.TotalСуммаРезерва</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -2280,6 +2356,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательства.TotalСуммаРезерваНУ</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -2306,6 +2383,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательства.TotalСуммаРезерваСтраховыхВзносов</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -2317,6 +2395,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательства.TotalСуммаРезерваСтраховыхВзносовНУ</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -2343,6 +2422,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательства.TotalСуммаРезерваФССНесчастныеСлучаи</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -2354,6 +2434,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<FooterDataPath>Объект.ОценочныеОбязательства.TotalСуммаРезерваФССНесчастныеСлучаиНУ</FooterDataPath>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MarkNegatives>true</MarkNegatives>
@@ -2366,7 +2447,7 @@
 									<DataPath>Объект.ОценочныеОбязательства.ФиксРасчет</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОценочныеОбязательстваФиксРасчетКонтекстноеМеню" id="2158"/>
 									<ExtendedTooltip name="ОценочныеОбязательстваФиксРасчетРасширеннаяПодсказка" id="2159"/>
 								</CheckBoxField>
@@ -2375,6 +2456,7 @@
 									<ReadOnly>true</ReadOnly>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ОценочныеОбязательстваОтступКонтекстноеМеню" id="1963"/>
 									<ExtendedTooltip name="ОценочныеОбязательстваОтступРасширеннаяПодсказка" id="1964"/>
@@ -2434,6 +2516,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Height>1</Height>
 					<VerticalStretch>false</VerticalStretch>
 					<MultiLine>true</MultiLine>
@@ -2447,6 +2530,7 @@
 				<InputField name="Ответственный" id="19">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="20"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="480"/>

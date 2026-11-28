@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Width>75</Width>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -72,13 +72,15 @@
 					<DataPath>УчетныеЗаписи.УчетнаяЗапись</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<CellHyperlink>true</CellHyperlink>
+					<AutoEditMode>true</AutoEditMode>
+					<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+					<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 					<ContextMenu name="УчетнаяЗаписьКонтекстноеМеню" id="15"/>
 					<ExtendedTooltip name="УчетнаяЗаписьРасширеннаяПодсказка" id="16"/>
 				</LabelField>
 				<CheckBoxField name="ЗагружатьПочту" id="17">
 					<DataPath>УчетныеЗаписи.ЗагружатьПочту</DataPath>
 					<EditMode>Directly</EditMode>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЗагружатьПочтуКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="ЗагружатьПочтуРасширеннаяПодсказка" id="19"/>
 					<Events>
@@ -88,7 +90,6 @@
 				<CheckBoxField name="ОсновнаяДляОтправкиПочты" id="23">
 					<DataPath>УчетныеЗаписи.ОсновнаяДляОтправкиПочты</DataPath>
 					<EditMode>Directly</EditMode>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОсновнаяДляОтправкиПочтыКонтекстноеМеню" id="24"/>
 					<ExtendedTooltip name="ОсновнаяДляОтправкиПочтыРасширеннаяПодсказка" id="25"/>
 					<Events>
@@ -101,6 +102,9 @@
 					<EditMode>EnterOnInput</EditMode>
 					<CellHyperlink>true</CellHyperlink>
 					<AutoCellHeight>true</AutoCellHeight>
+					<AutoEditMode>true</AutoEditMode>
+					<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+					<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="27"/>
 					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="28"/>
 				</LabelField>
@@ -110,6 +114,9 @@
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
 					<CellHyperlink>true</CellHyperlink>
+					<AutoEditMode>true</AutoEditMode>
+					<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+					<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 					<Hiperlink>true</Hiperlink>
 					<ContextMenu name="УчетныеЗаписиСписокВсехОшибокКонтекстноеМеню" id="30"/>
 					<ExtendedTooltip name="УчетныеЗаписиСписокВсехОшибокРасширеннаяПодсказка" id="31"/>

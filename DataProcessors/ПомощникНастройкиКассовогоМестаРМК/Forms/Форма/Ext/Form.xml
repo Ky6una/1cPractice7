@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -276,12 +276,14 @@
 														<LabelField name="ОрганизацииНомерСтроки" id="99">
 															<DataPath>Объект.Организации.LineNumber</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ОрганизацииНомерСтрокиКонтекстноеМеню" id="100"/>
 															<ExtendedTooltip name="ОрганизацииНомерСтрокиРасширеннаяПодсказка" id="101"/>
 														</LabelField>
 														<InputField name="ОрганизацииОрганизация" id="102">
 															<DataPath>Объект.Организации.Организация</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ОрганизацииОрганизацияКонтекстноеМеню" id="103"/>
 															<ExtendedTooltip name="ОрганизацииОрганизацияРасширеннаяПодсказка" id="104"/>
 														</InputField>
@@ -353,7 +355,7 @@
 											<ExtendedTooltip name="ДекорацияОписаниеКассыККМРасширеннаяПодсказка" id="955"/>
 										</LabelDecoration>
 										<Table name="КассыККМ" id="956">
-											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>КассыККМ</DataPath>
 											<RowPictureDataPath>~КассыККМ.DefaultPicture</RowPictureDataPath>
@@ -455,7 +457,6 @@
 															<v8:content>Касса подключена</v8:content>
 														</v8:item>
 													</Title>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="КассыККМКассаПодключенаКонтекстноеМеню" id="970"/>
 													<ExtendedTooltip name="КассыККМКассаПодключенаРасширеннаяПодсказка" id="971"/>
 												</CheckBoxField>
@@ -537,14 +538,14 @@
 													<v8:content>Основные настройки</v8:content>
 												</v8:item>
 											</CollapsedRepresentationTitle>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="ГруппаПринадлежностиПользователейРасширеннаяПодсказка" id="1205"/>
 											<ChildItems>
 												<Table name="ДополнительныеДанныеПользователей" id="1206">
 													<Representation>Tree</Representation>
 													<RowSelectionMode>Row</RowSelectionMode>
-													<UseAlternationRowColor>true</UseAlternationRowColor>
+													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 													<EnableStartDrag>true</EnableStartDrag>
 													<DataPath>ДополнительныеДанныеПользователей</DataPath>
 													<RowPictureDataPath>~ДополнительныеДанныеПользователей.DefaultPicture</RowPictureDataPath>
@@ -701,7 +702,7 @@
 									<ChildItems>
 										<Table name="ТаблицаПользователей" id="1713">
 											<SelectionMode>SingleRow</SelectionMode>
-											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 											<EnableStartDrag>true</EnableStartDrag>
 											<EnableDrag>true</EnableDrag>
 											<DataPath>ТаблицаПользователей</DataPath>
@@ -872,7 +873,7 @@
 									<ChildItems>
 										<Table name="ТаблицаГруппыДоступа" id="1729">
 											<Visible>false</Visible>
-											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>ТаблицаГруппыДоступа</DataPath>
 											<RowPictureDataPath>~ТаблицаГруппыДоступа.DefaultPicture</RowPictureDataPath>
@@ -1013,6 +1014,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДеревоГруппДоступаЭлементДереваКонтекстноеМеню" id="1812"/>
 													<ExtendedTooltip name="ДеревоГруппДоступаЭлементДереваРасширеннаяПодсказка" id="1813"/>
 												</InputField>
@@ -1020,6 +1022,7 @@
 													<DataPath>ДеревоГруппДоступа.Уровень</DataPath>
 													<Visible>false</Visible>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДеревоГруппДоступаУровеньКонтекстноеМеню" id="1815"/>
 													<ExtendedTooltip name="ДеревоГруппДоступаУровеньРасширеннаяПодсказка" id="1816"/>
 												</InputField>
@@ -1043,7 +1046,7 @@
 								<Table name="КодыДоступаПользователей" id="1230">
 									<Height>10</Height>
 									<RowSelectionMode>Row</RowSelectionMode>
-									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 									<EnableStartDrag>true</EnableStartDrag>
 									<DataPath>КодыДоступаПользователей</DataPath>
 									<RowPictureDataPath>~КодыДоступаПользователей.DefaultPicture</RowPictureDataPath>
@@ -1207,7 +1210,6 @@
 										</v8:item>
 									</ToolTip>
 									<ToolTipRepresentation>None</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИспользоватьОплатуПлатежнымиКартамиКонтекстноеМеню" id="946"/>
 									<ExtendedTooltip name="ИспользоватьОплатуПлатежнымиКартамиРасширеннаяПодсказка" id="947">
 										<AutoMaxWidth>false</AutoMaxWidth>
@@ -1255,7 +1257,7 @@
 								</CheckBoxField>
 								<Table name="ВидыОплат" id="331">
 									<Height>8</Height>
-									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 									<EnableStartDrag>true</EnableStartDrag>
 									<EnableDrag>true</EnableDrag>
 									<FileDragMode>AsFile</FileDragMode>
@@ -1473,7 +1475,6 @@
 											<DataPath>НастройкаРМК.ИспользоватьОплатуНаличными</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НастройкаРМКИспользоватьОплатуНаличнымиКонтекстноеМеню" id="1614"/>
 											<ExtendedTooltip name="НастройкаРМКИспользоватьОплатуНаличнымиРасширеннаяПодсказка" id="1615">
 												<Width>40</Width>
@@ -1493,7 +1494,6 @@
 											<Enabled>false</Enabled>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НастройкаРМКВыдаватьНаличныеНаКассеКонтекстноеМеню" id="1617"/>
 											<ExtendedTooltip name="НастройкаРМКВыдаватьНаличныеНаКассеРасширеннаяПодсказка" id="1618">
 												<Width>40</Width>
@@ -1527,7 +1527,6 @@
 											<DataPath>НастройкаРМК.ИспользоватьОплатуБонусами</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НастройкаРМКИспользоватьОплатуБонусамиКонтекстноеМеню" id="1622"/>
 											<ExtendedTooltip name="НастройкаРМКИспользоватьОплатуБонусамиРасширеннаяПодсказка" id="1623">
 												<Width>40</Width>
@@ -1546,7 +1545,6 @@
 											<DataPath>НастройкаРМК.ИспользоватьОплатуСертификатами</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НастройкаРМКИспользоватьОплатуСертификатамиКонтекстноеМеню" id="1625"/>
 											<ExtendedTooltip name="НастройкаРМКИспользоватьОплатуСертификатамиРасширеннаяПодсказка" id="1626">
 												<Width>40</Width>
@@ -1651,7 +1649,6 @@
 													<TitleLocation>Right</TitleLocation>
 													<TitleHeight>1</TitleHeight>
 													<VerticalAlign>Top</VerticalAlign>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаПОСканерШтрихкодовКонтекстноеМеню" id="635"/>
 													<ExtendedTooltip name="НастройкаПОСканерШтрихкодовРасширеннаяПодсказка" id="636"/>
 													<Events>
@@ -1661,7 +1658,6 @@
 												<CheckBoxField name="НастройкаПОСчитывательМагнитныхКарт" id="637">
 													<DataPath>НастройкаПОСчитывательМагнитныхКарт</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаПОСчитывательМагнитныхКартКонтекстноеМеню" id="638"/>
 													<ExtendedTooltip name="НастройкаПОСчитывательМагнитныхКартРасширеннаяПодсказка" id="639"/>
 													<Events>
@@ -1671,7 +1667,6 @@
 												<CheckBoxField name="НастройкаПОФискальныеРегистраторы" id="640">
 													<DataPath>НастройкаПОФискальныеРегистраторы</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаПОФискальныеРегистраторыКонтекстноеМеню" id="641"/>
 													<ExtendedTooltip name="НастройкаПОФискальныеРегистраторыРасширеннаяПодсказка" id="642"/>
 													<Events>
@@ -1681,14 +1676,12 @@
 												<CheckBoxField name="НастройкаПОПринтерЧеков" id="1139">
 													<DataPath>НастройкаПОПринтерЧеков</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаПОПринтерЧековКонтекстноеМеню" id="1140"/>
 													<ExtendedTooltip name="НастройкаПОПринтерЧековРасширеннаяПодсказка" id="1141"/>
 												</CheckBoxField>
 												<CheckBoxField name="НастройкаПОЭквайринговыйТерминал" id="643">
 													<DataPath>НастройкаПОЭквайринговыйТерминал</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаПОЭквайринговыйТерминалКонтекстноеМеню" id="644"/>
 													<ExtendedTooltip name="НастройкаПОЭквайринговыйТерминалРасширеннаяПодсказка" id="645"/>
 													<Events>
@@ -1704,7 +1697,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаПОДисплейПокупателейКонтекстноеМеню" id="647"/>
 													<ExtendedTooltip name="НастройкаПОДисплейПокупателейРасширеннаяПодсказка" id="648"/>
 													<Events>
@@ -1714,7 +1706,6 @@
 												<CheckBoxField name="НастройкаПОЭлектронныеВесы" id="1002">
 													<DataPath>НастройкаПОЭлектронныеВесы</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаПОЭлектронныеВесыКонтекстноеМеню" id="1003"/>
 													<ExtendedTooltip name="НастройкаПОЭлектронныеВесыРасширеннаяПодсказка" id="1004"/>
 													<Events>
@@ -1724,7 +1715,6 @@
 												<CheckBoxField name="НастройкаПОУстройствоРаспознавания" id="1824">
 													<DataPath>НастройкаПОУстройствоРаспознавания</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаПОУстройствоРаспознаванияКонтекстноеМеню" id="1825"/>
 													<ExtendedTooltip name="НастройкаПОУстройствоРаспознаванияРасширеннаяПодсказка" id="1826"/>
 												</CheckBoxField>
@@ -2007,6 +1997,7 @@
 											<ReadOnly>true</ReadOnly>
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<ContextMenu name="РабочееМестоКонтекстноеМеню" id="2"/>
 											<ExtendedTooltip name="РабочееМестоРасширеннаяПодсказка" id="3"/>
@@ -2127,14 +2118,12 @@
 															<TitleLocation>Right</TitleLocation>
 															<TitleHeight>1</TitleHeight>
 															<VerticalAlign>Top</VerticalAlign>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаСБПКонтекстноеМеню" id="1676"/>
 															<ExtendedTooltip name="НастройкаСБПРасширеннаяПодсказка" id="1677"/>
 														</CheckBoxField>
 														<CheckBoxField name="НастройкаЮКассы" id="1678">
 															<DataPath>НастройкаЮКассы</DataPath>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НастройкаЮКассыКонтекстноеМеню" id="1679"/>
 															<ExtendedTooltip name="НастройкаЮКассыРасширеннаяПодсказка" id="1680"/>
 														</CheckBoxField>
@@ -3551,7 +3540,6 @@
 												<CheckBoxField name="ОрганизацииБезПодключаемогоОборудования" id="1329">
 													<DataPath>ИспользоватьБезПодключенияОборудования</DataPath>
 													<Enabled>false</Enabled>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ОрганизацииБезПодключаемогоОборудованияКонтекстноеМеню" id="1330"/>
 													<ExtendedTooltip name="ОрганизацииБезПодключаемогоОборудованияРасширеннаяПодсказка" id="1331"/>
 												</CheckBoxField>
@@ -3631,7 +3619,6 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СверятьДанныеССервисомОФДКонтекстноеМеню" id="1781"/>
 													<ExtendedTooltip name="СверятьДанныеССервисомОФДРасширеннаяПодсказка" id="1782">
 														<Title formatted="true">
@@ -3755,7 +3742,7 @@
 										</LabelDecoration>
 										<Table name="ЭквайринговыеТерминалы" id="471">
 											<Height>8</Height>
-											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 											<EnableStartDrag>true</EnableStartDrag>
 											<FileDragMode>AsFile</FileDragMode>
 											<DataPath>ЭквайринговыеТерминалы</DataPath>
@@ -3888,7 +3875,6 @@
 															<v8:content>Недействителен</v8:content>
 														</v8:item>
 													</Title>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЭквайринговыеТерминалыНедействителенКонтекстноеМеню" id="1188"/>
 													<ExtendedTooltip name="ЭквайринговыеТерминалыНедействителенРасширеннаяПодсказка" id="1189"/>
 												</CheckBoxField>
@@ -3956,7 +3942,6 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИспользоватьРегламентноеЗаданиеВыгрузкаДанныхКонтекстноеМеню" id="1406"/>
 									<ExtendedTooltip name="ИспользоватьРегламентноеЗаданиеВыгрузкаДанныхРасширеннаяПодсказка" id="1407"/>
 								</CheckBoxField>
@@ -3976,7 +3961,6 @@
 								</v8:item>
 							</Title>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="РегламентноеЗаданиеРавноОтправкеКонтекстноеМеню" id="1421"/>
 							<ExtendedTooltip name="РегламентноеЗаданиеРавноОтправкеРасширеннаяПодсказка" id="1422"/>
 							<Events>
@@ -4017,7 +4001,6 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИспользоватьРегламентноеЗаданиеПолучениеКонтекстноеМеню" id="1416"/>
 									<ExtendedTooltip name="ИспользоватьРегламентноеЗаданиеПолучениеРасширеннаяПодсказка" id="1417"/>
 								</CheckBoxField>
@@ -4101,7 +4084,6 @@
 								</v8:item>
 							</Title>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьСерверЛояльностиПолучательДанныхКонтекстноеМеню" id="1375"/>
 							<ExtendedTooltip name="ИспользоватьСерверЛояльностиПолучательДанныхРасширеннаяПодсказка" id="1376"/>
 							<Events>
@@ -4221,7 +4203,6 @@
 												<CheckBoxField name="НастройкаРМКРаботаВРежимеМедленногоСоединения" id="1855">
 													<DataPath>НастройкаРМК.РаботаВРежимеМедленногоСоединения</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкаРМКРаботаВРежимеМедленногоСоединенияКонтекстноеМеню" id="1856"/>
 													<ExtendedTooltip name="НастройкаРМКРаботаВРежимеМедленногоСоединенияРасширеннаяПодсказка" id="1857"/>
 													<Events>
@@ -4282,7 +4263,6 @@
 										</v8:item>
 									</ToolTip>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НастройкаРМКЗапретитьПробитиеЧекаБезРасчетаСкидокКонтекстноеМеню" id="1866"/>
 									<ExtendedTooltip name="НастройкаРМКЗапретитьПробитиеЧекаБезРасчетаСкидокРасширеннаяПодсказка" id="1867">
 										<Width>49</Width>
@@ -4784,7 +4764,7 @@
 																	</Title>
 																	<Group>Vertical</Group>
 																	<Behavior>Collapsible</Behavior>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<ExtendedTooltip name="ФормированиеЧекаРасширеннаяПодсказка" id="1097"/>
 																	<ChildItems>
 																		<CheckBoxField name="ТекущаяНастройкаРМКПечататьБумажныйЧек" id="1051">
@@ -4853,7 +4833,7 @@
 																	<Group>AlwaysHorizontal</Group>
 																	<Behavior>Collapsible</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<ExtendedTooltip name="СкидкиИОкруглениеРасширеннаяПодсказка" id="1073"/>
 																	<ChildItems>
 																		<InputField name="ТекущаяНастройкаРМКМаксимальныйПроцентРучнойСкидки" id="1098">
@@ -4945,7 +4925,7 @@
 																			<Group>Vertical</Group>
 																			<Behavior>Collapsible</Behavior>
 																			<Collapsed>true</Collapsed>
-																			<ControlRepresentation>Picture</ControlRepresentation>
+																			<ControlRepresentation>Button</ControlRepresentation>
 																			<ExtendedTooltip name="ШаблоныШтрихкодовРасширеннаяПодсказка" id="1084">
 																				<AutoMaxHeight>false</AutoMaxHeight>
 																			</ExtendedTooltip>
@@ -5044,7 +5024,7 @@
 																	<Group>AlwaysHorizontal</Group>
 																	<Behavior>Collapsible</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<ExtendedTooltip name="ГруппаНастроекИнтерфейсаРасширеннаяПодсказка" id="1102"/>
 																	<ChildItems>
 																		<RadioButtonField name="ТекущаяНастройкаРМКВидОтображения" id="1065">
@@ -5099,7 +5079,7 @@
 																	<Group>Vertical</Group>
 																	<Behavior>Collapsible</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<ExtendedTooltip name="ГруппаШаблоныШтрихкодовРасширеннаяПодсказка" id="1104">
 																		<AutoMaxWidth>false</AutoMaxWidth>
 																	</ExtendedTooltip>
@@ -5204,7 +5184,7 @@
 																	<Group>Vertical</Group>
 																	<Behavior>Collapsible</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<ExtendedTooltip name="ОсобенностиПродажиТоваровРасширеннаяПодсказка" id="1162"/>
 																	<ChildItems>
 																		<UsualGroup name="ГруппаНастройкиЕГАИС" id="1168">
@@ -5417,7 +5397,7 @@
 											<ExtendedTooltip name="НастройкиРМКПодсказкаРасширеннаяПодсказка" id="1018"/>
 										</LabelDecoration>
 										<Table name="НастройкиРМК" id="1019">
-											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>НастройкиРМК</DataPath>
 											<RowPictureDataPath>~НастройкиРМК.DefaultPicture</RowPictureDataPath>
@@ -5508,7 +5488,6 @@
 															<v8:content>Используется</v8:content>
 														</v8:item>
 													</Title>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НастройкиРМКНазначенаТекущемуРабочемуМестуКонтекстноеМеню" id="1039"/>
 													<ExtendedTooltip name="НастройкиРМКНазначенаТекущемуРабочемуМестуРасширеннаяПодсказка" id="1040"/>
 												</CheckBoxField>

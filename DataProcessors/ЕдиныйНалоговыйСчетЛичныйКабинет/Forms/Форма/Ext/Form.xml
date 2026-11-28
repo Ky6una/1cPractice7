@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -1700,6 +1700,7 @@
 																			<TitleHeight>2</TitleHeight>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаСальдоКНОПредставлениеТипаКНОКонтекстноеМеню" id="1521"/>
@@ -1716,6 +1717,7 @@
 																			<TitleHeight>2</TitleHeight>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаСальдоКНОВидНалогаКонтекстноеМеню" id="1524"/>
@@ -1736,6 +1738,7 @@
 																					<TitleHeight>2</TitleHeight>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаСальдоКНОЗначениеКБККонтекстноеМеню" id="1527"/>
 																					<ExtendedTooltip name="ТаблицаСальдоКНОЗначениеКБКРасширеннаяПодсказка" id="1528"/>
@@ -1745,6 +1748,7 @@
 																					<TitleHeight>2</TitleHeight>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<MaxWidth>25</MaxWidth>
 																					<Height>2</Height>
@@ -1763,6 +1767,7 @@
 																	<TitleHeight>2</TitleHeight>
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>18</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -1806,6 +1811,7 @@
 																			<TitleHeight>2</TitleHeight>
 																			<EditMode>EnterOnInput</EditMode>
 																			<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>18</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<Format>
@@ -1830,6 +1836,7 @@
 																			<HorizontalAlign>Right</HorizontalAlign>
 																			<EditMode>EnterOnInput</EditMode>
 																			<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>18</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<TextColor>#63738A</TextColor>
@@ -1844,6 +1851,7 @@
 																	<TitleHeight>2</TitleHeight>
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>18</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -1867,6 +1875,7 @@
 																	<TitleLocation>None</TitleLocation>
 																	<TitleHeight>2</TitleHeight>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ContextMenu name="ТаблицаСальдоКНООтступКонтекстноеМеню" id="1539"/>
 																	<ExtendedTooltip name="ТаблицаСальдоКНООтступРасширеннаяПодсказка" id="1540"/>
@@ -1979,6 +1988,7 @@
 																			<DataPath>ТаблицаСальдоКНО.ПредставлениеТипаКНО</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаСальдоКНОЗадолженностьПредставлениеТипаКНОКонтекстноеМеню" id="1719"/>
@@ -1994,6 +2004,7 @@
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаСальдоКНОЗадолженностьВидНалогаКонтекстноеМеню" id="1722"/>
@@ -2013,6 +2024,7 @@
 																					<DataPath>ТаблицаСальдоКНО.ЗначениеКБК</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаСальдоКНОЗадолженностьЗначениеКБККонтекстноеМеню" id="1727"/>
 																					<ExtendedTooltip name="ТаблицаСальдоКНОЗадолженностьЗначениеКБКРасширеннаяПодсказка" id="1728"/>
@@ -2021,6 +2033,7 @@
 																					<DataPath>ТаблицаСальдоКНО.ОписаниеКБК</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<MaxWidth>25</MaxWidth>
 																					<Height>2</Height>
@@ -2037,6 +2050,7 @@
 																<InputField name="ТаблицаСальдоКНОЗадолженностьСальдоКНО" id="2332">
 																	<DataPath>ТаблицаСальдоКНО.СальдоКНО</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -2059,6 +2073,7 @@
 																	<ReadOnly>true</ReadOnly>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ContextMenu name="ТаблицаСальдоКНОЗадолженностьОтступКонтекстноеМеню" id="1739"/>
 																	<ExtendedTooltip name="ТаблицаСальдоКНОЗадолженностьОтступРасширеннаяПодсказка" id="1740"/>
@@ -2171,6 +2186,7 @@
 																			<DataPath>ТаблицаПредстоящиеПлатежи.ВидНалога</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаПредстоящиеПлатежиВидНалогаКонтекстноеМеню" id="3136"/>
@@ -2184,6 +2200,7 @@
 																					<DataPath>ТаблицаПредстоящиеПлатежи.КБК</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ТаблицаПредстоящиеПлатежиКБККонтекстноеМеню" id="3091"/>
 																					<ExtendedTooltip name="ТаблицаПредстоящиеПлатежиКБКРасширеннаяПодсказка" id="3092"/>
 																				</InputField>
@@ -2194,6 +2211,7 @@
 																<InputField name="ТаблицаПредстоящиеПлатежиСрокУплаты" id="3087">
 																	<DataPath>ТаблицаПредстоящиеПлатежи.СрокУплаты</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Format>
 																		<v8:item>
 																			<v8:lang>ru</v8:lang>
@@ -2212,6 +2230,7 @@
 																<InputField name="ТаблицаПредстоящиеПлатежиСумма" id="3093">
 																	<DataPath>ТаблицаПредстоящиеПлатежи.Сумма</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<Format>
 																		<v8:item>
@@ -2234,12 +2253,14 @@
 																		<InputField name="ТаблицаПредстоящиеПлатежиКПП" id="3099">
 																			<DataPath>ТаблицаПредстоящиеПлатежи.КПП</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаПредстоящиеПлатежиКППКонтекстноеМеню" id="3100"/>
 																			<ExtendedTooltip name="ТаблицаПредстоящиеПлатежиКППРасширеннаяПодсказка" id="3101"/>
 																		</InputField>
 																		<InputField name="ТаблицаПредстоящиеПлатежиКодПоОКТМО" id="3102">
 																			<DataPath>ТаблицаПредстоящиеПлатежи.КодПоОКТМО</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаПредстоящиеПлатежиКодПоОКТМОКонтекстноеМеню" id="3103"/>
 																			<ExtendedTooltip name="ТаблицаПредстоящиеПлатежиКодПоОКТМОРасширеннаяПодсказка" id="3104"/>
 																		</InputField>
@@ -2260,6 +2281,7 @@
 																			<DataPath>ТаблицаПредстоящиеПлатежи.ОтчетныйПериод</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>7</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаПредстоящиеПлатежиОтчетныйПериодКонтекстноеМеню" id="3118"/>
@@ -2269,6 +2291,7 @@
 																			<DataPath>ТаблицаПредстоящиеПлатежи.ОтчетныйГод</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>3</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<Format>
@@ -2302,6 +2325,7 @@
 																			<DataPath>ТаблицаПредстоящиеПлатежи.ДокументИсточникКодНаименование</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаПредстоящиеПлатежиДокументИсточникКодНаименованиеКонтекстноеМеню" id="3106"/>
 																			<ExtendedTooltip name="ТаблицаПредстоящиеПлатежиДокументИсточникКодНаименованиеРасширеннаяПодсказка" id="3107"/>
 																		</InputField>
@@ -2313,6 +2337,7 @@
 																					<DataPath>ТаблицаПредстоящиеПлатежи.ДокументИсточникНомер</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ТаблицаПредстоящиеПлатежиДокументИсточникНомерКонтекстноеМеню" id="3112"/>
 																					<ExtendedTooltip name="ТаблицаПредстоящиеПлатежиДокументИсточникНомерРасширеннаяПодсказка" id="3113"/>
 																				</InputField>
@@ -2320,6 +2345,7 @@
 																					<DataPath>ТаблицаПредстоящиеПлатежи.ДокументИсточникДата</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ТаблицаПредстоящиеПлатежиДокументИсточникДатаКонтекстноеМеню" id="3109"/>
 																					<ExtendedTooltip name="ТаблицаПредстоящиеПлатежиДокументИсточникДатаРасширеннаяПодсказка" id="3110"/>
 																				</InputField>
@@ -2336,6 +2362,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ТаблицаПредстоящиеПлатежиНаименованиеФилиалаКонтекстноеМеню" id="3127"/>
 																	<ExtendedTooltip name="ТаблицаПредстоящиеПлатежиНаименованиеФилиалаРасширеннаяПодсказка" id="3128"/>
 																</InputField>
@@ -2348,6 +2375,7 @@
 																		<InputField name="ТаблицаПредстоящиеПлатежиИдентификаторЗаписи" id="3123">
 																			<DataPath>ТаблицаПредстоящиеПлатежи.ИдентификаторЗаписи</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаПредстоящиеПлатежиИдентификаторЗаписиКонтекстноеМеню" id="3124"/>
 																			<ExtendedTooltip name="ТаблицаПредстоящиеПлатежиИдентификаторЗаписиРасширеннаяПодсказка" id="3125"/>
 																		</InputField>
@@ -2357,6 +2385,7 @@
 																	<DataPath>ТаблицаПредстоящиеПлатежи.Отступ</DataPath>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ContextMenu name="ТаблицаПредстоящиеПлатежиОтступКонтекстноеМеню" id="3115"/>
 																	<ExtendedTooltip name="ТаблицаПредстоящиеПлатежиОтступРасширеннаяПодсказка" id="3116"/>
@@ -2380,7 +2409,7 @@
 															<Representation>List</Representation>
 															<CommandBarLocation>Top</CommandBarLocation>
 															<ReadOnly>true</ReadOnly>
-															<UseAlternationRowColor>true</UseAlternationRowColor>
+															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 															<AutoInsertNewRow>true</AutoInsertNewRow>
 															<EnableStartDrag>true</EnableStartDrag>
 															<EnableDrag>true</EnableDrag>
@@ -2468,6 +2497,7 @@
 																			<DataPath>ТаблицаЗарезервировано.ВидНалога</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<ContextMenu name="ТаблицаЗарезервированоВидНалогаКонтекстноеМеню" id="3217"/>
 																			<ExtendedTooltip name="ТаблицаЗарезервированоВидНалогаРасширеннаяПодсказка" id="3218"/>
@@ -2476,6 +2506,7 @@
 																			<DataPath>ТаблицаЗарезервировано.КБК</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаЗарезервированоКБККонтекстноеМеню" id="3169"/>
 																			<ExtendedTooltip name="ТаблицаЗарезервированоКБКРасширеннаяПодсказка" id="3170"/>
 																		</InputField>
@@ -2490,6 +2521,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>8</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -2510,6 +2542,7 @@
 																<InputField name="ТаблицаЗарезервированоСуммаОперации" id="3171">
 																	<DataPath>ТаблицаЗарезервировано.СуммаОперации</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>12</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -2533,12 +2566,14 @@
 																		<InputField name="ТаблицаЗарезервированоКПП" id="3177">
 																			<DataPath>ТаблицаЗарезервировано.КПП</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаЗарезервированоКППКонтекстноеМеню" id="3178"/>
 																			<ExtendedTooltip name="ТаблицаЗарезервированоКППРасширеннаяПодсказка" id="3179"/>
 																		</InputField>
 																		<InputField name="ТаблицаЗарезервированоКодПоОКТМО" id="3180">
 																			<DataPath>ТаблицаЗарезервировано.КодПоОКТМО</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаЗарезервированоКодПоОКТМОКонтекстноеМеню" id="3181"/>
 																			<ExtendedTooltip name="ТаблицаЗарезервированоКодПоОКТМОРасширеннаяПодсказка" id="3182"/>
 																		</InputField>
@@ -2559,6 +2594,7 @@
 																			<DataPath>ТаблицаЗарезервировано.ОтчетныйПериод</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>7</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаЗарезервированоОтчетныйПериодКонтекстноеМеню" id="3199"/>
@@ -2568,6 +2604,7 @@
 																			<DataPath>ТаблицаЗарезервировано.ОтчетныйГод</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>3</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<Format>
@@ -2607,6 +2644,7 @@
 																			<DataPath>ТаблицаЗарезервировано.ДокументИсточникКодНаименование</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаЗарезервированоДокументИсточникКодНаименованиеКонтекстноеМеню" id="3229"/>
 																			<ExtendedTooltip name="ТаблицаЗарезервированоДокументИсточникКодНаименованиеРасширеннаяПодсказка" id="3230"/>
 																		</InputField>
@@ -2630,6 +2668,7 @@
 																					<DataPath>ТаблицаЗарезервировано.ДокументИсточникНомер</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ТаблицаЗарезервированоДокументИсточникНомерКонтекстноеМеню" id="3190"/>
 																					<ExtendedTooltip name="ТаблицаЗарезервированоДокументИсточникНомерРасширеннаяПодсказка" id="3191"/>
 																				</InputField>
@@ -2637,6 +2676,7 @@
 																					<DataPath>ТаблицаЗарезервировано.ДокументИсточникДата</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ТаблицаЗарезервированоДокументИсточникДатаКонтекстноеМеню" id="3187"/>
 																					<ExtendedTooltip name="ТаблицаЗарезервированоДокументИсточникДатаРасширеннаяПодсказка" id="3188"/>
 																				</InputField>
@@ -2653,6 +2693,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ТаблицаЗарезервированоНаименованиеФилиалаКонтекстноеМеню" id="3208"/>
 																	<ExtendedTooltip name="ТаблицаЗарезервированоНаименованиеФилиалаРасширеннаяПодсказка" id="3209"/>
 																</InputField>
@@ -2665,6 +2706,7 @@
 																		<InputField name="ТаблицаЗарезервированоИдентификаторЗаписи" id="3204">
 																			<DataPath>ТаблицаЗарезервировано.ИдентификаторЗаписи</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаЗарезервированоИдентификаторЗаписиКонтекстноеМеню" id="3205"/>
 																			<ExtendedTooltip name="ТаблицаЗарезервированоИдентификаторЗаписиРасширеннаяПодсказка" id="3206"/>
 																		</InputField>
@@ -2675,6 +2717,7 @@
 																	<ReadOnly>true</ReadOnly>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ContextMenu name="ТаблицаЗарезервированоОтступКонтекстноеМеню" id="3193"/>
 																	<ExtendedTooltip name="ТаблицаЗарезервированоОтступРасширеннаяПодсказка" id="3194"/>
@@ -2782,6 +2825,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>8</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -2805,6 +2849,7 @@
 																		<InputField name="ТаблицаОперацииЕНПТипОперацииРасшифровка" id="3604">
 																			<DataPath>ТаблицаОперацииЕНП.ТипОперацииРасшифровка</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаОперацииЕНПТипОперацииРасшифровкаКонтекстноеМеню" id="3605"/>
 																			<ExtendedTooltip name="ТаблицаОперацииЕНПТипОперацииРасшифровкаРасширеннаяПодсказка" id="3606"/>
@@ -2813,6 +2858,7 @@
 																			<DataPath>ТаблицаОперацииЕНП.Сторнировано</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -2827,6 +2873,7 @@
 																			<DataPath>ТаблицаОперацииЕНП.Сторно</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -2842,6 +2889,7 @@
 																<InputField name="ТаблицаОперацииЕНПСумма" id="1351">
 																	<DataPath>ТаблицаОперацииЕНП.Сумма</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>12</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -2879,6 +2927,7 @@
 																			<DataPath>ТаблицаОперацииЕНП.ВидНалога</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаОперацииЕНПВидНалогаКонтекстноеМеню" id="2785"/>
 																			<ExtendedTooltip name="ТаблицаОперацииЕНПВидНалогаРасширеннаяПодсказка" id="2786"/>
 																		</InputField>
@@ -2886,6 +2935,7 @@
 																			<DataPath>ТаблицаОперацииЕНП.КБК</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаОперацииЕНПКБККонтекстноеМеню" id="1349"/>
 																			<ExtendedTooltip name="ТаблицаОперацииЕНПКБКРасширеннаяПодсказка" id="1350"/>
@@ -2910,6 +2960,7 @@
 																		<InputField name="ТаблицаОперацииЕНПКПП" id="1357">
 																			<DataPath>ТаблицаОперацииЕНП.КПП</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаОперацииЕНПКППКонтекстноеМеню" id="1358"/>
 																			<ExtendedTooltip name="ТаблицаОперацииЕНПКППРасширеннаяПодсказка" id="1359"/>
 																		</InputField>
@@ -2922,6 +2973,7 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаОперацииЕНПКодПоОКТМОКонтекстноеМеню" id="1361"/>
 																			<ExtendedTooltip name="ТаблицаОперацииЕНПКодПоОКТМОРасширеннаяПодсказка" id="1362"/>
@@ -2943,6 +2995,7 @@
 																			<DataPath>ТаблицаОперацииЕНП.ОтчетныйПериод</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>7</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаОперацииЕНПОтчетныйПериодКонтекстноеМеню" id="2375"/>
@@ -2952,6 +3005,7 @@
 																			<DataPath>ТаблицаОперацииЕНП.ОтчетныйГод</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>3</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<Format>
@@ -2975,6 +3029,7 @@
 																	<DataPath>ТаблицаОперацииЕНП.ТретьеЛицоИНН</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="ТаблицаОперацииЕНПТретьеЛицоИННКонтекстноеМеню" id="1364"/>
 																	<ExtendedTooltip name="ТаблицаОперацииЕНПТретьеЛицоИННРасширеннаяПодсказка" id="1365"/>
@@ -2999,6 +3054,7 @@
 																			<DataPath>ТаблицаОперацииЕНП.ДокументИсточник</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаОперацииЕНПДокументИсточникКонтекстноеМеню" id="1367"/>
 																			<ExtendedTooltip name="ТаблицаОперацииЕНПДокументИсточникРасширеннаяПодсказка" id="1368"/>
 																		</InputField>
@@ -3022,6 +3078,7 @@
 																					<DataPath>ТаблицаОперацииЕНП.ДокументИсточникНомер</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ТаблицаОперацииЕНПДокументИсточникНомерКонтекстноеМеню" id="1373"/>
 																					<ExtendedTooltip name="ТаблицаОперацииЕНПДокументИсточникНомерРасширеннаяПодсказка" id="1374"/>
 																				</InputField>
@@ -3029,6 +3086,7 @@
 																					<DataPath>ТаблицаОперацииЕНП.ДокументИсточникДата</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Format>
 																						<v8:item>
 																							<v8:lang>ru</v8:lang>
@@ -3057,6 +3115,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ТаблицаОперацииЕНПНаименованиеФилиалаКонтекстноеМеню" id="2412"/>
 																	<ExtendedTooltip name="ТаблицаОперацииЕНПНаименованиеФилиалаРасширеннаяПодсказка" id="2413"/>
 																</InputField>
@@ -3070,6 +3129,7 @@
 																		<InputField name="ТаблицаОперацииЕНПИдентификаторЗаписи" id="2380">
 																			<DataPath>ТаблицаОперацииЕНП.ИдентификаторЗаписи</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаОперацииЕНПИдентификаторЗаписиКонтекстноеМеню" id="2381"/>
 																			<ExtendedTooltip name="ТаблицаОперацииЕНПИдентификаторЗаписиРасширеннаяПодсказка" id="2382"/>
@@ -3077,12 +3137,14 @@
 																		<InputField name="ТаблицаОперацииЕНПИдентификаторЗаписиРасшифровки" id="3463">
 																			<DataPath>ТаблицаОперацииЕНП.ИдентификаторЗаписиРасшифровки</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаОперацииЕНПИдентификаторЗаписиРасшифровкиКонтекстноеМеню" id="3464"/>
 																			<ExtendedTooltip name="ТаблицаОперацииЕНПИдентификаторЗаписиРасшифровкиРасширеннаяПодсказка" id="3465"/>
 																		</InputField>
 																		<InputField name="ТаблицаОперацииЕНПИдентификаторОперации" id="3466">
 																			<DataPath>ТаблицаОперацииЕНП.ИдентификаторОперации</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаОперацииЕНПИдентификаторОперацииКонтекстноеМеню" id="3467"/>
 																			<ExtendedTooltip name="ТаблицаОперацииЕНПИдентификаторОперацииРасширеннаяПодсказка" id="3468"/>
 																		</InputField>
@@ -3093,6 +3155,7 @@
 																	<ReadOnly>true</ReadOnly>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ContextMenu name="ТаблицаОперацииЕНПОтступКонтекстноеМеню" id="1379"/>
 																	<ExtendedTooltip name="ТаблицаОперацииЕНПОтступРасширеннаяПодсказка" id="1380"/>
@@ -3197,6 +3260,7 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
 																		<v8:item>
@@ -3223,6 +3287,7 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<Format>
 																		<v8:item>
@@ -3249,6 +3314,7 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<Format>
 																		<v8:item>
@@ -3275,6 +3341,7 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<Format>
 																		<v8:item>
@@ -3301,6 +3368,7 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<Format>
 																		<v8:item>
@@ -3327,6 +3395,7 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<Format>
 																		<v8:item>
@@ -3353,6 +3422,7 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<Format>
 																		<v8:item>
@@ -3375,6 +3445,7 @@
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
 																	<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ContextMenu name="ТаблицаИсторияЕНСОтступКонтекстноеМеню" id="3020"/>
 																	<ExtendedTooltip name="ТаблицаИсторияЕНСОтступРасширеннаяПодсказка" id="3021"/>
@@ -3483,6 +3554,7 @@
 																			<DataPath>ТаблицаПроцедурыВзыскания.ДокументОснованиеКодНаименование</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>40</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаПроцедурыВзысканияДокументОснованиеКодНаименованиеКонтекстноеМеню" id="3044"/>
@@ -3497,6 +3569,7 @@
 																					<DataPath>ТаблицаПроцедурыВзыскания.ДокументОснованиеНомер</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПроцедурыВзысканияДокументОснованиеНомерКонтекстноеМеню" id="3047"/>
 																					<ExtendedTooltip name="ТаблицаПроцедурыВзысканияДокументОснованиеНомерРасширеннаяПодсказка" id="3048"/>
@@ -3505,6 +3578,7 @@
 																					<DataPath>ТаблицаПроцедурыВзыскания.ДокументОснованиеДата</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<Format>
 																						<v8:item>
@@ -3534,6 +3608,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>12</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -3560,6 +3635,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="ТаблицаПроцедурыВзысканияДатаПогашенияЗадолженностиКонтекстноеМеню" id="3035"/>
 																	<ExtendedTooltip name="ТаблицаПроцедурыВзысканияДатаПогашенияЗадолженностиРасширеннаяПодсказка" id="3036"/>
@@ -3569,6 +3645,7 @@
 																	<ReadOnly>true</ReadOnly>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ТаблицаПроцедурыВзысканияОтступКонтекстноеМеню" id="3053"/>
 																	<ExtendedTooltip name="ТаблицаПроцедурыВзысканияОтступРасширеннаяПодсказка" id="3054"/>
 																</InputField>
@@ -3764,6 +3841,7 @@
 																<InputField name="ТаблицаПлатежиДатаОперации" id="2508">
 																	<DataPath>ТаблицаПлатежи.ДатаОперации</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>8</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -3799,6 +3877,7 @@
 																					<DataPath>ТаблицаПлатежи.ТекстПоДаннымФНС</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>11</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПлатежиТекстПоДаннымФНСКонтекстноеМеню" id="2584"/>
@@ -3808,6 +3887,7 @@
 																					<DataPath>ТаблицаПлатежи.ТекстПоДаннымУчета</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>11</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПлатежиТекстПоДаннымУчетаКонтекстноеМеню" id="2587"/>
@@ -3817,6 +3897,7 @@
 																					<DataPath>ТаблицаПлатежи.ТекстРасхождение</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>11</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПлатежиТекстРасхождениеКонтекстноеМеню" id="2590"/>
@@ -3831,6 +3912,7 @@
 																					<DataPath>ТаблицаПлатежи.Сумма</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПлатежиСуммаКонтекстноеМеню" id="2518"/>
@@ -3840,6 +3922,7 @@
 																					<DataPath>ТаблицаПлатежи.ДокументОтраженияВУчетеСумма</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПлатежиДокументОтраженияВУчетеСуммаКонтекстноеМеню" id="2601"/>
@@ -3849,6 +3932,7 @@
 																					<DataPath>ТаблицаПлатежи.ДокументОтраженияВУчетеРазница</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<TextColor>style:SpecialTextColor</TextColor>
@@ -3882,6 +3966,7 @@
 																					<DataPath>ТаблицаПлатежи.ДокументИсточник</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>30</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПлатежиДокументИсточникКонтекстноеМеню" id="2533"/>
@@ -3893,6 +3978,9 @@
 																					<CellHyperlink>true</CellHyperlink>
 																					<ShowInHeader>false</ShowInHeader>
 																					<ShowInFooter>false</ShowInFooter>
+																					<AutoEditMode>true</AutoEditMode>
+																					<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																					<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																					<Width>30</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПлатежиДокументИсточникГиперссылкаКонтекстноеМеню" id="2961"/>
@@ -3904,6 +3992,7 @@
 																			<DataPath>ТаблицаПлатежи.ДокументИсточникПредставление</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>30</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаПлатежиДокументИсточникПредставлениеКонтекстноеМеню" id="2622"/>
@@ -3915,6 +4004,7 @@
 																	<DataPath>ТаблицаПлатежи.Отступ</DataPath>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ContextMenu name="ТаблицаПлатежиОтступКонтекстноеМеню" id="2542"/>
 																	<ExtendedTooltip name="ТаблицаПлатежиОтступРасширеннаяПодсказка" id="2543"/>
@@ -4117,6 +4207,7 @@
 																<InputField name="ТаблицаОтчетыДатаОперации" id="2698">
 																	<DataPath>ТаблицаОтчеты.ДатаОперации</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>8</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -4148,6 +4239,7 @@
 																			<DataPath>ТаблицаОтчеты.ТипОперации</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаОтчетыТипОперацииКонтекстноеМеню" id="2735"/>
 																			<ExtendedTooltip name="ТаблицаОтчетыТипОперацииРасширеннаяПодсказка" id="2736"/>
 																		</InputField>
@@ -4155,6 +4247,7 @@
 																			<DataPath>ТаблицаОтчеты.Сторно</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -4169,6 +4262,7 @@
 																			<DataPath>ТаблицаОтчеты.Сторнировано</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -4206,6 +4300,7 @@
 																					<DataPath>ТаблицаОтчеты.ТекстПоДаннымФНС</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>11</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаОтчетыТекстПоДаннымФНСКонтекстноеМеню" id="2909"/>
@@ -4215,6 +4310,7 @@
 																					<DataPath>ТаблицаОтчеты.ТекстПоДаннымУчета</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>11</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаОтчетыТекстПоДаннымУчетаКонтекстноеМеню" id="2912"/>
@@ -4224,6 +4320,7 @@
 																					<DataPath>ТаблицаОтчеты.ТекстРасхождение</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>11</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаОтчетыТекстРасхождениеКонтекстноеМеню" id="2915"/>
@@ -4245,6 +4342,7 @@
 																					<DataPath>ТаблицаОтчеты.Сумма</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаОтчетыСуммаКонтекстноеМеню" id="2705"/>
@@ -4254,6 +4352,7 @@
 																					<DataPath>ТаблицаОтчеты.ДокументРегОтчСумма</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ТаблицаОтчетыДокументРегОтчСуммаКонтекстноеМеню" id="2920"/>
 																					<ExtendedTooltip name="ТаблицаОтчетыДокументРегОтчСуммаРасширеннаяПодсказка" id="2921"/>
 																				</InputField>
@@ -4261,6 +4360,7 @@
 																					<DataPath>ТаблицаОтчеты.ДокументРегОтчРазница</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<TextColor>style:SpecialTextColor</TextColor>
 																					<ContextMenu name="ТаблицаОтчетыДокументРегОтчРазницаКонтекстноеМеню" id="2923"/>
 																					<ExtendedTooltip name="ТаблицаОтчетыДокументРегОтчРазницаРасширеннаяПодсказка" id="2924"/>
@@ -4283,6 +4383,7 @@
 																			<DataPath>ТаблицаОтчеты.ВидНалога</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаОтчетыВидНалогаКонтекстноеМеню" id="2788"/>
 																			<ExtendedTooltip name="ТаблицаОтчетыВидНалогаРасширеннаяПодсказка" id="2789"/>
@@ -4291,6 +4392,7 @@
 																			<DataPath>ТаблицаОтчеты.КБК</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаОтчетыКБККонтекстноеМеню" id="2702"/>
 																			<ExtendedTooltip name="ТаблицаОтчетыКБКРасширеннаяПодсказка" id="2703"/>
@@ -4300,6 +4402,7 @@
 																<InputField name="ТаблицаОтчетыСрокУплаты" id="3233">
 																	<DataPath>ТаблицаОтчеты.СрокУплаты</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>8</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -4332,6 +4435,7 @@
 																			<DataPath>ТаблицаОтчеты.ОтчетныйПериод</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаОтчетыОтчетныйПериодКонтекстноеМеню" id="2741"/>
 																			<ExtendedTooltip name="ТаблицаОтчетыОтчетныйПериодРасширеннаяПодсказка" id="2742"/>
 																		</InputField>
@@ -4339,6 +4443,7 @@
 																			<DataPath>ТаблицаОтчеты.ОтчетныйГод</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -4375,6 +4480,7 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаОтчетыДокументИсточникКонтекстноеМеню" id="2720"/>
 																			<ExtendedTooltip name="ТаблицаОтчетыДокументИсточникРасширеннаяПодсказка" id="2721"/>
@@ -4389,6 +4495,9 @@
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<ContextMenu name="ТаблицаОтчетыДокументИсточникГиперссылкаКонтекстноеМеню" id="2972"/>
 																			<ExtendedTooltip name="ТаблицаОтчетыДокументИсточникГиперссылкаРасширеннаяПодсказка" id="2973"/>
 																		</InputField>
@@ -4401,6 +4510,7 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаОтчетыДокументИсточникНеНайденоКонтекстноеМеню" id="3461"/>
 																			<ExtendedTooltip name="ТаблицаОтчетыДокументИсточникНеНайденоРасширеннаяПодсказка" id="3462"/>
 																		</InputField>
@@ -4410,6 +4520,7 @@
 																	<DataPath>ТаблицаОтчеты.Отступ</DataPath>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ContextMenu name="ТаблицаОтчетыОтступКонтекстноеМеню" id="2732"/>
 																	<ExtendedTooltip name="ТаблицаОтчетыОтступРасширеннаяПодсказка" id="2733"/>
@@ -4615,6 +4726,7 @@
 																		<InputField name="ТаблицаНачисленияСрокУплаты" id="2860">
 																			<DataPath>ТаблицаНачисления.СрокУплаты</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<Format>
@@ -4636,6 +4748,7 @@
 																			<DataPath>ТаблицаНачисления.ПредстоящийПлатеж</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Format>
 																				<v8:item>
 																					<v8:lang>ru</v8:lang>
@@ -4662,6 +4775,7 @@
 																			<DataPath>ТаблицаНачисления.ВидНалоговогоОбязательства</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаНачисленияВидНалоговогоОбязательстваКонтекстноеМеню" id="3470"/>
@@ -4671,6 +4785,7 @@
 																			<DataPath>ТаблицаНачисления.ПредставлениеКБК</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаНачисленияПредставлениеКБККонтекстноеМеню" id="3473"/>
@@ -4681,6 +4796,9 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаНачисленияПредставлениеКБКГиперссылкаКонтекстноеМеню" id="3476"/>
@@ -4690,6 +4808,7 @@
 																			<DataPath>ТаблицаНачисления.Примечание</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаНачисленияПримечаниеКонтекстноеМеню" id="3479"/>
@@ -4715,6 +4834,7 @@
 																					<DataPath>ТаблицаНачисления.ТекстПоДаннымФНС</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<ContextMenu name="ТаблицаНачисленияТекстПоДаннымФНСКонтекстноеМеню" id="2930"/>
 																					<ExtendedTooltip name="ТаблицаНачисленияТекстПоДаннымФНСРасширеннаяПодсказка" id="2931"/>
@@ -4723,6 +4843,7 @@
 																					<DataPath>ТаблицаНачисления.ТекстПоДаннымУчета</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<ContextMenu name="ТаблицаНачисленияТекстПоДаннымУчетаКонтекстноеМеню" id="2933"/>
 																					<ExtendedTooltip name="ТаблицаНачисленияТекстПоДаннымУчетаРасширеннаяПодсказка" id="2934"/>
@@ -4731,6 +4852,7 @@
 																					<DataPath>ТаблицаНачисления.ТекстРасхождение</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<ContextMenu name="ТаблицаНачисленияТекстРасхождениеКонтекстноеМеню" id="2936"/>
 																					<ExtendedTooltip name="ТаблицаНачисленияТекстРасхождениеРасширеннаяПодсказка" id="2937"/>
@@ -4744,6 +4866,7 @@
 																					<DataPath>ТаблицаНачисления.СуммаФНС</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаНачисленияСуммаФНСКонтекстноеМеню" id="2890"/>
@@ -4753,6 +4876,7 @@
 																					<DataPath>ТаблицаНачисления.СуммаУчет</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<ContextMenu name="ТаблицаНачисленияСуммаУчетКонтекстноеМеню" id="2941"/>
 																					<ExtendedTooltip name="ТаблицаНачисленияСуммаУчетРасширеннаяПодсказка" id="2942"/>
@@ -4761,6 +4885,7 @@
 																					<DataPath>ТаблицаНачисления.СуммаРасхождение</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<TextColor>style:SpecialTextColor</TextColor>
 																					<ContextMenu name="ТаблицаНачисленияСуммаРасхождениеКонтекстноеМеню" id="2944"/>
@@ -4790,6 +4915,7 @@
 																			<DataPath>ТаблицаНачисления.ПредставлениеОснованияФНС</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаНачисленияПредставлениеОснованияФНСКонтекстноеМеню" id="3482"/>
 																			<ExtendedTooltip name="ТаблицаНачисленияПредставлениеОснованияФНСРасширеннаяПодсказка" id="3483"/>
 																		</InputField>
@@ -4798,6 +4924,9 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<ContextMenu name="ТаблицаНачисленияПредставлениеОснованияФНСГиперссылкаКонтекстноеМеню" id="3485"/>
 																			<ExtendedTooltip name="ТаблицаНачисленияПредставлениеОснованияФНСГиперссылкаРасширеннаяПодсказка" id="3486"/>
 																		</InputField>
@@ -4806,6 +4935,9 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<ContextMenu name="ТаблицаНачисленияПредставлениеОснованияУчетГиперссылкаКонтекстноеМеню" id="3488"/>
 																			<ExtendedTooltip name="ТаблицаНачисленияПредставлениеОснованияУчетГиперссылкаРасширеннаяПодсказка" id="3489"/>
 																		</InputField>
@@ -4814,6 +4946,9 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<TextColor>style:ГиперссылкаЦвет</TextColor>
 																			<ContextMenu name="ТаблицаНачисленияТекстОтразитьВУчетеКонтекстноеМеню" id="3612"/>
 																			<ExtendedTooltip name="ТаблицаНачисленияТекстОтразитьВУчетеРасширеннаяПодсказка" id="3613"/>
@@ -4824,6 +4959,7 @@
 																	<DataPath>ТаблицаНачисления.Отступ</DataPath>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ContextMenu name="ТаблицаНачисленияОтступКонтекстноеМеню" id="2879"/>
 																	<ExtendedTooltip name="ТаблицаНачисленияОтступРасширеннаяПодсказка" id="2880"/>
@@ -5020,6 +5156,7 @@
 																<InputField name="ТаблицаПениШтрафыДата" id="3490">
 																	<DataPath>ТаблицаПениШтрафы.Дата</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>8</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Format>
@@ -5051,6 +5188,7 @@
 																			<DataPath>ТаблицаПениШтрафы.ВидНалоговогоОбязательства</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаПениШтрафыВидНалоговогоОбязательстваКонтекстноеМеню" id="3494"/>
@@ -5060,6 +5198,7 @@
 																			<DataPath>ТаблицаПениШтрафы.ПредставлениеКБК</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаПениШтрафыПредставлениеКБККонтекстноеМеню" id="3497"/>
@@ -5070,6 +5209,9 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<Width>35</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="ТаблицаПениШтрафыПредставлениеКБКГиперссылкаКонтекстноеМеню" id="3500"/>
@@ -5095,6 +5237,7 @@
 																					<DataPath>ТаблицаПениШтрафы.ТекстПоДаннымФНС</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПениШтрафыТекстПоДаннымФНСКонтекстноеМеню" id="3322"/>
@@ -5104,6 +5247,7 @@
 																					<DataPath>ТаблицаПениШтрафы.ТекстПоДаннымУчета</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПениШтрафыТекстПоДаннымУчетаКонтекстноеМеню" id="3325"/>
@@ -5113,6 +5257,7 @@
 																					<DataPath>ТаблицаПениШтрафы.ТекстРасхождение</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПениШтрафыТекстРасхождениеКонтекстноеМеню" id="3328"/>
@@ -5127,6 +5272,7 @@
 																					<DataPath>ТаблицаПениШтрафы.СуммаФНС</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПениШтрафыСуммаФНСКонтекстноеМеню" id="3313"/>
@@ -5136,6 +5282,7 @@
 																					<DataPath>ТаблицаПениШтрафы.СуммаУчет</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="ТаблицаПениШтрафыСуммаУчетКонтекстноеМеню" id="3331"/>
@@ -5145,6 +5292,7 @@
 																					<DataPath>ТаблицаПениШтрафы.СуммаРасхождение</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<TextColor>style:SpecialTextColor</TextColor>
@@ -5169,6 +5317,7 @@
 																			<DataPath>ТаблицаПениШтрафы.ПредставлениеОснованияФНС</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ТаблицаПениШтрафыПредставлениеОснованияФНСКонтекстноеМеню" id="3503"/>
 																			<ExtendedTooltip name="ТаблицаПениШтрафыПредставлениеОснованияФНСРасширеннаяПодсказка" id="3504"/>
 																		</InputField>
@@ -5177,6 +5326,9 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<ContextMenu name="ТаблицаПениШтрафыПредставлениеОснованияФНСГиперссылкаКонтекстноеМеню" id="3506"/>
 																			<ExtendedTooltip name="ТаблицаПениШтрафыПредставлениеОснованияФНСГиперссылкаРасширеннаяПодсказка" id="3507"/>
 																		</InputField>
@@ -5185,6 +5337,9 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<ContextMenu name="ТаблицаПениШтрафыПредставлениеОснованияУчетГиперссылкаКонтекстноеМеню" id="3509"/>
 																			<ExtendedTooltip name="ТаблицаПениШтрафыПредставлениеОснованияУчетГиперссылкаРасширеннаяПодсказка" id="3510"/>
 																		</InputField>
@@ -5193,6 +5348,9 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
 																			<ShowInHeader>false</ShowInHeader>
+																			<AutoEditMode>true</AutoEditMode>
+																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<TextColor>style:ГиперссылкаЦвет</TextColor>
 																			<ContextMenu name="ТаблицаПениШтрафыТекстОтразитьВУчетеКонтекстноеМеню" id="3615"/>
 																			<ExtendedTooltip name="ТаблицаПениШтрафыТекстОтразитьВУчетеРасширеннаяПодсказка" id="3616"/>
@@ -5204,6 +5362,7 @@
 																	<ReadOnly>true</ReadOnly>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>true</HorizontalStretch>
 																	<ContextMenu name="ТаблицаПениШтрафыОтступКонтекстноеМеню" id="3316"/>
 																	<ExtendedTooltip name="ТаблицаПениШтрафыОтступРасширеннаяПодсказка" id="3317"/>

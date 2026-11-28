@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -8,6 +8,7 @@
 	</Title>
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>Bottom</CommandBarLocation>
+	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -102,7 +103,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИскатьПоАртикулуКонтекстноеМеню" id="7"/>
 					<ExtendedTooltip name="ИскатьПоАртикулуРасширеннаяПодсказка" id="8"/>
 				</CheckBoxField>
@@ -115,7 +115,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИскатьПоКодуКонтекстноеМеню" id="10"/>
 					<ExtendedTooltip name="ИскатьПоКодуРасширеннаяПодсказка" id="11"/>
 				</CheckBoxField>
@@ -128,7 +127,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИскатьПоШтрихкодуКонтекстноеМеню" id="13"/>
 					<ExtendedTooltip name="ИскатьПоШтрихкодуРасширеннаяПодсказка" id="14"/>
 				</CheckBoxField>
@@ -147,7 +145,6 @@
 						<CheckBoxField name="ИскатьПоДополнительномуРеквизиту" id="17">
 							<DataPath>ИскатьПоДополнительномуРеквизиту</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИскатьПоДополнительномуРеквизитуКонтекстноеМеню" id="18"/>
 							<ExtendedTooltip name="ИскатьПоДополнительномуРеквизитуРасширеннаяПодсказка" id="19"/>
 							<Events>
@@ -196,7 +193,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИскатьПоНаименованиюКонтекстноеМеню" id="29"/>
 					<ExtendedTooltip name="ИскатьПоНаименованиюРасширеннаяПодсказка" id="30"/>
 				</CheckBoxField>
@@ -214,7 +210,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИскатьПоНаименованиюЛевойЧастиКонтекстноеМеню" id="35"/>
 					<ExtendedTooltip name="ИскатьПоНаименованиюЛевойЧастиРасширеннаяПодсказка" id="36"/>
 				</CheckBoxField>
@@ -241,7 +236,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИскатьПоНаименованиюПолномуКонтекстноеМеню" id="40"/>
 					<ExtendedTooltip name="ИскатьПоНаименованиюПолномуРасширеннаяПодсказка" id="41"/>
 				</CheckBoxField>
@@ -259,7 +253,6 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИскатьПоНаименованиюПолномуЛевойЧастиКонтекстноеМеню" id="46"/>
 					<ExtendedTooltip name="ИскатьПоНаименованиюПолномуЛевойЧастиРасширеннаяПодсказка" id="47"/>
 				</CheckBoxField>

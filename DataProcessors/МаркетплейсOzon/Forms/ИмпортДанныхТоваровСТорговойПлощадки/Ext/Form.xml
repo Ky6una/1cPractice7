@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -14,6 +14,7 @@
 	<AutoTitle>false</AutoTitle>
 	<AutoURL>false</AutoURL>
 	<CommandBarLocation>Bottom</CommandBarLocation>
+	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -105,7 +106,7 @@
 											<v8:content>Даша (ассистент 1C)</v8:content>
 										</v8:item>
 									</CollapsedRepresentationTitle>
-									<ControlRepresentation>Picture</ControlRepresentation>
+									<ControlRepresentation>Button</ControlRepresentation>
 									<Representation>None</Representation>
 									<ExtendedTooltip name="Группа44РасширеннаяПодсказка" id="640"/>
 									<ChildItems>
@@ -283,7 +284,6 @@
 									<DataPath>ЗагрузитьИзображения</DataPath>
 									<Visible>false</Visible>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗагрузитьИзображенияКонтекстноеМеню" id="476"/>
 									<ExtendedTooltip name="ЗагрузитьИзображенияРасширеннаяПодсказка" id="477"/>
 								</CheckBoxField>
@@ -320,7 +320,6 @@
 										</v8:item>
 									</ToolTip>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗагрузитьЦеныПродажиКонтекстноеМеню" id="200"/>
 									<ExtendedTooltip name="ЗагрузитьЦеныПродажиРасширеннаяПодсказка" id="201">
 										<AutoMaxWidth>false</AutoMaxWidth>
@@ -492,7 +491,7 @@
 				</v8:item>
 			</CollapsedRepresentationTitle>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаИмпортДанныхРасширеннаяПодсказка" id="155"/>
 			<ChildItems>
@@ -1072,6 +1071,7 @@
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ИмпортируемыеТоварыВариантЗагрузкиКонтекстноеМеню" id="280"/>
@@ -1083,7 +1083,7 @@
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
 									<ShowInFooter>false</ShowInFooter>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИмпортируемыеТоварыПометкаКонтекстноеМеню" id="219"/>
 									<ExtendedTooltip name="ИмпортируемыеТоварыПометкаРасширеннаяПодсказка" id="220"/>
 									<Events>
@@ -1135,6 +1135,7 @@
 													<TitleFont ref="style:NormalTextFont" kind="StyleItem" scale="100"/>
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>1</Width>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>1</MaxWidth>
@@ -1160,6 +1161,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>30</Width>
 													<ContextMenu name="ИмпортируемыеТоварыПредставлениеОбъектаМаркетплейсаКонтекстноеМеню" id="72"/>
 													<ExtendedTooltip name="ИмпортируемыеТоварыПредставлениеОбъектаМаркетплейсаРасширеннаяПодсказка" id="73"/>
@@ -1211,6 +1213,9 @@
 													<HorizontalAlign>Left</HorizontalAlign>
 													<EditMode>EnterOnInput</EditMode>
 													<CellHyperlink>true</CellHyperlink>
+													<AutoEditMode>true</AutoEditMode>
+													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>10</Width>
 													<ContextMenu name="ИмпортируемыеТоварыИдентификаторОбъектаМаркетплейсаКонтекстноеМеню" id="66"/>
 													<ExtendedTooltip name="ИмпортируемыеТоварыИдентификаторОбъектаМаркетплейсаРасширеннаяПодсказка" id="67"/>
@@ -1234,6 +1239,9 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<CellHyperlink>true</CellHyperlink>
+															<AutoEditMode>true</AutoEditMode>
+															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>10</Width>
 															<ContextMenu name="ИмпортируемыеТоварыНаименованиеКатегорииМаркетплейсаКонтекстноеМеню" id="90"/>
 															<ExtendedTooltip name="ИмпортируемыеТоварыНаименованиеКатегорииМаркетплейсаРасширеннаяПодсказка" id="91"/>
@@ -1242,6 +1250,7 @@
 															<DataPath>ИмпортируемыеТовары.ИдентификаторКатегорииМаркетплейса</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<ContextMenu name="ИмпортируемыеТоварыИдентификаторКатегорииМаркетплейсаКонтекстноеМеню" id="87"/>
 															<ExtendedTooltip name="ИмпортируемыеТоварыИдентификаторКатегорииМаркетплейсаРасширеннаяПодсказка" id="88"/>
@@ -1269,6 +1278,7 @@
 											<DataPath>ИмпортируемыеТовары.Статус</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ИмпортируемыеТоварыСтатусКонтекстноеМеню" id="69"/>
 											<ExtendedTooltip name="ИмпортируемыеТоварыСтатусРасширеннаяПодсказка" id="70"/>
@@ -1279,6 +1289,7 @@
 												<xr:Common>false</xr:Common>
 											</UserVisible>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<TextColor>style:ТекстЗапрещеннойЯчейкиЦвет</TextColor>
 											<ContextMenu name="ИмпортируемыеТоварыСостояниеКонтекстноеМеню" id="456"/>
@@ -1331,6 +1342,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>25</Width>
 													<ContextMenu name="ИмпортируемыеТоварыНаименованиеОбъектаМаркетплейсаКонтекстноеМеню" id="75"/>
 													<ExtendedTooltip name="ИмпортируемыеТоварыНаименованиеОбъектаМаркетплейсаРасширеннаяПодсказка" id="76"/>
@@ -1347,6 +1359,7 @@
 														<InputField name="ИмпортируемыеТоварыНоменклатура" id="77">
 															<DataPath>ИмпортируемыеТовары.Номенклатура</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>30</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<AutoChoiceIncomplete>false</AutoChoiceIncomplete>
@@ -1365,6 +1378,7 @@
 																<InputField name="ИмпортируемыеТоварыХарактеристика" id="80">
 																	<DataPath>ИмпортируемыеТовары.Характеристика</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>30</Width>
 																	<AutoMaxWidth>false</AutoMaxWidth>
 																	<AutoChoiceIncomplete>false</AutoChoiceIncomplete>
@@ -1396,7 +1410,7 @@
 																		</v8:item>
 																	</ToolTip>
 																	<EditMode>EnterOnInput</EditMode>
-																	<CheckBoxType>Auto</CheckBoxType>
+																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ИмпортируемыеТоварыСоздатьХарактеристикуКонтекстноеМеню" id="704"/>
 																	<ExtendedTooltip name="ИмпортируемыеТоварыСоздатьХарактеристикуРасширеннаяПодсказка" id="705"/>
 																	<Events>
@@ -1423,6 +1437,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>15</Width>
 															<AutoChoiceIncomplete>false</AutoChoiceIncomplete>
 															<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
@@ -1439,6 +1454,7 @@
 														<InputField name="ИмпортируемыеТоварыКатегорияИлиНоменклатураДляСопоставленияКатегорииOzon" id="735">
 															<DataPath>ИмпортируемыеТовары.КатегорияИлиНоменклатураДляСопоставленияКатегорииOzon</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>15</Width>
 															<ChoiceFoldersAndItems>FoldersAndItems</ChoiceFoldersAndItems>
 															<ContextMenu name="ИмпортируемыеТоварыКатегорияИлиНоменклатураДляСопоставленияКатегорииOzonКонтекстноеМеню" id="736"/>
@@ -1452,6 +1468,7 @@
 											<DataPath>ИмпортируемыеТовары.Упаковка</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>8</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<AutoChoiceIncomplete>false</AutoChoiceIncomplete>
@@ -1475,6 +1492,7 @@
 													</UserVisible>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<ContextMenu name="ИмпортируемыеТоварыИсточникКатегорииМаркетплейсаКонтекстноеМеню" id="632"/>
 													<ExtendedTooltip name="ИмпортируемыеТоварыИсточникКатегорииМаркетплейсаРасширеннаяПодсказка" id="633"/>
@@ -1494,6 +1512,9 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<CellHyperlink>true</CellHyperlink>
+													<AutoEditMode>true</AutoEditMode>
+													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>18</Width>
 													<ContextMenu name="ИмпортируемыеТоварыИдентификаторПубликацииКонтекстноеМеню" id="63"/>
 													<ExtendedTooltip name="ИмпортируемыеТоварыИдентификаторПубликацииРасширеннаяПодсказка" id="64"/>
@@ -1505,6 +1526,7 @@
 											<Visible>false</Visible>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<ContextMenu name="ИмпортируемыеТоварыСтавкаНДСКонтекстноеМеню" id="544"/>
@@ -1542,21 +1564,21 @@
 											<DataPath>ИмпортируемыеТовары.ПродаетсяПоСхемеРаботыFBO</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ИмпортируемыеТоварыПродаетсяПоСхемеРаботыFBOКонтекстноеМеню" id="188"/>
 											<ExtendedTooltip name="ИмпортируемыеТоварыПродаетсяПоСхемеРаботыFBOРасширеннаяПодсказка" id="189"/>
 										</CheckBoxField>
 										<CheckBoxField name="ИмпортируемыеТоварыПродаетсяПоСхемеРаботыFBS" id="190">
 											<DataPath>ИмпортируемыеТовары.ПродаетсяПоСхемеРаботыFBS</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ИмпортируемыеТоварыПродаетсяПоСхемеРаботыFBSКонтекстноеМеню" id="191"/>
 											<ExtendedTooltip name="ИмпортируемыеТоварыПродаетсяПоСхемеРаботыFBSРасширеннаяПодсказка" id="192"/>
 										</CheckBoxField>
 										<CheckBoxField name="ИмпортируемыеТоварыПродаетсяПоСхемеРаботыDBS" id="193">
 											<DataPath>ИмпортируемыеТовары.ПродаетсяПоСхемеРаботыDBS</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<CheckBoxType>Auto</CheckBoxType>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ИмпортируемыеТоварыПродаетсяПоСхемеРаботыDBSКонтекстноеМеню" id="194"/>
 											<ExtendedTooltip name="ИмпортируемыеТоварыПродаетсяПоСхемеРаботыDBSРасширеннаяПодсказка" id="195"/>
 										</CheckBoxField>
@@ -1592,6 +1614,9 @@
 											<HorizontalAlign>Center</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
+											<AutoEditMode>true</AutoEditMode>
+											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>2</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>2</MaxWidth>
@@ -1611,6 +1636,9 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<CellHyperlink>true</CellHyperlink>
+													<AutoEditMode>true</AutoEditMode>
+													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>30</Width>
 													<ContextMenu name="ИмпортируемыеТоварыРезультатПоискаНоменклатураКонтекстноеМеню" id="667"/>
 													<ExtendedTooltip name="ИмпортируемыеТоварыРезультатПоискаНоменклатураРасширеннаяПодсказка" id="668"/>
@@ -1620,6 +1648,9 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<CellHyperlink>true</CellHyperlink>
+													<AutoEditMode>true</AutoEditMode>
+													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>30</Width>
 													<ContextMenu name="ИмпортируемыеТоварыРезультатПоискаХарактеристикаКонтекстноеМеню" id="673"/>
 													<ExtendedTooltip name="ИмпортируемыеТоварыРезультатПоискаХарактеристикаРасширеннаяПодсказка" id="674"/>
@@ -1638,6 +1669,7 @@
 															<Visible>false</Visible>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ИмпортируемыеТоварыРезультатПоискаВероятностьСовпаденияКонтекстноеМеню" id="681"/>
 															<ExtendedTooltip name="ИмпортируемыеТоварыРезультатПоискаВероятностьСовпаденияРасширеннаяПодсказка" id="682"/>
 														</InputField>
@@ -1645,7 +1677,7 @@
 															<DataPath>ИмпортируемыеТовары.ПоискВыполнен</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<CheckBoxType>Auto</CheckBoxType>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ИмпортируемыеТоварыПоискВыполненКонтекстноеМеню" id="697"/>
 															<ExtendedTooltip name="ИмпортируемыеТоварыПоискВыполненРасширеннаяПодсказка" id="698"/>
 														</CheckBoxField>
@@ -1654,6 +1686,7 @@
 															<ReadOnly>true</ReadOnly>
 															<HorizontalAlign>Left</HorizontalAlign>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>5</Width>
 															<ContextMenu name="ИмпортируемыеТоварыРезультатПоискаКоличествоКонтекстноеМеню" id="678"/>
 															<ExtendedTooltip name="ИмпортируемыеТоварыРезультатПоискаКоличествоРасширеннаяПодсказка" id="679"/>
@@ -1663,6 +1696,7 @@
 															<Visible>false</Visible>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ИмпортируемыеТоварыРезультатПоискаВесПоискаКонтекстноеМеню" id="691"/>
 															<ExtendedTooltip name="ИмпортируемыеТоварыРезультатПоискаВесПоискаРасширеннаяПодсказка" id="692"/>
 														</InputField>
@@ -1672,6 +1706,7 @@
 													<DataPath>ИмпортируемыеТовары.РезультатПоискаОписание</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>30</Width>
 													<ContextMenu name="ИмпортируемыеТоварыРезультатПоискаОписаниеКонтекстноеМеню" id="670"/>
 													<ExtendedTooltip name="ИмпортируемыеТоварыРезультатПоискаОписаниеРасширеннаяПодсказка" id="671"/>
@@ -1684,6 +1719,7 @@
 									<DataPath>ИмпортируемыеТовары.ПраваяКолонкаПустая</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>false</HorizontalStretch>
@@ -1732,7 +1768,7 @@
 											<v8:content>Show item data</v8:content>
 										</v8:item>
 									</CollapsedRepresentationTitle>
-									<ControlRepresentation>Picture</ControlRepresentation>
+									<ControlRepresentation>Button</ControlRepresentation>
 									<Representation>None</Representation>
 									<ExtendedTooltip name="ГруппаДеревоРеквизитовРасширеннаяПодсказка" id="313"/>
 									<ChildItems>
@@ -1822,6 +1858,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<ValuesPicture>
 																<xr:Ref>CommonPicture.ПиктограммыЭлементов</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -1835,6 +1872,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>15</Width>
 															<ContextMenu name="ДеревоРеквизитовНаименованиеАтрибутаМаркетплейсаКонтекстноеМеню" id="149"/>
 															<ExtendedTooltip name="ДеревоРеквизитовНаименованиеАтрибутаМаркетплейсаРасширеннаяПодсказка" id="150"/>
@@ -1861,6 +1899,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>1</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<MaxWidth>1</MaxWidth>
@@ -1877,6 +1916,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>5</Width>
 															<ContextMenu name="ДеревоРеквизитовЗначениеАтрибутаМаркетплейсаТекущееКонтекстноеМеню" id="447"/>
 															<ExtendedTooltip name="ДеревоРеквизитовЗначениеАтрибутаМаркетплейсаТекущееРасширеннаяПодсказка" id="448"/>
@@ -1886,6 +1926,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>3</Width>
 															<ContextMenu name="ДеревоРеквизитовИдентификаторЗначенияАтрибутаМаркетплейсаТекущееКонтекстноеМеню" id="453"/>
 															<ExtendedTooltip name="ДеревоРеквизитовИдентификаторЗначенияАтрибутаМаркетплейсаТекущееРасширеннаяПодсказка" id="454"/>
@@ -1895,7 +1936,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<CheckBoxType>Auto</CheckBoxType>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДеревоРеквизитовЗначениеАтрибутаМаркетплейсаБулевоТекущееКонтекстноеМеню" id="450"/>
 															<ExtendedTooltip name="ДеревоРеквизитовЗначениеАтрибутаМаркетплейсаБулевоТекущееРасширеннаяПодсказка" id="451"/>
 														</CheckBoxField>
@@ -1904,6 +1945,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>5</Width>
 															<ContextMenu name="ДеревоРеквизитовЗначенияАтрибутаМаркетплейсаТекущееКонтекстноеМеню" id="441"/>
 															<ExtendedTooltip name="ДеревоРеквизитовЗначенияАтрибутаМаркетплейсаТекущееРасширеннаяПодсказка" id="442"/>
@@ -1928,6 +1970,7 @@
 														<xr:Ref>CommonPicture.УровеньДоступаРедактирование</xr:Ref>
 														<xr:LoadTransparent>false</xr:LoadTransparent>
 													</HeaderPicture>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>1</Width>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>1</MaxWidth>
@@ -1962,6 +2005,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>1</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<MaxWidth>1</MaxWidth>
@@ -1978,6 +2022,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>5</Width>
 															<ContextMenu name="ДеревоРеквизитовЗначениеАтрибутаМаркетплейсаКонтекстноеМеню" id="432"/>
 															<ExtendedTooltip name="ДеревоРеквизитовЗначениеАтрибутаМаркетплейсаРасширеннаяПодсказка" id="433"/>
@@ -1987,6 +2032,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>3</Width>
 															<ContextMenu name="ДеревоРеквизитовИдентификаторЗначенияАтрибутаМаркетплейсаКонтекстноеМеню" id="435"/>
 															<ExtendedTooltip name="ДеревоРеквизитовИдентификаторЗначенияАтрибутаМаркетплейсаРасширеннаяПодсказка" id="436"/>
@@ -1996,7 +2042,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<CheckBoxType>Auto</CheckBoxType>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДеревоРеквизитовЗначениеАтрибутаМаркетплейсаБулевоКонтекстноеМеню" id="429"/>
 															<ExtendedTooltip name="ДеревоРеквизитовЗначениеАтрибутаМаркетплейсаБулевоРасширеннаяПодсказка" id="430"/>
 														</CheckBoxField>
@@ -2005,6 +2051,7 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>5</Width>
 															<ContextMenu name="ДеревоРеквизитовЗначенияАтрибутаМаркетплейсаКонтекстноеМеню" id="423"/>
 															<ExtendedTooltip name="ДеревоРеквизитовЗначенияАтрибутаМаркетплейсаРасширеннаяПодсказка" id="424"/>
@@ -2037,7 +2084,7 @@
 											<v8:content>Show imported item images</v8:content>
 										</v8:item>
 									</CollapsedRepresentationTitle>
-									<ControlRepresentation>Picture</ControlRepresentation>
+									<ControlRepresentation>Button</ControlRepresentation>
 									<Representation>None</Representation>
 									<ExtendedTooltip name="ГруппаИзображенияТовараРасширеннаяПодсказка" id="301"/>
 									<ChildItems>
@@ -2123,6 +2170,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаИмпортированныхТоваровИзображенияПорядокКонтекстноеМеню" id="178"/>
 													<ExtendedTooltip name="ТаблицаИмпортированныхТоваровИзображенияПорядокРасширеннаяПодсказка" id="179"/>
 												</InputField>
@@ -2139,6 +2187,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаИмпортированныхТоваровИзображенияПутьКФайлуКонтекстноеМеню" id="206"/>
 													<ExtendedTooltip name="ТаблицаИмпортированныхТоваровИзображенияПутьКФайлуРасширеннаяПодсказка" id="207"/>
 												</InputField>
@@ -2161,6 +2210,7 @@
 												</v8:item>
 											</NonselectedPictureText>
 											<TextColor>style:ЦветТекстаНевыбраннойКартинки</TextColor>
+											<PictureColor>style:ЦветТекстаНевыбраннойКартинки</PictureColor>
 											<ContextMenu name="ИзображениеКонтекстноеМеню" id="310"/>
 											<ExtendedTooltip name="ИзображениеРасширеннаяПодсказка" id="311"/>
 										</PictureField>

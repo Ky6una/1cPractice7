@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
@@ -19,6 +19,7 @@
 				</v8:item>
 			</Title>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="ВладелецКонтекстноеМеню" id="5"/>
 			<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="6"/>
 		</InputField>
@@ -26,12 +27,14 @@
 			<DataPath>Объект.Реквизит</DataPath>
 			<ReadOnly>true</ReadOnly>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="РеквизитКонтекстноеМеню" id="8"/>
 			<ExtendedTooltip name="РеквизитРасширеннаяПодсказка" id="9"/>
 		</InputField>
 		<InputField name="Значение" id="10">
 			<DataPath>Объект.Значение</DataPath>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<ChooseType>false</ChooseType>
 			<ContextMenu name="ЗначениеКонтекстноеМеню" id="11"/>
 			<ExtendedTooltip name="ЗначениеРасширеннаяПодсказка" id="12"/>
@@ -72,7 +75,6 @@
 						<CheckBoxField name="ЕстьНижняяГраница" id="27">
 							<DataPath>ЕстьНижняяГраница</DataPath>
 							<TitleLocation>None</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЕстьНижняяГраницаКонтекстноеМеню" id="28"/>
 							<ExtendedTooltip name="ЕстьНижняяГраницаРасширеннаяПодсказка" id="29"/>
 							<Events>
@@ -82,6 +84,7 @@
 						<InputField name="МинимальноеЗначение" id="13">
 							<DataPath>Объект.МинимальноеЗначение</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ChooseType>false</ChooseType>
 							<ContextMenu name="МинимальноеЗначениеКонтекстноеМеню" id="14"/>
 							<ExtendedTooltip name="МинимальноеЗначениеРасширеннаяПодсказка" id="15"/>
@@ -102,7 +105,7 @@
 								</v8:item>
 							</ToolTip>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВключаяМинимальноеЗначениеКонтекстноеМеню" id="20"/>
 							<ExtendedTooltip name="ВключаяМинимальноеЗначениеРасширеннаяПодсказка" id="21"/>
 						</CheckBoxField>
@@ -130,7 +133,6 @@
 						<CheckBoxField name="ЕстьВерхняяГраница" id="32">
 							<DataPath>ЕстьВерхняяГраница</DataPath>
 							<TitleLocation>None</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЕстьВерхняяГраницаКонтекстноеМеню" id="33"/>
 							<ExtendedTooltip name="ЕстьВерхняяГраницаРасширеннаяПодсказка" id="34"/>
 							<Events>
@@ -140,6 +142,7 @@
 						<InputField name="МаксимальноеЗначение" id="16">
 							<DataPath>Объект.МаксимальноеЗначение</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ChooseType>false</ChooseType>
 							<ContextMenu name="МаксимальноеЗначениеКонтекстноеМеню" id="17"/>
 							<ExtendedTooltip name="МаксимальноеЗначениеРасширеннаяПодсказка" id="18"/>
@@ -160,7 +163,7 @@
 								</v8:item>
 							</ToolTip>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВключаяМаксимальноеЗначениеКонтекстноеМеню" id="23"/>
 							<ExtendedTooltip name="ВключаяМаксимальноеЗначениеРасширеннаяПодсказка" id="24"/>
 						</CheckBoxField>

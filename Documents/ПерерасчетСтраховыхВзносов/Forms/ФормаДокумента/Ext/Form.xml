@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -166,7 +166,6 @@
 								</v8:item>
 							</ToolTip>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ДоначислениеВзносовДляИсправленияОшибокКонтекстноеМеню" id="626"/>
 							<ExtendedTooltip name="ДоначислениеВзносовДляИсправленияОшибокРасширеннаяПодсказка" id="627"/>
 						</CheckBoxField>
@@ -186,7 +185,6 @@
 								</v8:item>
 							</ToolTip>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="РегистрироватьДляКорректирующегоРасчетаКонтекстноеМеню" id="571"/>
 							<ExtendedTooltip name="РегистрироватьДляКорректирующегоРасчетаРасширеннаяПодсказка" id="572"/>
 						</CheckBoxField>
@@ -345,6 +343,7 @@
 								<LabelField name="ВзносыНомерСтроки" id="389">
 									<DataPath>Объект.Взносы.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<ContextMenu name="ВзносыНомерСтрокиКонтекстноеМеню" id="390"/>
 									<ExtendedTooltip name="ВзносыНомерСтрокиРасширеннаяПодсказка" id="391"/>
@@ -352,6 +351,7 @@
 								<InputField name="ВзносыФизическоеЛицо" id="392">
 									<DataPath>Объект.Взносы.ФизическоеЛицо</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыФизическоеЛицоКонтекстноеМеню" id="393"/>
 									<ExtendedTooltip name="ВзносыФизическоеЛицоРасширеннаяПодсказка" id="394"/>
 								</InputField>
@@ -364,6 +364,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>24</Width>
 									<ChoiceButton>true</ChoiceButton>
 									<SpinButton>true</SpinButton>
@@ -398,6 +399,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРДоПредельнойВеличиныКонтекстноеМеню" id="631"/>
 											<ExtendedTooltip name="ВзносыПФРДоПредельнойВеличиныРасширеннаяПодсказка" id="632"/>
 										</InputField>
@@ -410,6 +412,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРСПревышенияКонтекстноеМеню" id="637"/>
 											<ExtendedTooltip name="ВзносыПФРСПревышенияРасширеннаяПодсказка" id="638"/>
 										</InputField>
@@ -422,6 +425,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРДоПредельнойВеличиныЕНВДКонтекстноеМеню" id="634"/>
 											<ExtendedTooltip name="ВзносыПФРДоПредельнойВеличиныЕНВДРасширеннаяПодсказка" id="635"/>
 										</InputField>
@@ -434,6 +438,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРСПревышенияЕНВДКонтекстноеМеню" id="640"/>
 											<ExtendedTooltip name="ВзносыПФРСПревышенияЕНВДРасширеннаяПодсказка" id="641"/>
 										</InputField>
@@ -446,6 +451,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРПоСуммарномуТарифуКонтекстноеМеню" id="643"/>
 											<ExtendedTooltip name="ВзносыПФРПоСуммарномуТарифуРасширеннаяПодсказка" id="644"/>
 										</InputField>
@@ -458,6 +464,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРПоСуммарномуТарифуЕНВДКонтекстноеМеню" id="646"/>
 											<ExtendedTooltip name="ВзносыПФРПоСуммарномуТарифуЕНВДРасширеннаяПодсказка" id="647"/>
 										</InputField>
@@ -470,6 +477,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРПоСуммарномуТарифуСПревышенияКонтекстноеМеню" id="649"/>
 											<ExtendedTooltip name="ВзносыПФРПоСуммарномуТарифуСПревышенияРасширеннаяПодсказка" id="650"/>
 										</InputField>
@@ -482,6 +490,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРСтраховаяКонтекстноеМеню" id="652"/>
 											<ExtendedTooltip name="ВзносыПФРСтраховаяРасширеннаяПодсказка" id="653"/>
 										</InputField>
@@ -494,6 +503,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРСтраховаяЕНВДКонтекстноеМеню" id="655"/>
 											<ExtendedTooltip name="ВзносыПФРСтраховаяЕНВДРасширеннаяПодсказка" id="656"/>
 										</InputField>
@@ -506,6 +516,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРСтраховаяСПревышенияКонтекстноеМеню" id="658"/>
 											<ExtendedTooltip name="ВзносыПФРСтраховаяСПревышенияРасширеннаяПодсказка" id="659"/>
 										</InputField>
@@ -518,6 +529,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРНакопительнаяКонтекстноеМеню" id="661"/>
 											<ExtendedTooltip name="ВзносыПФРНакопительнаяРасширеннаяПодсказка" id="662"/>
 										</InputField>
@@ -530,6 +542,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРНакопительнаяЕНВДКонтекстноеМеню" id="664"/>
 											<ExtendedTooltip name="ВзносыПФРНакопительнаяЕНВДРасширеннаяПодсказка" id="665"/>
 										</InputField>
@@ -538,42 +551,49 @@
 								<InputField name="ВзносыФСС" id="410">
 									<DataPath>Объект.Взносы.ФСС</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыФССКонтекстноеМеню" id="411"/>
 									<ExtendedTooltip name="ВзносыФССРасширеннаяПодсказка" id="412"/>
 								</InputField>
 								<InputField name="ВзносыФССЕНВД" id="413">
 									<DataPath>Объект.Взносы.ФССЕНВД</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыФССЕНВДКонтекстноеМеню" id="414"/>
 									<ExtendedTooltip name="ВзносыФССЕНВДРасширеннаяПодсказка" id="415"/>
 								</InputField>
 								<InputField name="ВзносыФССНесчастныеСлучаи" id="416">
 									<DataPath>Объект.Взносы.ФССНесчастныеСлучаи</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыФССНесчастныеСлучаиКонтекстноеМеню" id="417"/>
 									<ExtendedTooltip name="ВзносыФССНесчастныеСлучаиРасширеннаяПодсказка" id="418"/>
 								</InputField>
 								<InputField name="ВзносыФФОМС" id="398">
 									<DataPath>Объект.Взносы.ФФОМС</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыФФОМСКонтекстноеМеню" id="399"/>
 									<ExtendedTooltip name="ВзносыФФОМСРасширеннаяПодсказка" id="400"/>
 								</InputField>
 								<InputField name="ВзносыФФОМСЕНВД" id="401">
 									<DataPath>Объект.Взносы.ФФОМСЕНВД</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыФФОМСЕНВДКонтекстноеМеню" id="402"/>
 									<ExtendedTooltip name="ВзносыФФОМСЕНВДРасширеннаяПодсказка" id="403"/>
 								</InputField>
 								<InputField name="ВзносыТФОМС" id="404">
 									<DataPath>Объект.Взносы.ТФОМС</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыТФОМСКонтекстноеМеню" id="405"/>
 									<ExtendedTooltip name="ВзносыТФОМСРасширеннаяПодсказка" id="406"/>
 								</InputField>
 								<InputField name="ВзносыТФОМСЕНВД" id="407">
 									<DataPath>Объект.Взносы.ТФОМСЕНВД</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыТФОМСЕНВДКонтекстноеМеню" id="408"/>
 									<ExtendedTooltip name="ВзносыТФОМСЕНВДРасширеннаяПодсказка" id="409"/>
 								</InputField>
@@ -597,6 +617,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыОПСпоМеждународнымДоговорамКонтекстноеМеню" id="676"/>
 											<ExtendedTooltip name="ВзносыОПСпоМеждународнымДоговорамРасширеннаяПодсказка" id="677"/>
 										</InputField>
@@ -609,6 +630,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыОПСпоМеждународнымДоговорамСПревышенияКонтекстноеМеню" id="679"/>
 											<ExtendedTooltip name="ВзносыОПСпоМеждународнымДоговорамСПревышенияРасширеннаяПодсказка" id="680"/>
 										</InputField>
@@ -621,6 +643,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыОМСпоМеждународнымДоговорамКонтекстноеМеню" id="682"/>
 											<ExtendedTooltip name="ВзносыОМСпоМеждународнымДоговорамРасширеннаяПодсказка" id="683"/>
 										</InputField>
@@ -633,6 +656,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыОМСпоМеждународнымДоговорамСПревышенияКонтекстноеМеню" id="685"/>
 											<ExtendedTooltip name="ВзносыОМСпоМеждународнымДоговорамСПревышенияРасширеннаяПодсказка" id="686"/>
 										</InputField>
@@ -645,6 +669,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыОССпоМеждународнымДоговорамКонтекстноеМеню" id="688"/>
 											<ExtendedTooltip name="ВзносыОССпоМеждународнымДоговорамРасширеннаяПодсказка" id="689"/>
 										</InputField>
@@ -657,6 +682,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыОССпоМеждународнымДоговорамСПревышенияКонтекстноеМеню" id="691"/>
 											<ExtendedTooltip name="ВзносыОССпоМеждународнымДоговорамСПревышенияРасширеннаяПодсказка" id="692"/>
 										</InputField>
@@ -665,12 +691,14 @@
 								<InputField name="ВзносыПФРНаДоплатуЛетчикам" id="437">
 									<DataPath>Объект.Взносы.ПФРНаДоплатуЛетчикам</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыПФРНаДоплатуЛетчикамКонтекстноеМеню" id="438"/>
 									<ExtendedTooltip name="ВзносыПФРНаДоплатуЛетчикамРасширеннаяПодсказка" id="439"/>
 								</InputField>
 								<InputField name="ВзносыПФРНаДоплатуШахтерам" id="440">
 									<DataPath>Объект.Взносы.ПФРНаДоплатуШахтерам</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВзносыПФРНаДоплатуШахтерамКонтекстноеМеню" id="441"/>
 									<ExtendedTooltip name="ВзносыПФРНаДоплатуШахтерамРасширеннаяПодсказка" id="442"/>
 								</InputField>
@@ -688,36 +716,42 @@
 										<InputField name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботах" id="577">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаПодземныхИВредныхРаботах</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахКонтекстноеМеню" id="578"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахExtendedTooltip" id="579"/>
 										</InputField>
 										<InputField name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахОпасный" id="580">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаПодземныхИВредныхРаботахОпасный</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахОпасныйКонтекстноеМеню" id="581"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахОпасныйРасширеннаяПодсказка" id="582"/>
 										</InputField>
 										<InputField name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный1" id="583">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный1</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный1КонтекстноеМеню" id="584"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный1РасширеннаяПодсказка" id="585"/>
 										</InputField>
 										<InputField name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный2" id="586">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный2</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный2КонтекстноеМеню" id="587"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный2РасширеннаяПодсказка" id="588"/>
 										</InputField>
 										<InputField name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный3" id="589">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный3</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный3КонтекстноеМеню" id="590"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный3РасширеннаяПодсказка" id="591"/>
 										</InputField>
 										<InputField name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный4" id="592">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный4</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный4КонтекстноеМеню" id="593"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаПодземныхИВредныхРаботахВредный4РасширеннаяПодсказка" id="594"/>
 										</InputField>
@@ -737,36 +771,42 @@
 										<InputField name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботах" id="597">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаТяжелыхИПрочихРаботах</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахКонтекстноеМеню" id="598"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахExtendedTooltip" id="599"/>
 										</InputField>
 										<InputField name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахОпасный" id="600">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаТяжелыхИПрочихРаботахОпасный</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахОпасныйКонтекстноеМеню" id="601"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахОпасныйРасширеннаяПодсказка" id="602"/>
 										</InputField>
 										<InputField name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный1" id="603">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный1</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный1КонтекстноеМеню" id="604"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный1РасширеннаяПодсказка" id="605"/>
 										</InputField>
 										<InputField name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный2" id="606">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный2</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный2КонтекстноеМеню" id="607"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный2РасширеннаяПодсказка" id="608"/>
 										</InputField>
 										<InputField name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный3" id="609">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный3</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный3КонтекстноеМеню" id="610"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный3РасширеннаяПодсказка" id="611"/>
 										</InputField>
 										<InputField name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный4" id="612">
 											<DataPath>Объект.Взносы.ПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный4</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный4КонтекстноеМеню" id="613"/>
 											<ExtendedTooltip name="ВзносыПФРЗаЗанятыхНаТяжелыхИПрочихРаботахВредный4РасширеннаяПодсказка" id="614"/>
 										</InputField>
@@ -911,6 +951,7 @@
 								<LabelField name="СведенияОДоходахНомерСтроки" id="514">
 									<DataPath>Объект.СведенияОДоходах.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<ContextMenu name="СведенияОДоходахНомерСтрокиКонтекстноеМеню" id="515"/>
 									<ExtendedTooltip name="СведенияОДоходахНомерСтрокиРасширеннаяПодсказка" id="516"/>
@@ -918,6 +959,7 @@
 								<InputField name="СведенияОДоходахФизическоеЛицо" id="517">
 									<DataPath>Объект.СведенияОДоходах.ФизическоеЛицо</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахФизическоеЛицоКонтекстноеМеню" id="518"/>
 									<ExtendedTooltip name="СведенияОДоходахФизическоеЛицоРасширеннаяПодсказка" id="519"/>
 								</InputField>
@@ -930,6 +972,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>24</Width>
 									<ChoiceButton>true</ChoiceButton>
 									<SpinButton>true</SpinButton>
@@ -947,64 +990,70 @@
 								<InputField name="СведенияОДоходахВидДохода" id="523">
 									<DataPath>Объект.СведенияОДоходах.ВидДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахВидДоходаКонтекстноеМеню" id="524"/>
 									<ExtendedTooltip name="СведенияОДоходахВидДоходаРасширеннаяПодсказка" id="525"/>
 								</InputField>
 								<InputField name="СведенияОДоходахСумма" id="526">
 									<DataPath>Объект.СведенияОДоходах.Сумма</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахСуммаКонтекстноеМеню" id="527"/>
 									<ExtendedTooltip name="СведенияОДоходахСуммаРасширеннаяПодсказка" id="528"/>
 								</InputField>
 								<InputField name="СведенияОДоходахСкидка" id="529">
 									<DataPath>Объект.СведенияОДоходах.Скидка</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахСкидкаКонтекстноеМеню" id="530"/>
 									<ExtendedTooltip name="СведенияОДоходахСкидкаРасширеннаяПодсказка" id="531"/>
 								</InputField>
 								<CheckBoxField name="СведенияОДоходахОблагаетсяЕНВД" id="532">
 									<DataPath>Объект.СведенияОДоходах.ОблагаетсяЕНВД</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахОблагаетсяЕНВДКонтекстноеМеню" id="533"/>
 									<ExtendedTooltip name="СведенияОДоходахОблагаетсяЕНВДРасширеннаяПодсказка" id="534"/>
 								</CheckBoxField>
 								<InputField name="СведенияОДоходахОблагаетсяВзносамиЗаЗанятыхНаРаботахСДосрочнойПенсией" id="547">
 									<DataPath>Объект.СведенияОДоходах.ОблагаетсяВзносамиЗаЗанятыхНаРаботахСДосрочнойПенсией</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахОблагаетсяВзносамиЗаЗанятыхНаРаботахСДосрочнойПенсиейКонтекстноеМеню" id="548"/>
 									<ExtendedTooltip name="СведенияОДоходахОблагаетсяВзносамиЗаЗанятыхНаРаботахСДосрочнойПенсиейРасширеннаяПодсказка" id="549"/>
 								</InputField>
 								<InputField name="СведенияОДоходахКлассУсловийТруда" id="550">
 									<DataPath>Объект.СведенияОДоходах.КлассУсловийТруда</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахКлассУсловийТрудаКонтекстноеМеню" id="551"/>
 									<ExtendedTooltip name="СведенияОДоходахКлассУсловийТрудаРасширеннаяПодсказка" id="552"/>
 								</InputField>
 								<CheckBoxField name="СведенияОДоходахЯвляетсяДоходомФармацевта" id="541">
 									<DataPath>Объект.СведенияОДоходах.ЯвляетсяДоходомФармацевта</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахЯвляетсяДоходомФармацевтаКонтекстноеМеню" id="542"/>
 									<ExtendedTooltip name="СведенияОДоходахЯвляетсяДоходомФармацевтаРасширеннаяПодсказка" id="543"/>
 								</CheckBoxField>
 								<CheckBoxField name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуЛетчикам" id="535">
 									<DataPath>Объект.СведенияОДоходах.ОблагаетсяВзносамиНаДоплатуЛетчикам</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуЛетчикамКонтекстноеМеню" id="536"/>
 									<ExtendedTooltip name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуЛетчикамРасширеннаяПодсказка" id="537"/>
 								</CheckBoxField>
 								<CheckBoxField name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуШахтерам" id="538">
 									<DataPath>Объект.СведенияОДоходах.ОблагаетсяВзносамиНаДоплатуШахтерам</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуШахтерамКонтекстноеМеню" id="539"/>
 									<ExtendedTooltip name="СведенияОДоходахОблагаетсяВзносамиНаДоплатуШахтерамРасширеннаяПодсказка" id="540"/>
 								</CheckBoxField>
 								<InputField name="СведенияОДоходахЛьготныйТерриториальныйТариф" id="668">
 									<DataPath>Объект.СведенияОДоходах.ЛьготныйТерриториальныйТариф</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахЛьготныйТерриториальныйТарифКонтекстноеМеню" id="669"/>
 									<ExtendedTooltip name="СведенияОДоходахЛьготныйТерриториальныйТарифРасширеннаяПодсказка" id="670"/>
 									<Events>
@@ -1014,7 +1063,7 @@
 								<CheckBoxField name="СведенияОДоходахЯвляетсяДоходомЧленаЭкипажаСуднаПодФлагомРФ" id="544">
 									<DataPath>Объект.СведенияОДоходах.ЯвляетсяДоходомЧленаЭкипажаСуднаПодФлагомРФ</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахЯвляетсяДоходомЧленаЭкипажаСуднаПодФлагомРФКонтекстноеМеню" id="545"/>
 									<ExtendedTooltip name="СведенияОДоходахЯвляетсяДоходомЧленаЭкипажаСуднаПодФлагомРФРасширеннаяПодсказка" id="546"/>
 									<Events>

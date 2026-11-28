@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -90,6 +90,7 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>4</Width>
 					<ContextMenu name="СправкаОСостоянииРасчетовНомерКонтекстноеМеню" id="5"/>
 					<ExtendedTooltip name="СправкаОСостоянииРасчетовНомерРасширеннаяПодсказка" id="42"/>
@@ -98,6 +99,7 @@
 					<DataPath>СправкаОСостоянииРасчетов.НаименованиеПлатежа</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<AutoCellHeight>true</AutoCellHeight>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>36</Width>
 					<ContextMenu name="СправкаОСостоянииРасчетовНаименованиеПлатежаКонтекстноеМеню" id="7"/>
 					<ExtendedTooltip name="СправкаОСостоянииРасчетовНаименованиеПлатежаРасширеннаяПодсказка" id="43"/>
@@ -105,6 +107,7 @@
 				<InputField name="СправкаОСостоянииРасчетовКБК" id="8">
 					<DataPath>СправкаОСостоянииРасчетов.КБК</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Width>30</Width>
 					<ContextMenu name="СправкаОСостоянииРасчетовКБККонтекстноеМеню" id="9"/>
 					<ExtendedTooltip name="СправкаОСостоянииРасчетовКБКРасширеннаяПодсказка" id="44"/>
@@ -128,6 +131,7 @@
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
 							<FooterDataPath>СуммаЗадолженностьВсего</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>16</Width>
 							<ContextMenu name="СправкаОСостоянииРасчетовЗадолженностьВсегоКонтекстноеМеню" id="11"/>
 							<ExtendedTooltip name="СправкаОСостоянииРасчетовЗадолженностьВсегоРасширеннаяПодсказка" id="46"/>
@@ -142,6 +146,7 @@
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
 							<FooterDataPath>СуммаПереплатаВсего</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>16</Width>
 							<ContextMenu name="СправкаОСостоянииРасчетовПереплатаВсегоКонтекстноеМеню" id="13"/>
 							<ExtendedTooltip name="СправкаОСостоянииРасчетовПереплатаВсегоРасширеннаяПодсказка" id="47"/>
@@ -161,6 +166,7 @@
 							<DataPath>СправкаОСостоянииРасчетов.ВзносыЗадолженность</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<FooterDataPath>СуммаВзносыЗадолженность</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<ContextMenu name="СправкаОСостоянииРасчетовВзносыЗадолженностьКонтекстноеМеню" id="15"/>
 							<ExtendedTooltip name="СправкаОСостоянииРасчетовВзносыЗадолженностьРасширеннаяПодсказка" id="49"/>
@@ -169,6 +175,7 @@
 							<DataPath>СправкаОСостоянииРасчетов.ВзносыПереплата</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<FooterDataPath>СуммаВзносыПереплата</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<ContextMenu name="СправкаОСостоянииРасчетовВзносыПереплатаКонтекстноеМеню" id="17"/>
 							<ExtendedTooltip name="СправкаОСостоянииРасчетовВзносыПереплатаРасширеннаяПодсказка" id="50"/>
@@ -188,6 +195,7 @@
 							<DataPath>СправкаОСостоянииРасчетов.ПениЗадолженность</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<FooterDataPath>СуммаПениЗадолженность</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<ContextMenu name="СправкаОСостоянииРасчетовПениЗадолженностьКонтекстноеМеню" id="19"/>
 							<ExtendedTooltip name="СправкаОСостоянииРасчетовПениЗадолженностьРасширеннаяПодсказка" id="52"/>
@@ -196,6 +204,7 @@
 							<DataPath>СправкаОСостоянииРасчетов.ПениПереплата</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<FooterDataPath>СуммаПениПереплата</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<ContextMenu name="СправкаОСостоянииРасчетовПениПереплатаКонтекстноеМеню" id="21"/>
 							<ExtendedTooltip name="СправкаОСостоянииРасчетовПениПереплатаРасширеннаяПодсказка" id="53"/>
@@ -215,6 +224,7 @@
 							<DataPath>СправкаОСостоянииРасчетов.ШтрафыЗадолженность</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<FooterDataPath>СуммаШтрафыЗадолженность</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<ContextMenu name="СправкаОСостоянииРасчетовШтрафыЗадолженностьКонтекстноеМеню" id="23"/>
 							<ExtendedTooltip name="СправкаОСостоянииРасчетовШтрафыЗадолженностьРасширеннаяПодсказка" id="55"/>
@@ -223,6 +233,7 @@
 							<DataPath>СправкаОСостоянииРасчетов.ШтрафыПереплата</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<FooterDataPath>СуммаШтрафыПереплата</FooterDataPath>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<ContextMenu name="СправкаОСостоянииРасчетовШтрафыПереплатаКонтекстноеМеню" id="25"/>
 							<ExtendedTooltip name="СправкаОСостоянииРасчетовШтрафыПереплатаРасширеннаяПодсказка" id="56"/>

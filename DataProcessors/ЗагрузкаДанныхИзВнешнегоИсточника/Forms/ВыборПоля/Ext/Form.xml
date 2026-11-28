@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Width>50</Width>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -120,6 +120,7 @@
 									<DataPath>ДеревоПолейЗагрузки.ПредставлениеПоля</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ГруппыИПоляПредставлениеПоляКонтекстноеМеню" id="33"/>
 									<ExtendedTooltip name="ГруппыИПоляПредставлениеПоляРасширеннаяПодсказка" id="34"/>
 								</InputField>
@@ -130,6 +131,7 @@
 									</UserVisible>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ГруппыИПоляИмяГруппыПолейКонтекстноеМеню" id="21"/>
 									<ExtendedTooltip name="ГруппыИПоляИмяГруппыПолейРасширеннаяПодсказка" id="22"/>
 								</InputField>
@@ -140,6 +142,7 @@
 									</UserVisible>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ГруппыИПоляТипПолучаемогоЗначенияКонтекстноеМеню" id="27"/>
 									<ExtendedTooltip name="ГруппыИПоляТипПолучаемогоЗначенияРасширеннаяПодсказка" id="28"/>
 								</InputField>
@@ -150,6 +153,7 @@
 									</UserVisible>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ГруппыИПоляИмяПоляКонтекстноеМеню" id="30"/>
 									<ExtendedTooltip name="ГруппыИПоляИмяПоляРасширеннаяПодсказка" id="31"/>
 								</InputField>
@@ -160,6 +164,7 @@
 									</UserVisible>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ГруппыИПоляНомерКолонкиКонтекстноеМеню" id="36"/>
 									<ExtendedTooltip name="ГруппыИПоляНомерКолонкиРасширеннаяПодсказка" id="37"/>
 								</InputField>
@@ -261,6 +266,7 @@
 									<DataPath>ДополнительныеРеквизиты.Представление</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДополнительныеРеквизитыПредставлениеКонтекстноеМеню" id="116"/>
 									<ExtendedTooltip name="ДополнительныеРеквизитыПредставлениеРасширеннаяПодсказка" id="117"/>
 								</InputField>
@@ -363,6 +369,7 @@
 									<DataPath>ДополнительныеРеквизитыНоменклатура.Представление</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДополнительныеРеквизитыНоменклатураПредставлениеКонтекстноеМеню" id="163"/>
 									<ExtendedTooltip name="ДополнительныеРеквизитыНоменклатураПредставлениеРасширеннаяПодсказка" id="164"/>
 								</InputField>
@@ -465,6 +472,7 @@
 									<DataPath>ДополнительныеРеквизитыХарактеристики.Представление</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДополнительныеРеквизитыХарактеристикиПредставлениеКонтекстноеМеню" id="166"/>
 									<ExtendedTooltip name="ДополнительныеРеквизитыХарактеристикиПредставлениеРасширеннаяПодсказка" id="167"/>
 								</InputField>
@@ -490,7 +498,7 @@
 				</v8:item>
 			</CollapsedRepresentationTitle>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<ExtendedTooltip name="ГруппаЛегендаРасширеннаяПодсказка" id="39"/>
 			<ChildItems>
 				<UsualGroup name="ГруппаЛегендаПользовательскиеГруппы" id="49">

@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
@@ -29,7 +29,6 @@
 				</v8:item>
 			</Title>
 			<TitleLocation>Right</TitleLocation>
-			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ЭтоПотенциальныйПользовательКонтекстноеМеню" id="47"/>
 			<ExtendedTooltip name="ЭтоПотенциальныйПользовательРасширеннаяПодсказка" id="48"/>
 		</CheckBoxField>
@@ -63,14 +62,12 @@
 				<CheckBoxField name="ЭтоАдмин" id="43">
 					<DataPath>Запись.ЭтоАдмин</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЭтоАдминКонтекстноеМеню" id="44"/>
 					<ExtendedTooltip name="ЭтоАдминРасширеннаяПодсказка" id="45"/>
 				</CheckBoxField>
 				<CheckBoxField name="ЕстьДоступКоВсемГосОрганам" id="7">
 					<DataPath>Запись.ЕстьДоступКоВсемГосОрганам</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЕстьДоступКоВсемГосОрганамКонтекстноеМеню" id="8"/>
 					<ExtendedTooltip name="ЕстьДоступКоВсемГосОрганамРасширеннаяПодсказка" id="9"/>
 				</CheckBoxField>
@@ -114,14 +111,12 @@
 						<CheckBoxField name="СдаватьВФНС" id="28">
 							<DataPath>Запись.СдаватьВФНС</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СдаватьВФНСКонтекстноеМеню" id="29"/>
 							<ExtendedTooltip name="СдаватьВФНСРасширеннаяПодсказка" id="30"/>
 						</CheckBoxField>
 						<CheckBoxField name="ЭтоШифровальщик" id="49">
 							<DataPath>Запись.ЭтоШифровальщик</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЭтоШифровальщикКонтекстноеМеню" id="50"/>
 							<ExtendedTooltip name="ЭтоШифровальщикРасширеннаяПодсказка" id="51"/>
 						</CheckBoxField>
@@ -130,49 +125,42 @@
 				<CheckBoxField name="СдаватьВПФР" id="22">
 					<DataPath>Запись.СдаватьВПФР</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="СдаватьВПФРКонтекстноеМеню" id="23"/>
 					<ExtendedTooltip name="СдаватьВПФРРасширеннаяПодсказка" id="24"/>
 				</CheckBoxField>
 				<CheckBoxField name="СдаватьВРосстат" id="25">
 					<DataPath>Запись.СдаватьВРосстат</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="СдаватьВРосстатКонтекстноеМеню" id="26"/>
 					<ExtendedTooltip name="СдаватьВРосстатРасширеннаяПодсказка" id="27"/>
 				</CheckBoxField>
 				<CheckBoxField name="СдаватьВФСС" id="31">
 					<DataPath>Запись.СдаватьВФСС</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="СдаватьВФССКонтекстноеМеню" id="32"/>
 					<ExtendedTooltip name="СдаватьВФССРасширеннаяПодсказка" id="33"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПодатьЗаявкуНаПодключениеРПН" id="10">
 					<DataPath>Запись.ПодатьЗаявкуНаПодключениеРПН</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПодатьЗаявкуНаПодключениеРПНКонтекстноеМеню" id="11"/>
 					<ExtendedTooltip name="ПодатьЗаявкуНаПодключениеРПНРасширеннаяПодсказка" id="12"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПодатьЗаявкуНаПодключениеФТС" id="13">
 					<DataPath>Запись.ПодатьЗаявкуНаПодключениеФТС</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПодатьЗаявкуНаПодключениеФТСКонтекстноеМеню" id="14"/>
 					<ExtendedTooltip name="ПодатьЗаявкуНаПодключениеФТСРасширеннаяПодсказка" id="15"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПодатьЗаявкуНаСертификатДляФСРАР" id="16">
 					<DataPath>Запись.ПодатьЗаявкуНаСертификатДляФСРАР</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПодатьЗаявкуНаСертификатДляФСРАРКонтекстноеМеню" id="17"/>
 					<ExtendedTooltip name="ПодатьЗаявкуНаСертификатДляФСРАРРасширеннаяПодсказка" id="18"/>
 				</CheckBoxField>
 				<CheckBoxField name="СдаватьВЦБ" id="60">
 					<DataPath>Запись.СдаватьВЦБ</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="СдаватьВЦБКонтекстноеМеню" id="61"/>
 					<ExtendedTooltip name="СдаватьВЦБРасширеннаяПодсказка" id="62"/>
 				</CheckBoxField>
@@ -198,7 +186,6 @@
 				<CheckBoxField name="ПолучатьУведомленияОбИзмененииПрав" id="19">
 					<DataPath>Запись.ПолучатьУведомленияОбИзмененииПрав</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПолучатьУведомленияОбИзмененииПравКонтекстноеМеню" id="20"/>
 					<ExtendedTooltip name="ПолучатьУведомленияОбИзмененииПравРасширеннаяПодсказка" id="21"/>
 				</CheckBoxField>

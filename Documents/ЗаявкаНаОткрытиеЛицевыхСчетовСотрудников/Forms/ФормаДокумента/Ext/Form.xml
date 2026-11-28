@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -68,6 +68,7 @@
 								<InputField name="Организация" id="35">
 									<DataPath>Объект.Организация</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОрганизацияКонтекстноеМеню" id="36"/>
 									<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="478"/>
 									<Events>
@@ -77,6 +78,7 @@
 								<InputField name="ЗарплатныйПроект" id="37">
 									<DataPath>Объект.ЗарплатныйПроект</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗарплатныйПроектКонтекстноеМеню" id="38"/>
 									<ExtendedTooltip name="ЗарплатныйПроектExtendedTooltip" id="480"/>
 									<Events>
@@ -123,6 +125,7 @@
 								<InputField name="Дата" id="41">
 									<DataPath>Объект.Date</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="42"/>
 									<ExtendedTooltip name="ДатаExtendedTooltip" id="483"/>
@@ -130,6 +133,7 @@
 								<InputField name="Номер" id="43">
 									<DataPath>Объект.Number</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерКонтекстноеМеню" id="44"/>
 									<ExtendedTooltip name="НомерExtendedTooltip" id="484"/>
@@ -291,6 +295,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ЛицевыеСчетаФизическоеЛицоКонтекстноеМеню" id="448"/>
 							<ExtendedTooltip name="ЛицевыеСчетаФизическоеЛицоExtendedTooltip" id="492"/>
 							<Events>
@@ -446,7 +451,6 @@
 												<CheckBoxField name="ЛицевыеСчетаЯвляетсяРезидентом" id="323">
 													<DataPath>Items.ЛицевыеСчета.CurrentData.ЯвляетсяРезидентом</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЛицевыеСчетаЯвляетсяРезидентомКонтекстноеМеню" id="324"/>
 													<ExtendedTooltip name="ЛицевыеСчетаЯвляетсяРезидентомExtendedTooltip" id="509"/>
 												</CheckBoxField>
@@ -510,7 +514,6 @@
 												<CheckBoxField name="ЛицевыеСчетаИспользуетсяОвердрафт" id="339">
 													<DataPath>Items.ЛицевыеСчета.CurrentData.ИспользуетсяОвердрафт</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЛицевыеСчетаИспользуетсяОвердрафтКонтекстноеМеню" id="340"/>
 													<ExtendedTooltip name="ЛицевыеСчетаИспользуетсяОвердрафтExtendedTooltip" id="519"/>
 													<Events>
@@ -596,7 +599,6 @@
 												<CheckBoxField name="ЛицевыеСчетаЯвляетсяСотрудникомБанка" id="341">
 													<DataPath>Items.ЛицевыеСчета.CurrentData.ЯвляетсяСотрудникомБанка</DataPath>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЛицевыеСчетаЯвляетсяСотрудникомБанкаКонтекстноеМеню" id="342"/>
 													<ExtendedTooltip name="ЛицевыеСчетаЯвляетсяСотрудникомБанкаExtendedTooltip" id="520"/>
 												</CheckBoxField>
@@ -787,7 +789,6 @@
 														<CheckBoxField name="ЛицевыеСчетаИспользованиеДоставкиКорреспонденции" id="367">
 															<DataPath>Items.ЛицевыеСчета.CurrentData.ИспользованиеДоставкиКорреспонденции</DataPath>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЛицевыеСчетаИспользованиеДоставкиКорреспонденцииКонтекстноеМеню" id="368"/>
 															<ExtendedTooltip name="ЛицевыеСчетаИспользованиеДоставкиКорреспонденцииExtendedTooltip" id="536"/>
 															<Events>
@@ -1188,7 +1189,6 @@
 														<CheckBoxField name="ЛицевыеСчетаЯвляетсяЗарплатнойКартой" id="404">
 															<DataPath>Items.ЛицевыеСчета.CurrentData.ЯвляетсяЗарплатнойКартой</DataPath>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЛицевыеСчетаЯвляетсяЗарплатнойКартойКонтекстноеМеню" id="405"/>
 															<ExtendedTooltip name="ЛицевыеСчетаЯвляетсяЗарплатнойКартойExtendedTooltip" id="574"/>
 															<Events>
@@ -1344,7 +1344,6 @@
 														<CheckBoxField name="ЛицевыеСчетаИспользованиеМобильногоБанка" id="438">
 															<DataPath>Items.ЛицевыеСчета.CurrentData.ИспользованиеМобильногоБанка</DataPath>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЛицевыеСчетаИспользованиеМобильногоБанкаКонтекстноеМеню" id="439"/>
 															<ExtendedTooltip name="ЛицевыеСчетаИспользованиеМобильногоБанкаExtendedTooltip" id="595"/>
 															<Events>
@@ -1439,7 +1438,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЛицевыеСчетаЯвляетсяУчастникомБонуснойПрограммыКонтекстноеМеню" id="432"/>
 															<ExtendedTooltip name="ЛицевыеСчетаЯвляетсяУчастникомБонуснойПрограммыExtendedTooltip" id="591"/>
 															<Events>
@@ -1556,7 +1554,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЛицевыеСчетаРазрешитьПередачуИнформацииВБКИКонтекстноеМеню" id="444"/>
 															<ExtendedTooltip name="ЛицевыеСчетаРазрешитьПередачуИнформацииВБКИExtendedTooltip" id="598"/>
 														</CheckBoxField>
@@ -1621,6 +1618,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Height>1</Height>
 					<VerticalStretch>false</VerticalStretch>
 					<MultiLine>true</MultiLine>
@@ -1631,6 +1629,7 @@
 				<InputField name="Ответственный" id="263">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="264"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="485"/>

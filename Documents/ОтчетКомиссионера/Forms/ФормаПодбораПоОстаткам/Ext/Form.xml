@@ -1,9 +1,10 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Width>80</Width>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<CommandBarLocation>Bottom</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -133,7 +134,7 @@
 					<Representation>List</Representation>
 					<SkipOnInput>false</SkipOnInput>
 					<ChangeRowSet>false</ChangeRowSet>
-					<UseAlternationRowColor>true</UseAlternationRowColor>
+					<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 					<AutoInsertNewRow>true</AutoInsertNewRow>
 					<InitialTreeView>ExpandAllLevels</InitialTreeView>
 					<EnableStartDrag>true</EnableStartDrag>
@@ -237,7 +238,7 @@
 							<DataPath>ТаблицаЗапасов.Выбран</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ТаблицаЗапасовВыбранКонтекстноеМеню" id="135"/>
 							<ExtendedTooltip name="ТаблицаЗапасовВыбранExtendedTooltip" id="210"/>
 						</CheckBoxField>
@@ -255,6 +256,7 @@
 									<DataPath>ТаблицаЗапасов.Номенклатура</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ТаблицаЗапасовНоменклатураКонтекстноеМеню" id="170"/>
 									<ExtendedTooltip name="ТаблицаЗапасовНоменклатураExtendedTooltip" id="212"/>
@@ -264,6 +266,7 @@
 									<ReadOnly>true</ReadOnly>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ТаблицаЗапасовХарактеристикаКонтекстноеМеню" id="172"/>
 									<ExtendedTooltip name="ТаблицаЗапасовХарактеристикаExtendedTooltip" id="213"/>
@@ -273,6 +276,7 @@
 									<ReadOnly>true</ReadOnly>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ТаблицаЗапасовПартияКонтекстноеМеню" id="188"/>
 									<ExtendedTooltip name="ТаблицаЗапасовПартияExtendedTooltip" id="214"/>
@@ -282,6 +286,7 @@
 						<InputField name="ТаблицаЗапасовКоличество" id="189">
 							<DataPath>ТаблицаЗапасов.Количество</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<AutoMarkIncomplete>true</AutoMarkIncomplete>
 							<ContextMenu name="ТаблицаЗапасовКоличествоКонтекстноеМеню" id="190"/>
@@ -293,6 +298,7 @@
 						<InputField name="ТаблицаЗапасовЦена" id="241">
 							<DataPath>ТаблицаЗапасов.Цена</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>9</Width>
 							<ContextMenu name="ТаблицаЗапасовЦенаКонтекстноеМеню" id="242"/>
 							<ExtendedTooltip name="ТаблицаЗапасовЦенаРасширеннаяПодсказка" id="243"/>
@@ -303,6 +309,7 @@
 						<InputField name="ТаблицаЗапасовСумма" id="244">
 							<DataPath>ТаблицаЗапасов.Сумма</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>9</Width>
 							<ContextMenu name="ТаблицаЗапасовСуммаКонтекстноеМеню" id="245"/>
 							<ExtendedTooltip name="ТаблицаЗапасовСуммаРасширеннаяПодсказка" id="246"/>
@@ -314,6 +321,7 @@
 							<DataPath>ТаблицаЗапасов.Остаток</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<MarkNegatives>true</MarkNegatives>
 							<ContextMenu name="ТаблицаЗапасовОстатокКонтекстноеМеню" id="176"/>
@@ -323,6 +331,7 @@
 							<DataPath>ТаблицаЗапасов.ЦенаПередачи</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>9</Width>
 							<ContextMenu name="ТаблицаЗапасовЦенаПередачиКонтекстноеМеню" id="231"/>
 							<ExtendedTooltip name="ТаблицаЗапасовЦенаПередачиРасширеннаяПодсказка" id="232"/>
@@ -331,6 +340,7 @@
 							<DataPath>ТаблицаЗапасов.СуммаРасчетов</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="ТаблицаЗапасовСуммаРасчетовКонтекстноеМеню" id="228"/>
 							<ExtendedTooltip name="ТаблицаЗапасовСуммаРасчетовРасширеннаяПодсказка" id="229"/>
@@ -340,6 +350,9 @@
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
 							<CellHyperlink>true</CellHyperlink>
+							<AutoEditMode>true</AutoEditMode>
+							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<Width>20</Width>
 							<TextColor>style:ПоясняющийТекст</TextColor>
 							<ContextMenu name="ТаблицаЗапасовЗаказПокупателяКонтекстноеМеню" id="192"/>
@@ -350,6 +363,9 @@
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
 							<CellHyperlink>true</CellHyperlink>
+							<AutoEditMode>true</AutoEditMode>
+							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<ContextMenu name="ТаблицаЗапасовОтчетКомиссионераКонтекстноеМеню" id="239"/>
 							<ExtendedTooltip name="ТаблицаЗапасовОтчетКомиссионераРасширеннаяПодсказка" id="240"/>
 						</InputField>

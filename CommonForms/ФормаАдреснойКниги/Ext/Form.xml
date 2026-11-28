@@ -1,14 +1,15 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Адресная книга</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>None</CommandBarLocation>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
@@ -71,8 +72,8 @@
 									<RowSelectionMode>Row</RowSelectionMode>
 									<Header>false</Header>
 									<HorizontalScrollBar>DontUse</HorizontalScrollBar>
-									<HorizontalLines>false</HorizontalLines>
-									<VerticalLines>false</VerticalLines>
+									<HorizontalLinesBWA>false</HorizontalLinesBWA>
+									<VerticalLinesBWA>false</VerticalLinesBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
 									<HorizontalStretch>false</HorizontalStretch>
 									<EnableStartDrag>true</EnableStartDrag>
@@ -197,6 +198,7 @@
 										<InputField name="ОтборИерархияПредставлениеГруппы" id="296">
 											<DataPath>ОтборИерархия.ПредставлениеГруппы</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОтборИерархияПредставлениеГруппыКонтекстноеМеню" id="297"/>
 											<ExtendedTooltip name="ОтборИерархияПредставлениеГруппыРасширеннаяПодсказка" id="298"/>
 										</InputField>
@@ -312,7 +314,7 @@
 																	<Group>Vertical</Group>
 																	<Behavior>Usual</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<Representation>None</Representation>
 																	<ShowLeftMargin>false</ShowLeftMargin>
 																	<ShowTitle>false</ShowTitle>
@@ -349,7 +351,7 @@
 																	<Group>Vertical</Group>
 																	<Behavior>Usual</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<Representation>None</Representation>
 																	<ShowLeftMargin>false</ShowLeftMargin>
 																	<ShowTitle>false</ShowTitle>
@@ -386,7 +388,7 @@
 																	<Group>Vertical</Group>
 																	<Behavior>Usual</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<Representation>None</Representation>
 																	<ShowLeftMargin>false</ShowLeftMargin>
 																	<ShowTitle>false</ShowTitle>
@@ -479,7 +481,7 @@
 											<MultipleChoice>true</MultipleChoice>
 											<RowSelectionMode>Row</RowSelectionMode>
 											<Header>false</Header>
-											<VerticalLines>false</VerticalLines>
+											<VerticalLinesBWA>false</VerticalLinesBWA>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>Список</DataPath>
 											<RowPictureDataPath>Список.КартинкаКонтакта</RowPictureDataPath>
@@ -1067,7 +1069,7 @@
 																			<Header>false</Header>
 																			<HorizontalScrollBar>DontUse</HorizontalScrollBar>
 																			<VerticalScrollBar>DontUse</VerticalScrollBar>
-																			<VerticalLines>false</VerticalLines>
+																			<VerticalLinesBWA>false</VerticalLinesBWA>
 																			<AutoInsertNewRow>true</AutoInsertNewRow>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
@@ -1166,7 +1168,7 @@
 																						<CheckBoxField name="ВыбранныеАдресатыКомуВыбран" id="99">
 																							<DataPath>ВыбранныеАдресатыКому.Выбран</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
-																							<CheckBoxType>Auto</CheckBoxType>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ВыбранныеАдресатыКомуВыбранКонтекстноеМеню" id="100"/>
 																							<ExtendedTooltip name="ВыбранныеАдресатыКомуВыбранРасширеннаяПодсказка" id="101"/>
 																							<Events>
@@ -1176,6 +1178,7 @@
 																						<PictureField name="ВыбранныеАдресатыКомуКартинкаКонтакта" id="80">
 																							<DataPath>ВыбранныеАдресатыКому.КартинкаКонтакта</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ValuesPicture>
 																								<xr:Ref>CommonPicture.КоллекцияВидКонтакта</xr:Ref>
 																								<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1206,6 +1209,7 @@
 																											<DataPath>ВыбранныеАдресатыКому.ПредставлениеКонтакта</DataPath>
 																											<ReadOnly>true</ReadOnly>
 																											<EditMode>EnterOnInput</EditMode>
+																											<AutoEditMode>true</AutoEditMode>
 																											<ContextMenu name="ВыбранныеАдресатыКомуПредставлениеКонтактаКонтекстноеМеню" id="93"/>
 																											<ExtendedTooltip name="ВыбранныеАдресатыКомуПредставлениеКонтактаРасширеннаяПодсказка" id="94"/>
 																										</InputField>
@@ -1222,6 +1226,7 @@
 																												<PictureField name="ВыбранныеАдресатыКомуКартинкаСвязь" id="243">
 																													<DataPath>ВыбранныеАдресатыКому.КартинкаСвязь</DataPath>
 																													<EditMode>EnterOnInput</EditMode>
+																													<AutoEditMode>true</AutoEditMode>
 																													<ValuesPicture>
 																														<xr:Ref>CommonPicture.СвязанныеДокументы</xr:Ref>
 																														<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1233,6 +1238,9 @@
 																													<DataPath>ВыбранныеАдресатыКому.СвязьCRM</DataPath>
 																													<EditMode>EnterOnInput</EditMode>
 																													<CellHyperlink>true</CellHyperlink>
+																													<AutoEditMode>true</AutoEditMode>
+																													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																													<Width>5</Width>
 																													<Hiperlink>true</Hiperlink>
 																													<ContextMenu name="ВыбранныеАдресатыКомуСвязьCRMКонтекстноеМеню" id="90"/>
@@ -1257,6 +1265,7 @@
 																											<Enabled>false</Enabled>
 																											<ReadOnly>true</ReadOnly>
 																											<EditMode>EnterOnInput</EditMode>
+																											<AutoEditMode>true</AutoEditMode>
 																											<ContextMenu name="ВыбранныеАдресатыКомуАдресатПисьмаКонтекстноеМеню" id="84"/>
 																											<ExtendedTooltip name="ВыбранныеАдресатыКомуАдресатПисьмаРасширеннаяПодсказка" id="85"/>
 																										</InputField>
@@ -1373,7 +1382,7 @@
 																			<Header>false</Header>
 																			<HorizontalScrollBar>DontUse</HorizontalScrollBar>
 																			<VerticalScrollBar>DontUse</VerticalScrollBar>
-																			<VerticalLines>false</VerticalLines>
+																			<VerticalLinesBWA>false</VerticalLinesBWA>
 																			<AutoInsertNewRow>true</AutoInsertNewRow>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
@@ -1466,7 +1475,7 @@
 																						<CheckBoxField name="ВыбранныеАдресатыКопияВыбран" id="376">
 																							<DataPath>ВыбранныеАдресатыКопия.Выбран</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
-																							<CheckBoxType>Auto</CheckBoxType>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ВыбранныеАдресатыКопияВыбранКонтекстноеМеню" id="377"/>
 																							<ExtendedTooltip name="ВыбранныеАдресатыКопияВыбранРасширеннаяПодсказка" id="378"/>
 																							<Events>
@@ -1476,6 +1485,7 @@
 																						<PictureField name="ВыбранныеАдресатыКопияКартинкаКонтакта" id="379">
 																							<DataPath>ВыбранныеАдресатыКопия.КартинкаКонтакта</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ValuesPicture>
 																								<xr:Ref>CommonPicture.КоллекцияВидКонтакта</xr:Ref>
 																								<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1505,6 +1515,7 @@
 																										<InputField name="ВыбранныеАдресатыКопияПредставлениеКонтакта" id="386">
 																											<DataPath>ВыбранныеАдресатыКопия.ПредставлениеКонтакта</DataPath>
 																											<EditMode>EnterOnInput</EditMode>
+																											<AutoEditMode>true</AutoEditMode>
 																											<ContextMenu name="ВыбранныеАдресатыКопияПредставлениеКонтактаКонтекстноеМеню" id="387"/>
 																											<ExtendedTooltip name="ВыбранныеАдресатыКопияПредставлениеКонтактаРасширеннаяПодсказка" id="388"/>
 																										</InputField>
@@ -1521,6 +1532,7 @@
 																												<PictureField name="ВыбранныеАдресатыКопияКартинкаСвязь" id="391">
 																													<DataPath>ВыбранныеАдресатыКопия.КартинкаСвязь</DataPath>
 																													<EditMode>EnterOnInput</EditMode>
+																													<AutoEditMode>true</AutoEditMode>
 																													<ValuesPicture>
 																														<xr:Ref>CommonPicture.СвязанныеДокументы</xr:Ref>
 																														<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1532,6 +1544,9 @@
 																													<DataPath>ВыбранныеАдресатыКопия.СвязьCRM</DataPath>
 																													<EditMode>EnterOnInput</EditMode>
 																													<CellHyperlink>true</CellHyperlink>
+																													<AutoEditMode>true</AutoEditMode>
+																													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																													<Width>5</Width>
 																													<Hiperlink>true</Hiperlink>
 																													<ContextMenu name="ВыбранныеАдресатыКопияСвязьCRMКонтекстноеМеню" id="395"/>
@@ -1554,6 +1569,7 @@
 																										<InputField name="ВыбранныеАдресатыКопияАдресатПисьма" id="399">
 																											<DataPath>ВыбранныеАдресатыКопия.АдресатКИ</DataPath>
 																											<EditMode>EnterOnInput</EditMode>
+																											<AutoEditMode>true</AutoEditMode>
 																											<ContextMenu name="ВыбранныеАдресатыКопияАдресатПисьмаКонтекстноеМеню" id="400"/>
 																											<ExtendedTooltip name="ВыбранныеАдресатыКопияАдресатПисьмаРасширеннаяПодсказка" id="401"/>
 																										</InputField>
@@ -1670,7 +1686,7 @@
 																			<Header>false</Header>
 																			<HorizontalScrollBar>DontUse</HorizontalScrollBar>
 																			<VerticalScrollBar>DontUse</VerticalScrollBar>
-																			<VerticalLines>false</VerticalLines>
+																			<VerticalLinesBWA>false</VerticalLinesBWA>
 																			<AutoInsertNewRow>true</AutoInsertNewRow>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
@@ -1769,7 +1785,7 @@
 																						<CheckBoxField name="ВыбранныеАдресатыСкрытаяКопияВыбран" id="440">
 																							<DataPath>ВыбранныеАдресатыСкрытаяКопия.Выбран</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
-																							<CheckBoxType>Auto</CheckBoxType>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ВыбранныеАдресатыСкрытаяКопияВыбранКонтекстноеМеню" id="441"/>
 																							<ExtendedTooltip name="ВыбранныеАдресатыСкрытаяКопияВыбранРасширеннаяПодсказка" id="442"/>
 																							<Events>
@@ -1779,6 +1795,7 @@
 																						<PictureField name="ВыбранныеАдресатыСкрытаяКопияКартинкаКонтакта" id="443">
 																							<DataPath>ВыбранныеАдресатыСкрытаяКопия.КартинкаКонтакта</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ValuesPicture>
 																								<xr:Ref>CommonPicture.КоллекцияВидКонтакта</xr:Ref>
 																								<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1814,6 +1831,7 @@
 																										<InputField name="ВыбранныеАдресатыСкрытаяКопияПредставлениеКонтакта" id="446">
 																											<DataPath>ВыбранныеАдресатыСкрытаяКопия.ПредставлениеКонтакта</DataPath>
 																											<EditMode>EnterOnInput</EditMode>
+																											<AutoEditMode>true</AutoEditMode>
 																											<ContextMenu name="ВыбранныеАдресатыСкрытаяКопияПредставлениеКонтактаКонтекстноеМеню" id="447"/>
 																											<ExtendedTooltip name="ВыбранныеАдресатыСкрытаяКопияПредставлениеКонтактаРасширеннаяПодсказка" id="448"/>
 																										</InputField>
@@ -1830,6 +1848,7 @@
 																												<PictureField name="ВыбранныеАдресатыСкрытаяКопияКартинкаСвязь" id="452">
 																													<DataPath>ВыбранныеАдресатыСкрытаяКопия.КартинкаСвязь</DataPath>
 																													<EditMode>EnterOnInput</EditMode>
+																													<AutoEditMode>true</AutoEditMode>
 																													<ValuesPicture>
 																														<xr:Ref>CommonPicture.СвязанныеДокументы</xr:Ref>
 																														<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1841,6 +1860,9 @@
 																													<DataPath>ВыбранныеАдресатыСкрытаяКопия.СвязьCRM</DataPath>
 																													<EditMode>EnterOnInput</EditMode>
 																													<CellHyperlink>true</CellHyperlink>
+																													<AutoEditMode>true</AutoEditMode>
+																													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																													<Width>5</Width>
 																													<Hiperlink>true</Hiperlink>
 																													<ContextMenu name="ВыбранныеАдресатыСкрытаяКопияСвязьCRMКонтекстноеМеню" id="450"/>
@@ -1863,6 +1885,7 @@
 																										<InputField name="ВыбранныеАдресатыСкрытаяКопияАдресатПисьма" id="455">
 																											<DataPath>ВыбранныеАдресатыСкрытаяКопия.АдресатКИ</DataPath>
 																											<EditMode>EnterOnInput</EditMode>
+																											<AutoEditMode>true</AutoEditMode>
 																											<ContextMenu name="ВыбранныеАдресатыСкрытаяКопияАдресатПисьмаКонтекстноеМеню" id="456"/>
 																											<ExtendedTooltip name="ВыбранныеАдресатыСкрытаяКопияАдресатПисьмаРасширеннаяПодсказка" id="457"/>
 																										</InputField>

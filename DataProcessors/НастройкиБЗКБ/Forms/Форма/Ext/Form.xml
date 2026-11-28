@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -17,7 +17,6 @@
 		<CheckBoxField name="КонстантыНаборИспользоватьНачислениеЗарплаты" id="4">
 			<DataPath>КонстантыНабор.ИспользоватьНачислениеЗарплаты</DataPath>
 			<TitleLocation>Right</TitleLocation>
-			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="КонстантыНаборИспользоватьНачислениеЗарплатыКонтекстноеМеню" id="5"/>
 			<ExtendedTooltip name="КонстантыНаборИспользоватьНачислениеЗарплатыРасширеннаяПодсказка" id="6"/>
 			<Events>
@@ -97,7 +96,6 @@
 						<CheckBoxField name="КонстантыНаборИспользоватьРезервыПоОплатеТруда" id="42">
 							<DataPath>КонстантыНабор.ИспользоватьРезервыПоОплатеТруда</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="КонстантыНаборИспользоватьРезервыПоОплатеТрудаКонтекстноеМеню" id="43"/>
 							<ExtendedTooltip name="КонстантыНаборИспользоватьРезервыПоОплатеТрудаРасширеннаяПодсказка" id="44"/>
 							<Events>
@@ -111,7 +109,6 @@
 		<CheckBoxField name="КонстантыНаборИспользоватьКадровыйУчет" id="1">
 			<DataPath>КонстантыНабор.ИспользоватьКадровыйУчет</DataPath>
 			<TitleLocation>Right</TitleLocation>
-			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="КонстантыНаборИспользоватьКадровыйУчетКонтекстноеМеню" id="2"/>
 			<ExtendedTooltip name="КонстантыНаборИспользоватьКадровыйУчетРасширеннаяПодсказка" id="3"/>
 			<Events>
@@ -121,7 +118,6 @@
 		<CheckBoxField name="КонстантыНаборРасчетЗарплатыДляНебольшихОрганизаций" id="7">
 			<DataPath>КонстантыНабор.РасчетЗарплатыДляНебольшихОрганизаций</DataPath>
 			<TitleLocation>Right</TitleLocation>
-			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="КонстантыНаборРасчетЗарплатыДляНебольшихОрганизацийКонтекстноеМеню" id="8"/>
 			<ExtendedTooltip name="КонстантыНаборРасчетЗарплатыДляНебольшихОрганизацийРасширеннаяПодсказка" id="9"/>
 			<Events>
@@ -162,7 +158,6 @@
 				<CheckBoxField name="КонстантыНаборИспользоватьРасчетПервойПоловиныМесяца" id="50">
 					<DataPath>КонстантыНабор.ИспользоватьРасчетПервойПоловиныМесяца</DataPath>
 					<TitleLocation>Right</TitleLocation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="КонстантыНаборИспользоватьРасчетПервойПоловиныМесяцаКонтекстноеМеню" id="51"/>
 					<ExtendedTooltip name="КонстантыНаборИспользоватьРасчетПервойПоловиныМесяцаРасширеннаяПодсказка" id="52"/>
 					<Events>
@@ -229,7 +224,6 @@
 								<xr:Common>false</xr:Common>
 							</UserVisible>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="НастройкиРасчетаЗарплатыИспользоватьНачисленияПоДоговорамКонтекстноеМеню" id="11"/>
 							<ExtendedTooltip name="НастройкиРасчетаЗарплатыИспользоватьНачисленияПоДоговорамРасширеннаяПодсказка" id="12"/>
 							<Events>
@@ -242,7 +236,6 @@
 								<xr:Common>false</xr:Common>
 							</UserVisible>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="НастройкиКадровогоУчетаИспользоватьРаботуНаНеполнуюСтавкуКонтекстноеМеню" id="19"/>
 							<ExtendedTooltip name="НастройкиКадровогоУчетаИспользоватьРаботуНаНеполнуюСтавкуРасширеннаяПодсказка" id="20"/>
 							<Events>
@@ -275,7 +268,6 @@
 					</Title>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОтправлятьСотрудниковАвтоматическиКонтекстноеМеню" id="31"/>
 					<ExtendedTooltip name="ОтправлятьСотрудниковАвтоматическиРасширеннаяПодсказка" id="32">
 						<AutoMaxWidth>false</AutoMaxWidth>

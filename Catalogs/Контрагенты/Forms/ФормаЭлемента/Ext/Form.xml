@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -521,7 +521,6 @@
 														<CheckBoxField name="Покупатель" id="1318">
 															<DataPath>Объект.Покупатель</DataPath>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПокупательКонтекстноеМеню" id="1319"/>
 															<ExtendedTooltip name="ПокупательРасширеннаяПодсказка" id="1320"/>
 															<Events>
@@ -531,7 +530,6 @@
 														<CheckBoxField name="Поставщик" id="211">
 															<DataPath>Объект.Поставщик</DataPath>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПоставщикКонтекстноеМеню" id="212"/>
 															<ExtendedTooltip name="ПоставщикРасширеннаяПодсказка" id="213"/>
 														</CheckBoxField>
@@ -544,7 +542,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПрочиеОтношенияКонтекстноеМеню" id="215"/>
 															<ExtendedTooltip name="ПрочиеОтношенияРасширеннаяПодсказка" id="216"/>
 														</CheckBoxField>
@@ -723,7 +720,6 @@
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
 															<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="УчастникЕАЭСКонтекстноеМеню" id="1906"/>
 															<ExtendedTooltip name="УчастникЕАЭСРасширеннаяПодсказка" id="1907"/>
 														</CheckBoxField>
@@ -1419,7 +1415,7 @@
 													<Group>Vertical</Group>
 													<Behavior>Collapsible</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ExtendedTooltip name="Контакт_0РасширеннаяПодсказка" id="822"/>
 													<ChildItems>
@@ -1999,7 +1995,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Picture</ControlRepresentation>
+									<ControlRepresentation>Button</ControlRepresentation>
 									<Representation>None</Representation>
 									<ShowLeftMargin>false</ShowLeftMargin>
 									<ShowTitle>false</ShowTitle>
@@ -2158,7 +2154,6 @@
 																	</Title>
 																	<TitleLocation>None</TitleLocation>
 																	<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ВестиРасчетыПоДоговорамКонтекстноеМеню" id="1707"/>
 																	<ExtendedTooltip name="ВестиРасчетыПоДоговорамРасширеннаяПодсказка" id="1708"/>
 																	<Events>
@@ -2207,7 +2202,6 @@
 																	</Title>
 																	<TitleLocation>None</TitleLocation>
 																	<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ВестиРасчетыПоДокументамКонтекстноеМеню" id="1715"/>
 																	<ExtendedTooltip name="ВестиРасчетыПоДокументамРасширеннаяПодсказка" id="1716"/>
 																	<Events>
@@ -2219,7 +2213,6 @@
 																	<ReadOnly>true</ReadOnly>
 																	<TitleLocation>None</TitleLocation>
 																	<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ВестиУчетОплатыПоНакладнымКонтекстноеМеню" id="1718"/>
 																	<ExtendedTooltip name="ВестиУчетОплатыПоНакладнымРасширеннаяПодсказка" id="1719"/>
 																</CheckBoxField>
@@ -2260,7 +2253,6 @@
 																	</Title>
 																	<TitleLocation>None</TitleLocation>
 																	<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ВестиРасчетыПоЗаказамКонтекстноеМеню" id="1729"/>
 																	<ExtendedTooltip name="ВестиРасчетыПоЗаказамРасширеннаяПодсказка" id="1730"/>
 																	<Events>
@@ -2272,7 +2264,6 @@
 																	<ReadOnly>true</ReadOnly>
 																	<TitleLocation>None</TitleLocation>
 																	<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ВестиУчетОплатыПоЗаказамКонтекстноеМеню" id="1726"/>
 																	<ExtendedTooltip name="ВестиУчетОплатыПоЗаказамРасширеннаяПодсказка" id="1727"/>
 																</CheckBoxField>
@@ -2312,7 +2303,6 @@
 																	<DataPath>Объект.ВестиУчетОплатыПоСчетам</DataPath>
 																	<TitleLocation>None</TitleLocation>
 																	<GroupHorizontalAlign>Left</GroupHorizontalAlign>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ВестиУчетОплатыПоСчетамКонтекстноеМеню" id="1740"/>
 																	<ExtendedTooltip name="ВестиУчетОплатыПоСчетамРасширеннаяПодсказка" id="1741"/>
 																	<Events>
@@ -2406,7 +2396,6 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="РасчетыВУсловныхЕдиницахПоУмолчаниюКонтекстноеМеню" id="1572"/>
 																	<ExtendedTooltip name="РасчетыВУсловныхЕдиницахПоУмолчаниюРасширеннаяПодсказка" id="1573"/>
 																</CheckBoxField>
@@ -2523,7 +2512,6 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ОбязательноУказыватьЗаказПриОплатеКонтекстноеМеню" id="1583"/>
 															<ExtendedTooltip name="ОбязательноУказыватьЗаказПриОплатеРасширеннаяПодсказка" id="1584"/>
 														</CheckBoxField>
@@ -2537,7 +2525,6 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ОбязательноУказыватьСчетНаОплатуПриОплатеКонтекстноеМеню" id="1586"/>
 															<ExtendedTooltip name="ОбязательноУказыватьСчетНаОплатуПриОплатеРасширеннаяПодсказка" id="1587"/>
 														</CheckBoxField>
@@ -3054,7 +3041,6 @@
 											<DataPath>Объект.Недействителен</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НедействителенКонтекстноеМеню" id="1429"/>
 											<ExtendedTooltip name="НедействителенРасширеннаяПодсказка" id="1430">
 												<Title formatted="true">

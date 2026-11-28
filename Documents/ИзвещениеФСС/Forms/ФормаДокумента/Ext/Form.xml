@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -297,6 +297,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВходящийНомерКонтекстноеМеню" id="11"/>
 									<ExtendedTooltip name="ВходящийНомерРасширеннаяПодсказка" id="12"/>
 								</InputField>
@@ -310,6 +311,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>10</MaxWidth>
 									<HorizontalStretch>false</HorizontalStretch>
@@ -513,6 +515,7 @@
 							<DataPath>Объект.Страхователь</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<MaxWidth>38</MaxWidth>
 							<ContextMenu name="СтраховательКонтекстноеМеню" id="392"/>
 							<ExtendedTooltip name="СтраховательРасширеннаяПодсказка" id="393"/>
@@ -520,6 +523,7 @@
 						<InputField name="Организация" id="7">
 							<DataPath>Объект.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<MaxWidth>38</MaxWidth>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
 							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
@@ -533,6 +537,7 @@
 					<DataPath>Объект.Date</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>10</MaxWidth>
 					<HorizontalStretch>false</HorizontalStretch>
@@ -543,6 +548,7 @@
 					<DataPath>Объект.Number</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>15</MaxWidth>
 					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
@@ -585,6 +591,7 @@
 				<InputField name="Сотрудник" id="28">
 					<DataPath>Объект.Сотрудник</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<MaxWidth>38</MaxWidth>
 					<ContextMenu name="СотрудникКонтекстноеМеню" id="29"/>
 					<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="30"/>
@@ -773,11 +780,13 @@
 						<LabelField name="СтрокиРеестровНомерСтрокиРеестра" id="520">
 							<DataPath>Объект.СтрокиРеестров.НомерСтрокиРеестра</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СтрокиРеестровНомерСтрокиРеестраКонтекстноеМеню" id="521"/>
 							<ExtendedTooltip name="СтрокиРеестровНомерСтрокиРеестраРасширеннаяПодсказка" id="522"/>
 						</LabelField>
 						<InputField name="СтрокиРеестровСНИЛС" id="561">
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>8</MaxWidth>
 							<ContextMenu name="СтрокиРеестровСНИЛСКонтекстноеМеню" id="562"/>
@@ -786,6 +795,7 @@
 						<LabelField name="СтрокиРеестровФизическоеЛицо" id="508">
 							<DataPath>Объект.СтрокиРеестров.ФизическоеЛицо</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СтрокиРеестровФизическоеЛицоКонтекстноеМеню" id="509"/>
 							<ExtendedTooltip name="СтрокиРеестровФизическоеЛицоРасширеннаяПодсказка" id="510"/>
 						</LabelField>
@@ -799,6 +809,9 @@
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
 							<CellHyperlink>true</CellHyperlink>
+							<AutoEditMode>true</AutoEditMode>
+							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<Hiperlink>true</Hiperlink>
 							<ContextMenu name="СтрокиРеестровВходящийПервичныйДокументКонтекстноеМеню" id="515"/>
 							<ExtendedTooltip name="СтрокиРеестровВходящийПервичныйДокументРасширеннаяПодсказка" id="516"/>
@@ -813,6 +826,9 @@
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
 							<CellHyperlink>true</CellHyperlink>
+							<AutoEditMode>true</AutoEditMode>
+							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<Hiperlink>true</Hiperlink>
 							<ContextMenu name="СтрокиРеестровВходящееЗаявлениеКонтекстноеМеню" id="512"/>
 							<ExtendedTooltip name="СтрокиРеестровВходящееЗаявлениеРасширеннаяПодсказка" id="513"/>
@@ -820,7 +836,7 @@
 						<CheckBoxField name="СтрокиРеестровОбработано" id="517">
 							<DataPath>Объект.СтрокиРеестров.Обработано</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СтрокиРеестровОбработаноКонтекстноеМеню" id="518"/>
 							<ExtendedTooltip name="СтрокиРеестровОбработаноРасширеннаяПодсказка" id="519"/>
 							<Events>
@@ -1029,7 +1045,6 @@
 					<DataPath>Объект.ОпределятьАвтоматически</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОпределятьАвтоматическиКонтекстноеМеню" id="448"/>
 					<ExtendedTooltip name="ОпределятьАвтоматическиРасширеннаяПодсказка" id="449"/>
 					<Events>
@@ -1117,7 +1132,7 @@
 					</Title>
 					<TitleLocation>Right</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<CheckBoxType>Auto</CheckBoxType>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОбработаноНовыеСведенияКонтекстноеМеню" id="23"/>
 					<ExtendedTooltip name="ОбработаноНовыеСведенияРасширеннаяПодсказка" id="24"/>
 				</CheckBoxField>
@@ -1133,7 +1148,7 @@
 			</Title>
 			<TitleLocation>Right</TitleLocation>
 			<EditMode>EnterOnInput</EditMode>
-			<CheckBoxType>Auto</CheckBoxType>
+			<AutoEditMode>true</AutoEditMode>
 			<ContextMenu name="ОбработаноВШапкеКонтекстноеМеню" id="426"/>
 			<ExtendedTooltip name="ОбработаноВШапкеРасширеннаяПодсказка" id="427"/>
 		</CheckBoxField>
@@ -1158,6 +1173,7 @@
 						</v8:item>
 					</ToolTip>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="249"/>
 					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="250"/>
 				</InputField>
@@ -1165,6 +1181,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Height>2</Height>
 					<VerticalStretch>false</VerticalStretch>
 					<MultiLine>true</MultiLine>
@@ -1188,7 +1205,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<ExtendedTooltip name="ГруппаСлужебныеПоляРасширеннаяПодсказка" id="254"/>
 			<ChildItems>
 				<UsualGroup name="ГруппаЗагружено" id="311">
@@ -1211,6 +1228,7 @@
 							</UserVisible>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>15</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="ИдентификаторСообщенияКонтекстноеМеню" id="17"/>
@@ -1224,7 +1242,7 @@
 							<ReadOnly>true</ReadOnly>
 							<TitleLocation>Right</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ЗагруженоКонтекстноеМеню" id="20"/>
 							<ExtendedTooltip name="ЗагруженоРасширеннаяПодсказка" id="21"/>
 						</CheckBoxField>
@@ -1250,7 +1268,6 @@
 							</UserVisible>
 							<ReadOnly>true</ReadOnly>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ТребуетсяПодтверждениеКонтекстноеМеню" id="481"/>
 							<ExtendedTooltip name="ТребуетсяПодтверждениеРасширеннаяПодсказка" id="482"/>
 						</CheckBoxField>
@@ -1283,7 +1300,7 @@
 							</Title>
 							<TitleLocation>Right</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПодтверждениеПолученоФССКонтекстноеМеню" id="26"/>
 							<ExtendedTooltip name="ПодтверждениеПолученоФССРасширеннаяПодсказка" id="27"/>
 						</CheckBoxField>

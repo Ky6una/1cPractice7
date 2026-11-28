@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -47,6 +47,7 @@
 						<InputField name="Организация" id="7">
 							<DataPath>Объект.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
 							<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="102"/>
 							<Events>
@@ -56,12 +57,14 @@
 						<InputField name="ФизическоеЛицо" id="9">
 							<DataPath>Объект.Сотрудник</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="10"/>
 							<ExtendedTooltip name="ФизическоеЛицоExtendedTooltip" id="103"/>
 						</InputField>
 						<InputField name="ДатаОперации" id="5">
 							<DataPath>Объект.ДатаОперации</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДатаОперацииКонтекстноеМеню" id="6"/>
 							<ExtendedTooltip name="ДатаОперацииExtendedTooltip" id="104"/>
 						</InputField>
@@ -96,6 +99,7 @@
 								<InputField name="Дата" id="3">
 									<DataPath>Объект.Date</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
 									<ExtendedTooltip name="ДатаExtendedTooltip" id="107"/>
@@ -103,6 +107,7 @@
 								<InputField name="Номер" id="1">
 									<DataPath>Объект.Number</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 									<ExtendedTooltip name="НомерExtendedTooltip" id="108"/>
@@ -183,12 +188,14 @@
 								<LabelField name="СведенияОДоходахНомерСтроки" id="20">
 									<DataPath>Объект.СведенияОДоходах.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахНомерСтрокиКонтекстноеМеню" id="21"/>
 									<ExtendedTooltip name="СведенияОДоходахНомерСтрокиExtendedTooltip" id="113"/>
 								</LabelField>
 								<InputField name="СведенияОДоходахДатаПолученияДохода" id="22">
 									<DataPath>Объект.СведенияОДоходах.ДатаПолученияДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахДатаПолученияДоходаКонтекстноеМеню" id="23"/>
 									<ExtendedTooltip name="СведенияОДоходахДатаПолученияДоходаExtendedTooltip" id="114"/>
 									<Events>
@@ -198,6 +205,7 @@
 								<InputField name="СведенияОДоходахКодДохода" id="26">
 									<DataPath>Объект.СведенияОДоходах.КодДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахКодДоходаКонтекстноеМеню" id="27"/>
 									<ExtendedTooltip name="СведенияОДоходахКодДоходаExtendedTooltip" id="115"/>
 									<Events>
@@ -207,6 +215,7 @@
 								<InputField name="СведенияОДоходахКатегорияДохода" id="257">
 									<DataPath>Объект.СведенияОДоходах.КатегорияДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ListChoiceMode>true</ListChoiceMode>
 									<ContextMenu name="СведенияОДоходахКатегорияДоходаКонтекстноеМеню" id="258"/>
 									<ExtendedTooltip name="СведенияОДоходахКатегорияДоходаРасширеннаяПодсказка" id="259"/>
@@ -217,12 +226,14 @@
 								<InputField name="СведенияОДоходахСуммаДохода" id="28">
 									<DataPath>Объект.СведенияОДоходах.СуммаДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахСуммаДоходаКонтекстноеМеню" id="29"/>
 									<ExtendedTooltip name="СведенияОДоходахСуммаДоходаExtendedTooltip" id="116"/>
 								</InputField>
 								<InputField name="СведенияОДоходахКодВычета" id="30">
 									<DataPath>Объект.СведенияОДоходах.КодВычета</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ListChoiceMode>true</ListChoiceMode>
 									<ChoiceListButton>true</ChoiceListButton>
 									<ContextMenu name="СведенияОДоходахКодВычетаКонтекстноеМеню" id="31"/>
@@ -237,12 +248,14 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахКоличествоКонтекстноеМеню" id="33"/>
 									<ExtendedTooltip name="СведенияОДоходахКоличествоExtendedTooltip" id="118"/>
 								</InputField>
 								<InputField name="СведенияОДоходахСуммаВычета" id="34">
 									<DataPath>Объект.СведенияОДоходах.СуммаВычета</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахСуммаВычетаКонтекстноеМеню" id="35"/>
 									<ExtendedTooltip name="СведенияОДоходахСуммаВычетаExtendedTooltip" id="119"/>
 								</InputField>
@@ -255,44 +268,49 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахСуммаНалогаИсчисленнаяКонтекстноеМеню" id="37"/>
 									<ExtendedTooltip name="СведенияОДоходахСуммаНалогаИсчисленнаяExtendedTooltip" id="120"/>
 								</InputField>
 								<InputField name="СведенияОДоходахСуммаСПревышения" id="274">
 									<DataPath>Объект.СведенияОДоходах.СуммаСПревышения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахСуммаСПревышенияКонтекстноеМеню" id="275"/>
 									<ExtendedTooltip name="СведенияОДоходахСуммаСПревышенияРасширеннаяПодсказка" id="276"/>
 								</InputField>
 								<InputField name="СведенияОДоходахНалогНаПрибыльДляДивидендов" id="280">
 									<DataPath>Объект.СведенияОДоходах.НалогНаПрибыльДляДивидендов</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахНалогНаПрибыльДляДивидендовКонтекстноеМеню" id="281"/>
 									<ExtendedTooltip name="СведенияОДоходахНалогНаПрибыльДляДивидендовРасширеннаяПодсказка" id="282"/>
 								</InputField>
 								<InputField name="СведенияОДоходахСтрокаРаздела2Расчета6НДФЛ" id="283">
 									<DataPath>Объект.СведенияОДоходах.СтрокаРаздела2Расчета6НДФЛ</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахСтрокаРаздела2Расчета6НДФЛКонтекстноеМеню" id="284"/>
 									<ExtendedTooltip name="СведенияОДоходахСтрокаРаздела2Расчета6НДФЛРасширеннаяПодсказка" id="285"/>
 								</InputField>
 								<InputField name="СведенияОДоходахПодразделение" id="24">
 									<DataPath>Объект.СведенияОДоходах.ОбособленноеПодразделение</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахПодразделениеКонтекстноеМеню" id="25"/>
 									<ExtendedTooltip name="СведенияОДоходахПодразделениеExtendedTooltip" id="121"/>
 								</InputField>
 								<CheckBoxField name="СведенияОДоходахИсточникДоходаЗаПределамиРФ" id="254">
 									<DataPath>Объект.СведенияОДоходах.ИсточникДоходаЗаПределамиРФ</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахИсточникДоходаЗаПределамиРФКонтекстноеМеню" id="255"/>
 									<ExtendedTooltip name="СведенияОДоходахИсточникДоходаЗаПределамиРФРасширеннаяПодсказка" id="256"/>
 								</CheckBoxField>
 								<CheckBoxField name="СведенияОДоходахВключатьВДекларациюПоНалогуНаПрибыль" id="182">
 									<DataPath>Объект.СведенияОДоходах.ВключатьВДекларациюПоНалогуНаПрибыль</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведенияОДоходахВключатьВДекларациюПоНалогуНаПрибыльКонтекстноеМеню" id="183"/>
 									<ExtendedTooltip name="СведенияОДоходахВключатьВДекларациюПоНалогуНаПрибыльРасширеннаяПодсказка" id="184"/>
 								</CheckBoxField>
@@ -360,12 +378,14 @@
 								<LabelField name="НДФЛИсчисленныйПоСтавке13НомерСтроки" id="42">
 									<DataPath>Объект.НДФЛИсчисленныйПоСтавке13.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛИсчисленныйПоСтавке13НомерСтрокиКонтекстноеМеню" id="43"/>
 									<ExtendedTooltip name="НДФЛИсчисленныйПоСтавке13НомерСтрокиExtendedTooltip" id="124"/>
 								</LabelField>
 								<InputField name="НДФЛИсчисленныйПоСтавке13МесяцНалоговогоПериодаСтрокой" id="83">
 									<DataPath>Объект.НДФЛИсчисленныйПоСтавке13.МесяцНалоговогоПериода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
 									<ChoiceButtonPicture>
 										<xr:Ref>StdPicture.InputFieldCalendar</xr:Ref>
@@ -377,6 +397,7 @@
 								<InputField name="НДФЛИсчисленныйПоСтавке13КатегорияДохода" id="263">
 									<DataPath>Объект.НДФЛИсчисленныйПоСтавке13.КатегорияДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ListChoiceMode>true</ListChoiceMode>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
 									<ChoiceList>
@@ -491,37 +512,42 @@
 								<InputField name="НДФЛИсчисленныйПоСтавке13Сумма" id="48">
 									<DataPath>Объект.НДФЛИсчисленныйПоСтавке13.Сумма</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛИсчисленныйПоСтавке13СуммаКонтекстноеМеню" id="49"/>
 									<ExtendedTooltip name="НДФЛИсчисленныйПоСтавке13СуммаExtendedTooltip" id="126"/>
 								</InputField>
 								<InputField name="НДФЛИсчисленныйПоСтавке13ЗачтеноАвансовыхПлатежей" id="233">
 									<DataPath>Объект.НДФЛИсчисленныйПоСтавке13.ЗачтеноАвансовыхПлатежей</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛИсчисленныйПоСтавке13ЗачтеноАвансовыхПлатежейКонтекстноеМеню" id="234"/>
 									<ExtendedTooltip name="НДФЛИсчисленныйПоСтавке13ЗачтеноАвансовыхПлатежейРасширеннаяПодсказка" id="235"/>
 								</InputField>
 								<InputField name="НДФЛИсчисленныйПоСтавке13СуммаСПревышения" id="271">
 									<DataPath>Объект.НДФЛИсчисленныйПоСтавке13.СуммаСПревышения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛИсчисленныйПоСтавке13СуммаСПревышенияКонтекстноеМеню" id="272"/>
 									<ExtendedTooltip name="НДФЛИсчисленныйПоСтавке13СуммаСПревышенияРасширеннаяПодсказка" id="273"/>
 								</InputField>
 								<InputField name="НДФЛИсчисленныйПоСтавке13ЗачтеноАвансовыхПлатежейСПревышения" id="277">
 									<DataPath>Объект.НДФЛИсчисленныйПоСтавке13.ЗачтеноАвансовыхПлатежейСПревышения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛИсчисленныйПоСтавке13ЗачтеноАвансовыхПлатежейСПревышенияКонтекстноеМеню" id="278"/>
 									<ExtendedTooltip name="НДФЛИсчисленныйПоСтавке13ЗачтеноАвансовыхПлатежейСПревышенияРасширеннаяПодсказка" id="279"/>
 								</InputField>
 								<InputField name="НДФЛИсчисленныйПоСтавке13Подразделение" id="46">
 									<DataPath>Объект.НДФЛИсчисленныйПоСтавке13.ОбособленноеПодразделение</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛИсчисленныйПоСтавке13ПодразделениеКонтекстноеМеню" id="47"/>
 									<ExtendedTooltip name="НДФЛИсчисленныйПоСтавке13ПодразделениеExtendedTooltip" id="127"/>
 								</InputField>
 								<CheckBoxField name="НДФЛИсчисленныйПоСтавке13ВключатьВДекларациюПоНалогуНаПрибыль" id="188">
 									<DataPath>Объект.НДФЛИсчисленныйПоСтавке13.ВключатьВДекларациюПоНалогуНаПрибыль</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛИсчисленныйПоСтавке13ВключатьВДекларациюПоНалогуНаПрибыльКонтекстноеМеню" id="189"/>
 									<ExtendedTooltip name="НДФЛИсчисленныйПоСтавке13ВключатьВДекларациюПоНалогуНаПрибыльРасширеннаяПодсказка" id="190"/>
 								</CheckBoxField>
@@ -589,12 +615,14 @@
 								<LabelField name="ПредоставленныеВычетыНомерСтроки" id="54">
 									<DataPath>Объект.ПредоставленныеВычеты.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПредоставленныеВычетыНомерСтрокиКонтекстноеМеню" id="55"/>
 									<ExtendedTooltip name="ПредоставленныеВычетыНомерСтрокиExtendedTooltip" id="130"/>
 								</LabelField>
 								<InputField name="ПредоставленныеВычетыМесяцНалоговогоПериодаСтрокой" id="85">
 									<DataPath>Объект.ПредоставленныеВычеты.МесяцНалоговогоПериодаСтрокой</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ChoiceButton>true</ChoiceButton>
 									<SpinButton>true</SpinButton>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -615,24 +643,28 @@
 								<InputField name="ПредоставленныеВычетыКодВычета" id="60">
 									<DataPath>Объект.ПредоставленныеВычеты.КодВычета</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПредоставленныеВычетыКодВычетаКонтекстноеМеню" id="61"/>
 									<ExtendedTooltip name="ПредоставленныеВычетыКодВычетаExtendedTooltip" id="132"/>
 								</InputField>
 								<InputField name="ПредоставленныеВычетыСумма" id="62">
 									<DataPath>Объект.ПредоставленныеВычеты.Сумма</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПредоставленныеВычетыСуммаКонтекстноеМеню" id="63"/>
 									<ExtendedTooltip name="ПредоставленныеВычетыСуммаExtendedTooltip" id="133"/>
 								</InputField>
 								<InputField name="ПредоставленныеВычетыПодразделение" id="58">
 									<DataPath>Объект.ПредоставленныеВычеты.ОбособленноеПодразделение</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПредоставленныеВычетыПодразделениеКонтекстноеМеню" id="59"/>
 									<ExtendedTooltip name="ПредоставленныеВычетыПодразделениеExtendedTooltip" id="134"/>
 								</InputField>
 								<InputField name="ПредоставленныеВычетыМесяцПериодаПредоставленияВычетаСтрокой" id="266">
 									<DataPath>Объект.ПредоставленныеВычеты.МесяцПериодаПредоставленияВычетаСтрокой</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ChoiceButton>true</ChoiceButton>
 									<SpinButton>true</SpinButton>
 									<ContextMenu name="ПредоставленныеВычетыМесяцПериодаПредоставленияВычетаСтрокойКонтекстноеМеню" id="267"/>
@@ -648,7 +680,7 @@
 								<CheckBoxField name="ПредоставленныеВычетыВключатьВДекларациюПоНалогуНаПрибыль" id="191">
 									<DataPath>Объект.ПредоставленныеВычеты.ВключатьВДекларациюПоНалогуНаПрибыль</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПредоставленныеВычетыВключатьВДекларациюПоНалогуНаПрибыльКонтекстноеМеню" id="192"/>
 									<ExtendedTooltip name="ПредоставленныеВычетыВключатьВДекларациюПоНалогуНаПрибыльРасширеннаяПодсказка" id="193"/>
 								</CheckBoxField>
@@ -716,12 +748,14 @@
 								<LabelField name="НДФЛУдержанныйНомерСтроки" id="68">
 									<DataPath>Объект.НДФЛУдержанный.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛУдержанныйНомерСтрокиКонтекстноеМеню" id="69"/>
 									<ExtendedTooltip name="НДФЛУдержанныйНомерСтрокиExtendedTooltip" id="137"/>
 								</LabelField>
 								<InputField name="НДФЛУдержанныйМесяцНалоговогоПериодаСтрокой" id="87">
 									<DataPath>Объект.НДФЛУдержанный.МесяцНалоговогоПериода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
 									<ChoiceButtonPicture>
 										<xr:Ref>StdPicture.InputFieldCalendar</xr:Ref>
@@ -733,12 +767,14 @@
 								<InputField name="НДФЛУдержанныйСтавкаНалогообложения" id="74">
 									<DataPath>Объект.НДФЛУдержанный.СтавкаНалогообложения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛУдержанныйСтавкаНалогообложенияКонтекстноеМеню" id="75"/>
 									<ExtendedTooltip name="НДФЛУдержанныйСтавкаНалогообложенияExtendedTooltip" id="139"/>
 								</InputField>
 								<InputField name="НДФЛУдержанныйСтавка" id="89">
 									<DataPath>Объект.НДФЛУдержанный.Ставка</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ListChoiceMode>true</ListChoiceMode>
 									<ContextMenu name="НДФЛУдержанныйСтавкаКонтекстноеМеню" id="90"/>
 									<ExtendedTooltip name="НДФЛУдержанныйСтавкаExtendedTooltip" id="140"/>
@@ -746,24 +782,28 @@
 								<InputField name="НДФЛУдержанныйСумма" id="76">
 									<DataPath>Объект.НДФЛУдержанный.Сумма</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛУдержанныйСуммаКонтекстноеМеню" id="77"/>
 									<ExtendedTooltip name="НДФЛУдержанныйСуммаExtendedTooltip" id="141"/>
 								</InputField>
 								<InputField name="НДФЛУдержанныйСрокПеречисления" id="245">
 									<DataPath>Объект.НДФЛУдержанный.СрокПеречисления</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛУдержанныйСрокПеречисленияКонтекстноеМеню" id="246"/>
 									<ExtendedTooltip name="НДФЛУдержанныйСрокПеречисленияРасширеннаяПодсказка" id="247"/>
 								</InputField>
 								<InputField name="НДФЛУдержанныйКодДохода" id="78">
 									<DataPath>Объект.НДФЛУдержанный.КодДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛУдержанныйКодДоходаКонтекстноеМеню" id="79"/>
 									<ExtendedTooltip name="НДФЛУдержанныйКодДоходаExtendedTooltip" id="142"/>
 								</InputField>
 								<InputField name="НДФЛУдержанныйКатегорияДохода" id="260">
 									<DataPath>Объект.НДФЛУдержанный.КатегорияДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ListChoiceMode>true</ListChoiceMode>
 									<ContextMenu name="НДФЛУдержанныйКатегорияДоходаКонтекстноеМеню" id="261"/>
 									<ExtendedTooltip name="НДФЛУдержанныйКатегорияДоходаРасширеннаяПодсказка" id="262"/>
@@ -774,25 +814,28 @@
 								<InputField name="НДФЛУдержанныйСуммаВыплаченногоДохода" id="248">
 									<DataPath>Объект.НДФЛУдержанный.СуммаВыплаченногоДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛУдержанныйСуммаВыплаченногоДоходаКонтекстноеМеню" id="249"/>
 									<ExtendedTooltip name="НДФЛУдержанныйСуммаВыплаченногоДоходаРасширеннаяПодсказка" id="250"/>
 								</InputField>
 								<InputField name="НДФЛУдержанныйПодразделение" id="72">
 									<DataPath>Объект.НДФЛУдержанный.ОбособленноеПодразделение</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛУдержанныйПодразделениеКонтекстноеМеню" id="73"/>
 									<ExtendedTooltip name="НДФЛУдержанныйПодразделениеExtendedTooltip" id="143"/>
 								</InputField>
 								<CheckBoxField name="НДФЛУдержанныйВключатьВДекларациюПоНалогуНаПрибыль" id="185">
 									<DataPath>Объект.НДФЛУдержанный.ВключатьВДекларациюПоНалогуНаПрибыль</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛУдержанныйВключатьВДекларациюПоНалогуНаПрибыльКонтекстноеМеню" id="186"/>
 									<ExtendedTooltip name="НДФЛУдержанныйВключатьВДекларациюПоНалогуНаПрибыльРасширеннаяПодсказка" id="187"/>
 								</CheckBoxField>
 								<InputField name="НДФЛУдержанныйДокументОснование" id="251">
 									<DataPath>Объект.НДФЛУдержанный.ДокументОснование</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛУдержанныйДокументОснованиеКонтекстноеМеню" id="252"/>
 									<ExtendedTooltip name="НДФЛУдержанныйДокументОснованиеРасширеннаяПодсказка" id="253"/>
 								</InputField>
@@ -861,24 +904,28 @@
 								<LabelField name="НДФЛПереданныйВНалоговуюНомерСтроки" id="301">
 									<DataPath>Объект.НДФЛПереданныйВНалоговую.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПереданныйВНалоговуюНомерСтрокиКонтекстноеМеню" id="302"/>
 									<ExtendedTooltip name="НДФЛПереданныйВНалоговуюНомерСтрокиРасширеннаяПодсказка" id="303"/>
 								</LabelField>
 								<InputField name="НДФЛПереданныйВНалоговуюСтавкаНалогообложения" id="304">
 									<DataPath>Объект.НДФЛПереданныйВНалоговую.СтавкаНалогообложения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПереданныйВНалоговуюСтавкаНалогообложенияКонтекстноеМеню" id="305"/>
 									<ExtendedTooltip name="НДФЛПереданныйВНалоговуюСтавкаНалогообложенияРасширеннаяПодсказка" id="306"/>
 								</InputField>
 								<InputField name="НДФЛПереданныйВНалоговуюКатегорияДохода" id="307">
 									<DataPath>Объект.НДФЛПереданныйВНалоговую.КатегорияДохода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПереданныйВНалоговуюКатегорияДоходаКонтекстноеМеню" id="308"/>
 									<ExtendedTooltip name="НДФЛПереданныйВНалоговуюКатегорияДоходаРасширеннаяПодсказка" id="309"/>
 								</InputField>
 								<InputField name="НДФЛПереданныйВНалоговуюСуммаДоходаСКоторогоНеУдержанНалог" id="325">
 									<DataPath>Объект.НДФЛПереданныйВНалоговую.СуммаДоходаСКоторогоНеУдержанНалог</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПереданныйВНалоговуюСуммаДоходаСКоторогоНеУдержанНалогКонтекстноеМеню" id="326"/>
 									<ExtendedTooltip name="НДФЛПереданныйВНалоговуюСуммаДоходаСКоторогоНеУдержанНалогРасширеннаяПодсказка" id="327"/>
 								</InputField>
@@ -891,6 +938,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПереданныйВНалоговуюСуммаКонтекстноеМеню" id="311"/>
 									<ExtendedTooltip name="НДФЛПереданныйВНалоговуюСуммаРасширеннаяПодсказка" id="312"/>
 								</InputField>
@@ -903,12 +951,14 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПереданныйВНалоговуюСуммаСПревышенияКонтекстноеМеню" id="314"/>
 									<ExtendedTooltip name="НДФЛПереданныйВНалоговуюСуммаСПревышенияРасширеннаяПодсказка" id="315"/>
 								</InputField>
 								<InputField name="НДФЛПереданныйВНалоговуюРегистрацияВНалоговомОргане" id="316">
 									<DataPath>Объект.НДФЛПереданныйВНалоговую.РегистрацияВНалоговомОргане</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ListChoiceMode>true</ListChoiceMode>
 									<ContextMenu name="НДФЛПереданныйВНалоговуюРегистрацияВНалоговомОрганеКонтекстноеМеню" id="317"/>
 									<ExtendedTooltip name="НДФЛПереданныйВНалоговуюРегистрацияВНалоговомОрганеРасширеннаяПодсказка" id="318"/>
@@ -973,12 +1023,14 @@
 								<LabelField name="НДФЛПеречисленныйНомерСтроки" id="209">
 									<DataPath>Объект.НДФЛПеречисленный.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПеречисленныйНомерСтрокиКонтекстноеМеню" id="210"/>
 									<ExtendedTooltip name="НДФЛПеречисленныйНомерСтрокиРасширеннаяПодсказка" id="211"/>
 								</LabelField>
 								<InputField name="НДФЛПеречисленныйМесяцНалоговогоПериодаСтрокой" id="230">
 									<DataPath>Объект.НДФЛПеречисленный.МесяцНалоговогоПериодаСтрокой</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ChoiceButton>true</ChoiceButton>
 									<SpinButton>true</SpinButton>
 									<ContextMenu name="НДФЛПеречисленныйМесяцНалоговогоПериодаСтрокойКонтекстноеМеню" id="231"/>
@@ -994,18 +1046,21 @@
 								<InputField name="НДФЛПеречисленныйСтавка" id="215">
 									<DataPath>Объект.НДФЛПеречисленный.Ставка</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПеречисленныйСтавкаКонтекстноеМеню" id="216"/>
 									<ExtendedTooltip name="НДФЛПеречисленныйСтавкаРасширеннаяПодсказка" id="217"/>
 								</InputField>
 								<InputField name="НДФЛПеречисленныйСумма" id="218">
 									<DataPath>Объект.НДФЛПеречисленный.Сумма</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПеречисленныйСуммаКонтекстноеМеню" id="219"/>
 									<ExtendedTooltip name="НДФЛПеречисленныйСуммаРасширеннаяПодсказка" id="220"/>
 								</InputField>
 								<InputField name="НДФЛПеречисленныйРеквизитыПлатежногоПоручения" id="221">
 									<DataPath>Объект.НДФЛПеречисленный.РеквизитыПлатежногоПоручения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>30</Width>
 									<ContextMenu name="НДФЛПеречисленныйРеквизитыПлатежногоПорученияКонтекстноеМеню" id="222"/>
 									<ExtendedTooltip name="НДФЛПеречисленныйРеквизитыПлатежногоПорученияРасширеннаяПодсказка" id="223"/>
@@ -1013,19 +1068,21 @@
 								<InputField name="НДФЛПеречисленныйИсчисленоПоДивидендам" id="236">
 									<DataPath>Объект.НДФЛПеречисленный.ИсчисленоПоДивидендам</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПеречисленныйИсчисленоПоДивидендамКонтекстноеМеню" id="237"/>
 									<ExtendedTooltip name="НДФЛПеречисленныйИсчисленоПоДивидендамРасширеннаяПодсказка" id="238"/>
 								</InputField>
 								<CheckBoxField name="НДФЛПеречисленныйВключатьВДекларациюПоНалогуНаПрибыль" id="239">
 									<DataPath>Объект.НДФЛПеречисленный.ВключатьВДекларациюПоНалогуНаПрибыль</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<CheckBoxType>Auto</CheckBoxType>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НДФЛПеречисленныйВключатьВДекларациюПоНалогуНаПрибыльКонтекстноеМеню" id="240"/>
 									<ExtendedTooltip name="НДФЛПеречисленныйВключатьВДекларациюПоНалогуНаПрибыльРасширеннаяПодсказка" id="241"/>
 								</CheckBoxField>
 								<InputField name="НДФЛПеречисленныйРегистрацияВНалоговомОргане" id="224">
 									<DataPath>Объект.НДФЛПеречисленный.РегистрацияВНалоговомОргане</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ChoiceParameterLinks>
 										<xr:Link>
 											<xr:Name>Отбор.Владелец</xr:Name>
@@ -1084,6 +1141,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<Height>1</Height>
 					<VerticalStretch>false</VerticalStretch>
 					<MultiLine>true</MultiLine>
@@ -1094,6 +1152,7 @@
 				<InputField name="Ответственный" id="92">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="93"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="109"/>

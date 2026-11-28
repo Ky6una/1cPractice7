@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -69,6 +69,7 @@
 						<InputField name="Код" id="1">
 							<DataPath>Объект.Code</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="КодКонтекстноеМеню" id="2"/>
 							<ExtendedTooltip name="КодРасширеннаяПодсказка" id="92"/>
 						</InputField>
@@ -93,6 +94,7 @@
 							<DataPath>Объект.Description</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
 							<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="94"/>
 						</InputField>
@@ -123,12 +125,14 @@
 										<InputField name="Организация" id="23">
 											<DataPath>Объект.Организация</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОрганизацияКонтекстноеМеню" id="24"/>
 											<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="97"/>
 										</InputField>
 										<InputField name="ВидОтчета" id="31">
 											<DataPath>Объект.ВидОтчета</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ВидОтчетаКонтекстноеМеню" id="32"/>
 											<ExtendedTooltip name="ВидОтчетаРасширеннаяПодсказка" id="98"/>
 										</InputField>
@@ -142,6 +146,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ПредставлениеПериодаКонтекстноеМеню" id="34"/>
 											<ExtendedTooltip name="ПредставлениеПериодаРасширеннаяПодсказка" id="99"/>
 										</InputField>
@@ -161,6 +166,7 @@
 												<InputField name="ТипНаправления" id="7">
 													<DataPath>Объект.ТипНаправления</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>5</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ТипНаправленияКонтекстноеМеню" id="8"/>
@@ -169,6 +175,7 @@
 												<InputField name="КодНаправления" id="9">
 													<DataPath>Объект.КодНаправления</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="КодНаправленияКонтекстноеМеню" id="10"/>
 													<ExtendedTooltip name="КодНаправленияРасширеннаяПодсказка" id="102"/>
 												</InputField>
@@ -196,6 +203,7 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<Width>5</Width>
 													<SpinButton>true</SpinButton>
 													<ContextMenu name="ВидДокументаКонтекстноеМеню" id="30"/>
@@ -238,6 +246,7 @@
 								<InputField name="Идентификатор" id="21">
 									<DataPath>Объект.Идентификатор</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИдентификаторКонтекстноеМеню" id="22"/>
 									<ExtendedTooltip name="ИдентификаторРасширеннаяПодсказка" id="107"/>
 								</InputField>
@@ -257,18 +266,21 @@
 										<InputField name="ДатаОткрытия" id="11">
 											<DataPath>Объект.ДатаОткрытия</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДатаОткрытияКонтекстноеМеню" id="12"/>
 											<ExtendedTooltip name="ДатаОткрытияРасширеннаяПодсказка" id="109"/>
 										</InputField>
 										<InputField name="ДатаОтправки" id="13">
 											<DataPath>Объект.ДатаОтправки</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДатаОтправкиКонтекстноеМеню" id="14"/>
 											<ExtendedTooltip name="ДатаОтправкиРасширеннаяПодсказка" id="110"/>
 										</InputField>
 										<InputField name="ДатаЗакрытия" id="17">
 											<DataPath>Объект.ДатаЗакрытия</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДатаЗакрытияКонтекстноеМеню" id="18"/>
 											<ExtendedTooltip name="ДатаЗакрытияРасширеннаяПодсказка" id="111"/>
 										</InputField>
@@ -315,6 +327,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СтатусКонтекстноеМеню" id="20"/>
 											<ExtendedTooltip name="СтатусРасширеннаяПодсказка" id="114"/>
 										</InputField>
@@ -327,6 +340,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДатаПоследнегоОбновленияКонтекстноеМеню" id="16"/>
 											<ExtendedTooltip name="ДатаПоследнегоОбновленияРасширеннаяПодсказка" id="115"/>
 										</InputField>
@@ -397,12 +411,14 @@
 										<LabelField name="ПричиныОтказаНомерСтроки" id="38">
 											<DataPath>Объект.ПричиныОтказа.LineNumber</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ПричиныОтказаНомерСтрокиКонтекстноеМеню" id="39"/>
 											<ExtendedTooltip name="ПричиныОтказаНомерСтрокиРасширеннаяПодсказка" id="127"/>
 										</LabelField>
 										<InputField name="ПричиныОтказаПричина" id="40">
 											<DataPath>Объект.ПричиныОтказа.Причина</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<MultiLine>true</MultiLine>
 											<ExtendedEdit>true</ExtendedEdit>
 											<ContextMenu name="ПричиныОтказаПричинаКонтекстноеМеню" id="41"/>
@@ -411,6 +427,7 @@
 										<InputField name="ПричиныОтказаПояснение" id="42">
 											<DataPath>Объект.ПричиныОтказа.Пояснение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<MultiLine>true</MultiLine>
 											<ExtendedEdit>true</ExtendedEdit>
 											<ContextMenu name="ПричиныОтказаПояснениеКонтекстноеМеню" id="43"/>
@@ -439,7 +456,7 @@
 					<ChildItems>
 						<Table name="СобытияОтправки" id="58">
 							<RowSelectionMode>Row</RowSelectionMode>
-							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 							<EnableStartDrag>true</EnableStartDrag>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>СобытияОтправки</DataPath>
@@ -503,7 +520,6 @@
 											<v8:content>Требует аудита</v8:content>
 										</v8:item>
 									</ToolTip>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="СобытияОтправкиТребуетАудитаКонтекстноеМеню" id="72"/>
 									<ExtendedTooltip name="СобытияОтправкиТребуетАудитаРасширеннаяПодсказка" id="141"/>
 								</CheckBoxField>
@@ -521,7 +537,6 @@
 											<v8:content>Аудит проведен</v8:content>
 										</v8:item>
 									</ToolTip>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="СобытияОтправкиАудитПроведенКонтекстноеМеню" id="74"/>
 									<ExtendedTooltip name="СобытияОтправкиАудитПроведенРасширеннаяПодсказка" id="142"/>
 								</CheckBoxField>

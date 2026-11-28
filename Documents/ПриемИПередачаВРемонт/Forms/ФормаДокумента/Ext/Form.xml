@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -214,6 +214,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>22</MaxWidth>
 											<Wrap>false</Wrap>
@@ -622,7 +623,6 @@
 																	<v8:content>Гарантия</v8:content>
 																</v8:item>
 															</Title>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ГарантийныйКонтекстноеМеню" id="1553"/>
 															<ExtendedTooltip name="ГарантийныйРасширеннаяПодсказка" id="1554"/>
 														</CheckBoxField>
@@ -661,6 +661,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<Wrap>false</Wrap>
@@ -1022,7 +1023,6 @@
 										<CheckBoxField name="РемонтПолностьюОплачен" id="2057">
 											<DataPath>Объект.РемонтОплаченПолностью</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="РемонтПолностьюОплаченКонтекстноеМеню" id="2058"/>
 											<ExtendedTooltip name="РемонтПолностьюОплаченРасширеннаяПодсказка" id="2059"/>
 										</CheckBoxField>
@@ -1214,7 +1214,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПередачаВСервисныйЦентрКонтекстноеМеню" id="1738"/>
 															<ExtendedTooltip name="ПередачаВСервисныйЦентрРасширеннаяПодсказка" id="1739"/>
 															<Events>
@@ -1230,7 +1229,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="РемонтВыполненКонтекстноеМеню" id="1844"/>
 															<ExtendedTooltip name="РемонтВыполненРасширеннаяПодсказка" id="1845"/>
 															<Events>
@@ -1247,7 +1245,6 @@
 																<CheckBoxField name="ВыдачаИзРемонта" id="1753">
 																	<DataPath>Объект.ВыдачаИзРемонта</DataPath>
 																	<TitleLocation>None</TitleLocation>
-																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ВыдачаИзРемонтаКонтекстноеМеню" id="1754"/>
 																	<ExtendedTooltip name="ВыдачаИзРемонтаРасширеннаяПодсказка" id="1755"/>
 																	<Events>
@@ -1604,6 +1601,7 @@
 								<LabelField name="ПредоплатаНомерСтроки" id="1675">
 									<DataPath>Объект.Предоплата.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>2</Width>
 									<ContextMenu name="ПредоплатаНомерСтрокиКонтекстноеМеню" id="1676"/>
 									<ExtendedTooltip name="ПредоплатаНомерСтрокиРасширеннаяПодсказка" id="1677"/>
@@ -1611,6 +1609,7 @@
 								<InputField name="ПредоплатаДокумент" id="1678">
 									<DataPath>Объект.Предоплата.Документ</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ChoiceParameterLinks>
 										<xr:Link>
 											<xr:Name>Отбор.Контрагент</xr:Name>
@@ -1628,6 +1627,7 @@
 									<DataPath>Объект.Предоплата.СуммаРасчетов</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FooterDataPath>Объект.Предоплата.TotalСуммаРасчетов</FooterDataPath>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>13</Width>
 									<ContextMenu name="ПредоплатаСуммаРасчетовКонтекстноеМеню" id="1682"/>
 									<ExtendedTooltip name="ПредоплатаСуммаРасчетовРасширеннаяПодсказка" id="1683"/>
@@ -1638,6 +1638,7 @@
 								<InputField name="ПредоплатаКурс" id="1684">
 									<DataPath>Объект.Предоплата.Курс</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>8</Width>
 									<ContextMenu name="ПредоплатаКурсКонтекстноеМеню" id="1685"/>
 									<ExtendedTooltip name="ПредоплатаКурсРасширеннаяПодсказка" id="1686"/>
@@ -1649,6 +1650,7 @@
 								<InputField name="ПредоплатаКратность" id="1687">
 									<DataPath>Объект.Предоплата.Кратность</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>9</Width>
 									<ContextMenu name="ПредоплатаКратностьКонтекстноеМеню" id="1688"/>
 									<ExtendedTooltip name="ПредоплатаКратностьРасширеннаяПодсказка" id="1689"/>
@@ -1660,6 +1662,7 @@
 									<DataPath>Объект.Предоплата.СуммаПлатежа</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FooterDataPath>Объект.Предоплата.TotalСуммаПлатежа</FooterDataPath>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<ContextMenu name="ПредоплатаСуммаПлатежаКонтекстноеМеню" id="1691"/>
 									<ExtendedTooltip name="ПредоплатаСуммаПлатежаРасширеннаяПодсказка" id="1692"/>
@@ -1813,6 +1816,7 @@
 							<DataPath>Объект.Комментарий</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>50</MaxWidth>
 							<Height>1</Height>

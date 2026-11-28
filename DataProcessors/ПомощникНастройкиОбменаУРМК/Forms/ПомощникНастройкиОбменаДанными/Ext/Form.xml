@@ -1,8 +1,9 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>None</CommandBarLocation>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnOpen">ПриОткрытии</Event>
@@ -313,7 +314,7 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаСинхронизацияЧерезКаталогРасширеннаяПодсказка" id="138"/>
 							<ChildItems>
 								<InputField name="КаналыСвязиКаталогОбмена" id="229">
@@ -338,7 +339,7 @@
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ExtendedTooltip name="ГруппаСинхронизацияЧерезFTPРасширеннаяПодсказка" id="148"/>
 							<ChildItems>
 								<UsualGroup name="ГруппаFTPКаталог" id="154">
@@ -431,14 +432,12 @@
 								<CheckBoxField name="ОбычныеКаналыСвязиFTPПассивныйРежим" id="181">
 									<DataPath>47</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ОбычныеКаналыСвязиFTPПассивныйРежимКонтекстноеМеню" id="182"/>
 									<ExtendedTooltip name="ОбычныеКаналыСвязиFTPПассивныйРежимРасширеннаяПодсказка" id="183"/>
 								</CheckBoxField>
 								<CheckBoxField name="FTPПассивныйРежим" id="393">
 									<DataPath>FTPПассивныйРежим</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="FTPПассивныйРежимКонтекстноеМеню" id="394"/>
 									<ExtendedTooltip name="FTPПассивныйРежимРасширеннаяПодсказка" id="395"/>
 								</CheckBoxField>
@@ -458,7 +457,7 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ГруппаДополнительныеПараметрыПередачиДанныхРасширеннаяПодсказка" id="208"/>
 							<ChildItems>
@@ -466,7 +465,6 @@
 									<DataPath>ТранслитерироватьИменаФайлов</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ТранслитерироватьИменаФайловКонтекстноеМеню" id="210"/>
 									<ExtendedTooltip name="ТранслитерироватьИменаФайловРасширеннаяПодсказка" id="211">
 										<Title formatted="false">
@@ -481,7 +479,6 @@
 								<CheckBoxField name="АрхивироватьФайлы" id="212">
 									<DataPath>АрхивироватьФайлы</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="АрхивироватьФайлыКонтекстноеМеню" id="213"/>
 									<ExtendedTooltip name="АрхивироватьФайлыРасширеннаяПодсказка" id="214"/>
 									<Events>
@@ -508,7 +505,6 @@
 										<CheckBoxField name="ИспользоватьПарольАрхива" id="220">
 											<DataPath>ИспользоватьПарольАрхива</DataPath>
 											<TitleLocation>Right</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьПарольАрхиваКонтекстноеМеню" id="221"/>
 											<ExtendedTooltip name="ИспользоватьПарольАрхиваРасширеннаяПодсказка" id="222"/>
 											<Events>
@@ -539,7 +535,7 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Usual</Behavior>
-							<ControlRepresentation>Picture</ControlRepresentation>
+							<ControlRepresentation>Button</ControlRepresentation>
 							<Representation>None</Representation>
 							<ExtendedTooltip name="ГруппаФайлНастроекПодключенияДляКорреспондентаРасширеннаяПодсказка" id="360"/>
 							<ChildItems>
@@ -588,6 +584,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДатаНачалаВыгрузкиДокументовКонтекстноеМеню" id="108"/>
 									<ExtendedTooltip name="ДатаНачалаВыгрузкиДокументовРасширеннаяПодсказка" id="109"/>
 								</InputField>
@@ -610,7 +607,6 @@
 									<DataPath>ВыгружатьОстаткиНоменклатуры</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВыгружатьОстаткиНоменклатурыКонтекстноеМеню" id="373"/>
 									<ExtendedTooltip name="ВыгружатьОстаткиНоменклатурыРасширеннаяПодсказка" id="374">
 										<AutoMaxWidth>false</AutoMaxWidth>
@@ -632,7 +628,6 @@
 									</Title>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ХранитьКартыЛояльностиВРМККонтекстноеМеню" id="370"/>
 									<ExtendedTooltip name="ХранитьКартыЛояльностиВРМКРасширеннаяПодсказка" id="371">
 										<AutoMaxWidth>false</AutoMaxWidth>
@@ -648,7 +643,6 @@
 									<DataPath>ВыгружатьЗаказы</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВыгружатьЗаказыКонтекстноеМеню" id="397"/>
 									<ExtendedTooltip name="ВыгружатьЗаказыРасширеннаяПодсказка" id="398">
 										<AutoMaxWidth>false</AutoMaxWidth>
@@ -667,7 +661,6 @@
 									<DataPath>ВыгружатьСерии</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВыгружатьСерииКонтекстноеМеню" id="400"/>
 									<ExtendedTooltip name="ВыгружатьСерииРасширеннаяПодсказка" id="401">
 										<AutoMaxWidth>false</AutoMaxWidth>
@@ -754,7 +747,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ВыгружатьКассировЧастичноКонтекстноеМеню" id="383"/>
 													<ExtendedTooltip name="ВыгружатьКассировЧастичноРасширеннаяПодсказка" id="384"/>
 													<Events>
@@ -791,7 +783,7 @@
 							<ExtendedTooltip name="ГруппаСписокНастроекРасширеннаяПодсказка" id="238"/>
 							<ChildItems>
 								<Table name="УРМК" id="239">
-									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 									<EnableStartDrag>true</EnableStartDrag>
 									<DataPath>УРМКСписок</DataPath>
 									<RowPictureDataPath>УРМКСписок.DefaultPicture</RowPictureDataPath>
@@ -913,7 +905,6 @@
 													<v8:content>Обмен настроен</v8:content>
 												</v8:item>
 											</Title>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="УРМКУзелНастроенКонтекстноеМеню" id="312"/>
 											<ExtendedTooltip name="УРМКУзелНастроенРасширеннаяПодсказка" id="313"/>
 										</CheckBoxField>
@@ -992,7 +983,6 @@
 								<CheckBoxField name="ВыгружатьТолькоТоварыПалитры" id="449">
 									<DataPath>ВыгружатьТолькоТоварыПалитры</DataPath>
 									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВыгружатьТолькоТоварыПалитрыКонтекстноеМеню" id="450"/>
 									<ExtendedTooltip name="ВыгружатьТолькоТоварыПалитрыРасширеннаяПодсказка" id="451"/>
 								</CheckBoxField>
@@ -1059,6 +1049,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 									<ContextMenu name="ПалитрыТоваровДляВыгрузкиПалитраТоваровРМККонтекстноеМеню" id="435"/>
 									<ExtendedTooltip name="ПалитрыТоваровДляВыгрузкиПалитраТоваровРМКРасширеннаяПодсказка" id="436"/>

@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Выберите внешний сервис</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -81,7 +81,6 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="КнопкаЯндексСервисКонтекстноеМеню" id="392"/>
 											<ExtendedTooltip name="КнопкаЯндексСервисРасширеннаяПодсказка" id="393"/>
 											<Events>
@@ -125,7 +124,6 @@
 										<CheckBoxField name="КнопкаMailRuСервис" id="403">
 											<DataPath>ВыборСервисMailRu</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="КнопкаMailRuСервисКонтекстноеМеню" id="404"/>
 											<ExtendedTooltip name="КнопкаMailRuСервисРасширеннаяПодсказка" id="405"/>
 											<Events>
@@ -169,7 +167,6 @@
 										<CheckBoxField name="КнопкаICloudСервис" id="408">
 											<DataPath>ВыборСервисICloud</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="КнопкаICloudСервисКонтекстноеМеню" id="409"/>
 											<ExtendedTooltip name="КнопкаICloudСервисРасширеннаяПодсказка" id="410"/>
 											<Events>
@@ -211,7 +208,6 @@
 										<CheckBoxField name="КнопкаGoogleСервис" id="394">
 											<DataPath>ВыборСервисGoogle</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="КнопкаGoogleСервисКонтекстноеМеню" id="395"/>
 											<ExtendedTooltip name="КнопкаGoogleСервисРасширеннаяПодсказка" id="396"/>
 											<Events>
@@ -512,7 +508,7 @@
 																							<DataPath>ТаблицаНастройкаСинхронизации.Статус</DataPath>
 																							<TitleLocation>None</TitleLocation>
 																							<EditMode>EnterOnInput</EditMode>
-																							<CheckBoxType>Auto</CheckBoxType>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ТаблицаНастройкаСинхронизацииСтатусКонтекстноеМеню" id="116"/>
 																							<ExtendedTooltip name="ТаблицаНастройкаСинхронизацииСтатусРасширеннаяПодсказка" id="117"/>
 																						</CheckBoxField>
@@ -520,6 +516,7 @@
 																							<DataPath>ТаблицаНастройкаСинхронизации.КодВнешнегоКалендаря</DataPath>
 																							<Visible>false</Visible>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ТаблицаНастройкаСинхронизацииDAVКалендарьКодКонтекстноеМеню" id="101"/>
 																							<ExtendedTooltip name="ТаблицаНастройкаСинхронизацииDAVКалендарьКодРасширеннаяПодсказка" id="102"/>
 																						</InputField>
@@ -533,6 +530,7 @@
 																								</v8:item>
 																							</Title>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ТаблицаНастройкаСинхронизацииDAVКалендарьНаименованиеКонтекстноеМеню" id="104"/>
 																							<ExtendedTooltip name="ТаблицаНастройкаСинхронизацииDAVКалендарьНаименованиеРасширеннаяПодсказка" id="105"/>
 																							<Events>
@@ -543,6 +541,7 @@
 																							<DataPath>ТаблицаНастройкаСинхронизации.DAVКалендарьАккаунт</DataPath>
 																							<Visible>false</Visible>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ТаблицаНастройкаСинхронизацииDAVКалендарьАккаунтКонтекстноеМеню" id="107"/>
 																							<ExtendedTooltip name="ТаблицаНастройкаСинхронизацииDAVКалендарьАккаунтРасширеннаяПодсказка" id="108"/>
 																						</InputField>
@@ -550,6 +549,7 @@
 																							<DataPath>ТаблицаНастройкаСинхронизации.КалендарьСотрудникаКод</DataPath>
 																							<Visible>false</Visible>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ТаблицаНастройкаСинхронизацииКалендарьСотрудникаКодКонтекстноеМеню" id="110"/>
 																							<ExtendedTooltip name="ТаблицаНастройкаСинхронизацииКалендарьСотрудникаКодРасширеннаяПодсказка" id="111"/>
 																						</InputField>
@@ -558,6 +558,7 @@
 																							<Visible>false</Visible>
 																							<ReadOnly>true</ReadOnly>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ТаблицаНастройкаСинхронизацииКалендарьСотрудникаНаименованиеКонтекстноеМеню" id="113"/>
 																							<ExtendedTooltip name="ТаблицаНастройкаСинхронизацииКалендарьСотрудникаНаименованиеРасширеннаяПодсказка" id="114"/>
 																							<Events>

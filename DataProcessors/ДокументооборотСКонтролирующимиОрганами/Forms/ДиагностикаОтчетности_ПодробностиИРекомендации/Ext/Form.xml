@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Width>90</Width>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<HorizontalAlign>Left</HorizontalAlign>
 	<VerticalAlign>Top</VerticalAlign>
@@ -19,6 +19,7 @@
 		<ExcludedCommand>SaveValues</ExcludedCommand>
 		<ExcludedCommand>Yes</ExcludedCommand>
 	</CommandSet>
+	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 	</AutoCommandBar>
@@ -72,7 +73,7 @@
 					<ChangeRowSet>false</ChangeRowSet>
 					<ChangeRowOrder>false</ChangeRowOrder>
 					<SelectionMode>SingleRow</SelectionMode>
-					<VerticalLines>false</VerticalLines>
+					<VerticalLinesBWA>false</VerticalLinesBWA>
 					<AutoInsertNewRow>true</AutoInsertNewRow>
 					<Output>Enable</Output>
 					<FileDragMode>AsFile</FileDragMode>
@@ -114,6 +115,7 @@
 							<DataPath>ТабличныеДанные.Служба</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>20</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
@@ -142,6 +144,9 @@
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
 									<CellHyperlink>true</CellHyperlink>
+									<AutoEditMode>true</AutoEditMode>
+									<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+									<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 									<Width>20</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>25</MaxWidth>
@@ -157,6 +162,7 @@
 									<DataPath>ТабличныеДанные.URL1</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>25</MaxWidth>
@@ -170,6 +176,7 @@
 							<DataPath>ТабличныеДанные.Операция</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>15</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>15</MaxWidth>
@@ -180,6 +187,7 @@
 						<InputField name="ТабличныеДанныеДокумент" id="120">
 							<DataPath>ТабличныеДанные.Документ</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ТабличныеДанныеДокументКонтекстноеМеню" id="121"/>
 							<ExtendedTooltip name="ТабличныеДанныеДокументРасширеннаяПодсказка" id="122"/>
 						</InputField>
@@ -193,6 +201,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<Width>40</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>50</MaxWidth>
@@ -217,6 +226,7 @@
 							</ToolTip>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInFooter>false</ShowInFooter>
+							<AutoEditMode>true</AutoEditMode>
 							<MaxWidth>25</MaxWidth>
 							<ContextMenu name="ТабличныеДанныеСостояниеКонтекстноеМеню" id="78"/>
 							<ExtendedTooltip name="ТабличныеДанныеСостояниеРасширеннаяПодсказка" id="79"/>
@@ -232,6 +242,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ТабличныеДанныеСостояниеЧисломКонтекстноеМеню" id="84"/>
 							<ExtendedTooltip name="ТабличныеДанныеСостояниеЧисломРасширеннаяПодсказка" id="85"/>
 						</InputField>
@@ -239,6 +250,7 @@
 							<DataPath>ТабличныеДанные.ОтличающийсяРеквизит</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<BackColor>style:FormBackColor</BackColor>
 							<ContextMenu name="ТабличныеДанныеОтличающийсяРеквизитКонтекстноеМеню" id="93"/>
 							<ExtendedTooltip name="ТабличныеДанныеОтличающийсяРеквизитРасширеннаяПодсказка" id="94"/>
@@ -247,6 +259,7 @@
 							<DataPath>ТабличныеДанные.НовоеЗначение</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<BackColor>style:FormBackColor</BackColor>
 							<ContextMenu name="ТабличныеДанныеНовоеЗначениеКонтекстноеМеню" id="87"/>
 							<ExtendedTooltip name="ТабличныеДанныеНовоеЗначениеРасширеннаяПодсказка" id="88"/>
@@ -255,6 +268,7 @@
 							<DataPath>ТабличныеДанные.СтароеЗначение</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<BackColor>style:FormBackColor</BackColor>
 							<ContextMenu name="ТабличныеДанныеСтароеЗначениеКонтекстноеМеню" id="90"/>
 							<ExtendedTooltip name="ТабличныеДанныеСтароеЗначениеРасширеннаяПодсказка" id="91"/>
@@ -264,6 +278,9 @@
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
 							<CellHyperlink>true</CellHyperlink>
+							<AutoEditMode>true</AutoEditMode>
+							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<TextColor>style:ЦветГиперссылкиБРО</TextColor>
 							<BorderColor>style:FormBackColor</BorderColor>
 							<ContextMenu name="ТабличныеДанныеОтпечатокСертификатаКонтекстноеМеню" id="99"/>
@@ -273,6 +290,7 @@
 							<DataPath>ТабличныеДанные.Хранилище</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<BorderColor>style:FormBackColor</BorderColor>
 							<ContextMenu name="ТабличныеДанныеХранилищеКонтекстноеМеню" id="102"/>
 							<ExtendedTooltip name="ТабличныеДанныеХранилищеРасширеннаяПодсказка" id="103"/>
@@ -282,6 +300,9 @@
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
 							<CellHyperlink>true</CellHyperlink>
+							<AutoEditMode>true</AutoEditMode>
+							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<ContextMenu name="ТабличныеДанныеРекомендуемоеДействиеКонтекстноеМеню" id="118"/>
 							<ExtendedTooltip name="ТабличныеДанныеРекомендуемоеДействиеРасширеннаяПодсказка" id="119"/>
 						</InputField>

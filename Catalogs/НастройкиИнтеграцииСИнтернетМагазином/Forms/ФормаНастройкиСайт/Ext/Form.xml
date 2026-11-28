@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -2072,7 +2072,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Usual</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<Representation>None</Representation>
 											<ShowTitle>false</ShowTitle>
 											<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="486"/>
@@ -2356,6 +2356,7 @@
 																<InputField name="АдресСайта" id="2197">
 																	<DataPath>Объект.АдресСайта</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>70</Width>
 																	<AutoMaxWidth>false</AutoMaxWidth>
 																	<MaxWidth>70</MaxWidth>
@@ -2385,6 +2386,7 @@
 																		<InputField name="Логин" id="2202">
 																			<DataPath>Объект.Логин</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>21</Width>
 																			<AutoMaxWidth>false</AutoMaxWidth>
 																			<MaxWidth>21</MaxWidth>
@@ -2402,6 +2404,7 @@
 																		<InputField name="Пароль" id="2205">
 																			<DataPath>Объект.Пароль</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>21</Width>
 																			<AutoMaxWidth>false</AutoMaxWidth>
 																			<MaxWidth>21</MaxWidth>
@@ -2446,6 +2449,7 @@
 																<InputField name="КаталогВыгрузки" id="1940">
 																	<DataPath>Объект.КаталогВыгрузки</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>1</Width>
 																	<ChoiceButton>true</ChoiceButton>
 																	<OpenButton>false</OpenButton>
@@ -2868,7 +2872,7 @@
 																			<MaxRowsCount>6</MaxRowsCount>
 																			<HorizontalScrollBar>DontUse</HorizontalScrollBar>
 																			<VerticalScrollBar>DontUse</VerticalScrollBar>
-																			<UseAlternationRowColor>true</UseAlternationRowColor>
+																			<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<VerticalStretch>false</VerticalStretch>
 																			<EnableStartDrag>true</EnableStartDrag>
@@ -3753,7 +3757,7 @@
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Group>Vertical</Group>
 																	<Behavior>Usual</Behavior>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<Representation>NormalSeparation</Representation>
 																	<ShowTitle>false</ShowTitle>
 																	<ExtendedTooltip name="ГруппаТаблицаКаталоговExtendedTooltip" id="2100"/>
@@ -3831,6 +3835,7 @@
 																				<InputField name="ТаблицаКаталоговКаталог" id="2150">
 																					<DataPath>ТаблицаКаталогов.Каталог</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<HorizontalStretch>true</HorizontalStretch>
 																					<ContextMenu name="ТаблицаКаталоговКаталогКонтекстноеМеню" id="2151"/>
 																					<ExtendedTooltip name="ТаблицаКаталоговКаталогРасширеннаяПодсказка" id="2152"/>
@@ -3844,6 +3849,7 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>10</Width>
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<MaxWidth>10</MaxWidth>
@@ -3865,6 +3871,9 @@
 																					<HorizontalAlign>Left</HorizontalAlign>
 																					<EditMode>EnterOnInput</EditMode>
 																					<CellHyperlink>true</CellHyperlink>
+																					<AutoEditMode>true</AutoEditMode>
+																					<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																					<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																					<Hiperlink>true</Hiperlink>
 																					<ContextMenu name="ТаблицаКаталоговОтборПредставлениеКонтекстноеМеню" id="2663"/>
 																					<ExtendedTooltip name="ТаблицаКаталоговОтборПредставлениеРасширеннаяПодсказка" id="2664"/>
@@ -3874,6 +3883,9 @@
 																					<HorizontalAlign>Left</HorizontalAlign>
 																					<EditMode>EnterOnInput</EditMode>
 																					<CellHyperlink>true</CellHyperlink>
+																					<AutoEditMode>true</AutoEditMode>
+																					<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+																					<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																					<Width>10</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<Format>
@@ -3889,6 +3901,7 @@
 																				<InputField name="ТаблицаКаталоговИдентификаторКаталога" id="2156">
 																					<DataPath>ТаблицаКаталогов.ИдентификаторКаталога</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>25</Width>
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<MaxWidth>25</MaxWidth>
@@ -3913,7 +3926,7 @@
 																	<Group>AlwaysHorizontal</Group>
 																	<Behavior>PopUp</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<ShowTitle>false</ShowTitle>
 																	<ExtendedTooltip name="ГруппаНастройкаСоответствийПолейРасширеннаяПодсказка" id="2066">
 																		<Title formatted="false">
@@ -4001,6 +4014,7 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="СоответствиеПолейНоменклатурыНаименованиеПоля1СКонтекстноеМеню" id="2145"/>
 																					<ExtendedTooltip name="СоответствиеПолейНоменклатурыНаименованиеПоля1СРасширеннаяПодсказка" id="2146"/>
 																				</InputField>
@@ -4013,6 +4027,7 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="СоответствиеПолейНоменклатурыНаименованиеПоляXMLКонтекстноеМеню" id="2148"/>
 																					<ExtendedTooltip name="СоответствиеПолейНоменклатурыНаименованиеПоляXMLРасширеннаяПодсказка" id="2149"/>
 																				</InputField>
@@ -4030,7 +4045,7 @@
 																	<Group>AlwaysHorizontal</Group>
 																	<Behavior>Usual</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<Representation>None</Representation>
 																	<United>false</United>
 																	<ShowTitle>false</ShowTitle>
@@ -4722,7 +4737,7 @@
 																	</Title>
 																	<Group>Vertical</Group>
 																	<Behavior>Usual</Behavior>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<Representation>None</Representation>
 																	<ShowTitle>false</ShowTitle>
 																	<ExtendedTooltip name="ГруппаЗаполнениеРеквизитовНовыхЗаказовРасширеннаяПодсказка" id="2218">
@@ -5253,7 +5268,7 @@
 																</v8:item>
 															</CollapsedRepresentationTitle>
 															<Collapsed>true</Collapsed>
-															<ControlRepresentation>Picture</ControlRepresentation>
+															<ControlRepresentation>Button</ControlRepresentation>
 															<Representation>NormalSeparation</Representation>
 															<ShowTitle>false</ShowTitle>
 															<ExtendedTooltip name="ГруппаСоответствиеСтатусовExtendedTooltip" id="2271">
@@ -5411,6 +5426,7 @@
 																		<InputField name="СоответствиеСтатусовЗаказовСтатусЗаказаНаСайте" id="2319">
 																			<DataPath>Объект.СоответствиеСтатусовЗаказов.СтатусЗаказаНаСайте</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>11</Width>
 																			<HorizontalStretch>true</HorizontalStretch>
 																			<ContextMenu name="СоответствиеСтатусовЗаказовСтатусЗаказаНаСайтеКонтекстноеМеню" id="2320"/>
@@ -5419,6 +5435,7 @@
 																		<InputField name="СоответствиеСтатусовЗаказовИДСтатусаЗаказаНаСайте" id="2316">
 																			<DataPath>Объект.СоответствиеСтатусовЗаказов.ИДСтатусаЗаказаНаСайте</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>8</Width>
 																			<AutoMaxWidth>false</AutoMaxWidth>
 																			<MaxWidth>8</MaxWidth>
@@ -5435,6 +5452,7 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>15</Width>
 																			<AutoMaxWidth>false</AutoMaxWidth>
 																			<MaxWidth>15</MaxWidth>
@@ -5451,13 +5469,14 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<CheckBoxType>Auto</CheckBoxType>
+																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="СоответствиеСтатусовЗаказовРезервироватьТоварКонтекстноеМеню" id="2326"/>
 																			<ExtendedTooltip name="СоответствиеСтатусовЗаказовРезервироватьТоварРасширеннаяПодсказка" id="2327"/>
 																		</CheckBoxField>
 																		<InputField name="СоответствиеСтатусовЗаказовСкладРезерв" id="2328">
 																			<DataPath>Объект.СоответствиеСтатусовЗаказов.СкладРезерв</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
+																			<AutoEditMode>true</AutoEditMode>
 																			<Width>15</Width>
 																			<AutoMaxWidth>false</AutoMaxWidth>
 																			<MaxWidth>15</MaxWidth>
@@ -5785,6 +5804,7 @@
 																<InputField name="СоответствиеСлужбДоставкиСлужбаДоставкиНаСайте" id="2388">
 																	<DataPath>Объект.СоответствиеСлужбДоставки.СлужбаДоставкиНаСайте</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<AutoMaxWidth>false</AutoMaxWidth>
 																	<MaxWidth>20</MaxWidth>
 																	<ContextMenu name="СоответствиеСлужбДоставкиСлужбаДоставкиНаСайтеКонтекстноеМеню" id="2389"/>
@@ -5799,6 +5819,7 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<AutoMaxWidth>false</AutoMaxWidth>
 																	<MaxWidth>15</MaxWidth>
@@ -5809,6 +5830,7 @@
 																<InputField name="СоответствиеСлужбДоставкиСлужбаДоставки" id="2391">
 																	<DataPath>Объект.СоответствиеСлужбДоставки.СлужбаДоставки</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<AutoMaxWidth>false</AutoMaxWidth>
 																	<MaxWidth>15</MaxWidth>
@@ -5819,6 +5841,7 @@
 																<InputField name="СоответствиеСлужбДоставкиСпособДоставки" id="2394">
 																	<DataPath>Объект.СоответствиеСлужбДоставки.СпособДоставки</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<AutoMaxWidth>false</AutoMaxWidth>
 																	<MaxWidth>15</MaxWidth>
@@ -6182,6 +6205,7 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="СоответствиеВидовОплатСпособОплатыНаСайтеКонтекстноеМеню" id="2462"/>
 																					<ExtendedTooltip name="СоответствиеВидовОплатСпособОплатыНаСайтеРасширеннаяПодсказка" id="2463"/>
 																				</InputField>
@@ -6194,6 +6218,7 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<MaxWidth>12</MaxWidth>
@@ -6210,6 +6235,7 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<MaxWidth>12</MaxWidth>
@@ -6226,6 +6252,7 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
+																					<AutoEditMode>true</AutoEditMode>
 																					<Width>12</Width>
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<MaxWidth>12</MaxWidth>
@@ -7387,7 +7414,7 @@
 													<v8:content>Состояние синхронизации</v8:content>
 												</v8:item>
 											</CollapsedRepresentationTitle>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаСостояниеОбменаРасширеннаяПодсказка" id="2991"/>
 											<ChildItems>
 												<UsualGroup name="Группа60" id="3097">
@@ -7715,7 +7742,7 @@
 													<v8:content>Диагностика товара</v8:content>
 												</v8:item>
 											</CollapsedRepresentationTitle>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="ГруппаДиагностикаТовараРасширеннаяПодсказка" id="2818"/>
 											<ChildItems>
@@ -8343,7 +8370,7 @@
 															<VerticalStretch>false</VerticalStretch>
 															<Group>Vertical</Group>
 															<Behavior>Usual</Behavior>
-															<ControlRepresentation>Picture</ControlRepresentation>
+															<ControlRepresentation>Button</ControlRepresentation>
 															<Representation>None</Representation>
 															<ShowTitle>false</ShowTitle>
 															<ExtendedTooltip name="ДиагностикаТовараРезультатПодробноРасширеннаяПодсказка" id="54"/>
@@ -8448,7 +8475,7 @@
 																		</v8:item>
 																	</CollapsedRepresentationTitle>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<Representation>None</Representation>
 																	<ExtendedTooltip name="ДиагностикаТовараРезультатПодробноГруппировка1РасширеннаяПодсказка" id="2949"/>
 																	<ChildItems>
@@ -8472,8 +8499,8 @@
 																					<AutoMaxRowsCount>false</AutoMaxRowsCount>
 																					<RowSelectionMode>Row</RowSelectionMode>
 																					<Header>false</Header>
-																					<HorizontalLines>false</HorizontalLines>
-																					<VerticalLines>false</VerticalLines>
+																					<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																					<VerticalLinesBWA>false</VerticalLinesBWA>
 																					<AutoAddIncomplete>false</AutoAddIncomplete>
 																					<Output>Enable</Output>
 																					<HorizontalStretch>false</HorizontalStretch>
@@ -8543,6 +8570,7 @@
 																									<TitleFont ref="style:МелкийЗаголовокПодтвержденияШрифт" kind="StyleItem"/>
 																									<EditMode>EnterOnInput</EditMode>
 																									<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																									<AutoEditMode>true</AutoEditMode>
 																									<Width>10</Width>
 																									<HorizontalStretch>false</HorizontalStretch>
 																									<ContextMenu name="ДиагностикаТовараРезультатЦеныВидЦенКонтекстноеМеню" id="86"/>
@@ -8554,6 +8582,7 @@
 																									<TitleFont ref="style:МелкийЗаголовокПодтвержденияШрифт" kind="StyleItem"/>
 																									<EditMode>EnterOnInput</EditMode>
 																									<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																									<AutoEditMode>true</AutoEditMode>
 																									<Width>8</Width>
 																									<Format>
 																										<v8:item>
@@ -8582,6 +8611,7 @@
 																									<TitleFont ref="style:МелкийЗаголовокПодтвержденияШрифт" kind="StyleItem"/>
 																									<EditMode>EnterOnInput</EditMode>
 																									<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																									<AutoEditMode>true</AutoEditMode>
 																									<Width>3</Width>
 																									<ContextMenu name="ДиагностикаТовараРезультатЦеныВалютаЦеныКонтекстноеМеню" id="89"/>
 																									<ExtendedTooltip name="ДиагностикаТовараРезультатЦеныВалютаЦеныРасширеннаяПодсказка" id="90"/>
@@ -8598,6 +8628,7 @@
 																									<TitleFont ref="style:МелкийЗаголовокПодтвержденияШрифт" kind="StyleItem"/>
 																									<EditMode>EnterOnInput</EditMode>
 																									<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+																									<AutoEditMode>true</AutoEditMode>
 																									<Width>3</Width>
 																									<ContextMenu name="ДиагностикаТовараРезультатЦеныЕдиницаИзмеренияКонтекстноеМеню" id="83"/>
 																									<ExtendedTooltip name="ДиагностикаТовараРезультатЦеныЕдиницаИзмеренияРасширеннаяПодсказка" id="84"/>
@@ -8619,8 +8650,8 @@
 																					<AutoMaxRowsCount>false</AutoMaxRowsCount>
 																					<RowSelectionMode>Row</RowSelectionMode>
 																					<Header>false</Header>
-																					<HorizontalLines>false</HorizontalLines>
-																					<VerticalLines>false</VerticalLines>
+																					<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																					<VerticalLinesBWA>false</VerticalLinesBWA>
 																					<AutoInsertNewRow>true</AutoInsertNewRow>
 																					<Output>Enable</Output>
 																					<HorizontalStretch>false</HorizontalStretch>
@@ -8683,6 +8714,7 @@
 																								<InputField name="ДиагностикаТовараРезультатОстаткиСклад" id="109">
 																									<DataPath>ДиагностикаТовараРезультатОстатки.Склад</DataPath>
 																									<EditMode>EnterOnInput</EditMode>
+																									<AutoEditMode>true</AutoEditMode>
 																									<Width>10</Width>
 																									<ContextMenu name="ДиагностикаТовараРезультатОстаткиСкладКонтекстноеМеню" id="110"/>
 																									<ExtendedTooltip name="ДиагностикаТовараРезультатОстаткиСкладРасширеннаяПодсказка" id="111"/>
@@ -8690,6 +8722,7 @@
 																								<InputField name="ДиагностикаТовараРезультатОстаткиКоличествоНаСкладе" id="106">
 																									<DataPath>ДиагностикаТовараРезультатОстатки.КоличествоНаСкладе</DataPath>
 																									<EditMode>EnterOnInput</EditMode>
+																									<AutoEditMode>true</AutoEditMode>
 																									<Width>8</Width>
 																									<Format>
 																										<v8:item>
@@ -8908,7 +8941,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="ГруппаИнструментыАдминистратораРасширеннаяПодсказка" id="2828"/>
 											<ChildItems>
@@ -9128,7 +9161,7 @@
 																	<Width>25</Width>
 																	<Group>Vertical</Group>
 																	<Behavior>Usual</Behavior>
-																	<ControlRepresentation>Picture</ControlRepresentation>
+																	<ControlRepresentation>Button</ControlRepresentation>
 																	<Representation>NormalSeparation</Representation>
 																	<ExtendedTooltip name="ГруппаИнструментыАдминистратораКолонка3РасширеннаяПодсказка" id="2850"/>
 																	<ChildItems>
@@ -9192,7 +9225,7 @@
 														</v8:item>
 													</CollapsedRepresentationTitle>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>NormalSeparation</Representation>
 													<ExtendedTooltip name="СтраницаОповещенияРасширеннаяПодсказка" id="1405"/>
 													<ChildItems>
@@ -9478,12 +9511,14 @@
 																						<LabelField name="ПодпискиНаСобытиеНомерСтроки" id="2478">
 																							<DataPath>Объект.ПодпискиНаСобытие.LineNumber</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ПодпискиНаСобытиеНомерСтрокиКонтекстноеМеню" id="2479"/>
 																							<ExtendedTooltip name="ПодпискиНаСобытиеНомерСтрокиРасширеннаяПодсказка" id="2480"/>
 																						</LabelField>
 																						<InputField name="ПодпискиНаСобытиеЭлектроннаяПочта" id="2481">
 																							<DataPath>Объект.ПодпискиНаСобытие.ЭлектроннаяПочта</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
+																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ПодпискиНаСобытиеЭлектроннаяПочтаКонтекстноеМеню" id="2482"/>
 																							<ExtendedTooltip name="ПодпискиНаСобытиеЭлектроннаяПочтаРасширеннаяПодсказка" id="2483"/>
 																						</InputField>
@@ -9509,7 +9544,7 @@
 																										</v8:item>
 																									</Title>
 																									<EditMode>EnterOnInput</EditMode>
-																									<CheckBoxType>Auto</CheckBoxType>
+																									<AutoEditMode>true</AutoEditMode>
 																									<ContextMenu name="ПодпискиНаСобытиеОшибкаКонтекстноеМеню" id="2485"/>
 																									<ExtendedTooltip name="ПодпискиНаСобытиеОшибкаРасширеннаяПодсказка" id="2486"/>
 																								</CheckBoxField>
@@ -9517,7 +9552,7 @@
 																									<DataPath>Объект.ПодпискиНаСобытие.НовыйЗаказ</DataPath>
 																									<Visible>false</Visible>
 																									<EditMode>EnterOnInput</EditMode>
-																									<CheckBoxType>Auto</CheckBoxType>
+																									<AutoEditMode>true</AutoEditMode>
 																									<ContextMenu name="ПодпискиНаСобытиеНовыйЗаказКонтекстноеМеню" id="2488"/>
 																									<ExtendedTooltip name="ПодпискиНаСобытиеНовыйЗаказРасширеннаяПодсказка" id="2489"/>
 																								</CheckBoxField>
@@ -9659,7 +9694,7 @@
 												</v8:item>
 											</CollapsedRepresentationTitle>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Picture</ControlRepresentation>
+											<ControlRepresentation>Button</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="ГруппаРасширенныеНастройкиОбменаДаннымиРасширеннаяПодсказка" id="2698">
 												<Title formatted="true">
@@ -9705,7 +9740,7 @@
 													<HorizontalAlign>Left</HorizontalAlign>
 													<Behavior>Usual</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
 													<ExtendedTooltip name="ГруппаДопНастройкиРасширеннаяПодсказка" id="1739"/>
@@ -10004,7 +10039,7 @@
 														</v8:item>
 													</CollapsedRepresentationTitle>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Picture</ControlRepresentation>
+													<ControlRepresentation>Button</ControlRepresentation>
 													<Representation>None</Representation>
 													<ExtendedTooltip name="ГруппаВебСервисРасширеннаяПодсказка" id="2563">
 														<Title formatted="false">

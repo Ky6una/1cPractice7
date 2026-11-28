@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -104,7 +104,6 @@
 										<CheckBoxField name="ИспользоватьАТС_MangoOffice" id="37">
 											<DataPath>ИспользоватьАТС_MangoOffice</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_MangoOfficeКонтекстноеМеню" id="38"/>
 											<ExtendedTooltip name="ИспользоватьАТС_MangoOfficeРасширеннаяПодсказка" id="39"/>
 											<Events>
@@ -198,7 +197,6 @@
 										<CheckBoxField name="ИспользоватьАТС_ДомRu" id="40">
 											<DataPath>ИспользоватьАТС_ДомRu</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_ДомRuКонтекстноеМеню" id="41"/>
 											<ExtendedTooltip name="ИспользоватьАТС_ДомRuРасширеннаяПодсказка" id="42"/>
 											<Events>
@@ -286,7 +284,6 @@
 										<CheckBoxField name="ИспользоватьАТС_Ростелеком" id="498">
 											<DataPath>ИспользоватьАТС_Ростелеком</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_РостелекомКонтекстноеМеню" id="499"/>
 											<ExtendedTooltip name="ИспользоватьАТС_РостелекомРасширеннаяПодсказка" id="500"/>
 											<Events>
@@ -368,7 +365,6 @@
 										<CheckBoxField name="ИспользоватьАТС_МГТС" id="449">
 											<DataPath>ИспользоватьАТС_МГТС</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_МГТСКонтекстноеМеню" id="450"/>
 											<ExtendedTooltip name="ИспользоватьАТС_МГТСРасширеннаяПодсказка" id="451"/>
 											<Events>
@@ -466,7 +462,6 @@
 										<CheckBoxField name="ИспользоватьАТС_Мегафон" id="298">
 											<DataPath>ИспользоватьАТС_Мегафон</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_МегафонКонтекстноеМеню" id="299"/>
 											<ExtendedTooltip name="ИспользоватьАТС_МегафонРасширеннаяПодсказка" id="300"/>
 											<Events>
@@ -548,7 +543,6 @@
 										<CheckBoxField name="ИспользоватьАТС_ВестКоллСПб" id="43">
 											<DataPath>ИспользоватьАТС_ВестКоллСпб</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_ВестКоллСПбКонтекстноеМеню" id="44"/>
 											<ExtendedTooltip name="ИспользоватьАТС_ВестКоллСПбРасширеннаяПодсказка" id="45"/>
 											<Events>
@@ -630,7 +624,6 @@
 										<CheckBoxField name="ИспользоватьАТС_ТТК" id="309">
 											<DataPath>ИспользоватьАТС_ТТК</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_ТТККонтекстноеМеню" id="310"/>
 											<ExtendedTooltip name="ИспользоватьАТС_ТТКРасширеннаяПодсказка" id="311"/>
 											<Events>
@@ -712,7 +705,6 @@
 										<CheckBoxField name="ИспользоватьАТС_Энфорта" id="287">
 											<DataPath>ИспользоватьАТС_Энфорта</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_ЭнфортаКонтекстноеМеню" id="288"/>
 											<ExtendedTooltip name="ИспользоватьАТС_ЭнфортаРасширеннаяПодсказка" id="289"/>
 											<Events>
@@ -810,7 +802,6 @@
 										<CheckBoxField name="ИспользоватьАТС_ДеловаяСетьИркутск" id="262">
 											<DataPath>ИспользоватьАТС_ДеловаяСетьИркутск</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_ДеловаяСетьИркутскКонтекстноеМеню" id="263"/>
 											<ExtendedTooltip name="ИспользоватьАТС_ДеловаяСетьИркутскРасширеннаяПодсказка" id="264"/>
 											<Events>
@@ -892,7 +883,6 @@
 										<CheckBoxField name="ИспользоватьАТС_ВестКоллМосква" id="320">
 											<DataPath>ИспользоватьАТС_ВестКоллМосква</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_ВестКоллМоскваКонтекстноеМеню" id="321"/>
 											<ExtendedTooltip name="ИспользоватьАТС_ВестКоллМоскваРасширеннаяПодсказка" id="322"/>
 											<Events>
@@ -974,7 +964,6 @@
 										<CheckBoxField name="ИспользоватьАТС_VirginConnect" id="331">
 											<DataPath>ИспользоватьАТС_VirginConnect</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_VirginConnectКонтекстноеМеню" id="332"/>
 											<ExtendedTooltip name="ИспользоватьАТС_VirginConnectРасширеннаяПодсказка" id="333"/>
 											<Events>
@@ -1056,7 +1045,6 @@
 										<CheckBoxField name="ИспользоватьАТС_ГарсТелеком" id="342">
 											<DataPath>ИспользоватьАТС_ГарсТелеком</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_ГарсТелекомКонтекстноеМеню" id="343"/>
 											<ExtendedTooltip name="ИспользоватьАТС_ГарсТелекомРасширеннаяПодсказка" id="344"/>
 											<Events>
@@ -1154,7 +1142,6 @@
 										<CheckBoxField name="ИспользоватьАТС_НаукаСвязь" id="353">
 											<DataPath>ИспользоватьАТС_НаукаСвязь</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_НаукаСвязьКонтекстноеМеню" id="354"/>
 											<ExtendedTooltip name="ИспользоватьАТС_НаукаСвязьРасширеннаяПодсказка" id="355"/>
 											<Events>
@@ -1236,7 +1223,6 @@
 										<CheckBoxField name="ИспользоватьАТС_RiNet" id="364">
 											<DataPath>ИспользоватьАТС_RiNet</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_RiNetКонтекстноеМеню" id="365"/>
 											<ExtendedTooltip name="ИспользоватьАТС_RiNetРасширеннаяПодсказка" id="366"/>
 											<Events>
@@ -1318,7 +1304,6 @@
 										<CheckBoxField name="ИспользоватьАТС_СибирскиеСети" id="375">
 											<DataPath>ИспользоватьАТС_СибирскиеСети</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_СибирскиеСетиКонтекстноеМеню" id="376"/>
 											<ExtendedTooltip name="ИспользоватьАТС_СибирскиеСетиРасширеннаяПодсказка" id="377"/>
 											<Events>
@@ -1400,7 +1385,6 @@
 										<CheckBoxField name="ИспользоватьАТС_Авантел" id="386">
 											<DataPath>ИспользоватьАТС_Авантел</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_АвантелКонтекстноеМеню" id="387"/>
 											<ExtendedTooltip name="ИспользоватьАТС_АвантелРасширеннаяПодсказка" id="388"/>
 											<Events>
@@ -1498,7 +1482,6 @@
 										<CheckBoxField name="ИспользоватьАТС_Гравител" id="397">
 											<DataPath>ИспользоватьАТС_Гравител</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_ГравителКонтекстноеМеню" id="398"/>
 											<ExtendedTooltip name="ИспользоватьАТС_ГравителРасширеннаяПодсказка" id="399"/>
 											<Events>
@@ -1580,7 +1563,6 @@
 										<CheckBoxField name="ИспользоватьАТС_МТТ" id="572">
 											<DataPath>ИспользоватьАТС_МТТ</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_МТТКонтекстноеМеню" id="573"/>
 											<ExtendedTooltip name="ИспользоватьАТС_МТТРасширеннаяПодсказка" id="574"/>
 											<Events>
@@ -1656,7 +1638,6 @@
 										<CheckBoxField name="ИспользоватьАТС_Билайн" id="559">
 											<DataPath>ИспользоватьАТС_Билайн</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_БилайнКонтекстноеМеню" id="560"/>
 											<ExtendedTooltip name="ИспользоватьАТС_БилайнРасширеннаяПодсказка" id="561"/>
 											<Events>
@@ -1738,7 +1719,6 @@
 										<CheckBoxField name="ИспользоватьМобильнаяТелефония" id="541">
 											<DataPath>ИспользоватьМобильнаяТелефония</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьМобильнаяТелефонияКонтекстноеМеню" id="542"/>
 											<ExtendedTooltip name="ИспользоватьМобильнаяТелефонияРасширеннаяПодсказка" id="543"/>
 											<Events>
@@ -1844,7 +1824,6 @@
 										<CheckBoxField name="ИспользоватьАТС_УниверсальныйВиджетItoolabs" id="428">
 											<DataPath>ИспользоватьАТС_УниверсальныйItoolabs</DataPath>
 											<TitleLocation>None</TitleLocation>
-											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьАТС_УниверсальныйВиджетItoolabsКонтекстноеМеню" id="429"/>
 											<ExtendedTooltip name="ИспользоватьАТС_УниверсальныйВиджетItoolabsРасширеннаяПодсказка" id="430"/>
 											<Events>
@@ -1890,7 +1869,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="НастройкаИнтеграцииРасширеннаяПодсказка" id="7"/>
@@ -2662,7 +2641,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаПользователиТелефонииРасширеннаяПодсказка" id="9"/>
@@ -2729,6 +2708,7 @@
 						<InputField name="ПользователиТелефонииПользователь" id="246">
 							<DataPath>ПользователиТелефонии.Пользователь</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПользователиТелефонииПользовательКонтекстноеМеню" id="247"/>
 							<ExtendedTooltip name="ПользователиТелефонииПользовательРасширеннаяПодсказка" id="248"/>
 							<Events>
@@ -2738,6 +2718,7 @@
 						<InputField name="ПользователиТелефонииВнутреннийНомер" id="249">
 							<DataPath>ПользователиТелефонии.ВнутреннийНомер</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>8</MaxWidth>
 							<ContextMenu name="ПользователиТелефонииВнутреннийНомерКонтекстноеМеню" id="250"/>
@@ -2750,6 +2731,7 @@
 						<InputField name="ПользователиТелефонииИсходящийНомер" id="252">
 							<DataPath>ПользователиТелефонии.ИсходящийНомер</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>8</MaxWidth>
 							<ContextMenu name="ПользователиТелефонииИсходящийНомерКонтекстноеМеню" id="253"/>
@@ -2768,6 +2750,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПользователиТелефонииВнутреннийИдентификаторВАТСКонтекстноеМеню" id="579"/>
 							<ExtendedTooltip name="ПользователиТелефонииВнутреннийИдентификаторВАТСРасширеннаяПодсказка" id="580"/>
 							<Events>
@@ -2787,7 +2770,6 @@
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
 					<Shortcut>Ctrl+S</Shortcut>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="МаршрутизироватьВходящиеНаОтветственныхКонтекстноеМеню" id="241"/>
 					<ExtendedTooltip name="МаршрутизироватьВходящиеНаОтветственныхРасширеннаяПодсказка" id="242"/>
 					<Events>
@@ -2806,7 +2788,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ОбработкаЗвонковРасширеннаяПодсказка" id="11"/>
@@ -2823,7 +2805,6 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
-					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="АвтоматическаяОбработкаЗвонковКонтекстноеМеню" id="188"/>
 					<ExtendedTooltip name="АвтоматическаяОбработкаЗвонковРасширеннаяПодсказка" id="189"/>
 					<Events>

@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Дубли контрагентов</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<Group>Horizontal</Group>
 	<ScalingMode>Normal</ScalingMode>
@@ -137,6 +137,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>52</Width>
 															<ContextMenu name="ДеревоДублейНаименованиеГруппыКонтекстноеМеню" id="158"/>
 															<ExtendedTooltip name="ДеревоДублейНаименованиеГруппыРасширеннаяПодсказка" id="159"/>
@@ -146,6 +147,9 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<CellHyperlink>true</CellHyperlink>
+															<AutoEditMode>true</AutoEditMode>
+															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
+															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>10</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<Hiperlink>true</Hiperlink>
@@ -178,6 +182,7 @@
 																	<DataPath>ДеревоДублей.НомерИконки</DataPath>
 																	<TitleLocation>None</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>2</Width>
 																	<ValuesPicture>
 																		<xr:Ref>CommonPicture.КоллекцияВидКонтакта</xr:Ref>
@@ -189,6 +194,7 @@
 																<LabelField name="ДеревоДублейНаименование" id="166">
 																	<DataPath>ДеревоДублей.Наименование</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
+																	<AutoEditMode>true</AutoEditMode>
 																	<Width>12</Width>
 																	<ContextMenu name="ДеревоДублейНаименованиеКонтекстноеМеню" id="167"/>
 																	<ExtendedTooltip name="ДеревоДублейНаименованиеРасширеннаяПодсказка" id="168"/>
@@ -198,6 +204,7 @@
 														<LabelField name="ДеревоДублейНаименованиеПолное" id="169">
 															<DataPath>ДеревоДублей.НаименованиеПолное</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>12</Width>
 															<ContextMenu name="ДеревоДублейНаименованиеПолноеКонтекстноеМеню" id="170"/>
 															<ExtendedTooltip name="ДеревоДублейНаименованиеПолноеРасширеннаяПодсказка" id="171"/>
@@ -205,6 +212,7 @@
 														<LabelField name="ДеревоДублейПредставлениеКИ" id="172">
 															<DataPath>ДеревоДублей.ПредставлениеКИ</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>12</Width>
 															<ContextMenu name="ДеревоДублейПредставлениеКИКонтекстноеМеню" id="173"/>
 															<ExtendedTooltip name="ДеревоДублейПредставлениеКИРасширеннаяПодсказка" id="174"/>
@@ -212,6 +220,7 @@
 														<LabelField name="ДеревоДублейИНН" id="175">
 															<DataPath>ДеревоДублей.ИНН</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>12</Width>
 															<ContextMenu name="ДеревоДублейИННКонтекстноеМеню" id="176"/>
 															<ExtendedTooltip name="ДеревоДублейИННРасширеннаяПодсказка" id="177"/>
@@ -219,6 +228,7 @@
 														<LabelField name="ДеревоДублейКПП" id="178">
 															<DataPath>ДеревоДублей.КПП</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>12</Width>
 															<ContextMenu name="ДеревоДублейКППКонтекстноеМеню" id="179"/>
 															<ExtendedTooltip name="ДеревоДублейКППРасширеннаяПодсказка" id="180"/>
@@ -226,6 +236,7 @@
 														<LabelField name="ДеревоДублейОтветственныйПредставление" id="181">
 															<DataPath>ДеревоДублей.ОтветственныйПредставление</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>12</Width>
 															<ContextMenu name="ДеревоДублейОтветственныйПредставлениеКонтекстноеМеню" id="182"/>
 															<ExtendedTooltip name="ДеревоДублейОтветственныйПредставлениеРасширеннаяПодсказка" id="183"/>
@@ -233,6 +244,7 @@
 														<LabelField name="ДеревоДублейКод" id="184">
 															<DataPath>ДеревоДублей.Код</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<ContextMenu name="ДеревоДублейКодКонтекстноеМеню" id="185"/>
 															<ExtendedTooltip name="ДеревоДублейКодРасширеннаяПодсказка" id="186"/>

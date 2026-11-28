@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Width>80</Width>
-	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
 	<CommandSet>
 		<ExcludedCommand>Copy</ExcludedCommand>
 	</CommandSet>
@@ -245,13 +245,14 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<ExtendedTooltip name="ИсходныйДокументГруппаРасширеннаяПодсказка" id="50"/>
 			<ChildItems>
 				<InputField name="ОтправленныеСведения" id="34">
 					<DataPath>Объект.ДокументОснование</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтправленныеСведенияКонтекстноеМеню" id="35"/>
 					<ExtendedTooltip name="ОтправленныеСведенияРасширеннаяПодсказка" id="36"/>
 				</InputField>
@@ -259,6 +260,7 @@
 					<DataPath>Объект.СНИЛС</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СНИЛСКонтекстноеМеню" id="8"/>
 					<ExtendedTooltip name="СНИЛСРасширеннаяПодсказка" id="9"/>
 				</InputField>
@@ -266,6 +268,7 @@
 					<DataPath>Объект.ФизическоеЛицо</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="11"/>
 					<ExtendedTooltip name="ФизическоеЛицоРасширеннаяПодсказка" id="12"/>
 				</InputField>
@@ -273,6 +276,7 @@
 					<DataPath>Объект.ГоловнаяОрганизация</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ГоловнаяОрганизацияКонтекстноеМеню" id="14"/>
 					<ExtendedTooltip name="ГоловнаяОрганизацияРасширеннаяПодсказка" id="15"/>
 				</InputField>
@@ -293,7 +297,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="РезультатОтправкиГруппаРасширеннаяПодсказка" id="52"/>
 			<ChildItems>
@@ -308,7 +312,7 @@
 							<DataPath>Объект.ОтправленОператору</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОтправленОператоруКонтекстноеМеню" id="186"/>
 							<ExtendedTooltip name="ОтправленОператоруРасширеннаяПодсказка" id="187"/>
 						</CheckBoxField>
@@ -322,7 +326,7 @@
 							<DataPath>Объект.Доставлен</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ДоставленКонтекстноеМеню" id="32"/>
 							<ExtendedTooltip name="ДоставленРасширеннаяПодсказка" id="33"/>
 						</CheckBoxField>
@@ -355,6 +359,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
 							<ContextMenu name="ДоставкаИдентификаторКонтекстноеМеню" id="17"/>
@@ -369,6 +374,7 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
 							<ContextMenu name="ДоставкаИдентификаторПакетаКонтекстноеМеню" id="192"/>
@@ -406,6 +412,7 @@
 						<InputField name="Ответственный" id="19">
 							<DataPath>Объект.Ответственный</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОтветственныйКонтекстноеМеню" id="20"/>
 							<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="21"/>
 						</InputField>
@@ -428,7 +435,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ОшибкиЛогическогоКонтроляГруппаРасширеннаяПодсказка" id="128"/>
 			<ChildItems>
@@ -436,7 +443,7 @@
 					<DataPath>Объект.ЕстьОшибкиЛогическогоКонтроля</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<CheckBoxType>Auto</CheckBoxType>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ЕстьОшибкиЛогическогоКонтроляКонтекстноеМеню" id="148"/>
 					<ExtendedTooltip name="ЕстьОшибкиЛогическогоКонтроляРасширеннаяПодсказка" id="149"/>
 				</CheckBoxField>
@@ -450,6 +457,7 @@
 					</Title>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Height>3</Height>
 					<MaxHeight>3</MaxHeight>
@@ -474,7 +482,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="РезультатРегистрацииГруппаРасширеннаяПодсказка" id="54"/>
 			<ChildItems>
@@ -567,7 +575,7 @@
 							<DataPath>Объект.Зарегистрирован</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<CheckBoxType>Auto</CheckBoxType>
+							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ЗарегистрированКонтекстноеМеню" id="38"/>
 							<ExtendedTooltip name="ЗарегистрированРасширеннаяПодсказка" id="39"/>
 						</CheckBoxField>
@@ -589,6 +597,7 @@
 					</Title>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Height>3</Height>
 					<MaxHeight>3</MaxHeight>
@@ -598,6 +607,7 @@
 				</InputField>
 				<InputField name="Статус" id="40">
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СтатусКонтекстноеМеню" id="41"/>
 					<ExtendedTooltip name="СтатусРасширеннаяПодсказка" id="42"/>
 				</InputField>
@@ -618,7 +628,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ГруппаНесоответствиеРасширеннаяПодсказка" id="79"/>
 			<ChildItems>
@@ -631,7 +641,6 @@
 						<CheckBoxField name="ЕстьНесоответствия" id="113">
 							<DataPath>Объект.ЕстьНесоответствия</DataPath>
 							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЕстьНесоответствияКонтекстноеМеню" id="114"/>
 							<ExtendedTooltip name="ЕстьНесоответствияРасширеннаяПодсказка" id="115"/>
 						</CheckBoxField>
@@ -679,6 +688,7 @@
 					</Title>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Height>3</Height>
 					<MaxHeight>3</MaxHeight>
@@ -698,13 +708,14 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Picture</ControlRepresentation>
+			<ControlRepresentation>Button</ControlRepresentation>
 			<ExtendedTooltip name="ГруппаСлужебныеПоляРасширеннаяПодсказка" id="56"/>
 			<ChildItems>
 				<InputField name="Номер" id="1">
 					<DataPath>Объект.Number</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
 				</InputField>
@@ -712,6 +723,7 @@
 					<DataPath>Объект.Date</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
 					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
 				</InputField>
@@ -728,6 +740,7 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="23"/>
 					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="24"/>
 				</InputField>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
 			<Button name="ФормаСоздатьЧеки" id="293">
@@ -83,12 +83,14 @@
 														<LabelField name="Организация" id="40">
 															<DataPath>Объект.Организация</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ОрганизацияКонтекстноеМеню" id="41"/>
 															<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="42"/>
 														</LabelField>
 														<LabelField name="ДокументОснование" id="13">
 															<DataPath>Объект.ДокументОснование</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Hiperlink>true</Hiperlink>
 															<ContextMenu name="ДокументОснованиеКонтекстноеМеню" id="14"/>
 															<ExtendedTooltip name="ДокументОснованиеРасширеннаяПодсказка" id="15"/>
@@ -96,6 +98,7 @@
 														<LabelField name="ДокументРасчета" id="16">
 															<DataPath>Объект.ДокументРасчетов</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<Hiperlink>true</Hiperlink>
 															<ContextMenu name="ДокументРасчетаКонтекстноеМеню" id="17"/>
 															<ExtendedTooltip name="ДокументРасчетаРасширеннаяПодсказка" id="18"/>
@@ -118,12 +121,14 @@
 														<LabelField name="ТипРасчета" id="4">
 															<DataPath>Объект.ТипРасчета</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ТипРасчетаКонтекстноеМеню" id="5"/>
 															<ExtendedTooltip name="ТипРасчетаРасширеннаяПодсказка" id="6"/>
 														</LabelField>
 														<LabelField name="ДополнительныйРеквизит" id="19">
 															<DataPath>Объект.ДополнительныйРеквизит</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДополнительныйРеквизитКонтекстноеМеню" id="20"/>
 															<ExtendedTooltip name="ДополнительныйРеквизитРасширеннаяПодсказка" id="21"/>
 														</LabelField>
@@ -136,6 +141,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДатаКоррекцииКонтекстноеМеню" id="11"/>
 															<ExtendedTooltip name="ДатаКоррекцииРасширеннаяПодсказка" id="12"/>
 														</LabelField>
@@ -172,6 +178,7 @@
 														<InputField name="Дата" id="7">
 															<DataPath>Объект.Дата</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДатаКонтекстноеМеню" id="8"/>
 															<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="9"/>
 														</InputField>
@@ -191,6 +198,7 @@
 														<InputField name="ТипКоррекции" id="46">
 															<DataPath>Объект.ТипКоррекции</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ListChoiceMode>true</ListChoiceMode>
 															<ChoiceList>
 																<xr:Item>
@@ -242,6 +250,7 @@
 														<InputField name="НомерПредписания" id="34">
 															<DataPath>Объект.НомерПредписания</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="НомерПредписанияКонтекстноеМеню" id="35"/>
 															<ExtendedTooltip name="НомерПредписанияРасширеннаяПодсказка" id="36"/>
 														</InputField>
@@ -275,6 +284,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="СтруктурнаяЕдиницаКонтекстноеМеню" id="32"/>
 															<ExtendedTooltip name="СтруктурнаяЕдиницаРасширеннаяПодсказка" id="33"/>
 															<Events>
@@ -284,6 +294,7 @@
 														<InputField name="КассаККМ" id="22">
 															<DataPath>Объект.КассаККМ</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="КассаККМКонтекстноеМеню" id="23"/>
 															<ExtendedTooltip name="КассаККМРасширеннаяПодсказка" id="24"/>
 															<Events>
@@ -306,6 +317,7 @@
 										<InputField name="ОписаниеКоррекции" id="37">
 											<DataPath>Объект.ОписаниеКоррекции</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<ContextMenu name="ОписаниеКоррекцииКонтекстноеМеню" id="38"/>
 											<ExtendedTooltip name="ОписаниеКоррекцииРасширеннаяПодсказка" id="39"/>
@@ -397,12 +409,14 @@
 												<LabelField name="ПозицииЧекаНомерСтроки" id="467">
 													<DataPath>Объект.ПозицииЧека.LineNumber</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаНомерСтрокиКонтекстноеМеню" id="468"/>
 													<ExtendedTooltip name="ПозицииЧекаНомерСтрокиРасширеннаяПодсказка" id="469"/>
 												</LabelField>
 												<InputField name="ПозицииЧекаНаименованиеПредметаРасчета" id="500">
 													<DataPath>Объект.ПозицииЧека.НаименованиеПредметаРасчета</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаНаименованиеПредметаРасчетаКонтекстноеМеню" id="501"/>
 													<ExtendedTooltip name="ПозицииЧекаНаименованиеПредметаРасчетаРасширеннаяПодсказка" id="502"/>
 													<Events>
@@ -413,6 +427,7 @@
 													<DataPath>Объект.ПозицииЧека.Количество</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.ПозицииЧека.TotalКоличество</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаКоличествоКонтекстноеМеню" id="498"/>
 													<ExtendedTooltip name="ПозицииЧекаКоличествоРасширеннаяПодсказка" id="499"/>
 													<Events>
@@ -422,12 +437,14 @@
 												<InputField name="ПозицииЧекаЕдиницаИзмерения" id="482">
 													<DataPath>Объект.ПозицииЧека.ЕдиницаИзмерения</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаЕдиницаИзмеренияКонтекстноеМеню" id="483"/>
 													<ExtendedTooltip name="ПозицииЧекаЕдиницаИзмеренияРасширеннаяПодсказка" id="484"/>
 												</InputField>
 												<InputField name="ПозицииЧекаЦенаСоСкидками" id="566">
 													<DataPath>Объект.ПозицииЧека.ЦенаСоСкидками</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаЦенаСоСкидкамиКонтекстноеМеню" id="567"/>
 													<ExtendedTooltip name="ПозицииЧекаЦенаСоСкидкамиРасширеннаяПодсказка" id="568"/>
 													<Events>
@@ -438,6 +455,7 @@
 													<DataPath>Объект.ПозицииЧека.СуммаСкидок</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.ПозицииЧека.TotalСуммаСкидок</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаСуммаСкидокКонтекстноеМеню" id="558"/>
 													<ExtendedTooltip name="ПозицииЧекаСуммаСкидокРасширеннаяПодсказка" id="559"/>
 													<Events>
@@ -448,6 +466,7 @@
 													<DataPath>Объект.ПозицииЧека.СуммаСоСкидками</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.ПозицииЧека.TotalСуммаСоСкидками</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаСуммаСоСкидкамиКонтекстноеМеню" id="561"/>
 													<ExtendedTooltip name="ПозицииЧекаСуммаСоСкидкамиРасширеннаяПодсказка" id="562"/>
 													<Events>
@@ -457,6 +476,7 @@
 												<InputField name="ПозицииЧекаСтавкаНДС" id="548">
 													<DataPath>Объект.ПозицииЧека.СтавкаНДС</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаСтавкаНДСКонтекстноеМеню" id="549"/>
 													<ExtendedTooltip name="ПозицииЧекаСтавкаНДСРасширеннаяПодсказка" id="550"/>
 													<Events>
@@ -467,18 +487,21 @@
 													<DataPath>Объект.ПозицииЧека.СуммаНДС</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.ПозицииЧека.TotalСуммаНДС</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаСуммаНДСКонтекстноеМеню" id="555"/>
 													<ExtendedTooltip name="ПозицииЧекаСуммаНДСРасширеннаяПодсказка" id="556"/>
 												</InputField>
 												<InputField name="ПозицииЧекаПризнакПредметаРасчета" id="539">
 													<DataPath>Объект.ПозицииЧека.ПризнакПредметаРасчета</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаПризнакПредметаРасчетаКонтекстноеМеню" id="540"/>
 													<ExtendedTooltip name="ПозицииЧекаПризнакПредметаРасчетаРасширеннаяПодсказка" id="541"/>
 												</InputField>
 												<InputField name="ПозицииЧекаПризнакСпособаРасчета" id="542">
 													<DataPath>Объект.ПозицииЧека.ПризнакСпособаРасчета</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаПризнакСпособаРасчетаКонтекстноеМеню" id="543"/>
 													<ExtendedTooltip name="ПозицииЧекаПризнакСпособаРасчетаРасширеннаяПодсказка" id="544"/>
 												</InputField>
@@ -486,6 +509,7 @@
 													<DataPath>Объект.ПозицииЧека.СуммаАкциза</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.ПозицииЧека.TotalСуммаАкциза</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаСуммаАкцизаКонтекстноеМеню" id="552"/>
 													<ExtendedTooltip name="ПозицииЧекаСуммаАкцизаРасширеннаяПодсказка" id="553"/>
 												</InputField>
@@ -503,6 +527,7 @@
 														<InputField name="ПозицииЧекаКодСтраныПроисхожденияТовара" id="491">
 															<DataPath>Объект.ПозицииЧека.КодСтраныПроисхожденияТовара</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ChoiceButton>true</ChoiceButton>
 															<ContextMenu name="ПозицииЧекаКодСтраныПроисхожденияТовараКонтекстноеМеню" id="492"/>
 															<ExtendedTooltip name="ПозицииЧекаКодСтраныПроисхожденияТовараРасширеннаяПодсказка" id="493"/>
@@ -513,6 +538,7 @@
 														<InputField name="ПозицииЧекаНомерТаможеннойДекларации" id="512">
 															<DataPath>Объект.ПозицииЧека.НомерТаможеннойДекларации</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаНомерТаможеннойДекларацииКонтекстноеМеню" id="513"/>
 															<ExtendedTooltip name="ПозицииЧекаНомерТаможеннойДекларацииРасширеннаяПодсказка" id="514"/>
 														</InputField>
@@ -538,6 +564,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаДанныеПоставщикаНаименованиеКонтекстноеМеню" id="477"/>
 															<ExtendedTooltip name="ПозицииЧекаДанныеПоставщикаНаименованиеРасширеннаяПодсказка" id="478"/>
 														</InputField>
@@ -550,6 +577,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаДанныеПоставщикаИННКонтекстноеМеню" id="474"/>
 															<ExtendedTooltip name="ПозицииЧекаДанныеПоставщикаИННРасширеннаяПодсказка" id="475"/>
 														</InputField>
@@ -562,6 +590,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаДанныеПоставщикаТелефонКонтекстноеМеню" id="480"/>
 															<ExtendedTooltip name="ПозицииЧекаДанныеПоставщикаТелефонРасширеннаяПодсказка" id="481"/>
 														</InputField>
@@ -570,6 +599,7 @@
 												<InputField name="ПозицииЧекаПризнакАгентаПоПредметуРасчета" id="536">
 													<DataPath>Объект.ПозицииЧека.ПризнакАгентаПоПредметуРасчета</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаПризнакАгентаПоПредметуРасчетаКонтекстноеМеню" id="537"/>
 													<ExtendedTooltip name="ПозицииЧекаПризнакАгентаПоПредметуРасчетаРасширеннаяПодсказка" id="538"/>
 													<Events>
@@ -596,6 +626,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаПлатежныйАгентОперацияКонтекстноеМеню" id="531"/>
 															<ExtendedTooltip name="ПозицииЧекаПлатежныйАгентОперацияРасширеннаяПодсказка" id="532"/>
 														</InputField>
@@ -608,6 +639,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаПлатежныйАгентТелефонКонтекстноеМеню" id="534"/>
 															<ExtendedTooltip name="ПозицииЧекаПлатежныйАгентТелефонРасширеннаяПодсказка" id="535"/>
 														</InputField>
@@ -616,6 +648,7 @@
 												<InputField name="ПозицииЧекаОператорПоПриемуПлатежейТелефон" id="527">
 													<DataPath>Объект.ПозицииЧека.ОператорПоПриемуПлатежейТелефон</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПозицииЧекаОператорПоПриемуПлатежейТелефонКонтекстноеМеню" id="528"/>
 													<ExtendedTooltip name="ПозицииЧекаОператорПоПриемуПлатежейТелефонРасширеннаяПодсказка" id="529"/>
 												</InputField>
@@ -639,6 +672,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаОператорПереводаНаименованиеКонтекстноеМеню" id="522"/>
 															<ExtendedTooltip name="ПозицииЧекаОператорПереводаНаименованиеРасширеннаяПодсказка" id="523"/>
 														</InputField>
@@ -651,6 +685,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаОператорПереводаИННКонтекстноеМеню" id="519"/>
 															<ExtendedTooltip name="ПозицииЧекаОператорПереводаИННРасширеннаяПодсказка" id="520"/>
 														</InputField>
@@ -663,6 +698,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаОператорПереводаАдресКонтекстноеМеню" id="516"/>
 															<ExtendedTooltip name="ПозицииЧекаОператорПереводаАдресРасширеннаяПодсказка" id="517"/>
 														</InputField>
@@ -675,6 +711,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаОператорПереводаТелефонКонтекстноеМеню" id="525"/>
 															<ExtendedTooltip name="ПозицииЧекаОператорПереводаТелефонРасширеннаяПодсказка" id="526"/>
 														</InputField>
@@ -707,24 +744,28 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаГлобальныйИдентификаторТорговойЕдиницыКонтекстноеМеню" id="471"/>
 															<ExtendedTooltip name="ПозицииЧекаГлобальныйИдентификаторТорговойЕдиницыРасширеннаяПодсказка" id="472"/>
 														</InputField>
 														<InputField name="ПозицииЧекаСерийныйНомер" id="545">
 															<DataPath>Объект.ПозицииЧека.СерийныйНомер</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаСерийныйНомерКонтекстноеМеню" id="546"/>
 															<ExtendedTooltip name="ПозицииЧекаСерийныйНомерРасширеннаяПодсказка" id="547"/>
 														</InputField>
 														<InputField name="ПозицииЧекаТипМаркировки" id="563">
 															<DataPath>Объект.ПозицииЧека.ТипМаркировки</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаТипМаркировкиКонтекстноеМеню" id="564"/>
 															<ExtendedTooltip name="ПозицииЧекаТипМаркировкиРасширеннаяПодсказка" id="565"/>
 														</InputField>
 														<InputField name="ПозицииЧекаКодКонтрольнойМарки" id="488">
 															<DataPath>Объект.ПозицииЧека.КодКонтрольнойМарки</DataPath>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаКодКонтрольнойМаркиКонтекстноеМеню" id="489"/>
 															<ExtendedTooltip name="ПозицииЧекаКодКонтрольнойМаркиРасширеннаяПодсказка" id="490"/>
 														</InputField>
@@ -737,6 +778,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПозицииЧекаКонтрольныйИдентификационныйЗнакКонтекстноеМеню" id="580"/>
 															<ExtendedTooltip name="ПозицииЧекаКонтрольныйИдентификационныйЗнакРасширеннаяПодсказка" id="581"/>
 														</InputField>
@@ -803,12 +845,14 @@
 												<LabelField name="ОплатаНомерСтроки" id="270">
 													<DataPath>Объект.Оплата.LineNumber</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ОплатаНомерСтрокиКонтекстноеМеню" id="271"/>
 													<ExtendedTooltip name="ОплатаНомерСтрокиРасширеннаяПодсказка" id="272"/>
 												</LabelField>
 												<InputField name="ОплатаТипОплаты" id="273">
 													<DataPath>Объект.Оплата.ТипОплаты</DataPath>
 													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ОплатаТипОплатыКонтекстноеМеню" id="274"/>
 													<ExtendedTooltip name="ОплатаТипОплатыРасширеннаяПодсказка" id="275"/>
 												</InputField>
@@ -816,6 +860,7 @@
 													<DataPath>Объект.Оплата.Сумма</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.Оплата.TotalСумма</FooterDataPath>
+													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ОплатаСуммаКонтекстноеМеню" id="277"/>
 													<ExtendedTooltip name="ОплатаСуммаРасширеннаяПодсказка" id="278"/>
 												</InputField>
@@ -835,6 +880,7 @@
 										<InputField name="Комментарий" id="25">
 											<DataPath>Объект.Комментарий</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MultiLine>true</MultiLine>
 											<ContextMenu name="КомментарийКонтекстноеМеню" id="26"/>
@@ -871,6 +917,7 @@
 								<LabelField name="ЧекСторно" id="55">
 									<DataPath>Объект.ЧекСторно</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Hiperlink>true</Hiperlink>
 									<ContextMenu name="ЧекСторноКонтекстноеМеню" id="56"/>
 									<ExtendedTooltip name="ЧекСторноРасширеннаяПодсказка" id="57"/>
@@ -898,6 +945,7 @@
 								<LabelField name="ЧекСкорректированный" id="52">
 									<DataPath>Объект.ЧекСкорректированный</DataPath>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<Hiperlink>true</Hiperlink>
 									<ContextMenu name="ЧекСкорректированныйКонтекстноеМеню" id="53"/>
 									<ExtendedTooltip name="ЧекСкорректированныйРасширеннаяПодсказка" id="54"/>
