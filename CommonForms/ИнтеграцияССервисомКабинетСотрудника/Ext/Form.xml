@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
@@ -1560,7 +1560,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="РасчетныеЛисткиРасширеннаяПодсказка" id="195"/>
 											<ChildItems>
@@ -1664,7 +1664,7 @@
 												</v8:item>
 											</CollapsedRepresentationTitle>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="НастройкиРасширеннаяПодсказка" id="635"/>
 											<ChildItems>
@@ -1869,6 +1869,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИспользуетсяКадровыйЭДОКонтекстноеМеню" id="732"/>
 																	<ExtendedTooltip name="ИспользуетсяКадровыйЭДОРасширеннаяПодсказка" id="733">
 																		<Title formatted="false">
@@ -1981,6 +1982,7 @@
 																				<CheckBoxField name="АвтоФормированиеСогласий" id="944">
 																					<DataPath>АвтоФормированиеСогласий</DataPath>
 																					<TitleLocation>Right</TitleLocation>
+																					<CheckBoxType>Auto</CheckBoxType>
 																					<ContextMenu name="АвтоФормированиеСогласийКонтекстноеМеню" id="945"/>
 																					<ExtendedTooltip name="АвтоФормированиеСогласийРасширеннаяПодсказка" id="946"/>
 																					<Events>
@@ -2007,7 +2009,7 @@
 											<Group>AlwaysHorizontal</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="НастройкиСервисаРасширеннаяПодсказка" id="775"/>
 											<ChildItems>
@@ -2117,6 +2119,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="НастройкиЗаявокНаОтпускКонтролироватьДатуНачалаОтпускаПриПодачеЗаявленияКонтекстноеМеню" id="770"/>
 																	<ExtendedTooltip name="НастройкиЗаявокНаОтпускКонтролироватьДатуНачалаОтпускаПриПодачеЗаявленияРасширеннаяПодсказка" id="771"/>
 																	<Events>
@@ -2177,6 +2180,7 @@
 																				</v8:item>
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НастройкиЗаявокНаОтпускКонтролироватьНаличиеОтпускаМенее14днейКонтекстноеМеню" id="738"/>
 																			<ExtendedTooltip name="НастройкиЗаявокНаОтпускКонтролироватьНаличиеОтпускаМенее14днейРасширеннаяПодсказка" id="739"/>
 																			<Events>
@@ -2192,6 +2196,7 @@
 																				</v8:item>
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НастройкиЗаявокНаОтпускПроверятьНаличиеРабочихДнейВПериодеОтпускаКонтекстноеМеню" id="741"/>
 																			<ExtendedTooltip name="НастройкиЗаявокНаОтпускПроверятьНаличиеРабочихДнейВПериодеОтпускаРасширеннаяПодсказка" id="742"/>
 																			<Events>
@@ -2201,6 +2206,7 @@
 																		<CheckBoxField name="НастройкиЗаявокНаОтпускОграничиватьПредоставлениеОтпускаАвансом" id="743">
 																			<DataPath>НастройкиЗаявокНаОтпуск.ОграничиватьПредоставлениеОтпускаАвансом</DataPath>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НастройкиЗаявокНаОтпускОграничиватьПредоставлениеОтпускаАвансомКонтекстноеМеню" id="744"/>
 																			<ExtendedTooltip name="НастройкиЗаявокНаОтпускОграничиватьПредоставлениеОтпускаАвансомРасширеннаяПодсказка" id="745"/>
 																			<Events>
@@ -2426,6 +2432,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="СкрытьРазделКомпанияКонтекстноеМеню" id="868"/>
 																	<ExtendedTooltip name="СкрытьРазделКомпанияРасширеннаяПодсказка" id="869"/>
 																	<Events>
@@ -2441,6 +2448,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="СкрытьРазделСправкиКонтекстноеМеню" id="871"/>
 																	<ExtendedTooltip name="СкрытьРазделСправкиРасширеннаяПодсказка" id="872"/>
 																	<Events>
@@ -2456,6 +2464,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="СкрытьРазделДокументыКонтекстноеМеню" id="874"/>
 																	<ExtendedTooltip name="СкрытьРазделДокументыРасширеннаяПодсказка" id="875"/>
 																	<Events>
@@ -2485,6 +2494,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ЗаявленияНаДСВКонтекстноеМеню" id="777"/>
 																	<ExtendedTooltip name="ЗаявленияНаДСВРасширеннаяПодсказка" id="778"/>
 																	<Events>
@@ -2530,6 +2540,7 @@
 																						</v8:item>
 																					</Title>
 																					<TitleLocation>Right</TitleLocation>
+																					<CheckBoxType>Auto</CheckBoxType>
 																					<ContextMenu name="СпособРасчетаДСВПроцентомКонтекстноеМеню" id="787"/>
 																					<ExtendedTooltip name="СпособРасчетаДСВПроцентомРасширеннаяПодсказка" id="788"/>
 																					<Events>
@@ -2545,6 +2556,7 @@
 																						</v8:item>
 																					</Title>
 																					<TitleLocation>Right</TitleLocation>
+																					<CheckBoxType>Auto</CheckBoxType>
 																					<ContextMenu name="СпособРасчетаДСВПроцентомНеБолееСуммыКонтекстноеМеню" id="793"/>
 																					<ExtendedTooltip name="СпособРасчетаДСВПроцентомНеБолееСуммыРасширеннаяПодсказка" id="794"/>
 																					<Events>
@@ -2560,6 +2572,7 @@
 																						</v8:item>
 																					</Title>
 																					<TitleLocation>Right</TitleLocation>
+																					<CheckBoxType>Auto</CheckBoxType>
 																					<ContextMenu name="СпособРасчетаДСВСуммойКонтекстноеМеню" id="790"/>
 																					<ExtendedTooltip name="СпособРасчетаДСВСуммойРасширеннаяПодсказка" id="791"/>
 																					<Events>
@@ -2593,6 +2606,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="КомпенсацияОтпускаНедоступнаКонтекстноеМеню" id="879"/>
 																	<ExtendedTooltip name="КомпенсацияОтпускаНедоступнаРасширеннаяПодсказка" id="880"/>
 																	<Events>
@@ -2608,6 +2622,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПолучениеДокументаСЭПНедоступноКонтекстноеМеню" id="882"/>
 																	<ExtendedTooltip name="ПолучениеДокументаСЭПНедоступноРасширеннаяПодсказка" id="883"/>
 																	<Events>
@@ -2617,6 +2632,7 @@
 																<CheckBoxField name="ИнформацияОбОстаткахОтпусковНедоступна" id="969">
 																	<DataPath>ИспользуемаяФункциональностьСервиса.ИнформацияОбОстаткахОтпусковНедоступна</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИнформацияОбОстаткахОтпусковНедоступнаКонтекстноеМеню" id="970"/>
 																	<ExtendedTooltip name="ИнформацияОбОстаткахОтпусковНедоступнаРасширеннаяПодсказка" id="971"/>
 																	<Events>
@@ -2626,6 +2642,7 @@
 																<CheckBoxField name="ДоступенОтказОтПодписания" id="972">
 																	<DataPath>ИспользуемаяФункциональностьСервиса.ДоступенОтказОтПодписания</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ДоступенОтказОтПодписанияКонтекстноеМеню" id="973"/>
 																	<ExtendedTooltip name="ДоступенОтказОтПодписанияРасширеннаяПодсказка" id="974"/>
 																	<Events>
@@ -2648,7 +2665,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="СостояниеОбменаРасширеннаяПодсказка" id="668"/>
 											<ChildItems>
@@ -2765,7 +2782,7 @@
 												</v8:item>
 											</CollapsedRepresentationTitle>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<ExtendedTooltip name="ГруппаПодготовкаДанныхДляТехническойПоддержкиРасширеннаяПодсказка" id="688"/>
 											<ChildItems>
 												<UsualGroup name="ГруппаПоказОшибокВЖурналеРегистрации" id="725">
@@ -2928,7 +2945,7 @@
 															<Group>Vertical</Group>
 															<Behavior>Collapsible</Behavior>
 															<Collapsed>true</Collapsed>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>NormalSeparation</Representation>
 															<ExtendedTooltip name="ДополнительнаяИнформацияСервисРасширеннаяПодсказка" id="265"/>
 															<ChildItems>
@@ -3204,7 +3221,7 @@
 															<Group>Vertical</Group>
 															<Behavior>Collapsible</Behavior>
 															<Collapsed>true</Collapsed>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>NormalSeparation</Representation>
 															<ExtendedTooltip name="ОтключениеСервисаРасширеннаяПодсказка" id="240"/>
 															<ChildItems>

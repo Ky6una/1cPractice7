@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
@@ -76,7 +76,7 @@
 											<Group>Vertical</Group>
 											<VerticalSpacing>Single</VerticalSpacing>
 											<Behavior>Usual</Behavior>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<United>false</United>
 											<ShowTitle>false</ShowTitle>
 											<ThroughAlign>DontUse</ThroughAlign>
@@ -94,7 +94,6 @@
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 													<GroupVerticalAlign>Center</GroupVerticalAlign>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<RadioButtonType>Tumbler</RadioButtonType>
 													<ItemWidth>11</ItemWidth>
 													<EqualColumnsWidth>true</EqualColumnsWidth>
@@ -163,7 +162,7 @@
 											<Group>Vertical</Group>
 											<VerticalSpacing>Single</VerticalSpacing>
 											<Behavior>Usual</Behavior>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<United>false</United>
 											<ShowTitle>false</ShowTitle>
 											<ThroughAlign>Use</ThroughAlign>
@@ -179,6 +178,7 @@
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ОтсрочкаНачисленияКонтекстноеМеню" id="108"/>
 													<ExtendedTooltip name="ОтсрочкаНачисленияРасширеннаяПодсказка" id="109"/>
 													<Events>
@@ -255,6 +255,7 @@
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НачислятьДатойЗаказаКонтекстноеМеню" id="386"/>
 													<ExtendedTooltip name="НачислятьДатойЗаказаРасширеннаяПодсказка" id="387"/>
 												</CheckBoxField>
@@ -277,7 +278,7 @@
 											<Group>Vertical</Group>
 											<VerticalSpacing>Single</VerticalSpacing>
 											<Behavior>Usual</Behavior>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<ShowTitle>false</ShowTitle>
 											<ThroughAlign>Use</ThroughAlign>
 											<ExtendedTooltip name="ГруппаДеньРожденияРасширеннаяПодсказка" id="31"/>
@@ -298,6 +299,7 @@
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НачислятьБонусыНаДеньРожденияКонтекстноеМеню" id="33"/>
 													<ExtendedTooltip name="НачислятьБонусыНаДеньРожденияРасширеннаяПодсказка" id="34"/>
 													<Events>
@@ -397,6 +399,7 @@
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="НачислятьПередДнемРожденияКонтекстноеМеню" id="124"/>
 																			<ExtendedTooltip name="НачислятьПередДнемРожденияРасширеннаяПодсказка" id="125"/>
 																			<Events>
@@ -438,6 +441,7 @@
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="СписыватьПослеДняРожденияКонтекстноеМеню" id="127"/>
 																			<ExtendedTooltip name="СписыватьПослеДняРожденияРасширеннаяПодсказка" id="128"/>
 																			<Events>
@@ -652,6 +656,7 @@
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЕстьУточненияОграниченийОплатыКонтекстноеМеню" id="375"/>
 													<ExtendedTooltip name="ЕстьУточненияОграниченийОплатыРасширеннаяПодсказка" id="376"/>
 													<Events>
@@ -695,6 +700,7 @@
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СписаниеНеиспользованныхКонтекстноеМеню" id="111"/>
 													<ExtendedTooltip name="СписаниеНеиспользованныхРасширеннаяПодсказка" id="112"/>
 													<Events>
@@ -759,6 +765,7 @@
 												</v8:item>
 											</ToolTip>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ЗапретСкидокПриОплатеБонусамиКонтекстноеМеню" id="130"/>
 											<ExtendedTooltip name="ЗапретСкидокПриОплатеБонусамиРасширеннаяПодсказка" id="131"/>
 											<Events>
@@ -795,6 +802,7 @@
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НачислятьБонусыДоСкидокКонтекстноеМеню" id="217"/>
 													<ExtendedTooltip name="НачислятьБонусыДоСкидокРасширеннаяПодсказка" id="218"/>
 													<Events>
@@ -831,6 +839,7 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НачислятьБонусыПриВозвратеКонтекстноеМеню" id="150"/>
 															<ExtendedTooltip name="НачислятьБонусыПриВозвратеРасширеннаяПодсказка" id="151"/>
 														</CheckBoxField>
@@ -892,7 +901,6 @@
 											<DataPath>Объект.ВариантОграниченияПоНоменклатуре</DataPath>
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<RadioButtonType>Tumbler</RadioButtonType>
 											<ChoiceList>
 												<xr:Item>
@@ -1047,28 +1055,24 @@
 														<LabelField name="НоменклатураГруппыЦеновыеГруппыНомерСтроки" id="360">
 															<DataPath>Объект.УточненияМаксимальнойОплаты.LineNumber</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="НоменклатураГруппыЦеновыеГруппыНомерСтрокиКонтекстноеМеню" id="361"/>
 															<ExtendedTooltip name="НоменклатураГруппыЦеновыеГруппыНомерСтрокиРасширеннаяПодсказка" id="362"/>
 														</LabelField>
 														<InputField name="НоменклатураГруппыЦеновыеГруппыЗначениеУточнения" id="363">
 															<DataPath>Объект.УточненияМаксимальнойОплаты.ЗначениеУточнения</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="НоменклатураГруппыЦеновыеГруппыЗначениеУточненияКонтекстноеМеню" id="364"/>
 															<ExtendedTooltip name="НоменклатураГруппыЦеновыеГруппыЗначениеУточненияРасширеннаяПодсказка" id="365"/>
 														</InputField>
 														<InputField name="НоменклатураГруппыЦеновыеГруппыХарактеристика" id="369">
 															<DataPath>Объект.УточненияМаксимальнойОплаты.Характеристика</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="НоменклатураГруппыЦеновыеГруппыХарактеристикаКонтекстноеМеню" id="370"/>
 															<ExtendedTooltip name="НоменклатураГруппыЦеновыеГруппыХарактеристикаРасширеннаяПодсказка" id="371"/>
 														</InputField>
 														<InputField name="НоменклатураГруппыЦеновыеГруппыПроцентМаксимальнойОплаты" id="366">
 															<DataPath>Объект.УточненияМаксимальнойОплаты.ПроцентМаксимальнойОплаты</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="НоменклатураГруппыЦеновыеГруппыПроцентМаксимальнойОплатыКонтекстноеМеню" id="367"/>
 															<ExtendedTooltip name="НоменклатураГруппыЦеновыеГруппыПроцентМаксимальнойОплатыРасширеннаяПодсказка" id="368"/>
 														</InputField>
@@ -1179,7 +1183,7 @@
 											<Representation>List</Representation>
 											<ReadOnly>true</ReadOnly>
 											<MaxWidth>20</MaxWidth>
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<EnableDrag>true</EnableDrag>
 											<FileDragMode>AsFile</FileDragMode>
@@ -1395,7 +1399,7 @@
 											<Representation>List</Representation>
 											<ReadOnly>true</ReadOnly>
 											<MaxWidth>20</MaxWidth>
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<EnableDrag>true</EnableDrag>
 											<FileDragMode>AsFile</FileDragMode>
@@ -1458,6 +1462,7 @@
 												</LabelField>
 												<CheckBoxField name="СписокОкругленийДействует" id="273">
 													<DataPath>АвтоматическиеОкругления.Действует</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СписокОкругленийДействуетКонтекстноеМеню" id="274"/>
 													<ExtendedTooltip name="СписокОкругленийДействуетРасширеннаяПодсказка" id="275"/>
 												</CheckBoxField>

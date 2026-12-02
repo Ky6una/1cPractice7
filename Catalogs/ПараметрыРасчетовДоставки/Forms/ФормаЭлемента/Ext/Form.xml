@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
@@ -65,7 +65,6 @@
 									<DataPath>Объект.Description</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="НаименованиеКонтекстноеМеню" id="6"/>
 									<ExtendedTooltip name="НаименованиеExtendedTooltip" id="120"/>
@@ -94,7 +93,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="КодКонтекстноеМеню" id="4"/>
 									<ExtendedTooltip name="КодExtendedTooltip" id="122"/>
@@ -133,7 +131,6 @@
 							<TitleTextColor>style:ПрошедшееСобытие</TitleTextColor>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<TextColor>style:ПрошедшееСобытие</TextColor>
 							<ContextMenu name="ИдентификаторКонтекстноеМеню" id="17"/>
@@ -163,6 +160,7 @@
 						<CheckBoxField name="ЗадаватьЗначениеПриРасчетеЗП" id="79">
 							<DataPath>Объект.ЗадаватьЗначениеПриРасчете</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЗадаватьЗначениеПриРасчетеЗПКонтекстноеМеню" id="80"/>
 							<ExtendedTooltip name="ЗадаватьЗначениеПриРасчетеЗПExtendedTooltip" id="128"/>
 							<Events>
@@ -226,7 +224,6 @@
 									</Title>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ChoiceButton>true</ChoiceButton>
 									<ClearButton>true</ClearButton>
@@ -254,7 +251,7 @@
 											<DataPath>Объект.ПроизвольныйЗапрос</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПроизвольныйЗапросКонтекстноеМеню" id="19"/>
 											<ExtendedTooltip name="ПроизвольныйЗапросExtendedTooltip" id="133"/>
 											<Events>
@@ -365,7 +362,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<Wrap>false</Wrap>
@@ -376,7 +372,6 @@
 															<DataPath>Объект.ПериодыОтбораДанных.ПредставлениеДатыГраницы</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>16</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<Wrap>false</Wrap>
@@ -393,7 +388,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>5</Width>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ПериодыОтбораДанныхТипГраницыПериодаКонтекстноеМеню" id="32"/>
@@ -402,7 +396,6 @@
 														<InputField name="ПериодыОтбораДанныхПериод" id="33">
 															<DataPath>Объект.ПериодыОтбораДанных.Период</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ПериодыОтбораДанныхПериодКонтекстноеМеню" id="34"/>
 															<ExtendedTooltip name="ПериодыОтбораДанныхПериодExtendedTooltip" id="145"/>
@@ -416,7 +409,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>15</Width>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ПериодыОтбораДанныхПериодСмещенияКонтекстноеМеню" id="36"/>
@@ -431,7 +423,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>8</Width>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ПериодыОтбораДанныхПериодСдвигКонтекстноеМеню" id="38"/>
@@ -522,7 +513,7 @@
 																<xr:Ref>StdPicture.CheckAll</xr:Ref>
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 															</HeaderPicture>
-															<AutoEditMode>true</AutoEditMode>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПоказателиИспользованиеКонтекстноеМеню" id="46"/>
 															<ExtendedTooltip name="ПоказателиИспользованиеExtendedTooltip" id="151"/>
 															<Events>
@@ -533,7 +524,6 @@
 															<DataPath>Объект.Показатели.Имя</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>35</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<Wrap>false</Wrap>
@@ -544,7 +534,6 @@
 															<DataPath>Объект.Показатели.Представление</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ПоказателиПредставлениеКонтекстноеМеню" id="50"/>
@@ -680,7 +669,6 @@
 															<DataPath>Объект.Запрос</DataPath>
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<Wrap>false</Wrap>
 															<MultiLine>true</MultiLine>
@@ -761,7 +749,6 @@
 																<InputField name="ПараметрыЗапросаНомерСтроки" id="55">
 																	<DataPath>Объект.ПараметрыЗапроса.LineNumber</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Wrap>false</Wrap>
 																	<ContextMenu name="ПараметрыЗапросаНомерСтрокиКонтекстноеМеню" id="56"/>
 																	<ExtendedTooltip name="ПараметрыЗапросаНомерСтрокиExtendedTooltip" id="165"/>
@@ -770,7 +757,6 @@
 																	<DataPath>Объект.ПараметрыЗапроса.Имя</DataPath>
 																	<ReadOnly>true</ReadOnly>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>30</Width>
 																	<Wrap>false</Wrap>
 																	<ContextMenu name="ПараметрыЗапросаИмяКонтекстноеМеню" id="58"/>
@@ -780,7 +766,6 @@
 																	<DataPath>Объект.ПараметрыЗапроса.Представление</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>30</Width>
 																	<Wrap>false</Wrap>
 																	<ContextMenu name="ПараметрыЗапросаПредставлениеКонтекстноеМеню" id="77"/>
@@ -789,7 +774,6 @@
 																<InputField name="ПараметрыЗапросаЗначение" id="61">
 																	<DataPath>Объект.ПараметрыЗапроса.Значение</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Wrap>false</Wrap>
 																	<ContextMenu name="ПараметрыЗапросаЗначениеКонтекстноеМеню" id="62"/>
 																	<ExtendedTooltip name="ПараметрыЗапросаЗначениеExtendedTooltip" id="168"/>

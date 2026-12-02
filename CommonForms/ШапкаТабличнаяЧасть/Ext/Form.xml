@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Width>50</Width>
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<CommandBarLocation>None</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<CommandSet>
@@ -14,7 +14,6 @@
 		<ExcludedCommand>SaveValues</ExcludedCommand>
 		<ExcludedCommand>Yes</ExcludedCommand>
 	</CommandSet>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 	</AutoCommandBar>
@@ -638,6 +637,7 @@
 					<DataPath>ИспользоватьТоварыВЗаказНаряде</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<TitleHeight>1</TitleHeight>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИспользоватьТоварыВЗаказНарядеКонтекстноеМеню" id="52"/>
 					<ExtendedTooltip name="ИспользоватьТоварыВЗаказНарядеExtendedTooltip" id="84"/>
 				</CheckBoxField>
@@ -645,6 +645,7 @@
 					<DataPath>ИспользоватьМатериалыЗаказчикаВЗаказНаряде</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<TitleHeight>1</TitleHeight>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИспользоватьМатериалыЗаказчикаВЗаказНарядеКонтекстноеМеню" id="49"/>
 					<ExtendedTooltip name="ИспользоватьМатериалыЗаказчикаВЗаказНарядеExtendedTooltip" id="86"/>
 				</CheckBoxField>
@@ -652,6 +653,7 @@
 					<DataPath>ИспользоватьМатериалыВЗаказНаряде</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<TitleHeight>1</TitleHeight>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИспользоватьМатериалыВЗаказНарядеКонтекстноеМеню" id="56"/>
 					<ExtendedTooltip name="ИспользоватьМатериалыВЗаказНарядеExtendedTooltip" id="88"/>
 				</CheckBoxField>
@@ -659,6 +661,7 @@
 					<DataPath>ИспользоватьЗарплатаИсполнителейВЗаказНаряде</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<TitleHeight>1</TitleHeight>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИспользоватьЗарплатаИсполнителейВЗаказНарядеКонтекстноеМеню" id="58"/>
 					<ExtendedTooltip name="ИспользоватьЗарплатаИсполнителейВЗаказНарядеExtendedTooltip" id="90"/>
 				</CheckBoxField>
@@ -998,6 +1001,7 @@
 				</v8:item>
 			</ToolTip>
 			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ПроверятьРасхожденияСВходящимДокументомКонтекстноеМеню" id="139"/>
 			<ExtendedTooltip name="ПроверятьРасхожденияСВходящимДокументомРасширеннаяПодсказка" id="140"/>
 		</CheckBoxField>
@@ -1011,6 +1015,7 @@
 				</v8:item>
 			</ToolTip>
 			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="КонтекстноеМеню" id="142"/>
 			<ExtendedTooltip name="РасширеннаяПодсказка" id="143"/>
 		</CheckBoxField>
@@ -1408,12 +1413,14 @@
 				<CheckBoxField name="ПоказыватьПредпросмотрЗаказовПокупателей" id="352">
 					<DataPath>ПоказыватьПредпросмотрЗаказовПокупателей</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьПредпросмотрЗаказовПокупателейКонтекстноеМеню" id="353"/>
 					<ExtendedTooltip name="ПоказыватьПредпросмотрЗаказовПокупателейРасширеннаяПодсказка" id="354"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьПредпросмотрЗаказНарядов" id="360">
 					<DataPath>ПоказыватьПредпросмотрЗаказНарядов</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьПредпросмотрЗаказНарядовКонтекстноеМеню" id="361"/>
 					<ExtendedTooltip name="ПоказыватьПредпросмотрЗаказНарядовРасширеннаяПодсказка" id="362"/>
 				</CheckBoxField>
@@ -1445,6 +1452,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуАртикулВНоменклатуреУстановкиЦенКонтекстноеМеню" id="285"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуАртикулВНоменклатуреУстановкиЦенРасширеннаяПодсказка" id="286"/>
 				</CheckBoxField>
@@ -1457,6 +1465,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуАртикулВХарактеристикахУстановкиЦенКонтекстноеМеню" id="288"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуАртикулВХарактеристикахУстановкиЦенРасширеннаяПодсказка" id="289"/>
 				</CheckBoxField>
@@ -1469,6 +1478,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуШтрихкодВНоменклатуреУстановкиЦенКонтекстноеМеню" id="291"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуШтрихкодВНоменклатуреУстановкиЦенРасширеннаяПодсказка" id="292"/>
 				</CheckBoxField>
@@ -1481,6 +1491,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуШтрихкодВХарактеристикахУстановкиЦенКонтекстноеМеню" id="294"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуШтрихкодВХарактеристикахУстановкиЦенРасширеннаяПодсказка" id="295"/>
 				</CheckBoxField>
@@ -1493,6 +1504,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуКодВНоменклатуреУстановкиЦенКонтекстноеМеню" id="297"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуКодВНоменклатуреУстановкиЦенРасширеннаяПодсказка" id="298"/>
 				</CheckBoxField>
@@ -1505,48 +1517,56 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуКодВХарактеристикахУстановкиЦенКонтекстноеМеню" id="300"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуКодВХарактеристикахУстановкиЦенРасширеннаяПодсказка" id="301"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуВесВЗаказеНаПеремещение" id="251">
 					<DataPath>ПоказыватьКолонкуВесВЗаказеНаПеремещение</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуВесВЗаказеНаПеремещениеКонтекстноеМеню" id="252"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуВесВЗаказеНаПеремещениеРасширеннаяПодсказка" id="253"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуВесВЗаказеПокупателя" id="254">
 					<DataPath>ПоказыватьКолонкуВесВЗаказеПокупателя</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуВесВЗаказеПокупателяКонтекстноеМеню" id="255"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуВесВЗаказеПокупателяРасширеннаяПодсказка" id="256"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуВесВЗаказеПоставщику" id="325">
 					<DataPath>ПоказыватьКолонкуВесВЗаказеПоставщику</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуВесВЗаказеПоставщикуКонтекстноеМеню" id="326"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуВесВЗаказеПоставщикуРасширеннаяПодсказка" id="327"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуВесВПеремещенииЗапасов" id="257">
 					<DataPath>ПоказыватьКолонкуВесВПеремещенииЗапасов</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуВесВПеремещенииЗапасовКонтекстноеМеню" id="258"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуВесВПеремещенииЗапасовРасширеннаяПодсказка" id="259"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуВесВРасходнойНакладной" id="260">
 					<DataPath>ПоказыватьКолонкуВесВРасходнойНакладной</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуВесВРасходнойНакладнойКонтекстноеМеню" id="261"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуВесВРасходнойНакладнойРасширеннаяПодсказка" id="262"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуВесВСчетеНаОплату" id="263">
 					<DataPath>ПоказыватьКолонкуВесВСчетеНаОплату</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуВесВСчетеНаОплатуКонтекстноеМеню" id="264"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуВесВСчетеНаОплатуРасширеннаяПодсказка" id="265"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуВесВСписанииЗапасов" id="310">
 					<DataPath>ПоказыватьКолонкуВесВСписанииЗапасов</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуВесВСписанииЗапасовКонтекстноеМеню" id="311"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуВесВСписанииЗапасовРасширеннаяПодсказка" id="312"/>
 				</CheckBoxField>
@@ -1559,6 +1579,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуЦенаВСписанииЗапасовКонтекстноеМеню" id="314"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуЦенаВСписанииЗапасовРасширеннаяПодсказка" id="315"/>
 				</CheckBoxField>
@@ -1571,42 +1592,49 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСуммаВСписанииЗапасовКонтекстноеМеню" id="317"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСуммаВСписанииЗапасовРасширеннаяПодсказка" id="318"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуОбъемВЗаказеНаПеремещение" id="266">
 					<DataPath>ПоказыватьКолонкуОбъемВЗаказеНаПеремещение</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуОбъемВЗаказеНаПеремещениеКонтекстноеМеню" id="267"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуОбъемВЗаказеНаПеремещениеРасширеннаяПодсказка" id="268"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуОбъемВЗаказеПокупателя" id="269">
 					<DataPath>ПоказыватьКолонкуОбъемВЗаказеПокупателя</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуОбъемВЗаказеПокупателяКонтекстноеМеню" id="270"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуОбъемВЗаказеПокупателяРасширеннаяПодсказка" id="271"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуОбъемВЗаказеПоставщику" id="328">
 					<DataPath>ПоказыватьКолонкуОбъемВЗаказеПоставщику</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуОбъемВЗаказеПоставщикуКонтекстноеМеню" id="329"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуОбъемВЗаказеПоставщикуРасширеннаяПодсказка" id="330"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуОбъемВПеремещенииЗапасов" id="272">
 					<DataPath>ПоказыватьКолонкуОбъемВПеремещенииЗапасов</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуОбъемВПеремещенииЗапасовКонтекстноеМеню" id="273"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуОбъемВПеремещенииЗапасовРасширеннаяПодсказка" id="274"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуОбъемВРасходнойНакладной" id="275">
 					<DataPath>ПоказыватьКолонкуОбъемВРасходнойНакладной</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуОбъемВРасходнойНакладнойКонтекстноеМеню" id="276"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуОбъемВРасходнойНакладнойРасширеннаяПодсказка" id="277"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуОбъемВСчетеНаОплату" id="278">
 					<DataPath>ПоказыватьКолонкуОбъемВСчетеНаОплату</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуОбъемВСчетеНаОплатуКонтекстноеМеню" id="279"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуОбъемВСчетеНаОплатуРасширеннаяПодсказка" id="280"/>
 				</CheckBoxField>
@@ -1626,6 +1654,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуНоменклатураПоставщикаВПриходнойНакладнойКонтекстноеМеню" id="332"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуНоменклатураПоставщикаВПриходнойНакладнойРасширеннаяПодсказка" id="333"/>
 				</CheckBoxField>
@@ -1658,6 +1687,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуНоменклатураПоставщикаВЗаказеПоставщикуКонтекстноеМеню" id="335"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуНоменклатураПоставщикаВЗаказеПоставщикуРасширеннаяПодсказка" id="336"/>
 				</CheckBoxField>
@@ -1670,6 +1700,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуНоменклатураПоставщикаВСчетеНаОплатуПоставщикаКонтекстноеМеню" id="338"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуНоменклатураПоставщикаВСчетеНаОплатуПоставщикаРасширеннаяПодсказка" id="339"/>
 				</CheckBoxField>
@@ -1683,6 +1714,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуНоменклатураПоставщикаВРасходнойНакладнойКонтекстноеМеню" id="341"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуНоменклатураПоставщикаВРасходнойНакладнойРасширеннаяПодсказка" id="342"/>
 				</CheckBoxField>
@@ -1697,6 +1729,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВАвансовомОтчетеЗапасыКонтекстноеМеню" id="182"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВАвансовомОтчетеЗапасыРасширеннаяПодсказка" id="183"/>
 				</CheckBoxField>
@@ -1711,6 +1744,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВАвансовомОтчетеРасходыКонтекстноеМеню" id="185"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВАвансовомОтчетеРасходыРасширеннаяПодсказка" id="186"/>
 				</CheckBoxField>
@@ -1725,6 +1759,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВАктеВыполненныхРаботКонтекстноеМеню" id="188"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВАктеВыполненныхРаботРасширеннаяПодсказка" id="189"/>
 				</CheckBoxField>
@@ -1739,6 +1774,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВАктеОРасхожденияхЗапасыКонтекстноеМеню" id="204"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВАктеОРасхожденияхЗапасыРасширеннаяПодсказка" id="205"/>
 				</CheckBoxField>
@@ -1753,6 +1789,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВАктеОРасхожденияхРасходыКонтекстноеМеню" id="210"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВАктеОРасхожденияхРасходыРасширеннаяПодсказка" id="211"/>
 				</CheckBoxField>
@@ -1767,6 +1804,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВАктеОРасхожденияхПолученномКонтекстноеМеню" id="207"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВАктеОРасхожденияхПолученномРасширеннаяПодсказка" id="208"/>
 				</CheckBoxField>
@@ -1781,6 +1819,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВДополнительныхРасходахРасходыКонтекстноеМеню" id="243"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВДополнительныхРасходахРасходыРасширеннаяПодсказка" id="244"/>
 				</CheckBoxField>
@@ -1795,6 +1834,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВЗаказеПокупателяРаботыКонтекстноеМеню" id="194"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВЗаказеПокупателяРаботыРасширеннаяПодсказка" id="195"/>
 				</CheckBoxField>
@@ -1809,6 +1849,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВЗаказеПокупателяЗапасыКонтекстноеМеню" id="191"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВЗаказеПокупателяЗапасыРасширеннаяПодсказка" id="192"/>
 				</CheckBoxField>
@@ -1823,6 +1864,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВЗаказеПоставщикуКонтекстноеМеню" id="213"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВЗаказеПоставщикуРасширеннаяПодсказка" id="214"/>
 				</CheckBoxField>
@@ -1837,6 +1879,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВКорректировкеПоступленияЗапасыКонтекстноеМеню" id="216"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВКорректировкеПоступленияЗапасыРасширеннаяПодсказка" id="217"/>
 				</CheckBoxField>
@@ -1851,6 +1894,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВКорректировкеПоступленияРасходыКонтекстноеМеню" id="219"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВКорректировкеПоступленияРасходыРасширеннаяПодсказка" id="220"/>
 				</CheckBoxField>
@@ -1865,6 +1909,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВКорректировкеРеализацииКонтекстноеМеню" id="222"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВКорректировкеРеализацииРасширеннаяПодсказка" id="223"/>
 				</CheckBoxField>
@@ -1879,6 +1924,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВПередачеТоваровМеждуОрганизациямиКонтекстноеМеню" id="225"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВПередачеТоваровМеждуОрганизациямиРасширеннаяПодсказка" id="226"/>
 				</CheckBoxField>
@@ -1893,6 +1939,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВПриходнойНакладнойЗапасыКонтекстноеМеню" id="228"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВПриходнойНакладнойЗапасыРасширеннаяПодсказка" id="229"/>
 				</CheckBoxField>
@@ -1907,6 +1954,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВПриходнойНакладнойРасходыКонтекстноеМеню" id="231"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВПриходнойНакладнойРасходыРасширеннаяПодсказка" id="232"/>
 				</CheckBoxField>
@@ -1921,6 +1969,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВРасходнойНакладнойКонтекстноеМеню" id="234"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВРасходнойНакладнойРасширеннаяПодсказка" id="235"/>
 				</CheckBoxField>
@@ -1935,6 +1984,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВСчетеНаОплатуКонтекстноеМеню" id="237"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВСчетеНаОплатуРасширеннаяПодсказка" id="238"/>
 				</CheckBoxField>
@@ -1949,18 +1999,21 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуСодержаниеВСчетеНаОплатуПолученномКонтекстноеМеню" id="240"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуСодержаниеВСчетеНаОплатуПолученномРасширеннаяПодсказка" id="241"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуРасчетныйДокументВСверкеВзаиморасчетов" id="319">
 					<DataPath>ПоказыватьКолонкуРасчетныйДокументВСверкеВзаиморасчетов</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуРасчетныйДокументВСверкеВзаиморасчетовКонтекстноеМеню" id="320"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуРасчетныйДокументВСверкеВзаиморасчетовРасширеннаяПодсказка" id="321"/>
 				</CheckBoxField>
 				<CheckBoxField name="ПоказыватьКолонкуВалютаВСверкеВзаиморасчетов" id="322">
 					<DataPath>ПоказыватьКолонкуВалютаВСверкеВзаиморасчетов</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьКолонкуВалютаВСверкеВзаиморасчетовКонтекстноеМеню" id="323"/>
 					<ExtendedTooltip name="ПоказыватьКолонкуВалютаВСверкеВзаиморасчетовРасширеннаяПодсказка" id="324"/>
 				</CheckBoxField>

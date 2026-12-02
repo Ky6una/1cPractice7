@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<CommandSet>
 		<ExcludedCommand>PostAndClose</ExcludedCommand>
@@ -92,7 +92,6 @@
 						<InputField name="Организация" id="5">
 							<DataPath>Объект.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="6"/>
 							<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="162"/>
 							<Events>
@@ -170,6 +169,7 @@
 						<CheckBoxField name="ОтразитьВТрудовойКнижке" id="246">
 							<DataPath>Объект.ОтразитьВТрудовойКнижке</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтразитьВТрудовойКнижкеКонтекстноеМеню" id="247"/>
 							<ExtendedTooltip name="ОтразитьВТрудовойКнижкеРасширеннаяПодсказка" id="248"/>
 							<Events>
@@ -216,6 +216,7 @@
 									<DataPath>Объект.НачалоТрудовойДеятельности</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НачалоТрудовойДеятельностиКонтекстноеМеню" id="290"/>
 									<ExtendedTooltip name="НачалоТрудовойДеятельностиРасширеннаяПодсказка" id="291"/>
 									<Events>
@@ -226,6 +227,7 @@
 									<DataPath>СпособВеденияТрудовойКнижкиВыбранныйПоПрежнемуМестуРаботы</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="СпособВеденияТрудовойКнижкиВыбранныйПоПрежнемуМестуРаботыКонтекстноеМеню" id="268"/>
 									<ExtendedTooltip name="СпособВеденияТрудовойКнижкиВыбранныйПоПрежнемуМестуРаботыРасширеннаяПодсказка" id="269">
 										<AutoMaxWidth>false</AutoMaxWidth>
@@ -418,7 +420,6 @@
 								<InputField name="Дата" id="3">
 									<DataPath>Объект.Date</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
 									<ExtendedTooltip name="ДатаExtendedTooltip" id="170"/>
@@ -441,7 +442,6 @@
 										<InputField name="Номер" id="1">
 											<DataPath>Объект.Number</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 											<ExtendedTooltip name="НомерExtendedTooltip" id="171"/>
@@ -546,21 +546,18 @@
 							<DataPath>Объект.Начисления.LineNumber</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<FixingInTable>Left</FixingInTable>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НачисленияНомерСтрокиКонтекстноеМеню" id="137"/>
 							<ExtendedTooltip name="НачисленияНомерСтрокиExtendedTooltip" id="175"/>
 						</LabelField>
 						<InputField name="НачисленияНачисление" id="138">
 							<DataPath>Объект.Начисления.Начисление</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НачисленияНачислениеКонтекстноеМеню" id="139"/>
 							<ExtendedTooltip name="НачисленияНачислениеExtendedTooltip" id="176"/>
 						</InputField>
 						<InputField name="НачисленияРазмер" id="141">
 							<DataPath>Объект.Начисления.Размер</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НачисленияРазмерКонтекстноеМеню" id="142"/>
 							<ExtendedTooltip name="НачисленияРазмерExtendedTooltip" id="177"/>
 						</InputField>
@@ -793,7 +790,6 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Height>1</Height>
 					<VerticalStretch>false</VerticalStretch>
@@ -805,7 +801,6 @@
 				<InputField name="Ответственный" id="154">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="155"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="172"/>

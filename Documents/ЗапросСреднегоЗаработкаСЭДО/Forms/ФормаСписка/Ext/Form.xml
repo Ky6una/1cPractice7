@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -85,7 +85,7 @@
 			<Representation>List</Representation>
 			<CommandBarLocation>None</CommandBarLocation>
 			<DefaultItem>true</DefaultItem>
-			<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
 			<InitialTreeView>ExpandTopLevel</InitialTreeView>
 			<EnableStartDrag>true</EnableStartDrag>
 			<FileDragMode>AsFile</FileDragMode>
@@ -284,6 +284,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЧислитсяКонтекстноеМеню" id="227"/>
 							<ExtendedTooltip name="ЧислитсяРасширеннаяПодсказка" id="228"/>
 						</CheckBoxField>
@@ -292,6 +293,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ВидДоговораГПХКонтекстноеМеню" id="188"/>
 							<ExtendedTooltip name="ВидДоговораГПХРасширеннаяПодсказка" id="189"/>
 						</CheckBoxField>
@@ -300,6 +302,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ВидДоговораТрудовойКонтекстноеМеню" id="191"/>
 							<ExtendedTooltip name="ВидДоговораТрудовойРасширеннаяПодсказка" id="192"/>
 						</CheckBoxField>
@@ -424,6 +427,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПометкаУдаленияКонтекстноеМеню" id="162"/>
 							<ExtendedTooltip name="ПометкаУдаленияРасширеннаяПодсказка" id="163"/>
 						</CheckBoxField>
@@ -432,6 +436,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПроведенКонтекстноеМеню" id="165"/>
 							<ExtendedTooltip name="ПроведенРасширеннаяПодсказка" id="166"/>
 						</CheckBoxField>
@@ -472,6 +477,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="РасчетБольничногоКонтекстноеМеню" id="218"/>
 							<ExtendedTooltip name="РасчетБольничногоРасширеннаяПодсказка" id="219"/>
 						</CheckBoxField>
@@ -496,6 +502,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтключитьПроверкиПроведенияКонтекстноеМеню" id="215"/>
 							<ExtendedTooltip name="ОтключитьПроверкиПроведенияРасширеннаяПодсказка" id="216"/>
 						</CheckBoxField>
@@ -504,6 +511,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтправленОператоруКонтекстноеМеню" id="242"/>
 							<ExtendedTooltip name="ОтправленОператоруРасширеннаяПодсказка" id="243"/>
 						</CheckBoxField>
@@ -512,6 +520,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ДоставленКонтекстноеМеню" id="239"/>
 							<ExtendedTooltip name="ДоставленРасширеннаяПодсказка" id="240"/>
 						</CheckBoxField>
@@ -552,6 +561,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЕстьОшибкиЛогическогоКонтроляКонтекстноеМеню" id="251"/>
 							<ExtendedTooltip name="ЕстьОшибкиЛогическогоКонтроляРасширеннаяПодсказка" id="252"/>
 						</CheckBoxField>
@@ -560,6 +570,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЗарегистрированКонтекстноеМеню" id="254"/>
 							<ExtendedTooltip name="ЗарегистрированРасширеннаяПодсказка" id="255"/>
 						</CheckBoxField>

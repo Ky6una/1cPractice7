@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -124,7 +124,6 @@
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
 					<ShowInFooter>false</ShowInFooter>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMarkIncomplete>true</AutoMarkIncomplete>
 					<ContextMenu name="АвансыКорректируемыйСчетФактураКонтекстноеМеню" id="117"/>
 					<ExtendedTooltip name="АвансыКорректируемыйСчетФактураРасширеннаяПодсказка" id="118"/>
@@ -138,7 +137,6 @@
 					<Visible>false</Visible>
 					<EditMode>EnterOnInput</EditMode>
 					<ShowInFooter>false</ShowInFooter>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОбъектАвансыКонтрагентКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="ОбъектАвансыКонтрагентРасширеннаяПодсказка" id="19"/>
 				</InputField>
@@ -147,7 +145,6 @@
 					<Visible>false</Visible>
 					<EditMode>EnterOnInput</EditMode>
 					<ShowInFooter>false</ShowInFooter>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОбъектАвансыДокументОснованиеКонтекстноеМеню" id="36"/>
 					<ExtendedTooltip name="ОбъектАвансыДокументОснованиеРасширеннаяПодсказка" id="37"/>
 				</InputField>
@@ -165,7 +162,6 @@
 							<Visible>false</Visible>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОбъектАвансыДатаПлатежноРасчетногоДокументаКонтекстноеМеню" id="39"/>
 							<ExtendedTooltip name="ОбъектАвансыДатаПлатежноРасчетногоДокументаРасширеннаяПодсказка" id="40"/>
 						</InputField>
@@ -174,7 +170,6 @@
 							<Visible>false</Visible>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОбъектАвансыНомерПлатежноРасчетногоДокументаКонтекстноеМеню" id="42"/>
 							<ExtendedTooltip name="ОбъектАвансыНомерПлатежноРасчетногоДокументаРасширеннаяПодсказка" id="43"/>
 						</InputField>
@@ -184,7 +179,6 @@
 					<DataPath>Авансы.НомерСчетаФактурыПродавца</DataPath>
 					<Visible>false</Visible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОбъектАвансыНомерСчетаФактурыПродавцаКонтекстноеМеню" id="45"/>
 					<ExtendedTooltip name="ОбъектАвансыНомерСчетаФактурыПродавцаРасширеннаяПодсказка" id="46"/>
 				</InputField>
@@ -202,7 +196,6 @@
 							<SkipOnInput>true</SkipOnInput>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>18</Width>
 							<MaxWidth>25</MaxWidth>
 							<ContextMenu name="ОбъектАвансыСодержаниеКонтекстноеМеню" id="24"/>
@@ -222,7 +215,6 @@
 									<DataPath>Авансы.Номенклатура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInFooter>false</ShowInFooter>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>15</Width>
 									<MaxWidth>15</MaxWidth>
 									<ContextMenu name="ОбъектАвансыНоменклатураКонтекстноеМеню" id="21"/>
@@ -235,7 +227,6 @@
 									<DataPath>Авансы.ХарактеристикаНоменклатуры</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInFooter>false</ShowInFooter>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>14</Width>
 									<ChoiceParameterLinks>
 										<xr:Link>
@@ -268,7 +259,6 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
 							<TextColor>style:BorderColor</TextColor>
 							<ContextMenu name="АвансыНадписьДоИзмененияКонтекстноеМеню" id="128"/>
 							<ExtendedTooltip name="АвансыНадписьДоИзмененияРасширеннаяПодсказка" id="129"/>
@@ -280,7 +270,6 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="АвансыНадписьПослеИзмененияКонтекстноеМеню" id="131"/>
 							<ExtendedTooltip name="АвансыНадписьПослеИзмененияРасширеннаяПодсказка" id="132"/>
 						</InputField>
@@ -303,7 +292,6 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
 							<TextColor>style:BorderColor</TextColor>
 							<ContextMenu name="АвансыСуммаДоКорректировкиКонтекстноеМеню" id="134"/>
 							<ExtendedTooltip name="АвансыСуммаДоКорректировкиРасширеннаяПодсказка" id="135"/>
@@ -312,7 +300,6 @@
 							<DataPath>Авансы.Сумма</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="АвансыСуммаКонтекстноеМеню" id="137"/>
 							<ExtendedTooltip name="АвансыСуммаРасширеннаяПодсказка" id="138"/>
 							<Events>
@@ -338,7 +325,6 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
 							<TextColor>style:BorderColor</TextColor>
 							<ContextMenu name="АвансыСтавкаНДСДоКорректировкиКонтекстноеМеню" id="140"/>
 							<ExtendedTooltip name="АвансыСтавкаНДСДоКорректировкиРасширеннаяПодсказка" id="141"/>
@@ -347,7 +333,6 @@
 							<DataPath>Авансы.СтавкаНДС</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="АвансыСтавкаНДСКонтекстноеМеню" id="143"/>
 							<ExtendedTooltip name="АвансыСтавкаНДСРасширеннаяПодсказка" id="144"/>
 							<Events>
@@ -373,7 +358,6 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
 							<TextColor>style:BorderColor</TextColor>
 							<ContextMenu name="АвансыСуммаНДСДоКорректировкиКонтекстноеМеню" id="146"/>
 							<ExtendedTooltip name="АвансыСуммаНДСДоКорректировкиРасширеннаяПодсказка" id="147"/>
@@ -382,7 +366,6 @@
 							<DataPath>Авансы.СуммаНДС</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="АвансыСуммаНДСКонтекстноеМеню" id="149"/>
 							<ExtendedTooltip name="АвансыСуммаНДСРасширеннаяПодсказка" id="150"/>
 							<Events>
@@ -396,7 +379,6 @@
 					<Enabled>false</Enabled>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="АвансыОтступКонтекстноеМеню" id="94"/>
 					<ExtendedTooltip name="АвансыОтступРасширеннаяПодсказка" id="95"/>
 				</InputField>

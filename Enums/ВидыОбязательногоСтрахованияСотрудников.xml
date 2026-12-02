@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Enum uuid="e4c6574a-0d9a-49b7-97c9-534f0e00370e">
 		<InternalInfo>
 			<xr:GeneratedType name="EnumRef.ВидыОбязательногоСтрахованияСотрудников" category="Ref">
@@ -104,7 +104,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="b5f15c2d-22eb-49fe-99f8-c7f2a1ec5aa3">
@@ -117,7 +116,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="a9b54a38-7f96-454e-89a1-2e5b572a7287">
@@ -130,7 +128,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="024324be-fe94-4d41-848d-1f35417598a1">
@@ -143,7 +140,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="7612b2e8-e6cc-44f1-ae48-5591ad5d9f3e">
@@ -156,7 +152,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="24d7abdf-df71-4357-b78d-b0c9e7f4ab7b">
@@ -169,7 +164,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="20bcdfa7-6509-49cc-a633-eebf229a292e">
@@ -182,7 +176,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="f83db504-025f-430a-9395-62ad62bcbfb2">
@@ -195,7 +188,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="773e0ac9-b920-42b9-86d4-be5b9af89f95">
@@ -208,7 +200,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="1f85d2ad-18ba-4ba3-a8d3-21831e9f55cf">
@@ -221,7 +212,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="33fdce9a-576b-41bc-b7a7-32aeb8f094e9">
@@ -234,7 +224,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="caff4fac-ae8b-4241-8ec3-e98b812e2b4f">
@@ -247,7 +236,6 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Color>auto</Color>
 				</Properties>
 			</EnumValue>
 		</ChildObjects>

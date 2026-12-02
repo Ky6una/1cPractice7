@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -219,7 +219,6 @@
 									<DataPath>Объект.ВнеоборотныеАктивы.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>3</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -230,7 +229,6 @@
 									<DataPath>Объект.ВнеоборотныеАктивы.ВнеоборотныйАктив</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>25</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -249,7 +247,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСрокИспользованияДляВычисленияАмортизацииКонтекстноеМеню" id="51"/>
@@ -261,7 +258,6 @@
 								<InputField name="ВнеоборотныеАктивыОбъемПродукцииРаботДляВычисленияАмортизации" id="52">
 									<DataPath>Объект.ВнеоборотныеАктивы.ОбъемПродукцииРаботДляВычисленияАмортизации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыОбъемПродукцииРаботДляВычисленияАмортизацииКонтекстноеМеню" id="53"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыОбъемПродукцииРаботДляВычисленияАмортизацииExtendedTooltip" id="90"/>
@@ -272,7 +268,6 @@
 								<InputField name="ВнеоборотныеАктивыНаправлениеДеятельности" id="60">
 									<DataPath>Объект.ВнеоборотныеАктивы.НаправлениеДеятельности</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыНаправлениеДеятельностиКонтекстноеМеню" id="61"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыНаправлениеДеятельностиExtendedTooltip" id="91"/>
@@ -280,7 +275,6 @@
 								<InputField name="ВнеоборотныеАктивыСтруктурнаяЕдиница" id="62">
 									<DataPath>Объект.ВнеоборотныеАктивы.СтруктурнаяЕдиница</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСтруктурнаяЕдиницаКонтекстноеМеню" id="63"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыСтруктурнаяЕдиницаExtendedTooltip" id="92"/>
@@ -288,7 +282,7 @@
 								<CheckBoxField name="ВнеоборотныеАктивыПрименитьВТекущемМесяце" id="56">
 									<DataPath>Объект.ВнеоборотныеАктивы.ПрименитьВТекущемМесяце</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВнеоборотныеАктивыПрименитьВТекущемМесяцеКонтекстноеМеню" id="57"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыПрименитьВТекущемМесяцеExtendedTooltip" id="93"/>
 								</CheckBoxField>
@@ -296,14 +290,12 @@
 									<DataPath>Объект.ВнеоборотныеАктивы.СтоимостьДляВычисленияАмортизацииДоИзменения</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВнеоборотныеАктивыТекущаяСтоимостьДляВычисленияАмортизацииКонтекстноеМеню" id="74"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыТекущаяСтоимостьДляВычисленияАмортизацииExtendedTooltip" id="94"/>
 								</InputField>
 								<InputField name="ВнеоборотныеАктивыСтоимостьДляВычисленияАмортизации" id="54">
 									<DataPath>Объект.ВнеоборотныеАктивы.СтоимостьДляВычисленияАмортизации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСтоимостьДляВычисленияАмортизацииКонтекстноеМеню" id="55"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыСтоимостьДляВычисленияАмортизацииExtendedTooltip" id="95"/>
@@ -311,7 +303,6 @@
 								<InputField name="ВнеоборотныеАктивыСчетЗатрат" id="58">
 									<DataPath>Объект.ВнеоборотныеАктивы.СчетЗатрат</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСчетЗатратКонтекстноеМеню" id="59"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыСчетЗатратExtendedTooltip" id="96"/>
@@ -319,7 +310,6 @@
 								<InputField name="ВнеоборотныеАктивыСчетПереоценки" id="75">
 									<DataPath>Объект.ВнеоборотныеАктивы.СчетПереоценки</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВнеоборотныеАктивыСчетПереоценкиКонтекстноеМеню" id="76"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыСчетПереоценкиExtendedTooltip" id="97"/>
 								</InputField>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTitle>false</AutoTitle>
 	<VerticalSpacing>Half</VerticalSpacing>
 	<AutoTime>CurrentOrLast</AutoTime>
@@ -465,7 +465,6 @@
 							</Title>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<Hiperlink>true</Hiperlink>
 							<ContextMenu name="ТребованиеКонтекстноеМеню" id="8"/>
@@ -715,7 +714,7 @@
 							<Representation>List</Representation>
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>Объект.КнигаПокупок</DataPath>
 							<CommandSet>
@@ -782,7 +781,6 @@
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КнигаПокупокНомерСтрокиКонтекстноеМеню" id="497"/>
 									<ExtendedTooltip name="КнигаПокупокНомерСтрокиРасширеннаяПодсказка" id="498"/>
 								</InputField>
@@ -796,7 +794,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -817,7 +814,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>8</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="КнигаПокупокНомерСтрокиДекларацииКонтекстноеМеню" id="37"/>
@@ -833,7 +829,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>26</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="КнигаПокупокОшибкаПредставлениеКонтекстноеМеню" id="480"/>
@@ -854,7 +849,6 @@
 											<TitleLocation>None</TitleLocation>
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -868,7 +862,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -897,7 +890,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="КнигаПокупокРеквизитыСчетаФактурыКонтекстноеМеню" id="303"/>
@@ -910,7 +902,6 @@
 											<DataPath>Объект.КнигаПокупок.РеквизитыСчетаФактурыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="КнигаПокупокРеквизитыСчетаФактурыРасхождениеКонтекстноеМеню" id="427"/>
@@ -941,7 +932,6 @@
 											</Title>
 											<TitleLocation>Top</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -958,7 +948,6 @@
 											<DataPath>Объект.КнигаПокупок.КодВидаОперацииРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -986,7 +975,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1003,7 +991,6 @@
 											<DataPath>Объект.КнигаПокупок.ПродавецРасхождениеИНН</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1038,7 +1025,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1053,7 +1039,6 @@
 											<DataPath>Объект.КнигаПокупок.КодВалютыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1084,7 +1069,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПокупокСтоимостьКонтекстноеМеню" id="70"/>
@@ -1097,7 +1081,6 @@
 											<DataPath>Объект.КнигаПокупок.СтоимостьРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПокупокСтоимостьРасхождениеКонтекстноеМеню" id="447"/>
@@ -1124,7 +1107,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПокупокСуммаНДСКонтекстноеМеню" id="483"/>
@@ -1137,7 +1119,6 @@
 											<DataPath>Объект.КнигаПокупок.СуммаНДСРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПокупокСуммаНДСРасхождениеКонтекстноеМеню" id="488"/>
@@ -1158,7 +1139,6 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КнигаПокупокПериодОтраженияЗаписиПредставлениеКонтекстноеМеню" id="1251"/>
 									<ExtendedTooltip name="КнигаПокупокПериодОтраженияЗаписиПредставлениеРасширеннаяПодсказка" id="1252"/>
 								</InputField>
@@ -1177,7 +1157,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1194,7 +1173,6 @@
 											<DataPath>Объект.КнигаПокупок.ДатаПринятияНаУчетРасхождениеДата</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1234,7 +1212,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -1250,7 +1227,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -1278,7 +1254,6 @@
 													<DataPath>Объект.КнигаПокупок.ДокументОплатыРасхождениеНомер</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -1293,7 +1268,6 @@
 													<DataPath>Объект.КнигаПокупок.ДокументОплатыРасхождениеДата</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -1328,7 +1302,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<OpenButton>true</OpenButton>
@@ -1343,7 +1316,6 @@
 											<DataPath>Объект.КнигаПокупок.НомерТаможеннойДекларацииРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<OpenButton>true</OpenButton>
@@ -1378,7 +1350,6 @@
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1393,7 +1364,6 @@
 											<DataPath>Объект.КнигаПокупок.ПосредникИННРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1434,7 +1404,7 @@
 							<Representation>List</Representation>
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>Объект.КнигаПокупокДл</DataPath>
 							<CommandSet>
@@ -1499,7 +1469,6 @@
 									<DataPath>Объект.КнигаПокупокДл.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КнигаПокупокДлНомерСтрокиКонтекстноеМеню" id="175"/>
 									<ExtendedTooltip name="КнигаПокупокДлНомерСтрокиРасширеннаяПодсказка" id="176"/>
 								</LabelField>
@@ -1513,7 +1482,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -1533,7 +1501,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>8</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="КнигаПокупокДлНомерСтрокиДекларацииКонтекстноеМеню" id="642"/>
@@ -1543,7 +1510,6 @@
 									<DataPath>Объект.КнигаПокупокДл.ОшибкаПредставление</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>26</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="КнигаПокупокДлОшибкаПредставлениеКонтекстноеМеню" id="645"/>
@@ -1564,7 +1530,6 @@
 											<TitleLocation>None</TitleLocation>
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -1579,7 +1544,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -1608,7 +1572,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="КнигаПокупокДлРеквизитыСчетаФактурыКонтекстноеМеню" id="658"/>
@@ -1621,7 +1584,6 @@
 											<DataPath>Объект.КнигаПокупокДл.РеквизитыСчетаФактурыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="КнигаПокупокДлРеквизитыСчетаФактурыРасхождениеКонтекстноеМеню" id="661"/>
@@ -1651,7 +1613,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1668,7 +1629,6 @@
 											<DataPath>Объект.КнигаПокупокДл.КодВидаОперацииРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1695,7 +1655,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1712,7 +1671,6 @@
 											<DataPath>Объект.КнигаПокупокДл.ПродавецРасхождениеИНН</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1740,7 +1698,6 @@
 											<DataPath>Объект.КнигаПокупокДл.КодВалюты</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1755,7 +1712,6 @@
 											<DataPath>Объект.КнигаПокупокДл.КодВалютыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1780,7 +1736,6 @@
 											<DataPath>Объект.КнигаПокупокДл.Стоимость</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПокупокДлСтоимостьКонтекстноеМеню" id="690"/>
@@ -1793,7 +1748,6 @@
 											<DataPath>Объект.КнигаПокупокДл.СтоимостьРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПокупокДлСтоимостьРасхождениеКонтекстноеМеню" id="693"/>
@@ -1820,7 +1774,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПокупокДлСуммаНДСКонтекстноеМеню" id="698"/>
@@ -1833,7 +1786,6 @@
 											<DataPath>Объект.КнигаПокупокДл.СуммаНДСРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПокупокДлСуммаНДСРасхождениеКонтекстноеМеню" id="701"/>
@@ -1854,7 +1806,6 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КнигаПокупокДлПериодОтраженияЗаписиПредставлениеКонтекстноеМеню" id="1254"/>
 									<ExtendedTooltip name="КнигаПокупокДлПериодОтраженияЗаписиПредставлениеРасширеннаяПодсказка" id="1255"/>
 								</InputField>
@@ -1874,7 +1825,6 @@
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1890,7 +1840,6 @@
 											<DataPath>Объект.КнигаПокупокДл.ДатаПринятияНаУчетРасхождениеДата</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -1929,7 +1878,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -1945,7 +1893,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -1973,7 +1920,6 @@
 													<DataPath>Объект.КнигаПокупокДл.ДокументОплатыРасхождениеНомер</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -1988,7 +1934,6 @@
 													<DataPath>Объект.КнигаПокупокДл.ДокументОплатыРасхождениеДата</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -2023,7 +1968,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<OpenButton>true</OpenButton>
@@ -2038,7 +1982,6 @@
 											<DataPath>Объект.КнигаПокупокДл.НомерТаможеннойДекларацииРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<OpenButton>true</OpenButton>
@@ -2065,7 +2008,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -2080,7 +2022,6 @@
 											<DataPath>Объект.КнигаПокупокДл.ПосредникИННРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -2121,7 +2062,7 @@
 							<Representation>List</Representation>
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>Объект.КнигаПродаж</DataPath>
 							<CommandSet>
@@ -2187,7 +2128,6 @@
 									<DataPath>Объект.КнигаПродаж.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КнигаПродажНомерСтрокиКонтекстноеМеню" id="199"/>
 									<ExtendedTooltip name="КнигаПродажНомерСтрокиРасширеннаяПодсказка" id="200"/>
 								</LabelField>
@@ -2201,7 +2141,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -2221,7 +2160,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>8</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="КнигаПродажНомерСтрокиДекларацииКонтекстноеМеню" id="751"/>
@@ -2237,7 +2175,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>26</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="КнигаПродажОшибкаПредставлениеКонтекстноеМеню" id="754"/>
@@ -2258,7 +2195,6 @@
 											<TitleLocation>None</TitleLocation>
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -2272,7 +2208,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -2301,7 +2236,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="КнигаПродажРеквизитыСчетаФактурыКонтекстноеМеню" id="767"/>
@@ -2314,7 +2248,6 @@
 											<DataPath>Объект.КнигаПродаж.РеквизитыСчетаФактурыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="КнигаПродажРеквизитыСчетаФактурыРасхождениеКонтекстноеМеню" id="770"/>
@@ -2344,7 +2277,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -2361,7 +2293,6 @@
 											<DataPath>Объект.КнигаПродаж.КодВидаОперацииРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -2396,7 +2327,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -2413,7 +2343,6 @@
 											<DataPath>Объект.КнигаПродаж.ПокупательРасхождениеИНН</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -2441,7 +2370,6 @@
 											<DataPath>Объект.КнигаПродаж.КодВалюты</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -2456,7 +2384,6 @@
 											<DataPath>Объект.КнигаПродаж.КодВалютыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -2487,7 +2414,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимость20КонтекстноеМеню" id="1497"/>
@@ -2500,7 +2426,6 @@
 											<DataPath>Объект.КнигаПродаж.Стоимость20Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КнигаПродажСтоимость20РасхождениеКонтекстноеМеню" id="1503"/>
 											<ExtendedTooltip name="КнигаПродажСтоимость20РасхождениеРасширеннаяПодсказка" id="1504"/>
 										</InputField>
@@ -2525,7 +2450,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСуммаНДС20КонтекстноеМеню" id="1500"/>
@@ -2538,7 +2462,6 @@
 											<DataPath>Объект.КнигаПродаж.СуммаНДС20Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КнигаПродажСуммаНДС20РасхождениеКонтекстноеМеню" id="1506"/>
 											<ExtendedTooltip name="КнигаПродажСуммаНДС20РасхождениеРасширеннаяПодсказка" id="1507"/>
 											<Events>
@@ -2566,7 +2489,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимость18КонтекстноеМеню" id="807"/>
@@ -2579,7 +2501,6 @@
 											<DataPath>Объект.КнигаПродаж.Стоимость18Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимость18РасхождениеКонтекстноеМеню" id="810"/>
@@ -2606,7 +2527,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСуммаНДС18КонтекстноеМеню" id="818"/>
@@ -2619,7 +2539,6 @@
 											<DataPath>Объект.КнигаПродаж.СуммаНДС18Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСуммаНДС18РасхождениеКонтекстноеМеню" id="815"/>
@@ -2655,7 +2574,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимость10КонтекстноеМеню" id="823"/>
@@ -2668,7 +2586,6 @@
 											<DataPath>Объект.КнигаПродаж.Стоимость10Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимость10РасхождениеКонтекстноеМеню" id="826"/>
@@ -2701,7 +2618,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСуммаНДС10КонтекстноеМеню" id="831"/>
@@ -2714,7 +2630,6 @@
 											<DataPath>Объект.КнигаПродаж.СуммаНДС10Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСуммаНДС10РасхождениеКонтекстноеМеню" id="834"/>
@@ -2744,7 +2659,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимость0КонтекстноеМеню" id="842"/>
@@ -2757,7 +2671,6 @@
 											<DataPath>Объект.КнигаПродаж.Стоимость0Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимость0РасхождениеКонтекстноеМеню" id="839"/>
@@ -2784,7 +2697,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимостьОсвобождаемаяКонтекстноеМеню" id="847"/>
@@ -2797,7 +2709,6 @@
 											<DataPath>Объект.КнигаПродаж.СтоимостьОсвобождаемаяРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимостьОсвобождаемаяРасхождениеКонтекстноеМеню" id="850"/>
@@ -2824,7 +2735,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимостьВсегоКонтекстноеМеню" id="799"/>
@@ -2837,7 +2747,6 @@
 											<DataPath>Объект.КнигаПродаж.СтоимостьВсегоРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажСтоимостьВсегоРасхождениеКонтекстноеМеню" id="802"/>
@@ -2855,7 +2764,6 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КнигаПродажПериодОтраженияЗаписиПредставлениеКонтекстноеМеню" id="1257"/>
 									<ExtendedTooltip name="КнигаПродажПериодОтраженияЗаписиПредставлениеРасширеннаяПодсказка" id="1258"/>
 								</InputField>
@@ -2890,7 +2798,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -2906,7 +2813,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -2933,7 +2839,6 @@
 													<DataPath>Объект.КнигаПродаж.ДокументОплатыРасхождениеНомер</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -2948,7 +2853,6 @@
 													<DataPath>Объект.КнигаПродаж.ДокументОплатыРасхождениеДата</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -2979,7 +2883,6 @@
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -2994,7 +2897,6 @@
 											<DataPath>Объект.КнигаПродаж.ПосредникИННРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -3035,7 +2937,7 @@
 							<Representation>List</Representation>
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>Объект.КнигаПродажДл</DataPath>
 							<CommandSet>
@@ -3101,7 +3003,6 @@
 									<DataPath>Объект.КнигаПродажДл.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КнигаПродажДлНомерСтрокиКонтекстноеМеню" id="223"/>
 									<ExtendedTooltip name="КнигаПродажДлНомерСтрокиРасширеннаяПодсказка" id="224"/>
 								</LabelField>
@@ -3115,7 +3016,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -3135,7 +3035,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>8</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="КнигаПродажДлНомерСтрокиДекларацииКонтекстноеМеню" id="894"/>
@@ -3151,7 +3050,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>26</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="КнигаПродажДлОшибкаПредставлениеКонтекстноеМеню" id="897"/>
@@ -3172,7 +3070,6 @@
 											<TitleLocation>None</TitleLocation>
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -3186,7 +3083,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -3215,7 +3111,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="КнигаПродажДлРеквизитыСчетаФактурыКонтекстноеМеню" id="910"/>
@@ -3228,7 +3123,6 @@
 											<DataPath>Объект.КнигаПродажДл.РеквизитыСчетаФактурыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="КнигаПродажДлРеквизитыСчетаФактурыРасхождениеКонтекстноеМеню" id="913"/>
@@ -3258,7 +3152,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -3275,7 +3168,6 @@
 											<DataPath>Объект.КнигаПродажДл.КодВидаОперацииРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<ChoiceButton>true</ChoiceButton>
 											<ChoiceListHeight>14</ChoiceListHeight>
@@ -3304,7 +3196,6 @@
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -3321,7 +3212,6 @@
 											<DataPath>Объект.КнигаПродажДл.ПокупательРасхождениеИНН</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -3349,7 +3239,6 @@
 											<DataPath>Объект.КнигаПродажДл.КодВалюты</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -3364,7 +3253,6 @@
 											<DataPath>Объект.КнигаПродажДл.КодВалютыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -3401,7 +3289,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСтоимость20КонтекстноеМеню" id="1513"/>
@@ -3414,7 +3301,6 @@
 											<DataPath>Объект.КнигаПродажДл.Стоимость20Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КнигаПродажДлСтоимость20РасхождениеКонтекстноеМеню" id="1519"/>
 											<ExtendedTooltip name="КнигаПродажДлСтоимость20РасхождениеРасширеннаяПодсказка" id="1520"/>
 										</InputField>
@@ -3445,7 +3331,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСуммаНДС20КонтекстноеМеню" id="1516"/>
@@ -3458,7 +3343,6 @@
 											<DataPath>Объект.КнигаПродажДл.СуммаНДС20Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КнигаПродажДлСуммаНДС20РасхождениеКонтекстноеМеню" id="1522"/>
 											<ExtendedTooltip name="КнигаПродажДлСуммаНДС20РасхождениеРасширеннаяПодсказка" id="1523"/>
 											<Events>
@@ -3486,7 +3370,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСтоимость18КонтекстноеМеню" id="948"/>
@@ -3499,7 +3382,6 @@
 											<DataPath>Объект.КнигаПродажДл.Стоимость18Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСтоимость18РасхождениеКонтекстноеМеню" id="951"/>
@@ -3526,7 +3408,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСуммаНДС18КонтекстноеМеню" id="963"/>
@@ -3539,7 +3420,6 @@
 											<DataPath>Объект.КнигаПродажДл.СуммаНДС18Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСуммаНДС18РасхождениеКонтекстноеМеню" id="966"/>
@@ -3569,7 +3449,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КнигаПродажДлСтоимость10КонтекстноеМеню" id="960"/>
 											<ExtendedTooltip name="КнигаПродажДлСтоимость10РасширеннаяПодсказка" id="961"/>
 											<Events>
@@ -3580,7 +3459,6 @@
 											<DataPath>Объект.КнигаПродажДл.Стоимость10Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСтоимость10РасхождениеКонтекстноеМеню" id="954"/>
@@ -3607,7 +3485,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСуммаНДС10КонтекстноеМеню" id="957"/>
@@ -3620,7 +3497,6 @@
 											<DataPath>Объект.КнигаПродажДл.СуммаНДС10Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСуммаНДС10РасхождениеКонтекстноеМеню" id="969"/>
@@ -3650,7 +3526,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСтоимость0КонтекстноеМеню" id="974"/>
@@ -3663,7 +3538,6 @@
 											<DataPath>Объект.КнигаПродажДл.Стоимость0Расхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСтоимость0РасхождениеКонтекстноеМеню" id="977"/>
@@ -3690,7 +3564,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСтоимостьОсвобождаемаяКонтекстноеМеню" id="982"/>
@@ -3703,7 +3576,6 @@
 											<DataPath>Объект.КнигаПродажДл.СтоимостьОсвобождаемаяРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСтоимостьОсвобождаемаяРасхождениеКонтекстноеМеню" id="985"/>
@@ -3730,7 +3602,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСтоимостьВсегоКонтекстноеМеню" id="993"/>
@@ -3743,7 +3614,6 @@
 											<DataPath>Объект.КнигаПродажДл.СтоимостьВсегоРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="КнигаПродажДлСтоимостьВсегоРасхождениеКонтекстноеМеню" id="990"/>
@@ -3761,7 +3631,6 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КнигаПродажДлПериодОтраженияЗаписиПредставлениеКонтекстноеМеню" id="1260"/>
 									<ExtendedTooltip name="КнигаПродажДлПериодОтраженияЗаписиПредставлениеРасширеннаяПодсказка" id="1261"/>
 								</InputField>
@@ -3790,7 +3659,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -3806,7 +3674,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -3833,7 +3700,6 @@
 													<DataPath>Объект.КнигаПродажДл.ДокументОплатыРасхождениеНомер</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -3848,7 +3714,6 @@
 													<DataPath>Объект.КнигаПродажДл.ДокументОплатыРасхождениеДата</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>true</OpenButton>
@@ -3879,7 +3744,6 @@
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -3894,7 +3758,6 @@
 											<DataPath>Объект.КнигаПродажДл.ПосредникИННРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -3935,7 +3798,7 @@
 							<Representation>List</Representation>
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>Объект.ЖурналУчетаВыставленныхСчетовФактур</DataPath>
 							<CommandSet>
@@ -4000,7 +3863,6 @@
 									<DataPath>Объект.ЖурналУчетаВыставленныхСчетовФактур.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЖурналУчетаВыставленныхСчетовФактурНомерСтрокиКонтекстноеМеню" id="247"/>
 									<ExtendedTooltip name="ЖурналУчетаВыставленныхСчетовФактурНомерСтрокиРасширеннаяПодсказка" id="248"/>
 								</LabelField>
@@ -4014,7 +3876,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -4033,7 +3894,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>8</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ЖурналУчетаВыставленныхСчетовФактурНомерСтрокиДекларацииКонтекстноеМеню" id="506"/>
@@ -4048,7 +3908,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>26</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ЖурналУчетаВыставленныхСчетовФактурОшибкаПредставлениеКонтекстноеМеню" id="509"/>
@@ -4068,7 +3927,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -4081,7 +3939,6 @@
 											<ReadOnly>true</ReadOnly>
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -4109,7 +3966,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="ЖурналУчетаВыставленныхСчетовФактурРеквизитыСчетаФактурыКонтекстноеМеню" id="522"/>
@@ -4122,7 +3978,6 @@
 											<DataPath>Объект.ЖурналУчетаВыставленныхСчетовФактур.РеквизитыСчетаФактурыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="ЖурналУчетаВыставленныхСчетовФактурРеквизитыСчетаФактурыРасхождениеКонтекстноеМеню" id="525"/>
@@ -4148,7 +4003,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<PasswordMode>false</PasswordMode>
 											<ChoiceButton>true</ChoiceButton>
@@ -4163,7 +4017,6 @@
 											<DataPath>Объект.ЖурналУчетаВыставленныхСчетовФактур.ПокупательИННРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4190,9 +4043,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
-											<AutoEditMode>true</AutoEditMode>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<OpenButton>true</OpenButton>
@@ -4210,9 +4060,6 @@
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>20</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<OpenButton>true</OpenButton>
@@ -4245,7 +4092,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4262,7 +4108,6 @@
 											<DataPath>Объект.ЖурналУчетаВыставленныхСчетовФактур.КодВидаОперацииРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4286,7 +4131,6 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЖурналУчетаВыставленныхСчетовФактурПериодОтраженияЗаписиПредставлениеКонтекстноеМеню" id="1263"/>
 									<ExtendedTooltip name="ЖурналУчетаВыставленныхСчетовФактурПериодОтраженияЗаписиПредставлениеРасширеннаяПодсказка" id="1264"/>
 								</InputField>
@@ -4318,7 +4162,7 @@
 							<Representation>List</Representation>
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур</DataPath>
 							<CommandSet>
@@ -4387,7 +4231,6 @@
 									<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурНомерСтрокиКонтекстноеМеню" id="271"/>
 									<ExtendedTooltip name="ЖурналУчетаПолученныхСчетовФактурНомерСтрокиРасширеннаяПодсказка" id="272"/>
 								</LabelField>
@@ -4401,7 +4244,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -4421,7 +4263,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>8</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурНомерСтрокиДекларацииКонтекстноеМеню" id="1025"/>
@@ -4437,7 +4278,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>26</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурОшибкаПредставлениеКонтекстноеМеню" id="1028"/>
@@ -4458,7 +4298,6 @@
 											<TitleLocation>None</TitleLocation>
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -4473,7 +4312,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -4502,7 +4340,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурРеквизитыСчетаФактурыКонтекстноеМеню" id="1041"/>
@@ -4516,7 +4353,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурРеквизитыСчетаФактурыРасхождениеКонтекстноеМеню" id="1044"/>
@@ -4543,7 +4379,6 @@
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4558,7 +4393,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.ПродавецИННРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4586,7 +4420,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4601,7 +4434,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.СубкомиссионерИННРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4633,7 +4465,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурКодВидаСделкиКонтекстноеМеню" id="1049"/>
@@ -4646,7 +4477,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.КодВидаСделкиРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<VerticalStretch>false</VerticalStretch>
 											<DropListButton>true</DropListButton>
@@ -4729,7 +4559,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4746,7 +4575,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.КодВидаОперацииРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4773,7 +4601,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.КодВалюты</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4788,7 +4615,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.КодВалютыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -4813,7 +4639,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.Стоимость</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурСтоимостьКонтекстноеМеню" id="1163"/>
@@ -4826,7 +4651,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.СтоимостьРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурСтоимостьРасхождениеКонтекстноеМеню" id="1181"/>
@@ -4853,7 +4677,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурСуммаНДСКонтекстноеМеню" id="1166"/>
@@ -4866,7 +4689,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.СуммаНДСРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурСуммаНДСРасхождениеКонтекстноеМеню" id="1184"/>
@@ -4893,7 +4715,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурРазницаСтоимостиУвеличениеКонтекстноеМеню" id="1172"/>
@@ -4906,7 +4727,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.РазницаСтоимостиУвеличениеРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурРазницаСтоимостиУвеличениеРасхождениеКонтекстноеМеню" id="1190"/>
@@ -4933,7 +4753,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурРазницаСуммыНДСУвеличениеКонтекстноеМеню" id="1178"/>
@@ -4946,7 +4765,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.РазницаСуммыНДСУвеличениеРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурРазницаСуммыНДСУвеличениеРасхождениеКонтекстноеМеню" id="1196"/>
@@ -4973,7 +4791,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурРазницаСтоимостиУменьшениеКонтекстноеМеню" id="1169"/>
@@ -4986,7 +4803,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.РазницаСтоимостиУменьшениеРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурРазницаСтоимостиУменьшениеРасхождениеКонтекстноеМеню" id="1187"/>
@@ -5013,7 +4829,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурРазницаСуммыНДСУменьшениеКонтекстноеМеню" id="1175"/>
@@ -5026,7 +4841,6 @@
 											<DataPath>Объект.ЖурналУчетаПолученныхСчетовФактур.РазницаСуммыНДСУменьшениеРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурРазницаСуммыНДСУменьшениеРасхождениеКонтекстноеМеню" id="1193"/>
@@ -5044,7 +4858,6 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЖурналУчетаПолученныхСчетовФактурПериодОтраженияЗаписиПредставлениеКонтекстноеМеню" id="1266"/>
 									<ExtendedTooltip name="ЖурналУчетаПолученныхСчетовФактурПериодОтраженияЗаписиПредставлениеРасширеннаяПодсказка" id="1267"/>
 								</InputField>
@@ -5077,7 +4890,7 @@
 							<Representation>List</Representation>
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС</DataPath>
 							<CommandSet>
@@ -5142,7 +4955,6 @@
 									<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДСНомерСтрокиКонтекстноеМеню" id="295"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыНеплательщиковНДСНомерСтрокиРасширеннаяПодсказка" id="296"/>
 								</LabelField>
@@ -5156,7 +4968,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -5176,7 +4987,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>26</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДСОшибкаПредставлениеКонтекстноеМеню" id="1082"/>
@@ -5197,7 +5007,6 @@
 											<TitleLocation>None</TitleLocation>
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -5211,7 +5020,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -5252,7 +5060,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДСНомерСчетаФактурыКонтекстноеМеню" id="1099"/>
@@ -5265,7 +5072,6 @@
 													<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.НомерСчетаФактурыРасхождение</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДСНомерСчетаФактурыРасхождениеКонтекстноеМеню" id="1105"/>
@@ -5287,7 +5093,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДСДатаСчетаФактурыКонтекстноеМеню" id="1102"/>
@@ -5300,7 +5105,6 @@
 													<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.ДатаСчетаФактурыРасхождение</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДСДатаСчетаФактурыРасхождениеКонтекстноеМеню" id="1108"/>
@@ -5323,7 +5127,6 @@
 											<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.КодВалюты</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -5338,7 +5141,6 @@
 											<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.КодВалютыРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -5364,7 +5166,6 @@
 											<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.ПокупательИНН</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -5379,7 +5180,6 @@
 											<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.ПокупательИННРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -5406,7 +5206,6 @@
 											<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.СтоимостьБезНДС</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДССтоимостьБезНДСКонтекстноеМеню" id="1129"/>
@@ -5419,7 +5218,6 @@
 											<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.СтоимостьБезНДСРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДССтоимостьБезНДСРасхождениеКонтекстноеМеню" id="1132"/>
@@ -5446,7 +5244,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДССуммаНДСКонтекстноеМеню" id="1137"/>
@@ -5459,7 +5256,6 @@
 											<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.СуммаНДСРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДССуммаНДСРасхождениеКонтекстноеМеню" id="1140"/>
@@ -5483,7 +5279,6 @@
 											<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.Стоимость</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДССтоимостьКонтекстноеМеню" id="1145"/>
@@ -5496,7 +5291,6 @@
 											<DataPath>Объект.ВыставленныеСчетаФактурыНеплательщиковНДС.СтоимостьРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДССтоимостьРасхождениеКонтекстноеМеню" id="1148"/>
@@ -5514,7 +5308,6 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыНеплательщиковНДСПериодОтраженияЗаписиПредставлениеКонтекстноеМеню" id="1269"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыНеплательщиковНДСПериодОтраженияЗаписиПредставлениеРасширеннаяПодсказка" id="1270"/>
 								</InputField>
@@ -5553,7 +5346,7 @@
 							<Representation>List</Representation>
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -5619,7 +5412,6 @@
 									<DataPath>Объект.НетКнигаПрод.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>3</Width>
 									<ContextMenu name="НетКнигаПродНомерСтрокиКонтекстноеМеню" id="1326"/>
 									<ExtendedTooltip name="НетКнигаПродНомерСтрокиРасширеннаяПодсказка" id="1327"/>
@@ -5634,7 +5426,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<ListChoiceMode>true</ListChoiceMode>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -5690,7 +5481,6 @@
 											<TitleLocation>None</TitleLocation>
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -5704,7 +5494,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекстаБРО</TextColor>
@@ -5751,7 +5540,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>13</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="НетКнигаПродНомерСчетаФактурыКонтекстноеМеню" id="1423"/>
@@ -5764,7 +5552,6 @@
 													<DataPath>Объект.НетКнигаПрод.НомерСчетаФактурыРасхождение</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>13</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="НетКнигаПродНомерСчетаФактурыРасхождениеКонтекстноеМеню" id="1431"/>
@@ -5792,7 +5579,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>13</Width>
 													<ContextMenu name="НетКнигаПродДатаСчетаФактурыКонтекстноеМеню" id="1434"/>
 													<ExtendedTooltip name="НетКнигаПродДатаСчетаФактурыРасширеннаяПодсказка" id="1435"/>
@@ -5804,7 +5590,6 @@
 													<DataPath>Объект.НетКнигаПрод.ДатаСчетаФактурыРасхождение</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>13</Width>
 													<ContextMenu name="НетКнигаПродДатаСчетаФактурыРасхождениеКонтекстноеМеню" id="1426"/>
 													<ExtendedTooltip name="НетКнигаПродДатаСчетаФактурыРасхождениеРасширеннаяПодсказка" id="1427"/>
@@ -5851,7 +5636,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -5866,7 +5650,6 @@
 													<DataPath>Объект.НетКнигаПрод.ПокупательИННРасхождение</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -5900,7 +5683,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>9</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -5915,7 +5697,6 @@
 													<DataPath>Объект.НетКнигаПрод.ПокупательКППРасхождение</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>9</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -5938,7 +5719,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="НетКнигаПродНаименованиеКонтрагентаКонтекстноеМеню" id="1484"/>
 											<ExtendedTooltip name="НетКнигаПродНаименованиеКонтрагентаРасширеннаяПодсказка" id="1485"/>
 										</InputField>
@@ -5968,7 +5748,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -5985,7 +5764,6 @@
 											<DataPath>Объект.НетКнигаПрод.КодВидаОперацииРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ChoiceButton>true</ChoiceButton>
@@ -6011,7 +5789,6 @@
 										<InputField name="НетКнигаПродРаздел" id="1340">
 											<DataPath>Объект.НетКнигаПрод.Раздел</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ListChoiceMode>true</ListChoiceMode>
 											<ChoiceList>
@@ -6065,7 +5842,6 @@
 											<DataPath>Объект.НетКнигаПрод.РазделРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ListChoiceMode>true</ListChoiceMode>
 											<ChoiceList>
 												<xr:Item>
@@ -6127,7 +5903,6 @@
 											<DataPath>Объект.НетКнигаПрод.СтоимостьРубВсего</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НетКнигаПродСтоимостьРубВсегоКонтекстноеМеню" id="1444"/>
@@ -6140,7 +5915,6 @@
 											<DataPath>Объект.НетКнигаПрод.СтоимостьРубВсегоРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НетКнигаПродСтоимостьРубВсегоРасхождениеКонтекстноеМеню" id="1447"/>
@@ -6162,7 +5936,6 @@
 											<DataPath>Объект.НетКнигаПрод.СтоимостьВсего</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НетКнигаПродСтоимостьВсегоКонтекстноеМеню" id="1338"/>
@@ -6175,7 +5948,6 @@
 											<DataPath>Объект.НетКнигаПрод.СтоимостьВсегоРасхождение</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НетКнигаПродСтоимостьВсегоРасхождениеКонтекстноеМеню" id="1398"/>
@@ -6220,7 +5992,6 @@
 													<DataPath>Объект.НетКнигаПрод.ПосредникИНН</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -6235,7 +6006,6 @@
 													<DataPath>Объект.НетКнигаПрод.ПосредникИННРасхождение</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>12</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -6268,7 +6038,6 @@
 													<DataPath>Объект.НетКнигаПрод.ПосредникКПП</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>9</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -6283,7 +6052,6 @@
 													<DataPath>Объект.НетКнигаПрод.ПосредникКППРасхождение</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>9</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ChoiceButton>true</ChoiceButton>
@@ -6347,7 +6115,7 @@
 						<Table name="СведКС" id="1281">
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -6412,7 +6180,6 @@
 									<DataPath>Объект.СведКС.LineNumber</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СведКСНомерСтрокиКонтекстноеМеню" id="1295"/>
 									<ExtendedTooltip name="СведКСНомерСтрокиРасширеннаяПодсказка" id="1296"/>
 								</LabelField>
@@ -6425,7 +6192,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>6</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="СведКСНомКСКонтекстноеМеню" id="1298"/>
@@ -6461,7 +6227,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<AutoCellHeight>true</AutoCellHeight>
-											<AutoEditMode>true</AutoEditMode>
 											<OpenButton>true</OpenButton>
 											<ContextMenu name="СведКСКонтрольноеCоотношениеКонтекстноеМеню" id="1479"/>
 											<ExtendedTooltip name="СведКСКонтрольноеCоотношениеРасширеннаяПодсказка" id="1480"/>
@@ -6477,7 +6242,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<AutoCellHeight>true</AutoCellHeight>
-											<AutoEditMode>true</AutoEditMode>
 											<OpenButton>true</OpenButton>
 											<ContextMenu name="СведКСНормаЗаконаКонтекстноеМеню" id="1473"/>
 											<ExtendedTooltip name="СведКСНормаЗаконаРасширеннаяПодсказка" id="1474"/>
@@ -6487,7 +6251,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<AutoCellHeight>true</AutoCellHeight>
-											<AutoEditMode>true</AutoEditMode>
 											<OpenButton>true</OpenButton>
 											<ContextMenu name="СведКСФормулировкаНарушенияКонтекстноеМеню" id="1470"/>
 											<ExtendedTooltip name="СведКСФормулировкаНарушенияРасширеннаяПодсказка" id="1471"/>
@@ -6504,7 +6267,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<AutoCellHeight>true</AutoCellHeight>
-											<AutoEditMode>true</AutoEditMode>
 											<OpenButton>true</OpenButton>
 											<ContextMenu name="СведКСДанныеДекларацииКонтекстноеМеню" id="1476"/>
 											<ExtendedTooltip name="СведКСДанныеДекларацииРасширеннаяПодсказка" id="1477"/>
@@ -6514,7 +6276,6 @@
 								<InputField name="СведКСПоясненКС" id="1300">
 									<DataPath>Объект.СведКС.ПоясненКС</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<MultiLine>true</MultiLine>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
 									<ContextMenu name="СведКСПоясненКСКонтекстноеМеню" id="1301"/>

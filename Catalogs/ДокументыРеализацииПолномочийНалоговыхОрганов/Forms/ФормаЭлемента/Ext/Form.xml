@@ -1,9 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>Top</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowCommandBar>true</ShowCommandBar>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -440,7 +439,6 @@
 							</Title>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НалоговыйОрганКонтекстноеМеню" id="2"/>
 							<ExtendedTooltip name="НалоговыйОрганExtendedTooltip" id="55">
 								<TextColor>style:FormTextColor</TextColor>
@@ -463,7 +461,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="4"/>
 							<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="56"/>
 						</LabelField>
@@ -477,7 +474,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<HorizontalStretch>false</HorizontalStretch>
 							<Format>
 								<v8:item>
@@ -1065,14 +1061,12 @@
 						<InputField name="ОшибкиНСПКодОшибки" id="336">
 							<DataPath>Объект.ОшибкиНСП.КодОшибки</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОшибкиНСПКодОшибкиКонтекстноеМеню" id="337"/>
 							<ExtendedTooltip name="ОшибкиНСПКодОшибкиРасширеннаяПодсказка" id="338"/>
 						</InputField>
 						<InputField name="ОшибкиНСПТекстОшибки" id="339">
 							<DataPath>Объект.ОшибкиНСП.ТекстОшибки</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОшибкиНСПТекстОшибкиКонтекстноеМеню" id="340"/>
 							<ExtendedTooltip name="ОшибкиНСПТекстОшибкиРасширеннаяПодсказка" id="341"/>
 						</InputField>
@@ -1187,8 +1181,8 @@
 					<SelectionMode>SingleRow</SelectionMode>
 					<Header>false</Header>
 					<VerticalScrollBar>DontUse</VerticalScrollBar>
-					<HorizontalLinesBWA>false</HorizontalLinesBWA>
-					<VerticalLinesBWA>false</VerticalLinesBWA>
+					<HorizontalLines>false</HorizontalLines>
+					<VerticalLines>false</VerticalLines>
 					<VerticalStretch>false</VerticalStretch>
 					<DataPath>Платежи</DataPath>
 					<BackColor>style:ЦветФонаПодтвержденногоПолучения</BackColor>
@@ -1234,7 +1228,7 @@
 						<CheckBoxField name="ПлатежиПометка" id="461">
 							<DataPath>Платежи.Пометка</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПлатежиПометкаКонтекстноеМеню" id="462"/>
 							<ExtendedTooltip name="ПлатежиПометкаРасширеннаяПодсказка" id="463"/>
 							<Events>
@@ -1245,7 +1239,6 @@
 							<DataPath>Платежи.Представление</DataPath>
 							<Enabled>false</Enabled>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ПлатежиПредставлениеКонтекстноеМеню" id="475"/>
 							<ExtendedTooltip name="ПлатежиПредставлениеРасширеннаяПодсказка" id="476"/>
 						</LabelField>
@@ -1254,7 +1247,6 @@
 							<Enabled>false</Enabled>
 							<HorizontalAlign>Right</HorizontalAlign>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>7</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="ПлатежиПредставлениеСуммаКонтекстноеМеню" id="485"/>
@@ -1297,6 +1289,7 @@
 							<DataPath>ОплатаПроизведена</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОплатаПроизведенаКонтекстноеМеню" id="491"/>
 							<ExtendedTooltip name="ОплатаПроизведенаРасширеннаяПодсказка" id="492"/>
 							<Events>

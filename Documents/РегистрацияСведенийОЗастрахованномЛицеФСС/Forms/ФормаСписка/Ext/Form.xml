@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<CommandSet>
 		<ExcludedCommand>Copy</ExcludedCommand>
@@ -134,7 +134,7 @@
 		</UsualGroup>
 		<Table name="Список" id="177">
 			<CommandBarLocation>None</CommandBarLocation>
-			<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
 			<EnableStartDrag>true</EnableStartDrag>
 			<DataPath>Список</DataPath>
 			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
@@ -231,6 +231,7 @@
 				</LabelField>
 				<CheckBoxField name="Доставлен" id="217">
 					<DataPath>Список.Доставлен</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ДоставленКонтекстноеМеню" id="218"/>
 					<ExtendedTooltip name="ДоставленРасширеннаяПодсказка" id="219"/>
 				</CheckBoxField>
@@ -261,6 +262,7 @@
 				</LabelField>
 				<CheckBoxField name="Зарегистрирован" id="235">
 					<DataPath>Список.Зарегистрирован</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЗарегистрированКонтекстноеМеню" id="236"/>
 					<ExtendedTooltip name="ЗарегистрированРасширеннаяПодсказка" id="237"/>
 				</CheckBoxField>
@@ -271,6 +273,7 @@
 				</LabelField>
 				<CheckBoxField name="ЕстьНесоответствия" id="241">
 					<DataPath>Список.ЕстьНесоответствия</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЕстьНесоответствияКонтекстноеМеню" id="242"/>
 					<ExtendedTooltip name="ЕстьНесоответствияРасширеннаяПодсказка" id="243"/>
 				</CheckBoxField>
@@ -291,6 +294,7 @@
 				</LabelField>
 				<CheckBoxField name="ЕстьОшибкиЛогическогоКонтроля" id="253">
 					<DataPath>Список.ЕстьОшибкиЛогическогоКонтроля</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЕстьОшибкиЛогическогоКонтроляКонтекстноеМеню" id="254"/>
 					<ExtendedTooltip name="ЕстьОшибкиЛогическогоКонтроляРасширеннаяПодсказка" id="255"/>
 				</CheckBoxField>

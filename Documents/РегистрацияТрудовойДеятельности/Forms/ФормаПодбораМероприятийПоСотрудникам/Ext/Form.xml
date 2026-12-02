@@ -1,15 +1,14 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Подбор мероприятий до 2020 года по сотрудникам</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>Bottom</CommandBarLocation>
-	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -134,7 +133,7 @@
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
-					<AutoEditMode>true</AutoEditMode>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="МероприятияЯвляетсяСовместителемКонтекстноеМеню" id="76"/>
 					<ExtendedTooltip name="МероприятияЯвляетсяСовместителемРасширеннаяПодсказка" id="77"/>
 				</CheckBoxField>
@@ -159,7 +158,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="МероприятияДатаМероприятияКонтекстноеМеню" id="22"/>
 							<ExtendedTooltip name="МероприятияДатаМероприятияРасширеннаяПодсказка" id="23"/>
@@ -173,7 +171,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>14</Width>
 							<ContextMenu name="МероприятияВидМероприятияКонтекстноеМеню" id="25"/>
 							<ExtendedTooltip name="МероприятияВидМероприятияРасширеннаяПодсказка" id="26"/>
@@ -183,7 +180,6 @@
 				<InputField name="МероприятияСведения" id="48">
 					<DataPath>Мероприятия.Сведения</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="МероприятияСведенияКонтекстноеМеню" id="49"/>
 					<ExtendedTooltip name="МероприятияСведенияРасширеннаяПодсказка" id="50"/>
 				</InputField>
@@ -196,7 +192,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="МероприятияПодразделениеКонтекстноеМеню" id="88"/>
 					<ExtendedTooltip name="МероприятияПодразделениеРасширеннаяПодсказка" id="89"/>
 				</InputField>
@@ -215,7 +210,6 @@
 							<DataPath>Мероприятия.Должность</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>20</Width>
 							<ContextMenu name="МероприятияДолжностьКонтекстноеМеню" id="85"/>
 							<ExtendedTooltip name="МероприятияДолжностьРасширеннаяПодсказка" id="86"/>
@@ -224,7 +218,6 @@
 							<DataPath>Мероприятия.ОписаниеДолжности</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>20</Width>
 							<ContextMenu name="МероприятияОписаниеДолжностиКонтекстноеМеню" id="91"/>
 							<ExtendedTooltip name="МероприятияОписаниеДолжностиРасширеннаяПодсказка" id="92"/>
@@ -240,21 +233,18 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="МероприятияКодПоРееструДолжностейКонтекстноеМеню" id="64"/>
 					<ExtendedTooltip name="МероприятияКодПоРееструДолжностейРасширеннаяПодсказка" id="65"/>
 				</InputField>
 				<InputField name="МероприятияРазрядКатегория" id="69">
 					<DataPath>Мероприятия.РазрядКатегория</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="МероприятияРазрядКатегорияКонтекстноеМеню" id="70"/>
 					<ExtendedTooltip name="МероприятияРазрядКатегорияРасширеннаяПодсказка" id="71"/>
 				</InputField>
 				<InputField name="МероприятияТрудоваяФункция" id="51">
 					<DataPath>Мероприятия.ТрудоваяФункция</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="МероприятияТрудоваяФункцияКонтекстноеМеню" id="52"/>
 					<ExtendedTooltip name="МероприятияТрудоваяФункцияРасширеннаяПодсказка" id="53"/>
 				</InputField>
@@ -278,7 +268,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>25</Width>
 							<ContextMenu name="МероприятияНаименованиеДокументаОснованияКонтекстноеМеню" id="34"/>
 							<ExtendedTooltip name="МероприятияНаименованиеДокументаОснованияРасширеннаяПодсказка" id="35"/>
@@ -292,7 +281,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>9</Width>
 							<ContextMenu name="МероприятияДатаДокументаОснованияКонтекстноеМеню" id="37"/>
 							<ExtendedTooltip name="МероприятияДатаДокументаОснованияРасширеннаяПодсказка" id="38"/>
@@ -309,7 +297,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<ContextMenu name="МероприятияСерияДокументаОснованияКонтекстноеМеню" id="43"/>
 							<ExtendedTooltip name="МероприятияСерияДокументаОснованияРасширеннаяПодсказка" id="44"/>
@@ -323,7 +310,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<ContextMenu name="МероприятияНомерДокументаОснованияКонтекстноеМеню" id="40"/>
 							<ExtendedTooltip name="МероприятияНомерДокументаОснованияРасширеннаяПодсказка" id="41"/>
@@ -345,7 +331,6 @@
 							<DataPath>Мероприятия.ОснованиеУвольнения</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="МероприятияОснованиеУвольненияКонтекстноеМеню" id="67"/>
 							<ExtendedTooltip name="МероприятияОснованиеУвольненияРасширеннаяПодсказка" id="68"/>
@@ -354,7 +339,6 @@
 							<DataPath>Мероприятия.ОснованиеУвольненияТекстОснования</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="МероприятияОснованиеУвольненияТекстОснованияКонтекстноеМеню" id="94"/>
 							<ExtendedTooltip name="МероприятияОснованиеУвольненияТекстОснованияРасширеннаяПодсказка" id="95"/>
@@ -375,7 +359,6 @@
 						<InputField name="МероприятияДатаС" id="54">
 							<DataPath>Мероприятия.ДатаС</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="МероприятияДатаСКонтекстноеМеню" id="55"/>
 							<ExtendedTooltip name="МероприятияДатаСРасширеннаяПодсказка" id="56"/>
@@ -383,7 +366,6 @@
 						<InputField name="МероприятияДатаПо" id="57">
 							<DataPath>Мероприятия.ДатаПо</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="МероприятияДатаПоКонтекстноеМеню" id="58"/>
 							<ExtendedTooltip name="МероприятияДатаПоРасширеннаяПодсказка" id="59"/>
@@ -393,7 +375,6 @@
 				<InputField name="МероприятияДатаОтмены" id="60">
 					<DataPath>Мероприятия.ДатаОтмены</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>10</Width>
 					<ContextMenu name="МероприятияДатаОтменыКонтекстноеМеню" id="61"/>
 					<ExtendedTooltip name="МероприятияДатаОтменыРасширеннаяПодсказка" id="62"/>
@@ -404,7 +385,6 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>18</Width>
 					<ContextMenu name="МероприятияИдентификаторКонтекстноеМеню" id="46"/>
 					<ExtendedTooltip name="МероприятияИдентификаторРасширеннаяПодсказка" id="47"/>

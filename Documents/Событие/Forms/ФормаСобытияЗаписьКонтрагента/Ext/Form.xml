@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -389,7 +389,6 @@
 								<InputField name="КонтактыКонтакт" id="552">
 									<DataPath>Контакты.Контакт</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>53</Width>
 									<DropListButton>false</DropListButton>
 									<ChoiceButton>true</ChoiceButton>
@@ -411,7 +410,6 @@
 								<InputField name="КонтактыКакСвязаться" id="555">
 									<DataPath>Контакты.КакСвязаться</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КонтактыКакСвязатьсяКонтекстноеМеню" id="556"/>
 									<ExtendedTooltip name="КонтактыКакСвязатьсяРасширеннаяПодсказка" id="557"/>
 								</InputField>
@@ -421,9 +419,6 @@
 									<EditMode>EnterOnInput</EditMode>
 									<CellHyperlink>true</CellHyperlink>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
-									<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-									<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 									<Width>2</Width>
 									<ValuesPicture>
 										<xr:Ref>CommonPicture.ТелефонныйЗвонокИсходящий</xr:Ref>
@@ -549,7 +544,6 @@
 								<LabelField name="РесурсыПредприятияНомерСтроки" id="418">
 									<DataPath>Объект.РесурсыПредприятия.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<ContextMenu name="РесурсыПредприятияНомерСтрокиКонтекстноеМеню" id="419"/>
 									<ExtendedTooltip name="РесурсыПредприятияНомерСтрокиРасширеннаяПодсказка" id="420"/>
@@ -557,7 +551,6 @@
 								<InputField name="РесурсыПредприятияРесурсПредприятия" id="421">
 									<DataPath>Объект.РесурсыПредприятия.РесурсПредприятия</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РесурсыПредприятияРесурсПредприятияКонтекстноеМеню" id="422"/>
 									<ExtendedTooltip name="РесурсыПредприятияРесурсПредприятияРасширеннаяПодсказка" id="423"/>
 									<Events>
@@ -567,7 +560,6 @@
 								<InputField name="РесурсыПредприятияМощность" id="424">
 									<DataPath>Объект.РесурсыПредприятия.Мощность</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>5</Width>
 									<ContextMenu name="РесурсыПредприятияМощностьКонтекстноеМеню" id="425"/>
 									<ExtendedTooltip name="РесурсыПредприятияМощностьРасширеннаяПодсказка" id="426"/>
@@ -603,7 +595,6 @@
 													<ShowInHeader>false</ShowInHeader>
 													<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>8</Width>
 													<DropListButton>false</DropListButton>
 													<ChoiceButton>true</ChoiceButton>
@@ -634,7 +625,6 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<ChoiceButton>false</ChoiceButton>
 													<SpinButton>true</SpinButton>
@@ -675,7 +665,6 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<SpinButton>true</SpinButton>
 													<Format>
 														<v8:item>
@@ -700,7 +689,6 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<SpinButton>true</SpinButton>
 													<Format>
 														<v8:item>
@@ -741,7 +729,6 @@
 													<ShowInHeader>false</ShowInHeader>
 													<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>8</Width>
 													<DropListButton>false</DropListButton>
 													<ChoiceButton>true</ChoiceButton>
@@ -772,7 +759,6 @@
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<ChoiceButton>false</ChoiceButton>
 													<SpinButton>true</SpinButton>
@@ -814,9 +800,6 @@
 											<DataPath>Объект.РесурсыПредприятия.РасписаниеПредставление</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
-											<AutoEditMode>true</AutoEditMode>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<ContextMenu name="РесурсыПредприятияРасписаниеПредставлениеКонтекстноеМеню" id="497"/>
 											<ExtendedTooltip name="РесурсыПредприятияРасписаниеПредставлениеРасширеннаяПодсказка" id="498"/>
 											<Events>
@@ -833,7 +816,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
 											<ContextMenu name="РесурсыПредприятияВидЗавершенияКонтекстноеМеню" id="464"/>
@@ -861,7 +843,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<Format>
 														<v8:item>
@@ -886,7 +867,6 @@
 													<DataPath>Объект.РесурсыПредприятия.РасшифровкаСчетчика</DataPath>
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="РесурсыПредприятияРасшифровкаСчетчикаКонтекстноеМеню" id="502"/>
 													<ExtendedTooltip name="РесурсыПредприятияРасшифровкаСчетчикаРасширеннаяПодсказка" id="503"/>
@@ -984,7 +964,6 @@
 							</Title>
 							<TitleTextColor>style:ТекстВторостепеннойНадписи</TitleTextColor>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>14</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<TextColor>style:ТекстВторостепеннойНадписи</TextColor>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<CommandSet>
 		<ExcludedCommand>Post</ExcludedCommand>
@@ -90,7 +90,6 @@
 				<InputField name="Номер" id="1">
 					<DataPath>Объект.Number</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 					<ExtendedTooltip name="НомерExtendedTooltip" id="81"/>
@@ -104,7 +103,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
 					<ExtendedTooltip name="ДатаExtendedTooltip" id="82"/>
@@ -133,7 +131,6 @@
 				<InputField name="Организация" id="7">
 					<DataPath>Объект.Организация</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>36</Width>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<HorizontalStretch>false</HorizontalStretch>
@@ -149,7 +146,6 @@
 				<InputField name="КодНалоговогоОргана" id="9">
 					<DataPath>Объект.КодНалоговогоОргана</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<ChoiceButton>true</ChoiceButton>
 					<ClearButton>true</ClearButton>
@@ -480,7 +476,7 @@
 						<CheckBoxField name="ОснованияПометка" id="55">
 							<DataPath>Основания.Пометка</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОснованияПометкаКонтекстноеМеню" id="56"/>
 							<ExtendedTooltip name="ОснованияПометкаExtendedTooltip" id="95"/>
 						</CheckBoxField>
@@ -488,7 +484,6 @@
 							<DataPath>Основания.Отчет</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОснованияОтчетКонтекстноеМеню" id="54"/>
 							<ExtendedTooltip name="ОснованияОтчетExtendedTooltip" id="96"/>
 						</InputField>
@@ -496,7 +491,6 @@
 							<DataPath>Основания.Вид</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОснованияВидКонтекстноеМеню" id="58"/>
 							<ExtendedTooltip name="ОснованияВидExtendedTooltip" id="97"/>
 						</InputField>
@@ -504,7 +498,6 @@
 							<DataPath>Основания.Период</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОснованияПериодКонтекстноеМеню" id="60"/>
 							<ExtendedTooltip name="ОснованияПериодExtendedTooltip" id="98"/>
 						</InputField>
@@ -512,7 +505,6 @@
 							<DataPath>Основания.Комментарий</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОснованияКомментарийКонтекстноеМеню" id="62"/>
 							<ExtendedTooltip name="ОснованияКомментарийExtendedTooltip" id="99"/>
 						</InputField>
@@ -520,7 +512,7 @@
 							<DataPath>Основания.НомерСтрокиТекстаВыгрузки</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОснованияНомерСтрокиТекстаВыгрузкиКонтекстноеМеню" id="64"/>
 							<ExtendedTooltip name="ОснованияНомерСтрокиТекстаВыгрузкиExtendedTooltip" id="100"/>
 						</CheckBoxField>
@@ -528,7 +520,6 @@
 							<DataPath>Основания.Ссылка</DataPath>
 							<Visible>false</Visible>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОснованияСсылкаКонтекстноеМеню" id="66"/>
 							<ExtendedTooltip name="ОснованияСсылкаExtendedTooltip" id="101"/>
 						</InputField>
@@ -539,7 +530,6 @@
 		<InputField name="Комментарий" id="11">
 			<DataPath>Объект.Комментарий</DataPath>
 			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<AutoMaxWidth>false</AutoMaxWidth>
 			<ContextMenu name="КомментарийКонтекстноеМеню" id="12"/>
 			<ExtendedTooltip name="КомментарийExtendedTooltip" id="102"/>

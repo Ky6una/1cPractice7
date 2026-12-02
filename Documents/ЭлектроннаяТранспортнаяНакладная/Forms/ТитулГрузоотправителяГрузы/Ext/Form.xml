@@ -1,8 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<CommandBarLocation>Bottom</CommandBarLocation>
-	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -92,7 +91,6 @@
 								</v8:item>
 							</ToolTip>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="ТитулГрузоотправителяСтоимостьГрузаКонтекстноеМеню" id="20"/>
 							<ExtendedTooltip name="ТитулГрузоотправителяСтоимостьГрузаРасширеннаяПодсказка" id="21"/>
@@ -130,7 +128,6 @@
 							<DataPath>СсылкаТитулГрузоотправителяВалюта</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<InputHint>
@@ -244,7 +241,6 @@
 											<DataPath>ТитулГрузоотправителяГрузы.ХранимыеДанныеГруз</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>30</Width>
 											<OpenButton>true</OpenButton>
 											<CreateButton>false</CreateButton>
@@ -276,7 +272,6 @@
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
 											<ContextMenu name="СостояниеГрузаКонтекстноеМеню" id="53"/>
@@ -307,7 +302,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="ОбъемГрузаКонтекстноеМеню" id="58"/>
 													<ExtendedTooltip name="ОбъемГрузаРасширеннаяПодсказка" id="59"/>
@@ -328,7 +322,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="КоличествоГрузовыхМестКонтекстноеМеню" id="61"/>
@@ -347,8 +340,6 @@
 											</ToolTip>
 											<CellHyperlink>true</CellHyperlink>
 											<AutoCellHeight>true</AutoCellHeight>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>10</Width>
 											<ChoiceButton>false</ChoiceButton>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -390,7 +381,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>false</AutoMarkIncomplete>
 													<ContextMenu name="ВысотаКонтекстноеМеню" id="72"/>
@@ -412,7 +402,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>false</AutoMarkIncomplete>
 													<ContextMenu name="ДлинаКонтекстноеМеню" id="75"/>
@@ -434,7 +423,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>false</AutoMarkIncomplete>
 													<ContextMenu name="ШиринаКонтекстноеМеню" id="78"/>
@@ -473,7 +461,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="МассаНеттоКонтекстноеМеню" id="89"/>
 													<ExtendedTooltip name="МассаНеттоРасширеннаяПодсказка" id="90"/>
@@ -494,7 +481,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="МассаБруттоКонтекстноеМеню" id="92"/>
@@ -516,7 +502,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="КоличествоПаллетКонтекстноеМеню" id="95"/>
 													<ExtendedTooltip name="КоличествоПаллетРасширеннаяПодсказка" id="96"/>
@@ -554,7 +539,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>false</AutoMarkIncomplete>
 													<ContextMenu name="СтоимостьГрузаКонтекстноеМеню" id="100"/>
@@ -567,7 +551,6 @@
 													<DataPath>ТитулГрузоотправителяГрузы.СсылкаВалютаСтоимости</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>30</Width>
 													<InputHint>
 														<v8:item>
@@ -594,8 +577,6 @@
 											</ToolTip>
 											<CellHyperlink>true</CellHyperlink>
 											<AutoCellHeight>true</AutoCellHeight>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>10</Width>
 											<ChoiceButton>false</ChoiceButton>
 											<TextEdit>false</TextEdit>
@@ -616,8 +597,6 @@
 											</ToolTip>
 											<CellHyperlink>true</CellHyperlink>
 											<AutoCellHeight>true</AutoCellHeight>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>10</Width>
 											<ChoiceButton>false</ChoiceButton>
 											<TextEdit>false</TextEdit>
@@ -638,8 +617,6 @@
 											</ToolTip>
 											<CellHyperlink>true</CellHyperlink>
 											<AutoCellHeight>true</AutoCellHeight>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>10</Width>
 											<ChoiceButton>false</ChoiceButton>
 											<TextEdit>false</TextEdit>
@@ -659,7 +636,6 @@
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>30</Width>
 											<ContextMenu name="СсылкаЗаказчикКонтекстноеМеню" id="106"/>
 											<ExtendedTooltip name="СсылкаЗаказчикРасширеннаяПодсказка" id="107"/>
@@ -683,7 +659,6 @@
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<ContextMenu name="ДругаяИнформацияКонтекстноеМеню" id="64"/>
 											<ExtendedTooltip name="ДругаяИнформацияРасширеннаяПодсказка" id="65"/>

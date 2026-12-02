@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
@@ -84,7 +84,7 @@
 					<CommandBarLocation>None</CommandBarLocation>
 					<SkipOnInput>false</SkipOnInput>
 					<DefaultItem>true</DefaultItem>
-					<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+					<UseAlternationRowColor>true</UseAlternationRowColor>
 					<EnableStartDrag>true</EnableStartDrag>
 					<FileDragMode>AsFile</FileDragMode>
 					<DataPath>Список</DataPath>
@@ -174,6 +174,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СписокРасчетПрямыхЗатратКонтекстноеМеню" id="13"/>
 							<ExtendedTooltip name="СписокРасчетПрямыхЗатратExtendedTooltip" id="30"/>
 						</CheckBoxField>
@@ -182,6 +183,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СписокРаспределениеЗатратКонтекстноеМеню" id="15"/>
 							<ExtendedTooltip name="СписокРаспределениеЗатратExtendedTooltip" id="31"/>
 						</CheckBoxField>
@@ -190,6 +192,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СписокРасчетФактическойСебестоимостиКонтекстноеМеню" id="17"/>
 							<ExtendedTooltip name="СписокРасчетФактическойСебестоимостиExtendedTooltip" id="32"/>
 						</CheckBoxField>
@@ -198,6 +201,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СписокРасчетСебестоимостиВРозницеСуммовойУчетКонтекстноеМеню" id="25"/>
 							<ExtendedTooltip name="СписокРасчетСебестоимостиВРозницеСуммовойУчетExtendedTooltip" id="33"/>
 						</CheckBoxField>
@@ -206,6 +210,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СписокРасчетКурсовыхРазницКонтекстноеМеню" id="23"/>
 							<ExtendedTooltip name="СписокРасчетКурсовыхРазницExtendedTooltip" id="34"/>
 						</CheckBoxField>
@@ -214,6 +219,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СписокРасчетФинансовогоРезультатаКонтекстноеМеню" id="19"/>
 							<ExtendedTooltip name="СписокРасчетФинансовогоРезультатаExtendedTooltip" id="35"/>
 						</CheckBoxField>
@@ -343,6 +349,7 @@
 												<CheckBoxField name="РасчетПрямыхЗатрат" id="83">
 													<DataPath>РасчетПрямыхЗатрат</DataPath>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="РасчетПрямыхЗатратКонтекстноеМеню" id="84"/>
 													<ExtendedTooltip name="РасчетПрямыхЗатратРасширеннаяПодсказка" id="85"/>
 													<Events>
@@ -352,6 +359,7 @@
 												<CheckBoxField name="РаспределениеЗатрат" id="86">
 													<DataPath>РаспределениеЗатрат</DataPath>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="РаспределениеЗатратКонтекстноеМеню" id="87"/>
 													<ExtendedTooltip name="РаспределениеЗатратРасширеннаяПодсказка" id="88"/>
 													<Events>
@@ -361,6 +369,7 @@
 												<CheckBoxField name="РасчетФактическойСебестоимости" id="89">
 													<DataPath>РасчетФактическойСебестоимости</DataPath>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="РасчетФактическойСебестоимостиКонтекстноеМеню" id="90"/>
 													<ExtendedTooltip name="РасчетФактическойСебестоимостиРасширеннаяПодсказка" id="91"/>
 													<Events>
@@ -370,6 +379,7 @@
 												<CheckBoxField name="РасчетСебестоимостиВРозницеСуммовойУчет" id="92">
 													<DataPath>РасчетСебестоимостиВРозницеСуммовойУчет</DataPath>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="РасчетСебестоимостиВРозницеСуммовойУчетКонтекстноеМеню" id="93"/>
 													<ExtendedTooltip name="РасчетСебестоимостиВРозницеСуммовойУчетРасширеннаяПодсказка" id="94"/>
 													<Events>
@@ -379,6 +389,7 @@
 												<CheckBoxField name="РасчетКурсовыхРазниц" id="95">
 													<DataPath>РасчетКурсовыхРазниц</DataPath>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="РасчетКурсовыхРазницКонтекстноеМеню" id="96"/>
 													<ExtendedTooltip name="РасчетКурсовыхРазницРасширеннаяПодсказка" id="97"/>
 													<Events>
@@ -388,6 +399,7 @@
 												<CheckBoxField name="РасчетФинансовогоРезультата" id="98">
 													<DataPath>РасчетФинансовогоРезультата</DataPath>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="РасчетФинансовогоРезультатаКонтекстноеМеню" id="99"/>
 													<ExtendedTooltip name="РасчетФинансовогоРезультатаРасширеннаяПодсказка" id="100"/>
 													<Events>

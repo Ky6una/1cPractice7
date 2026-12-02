@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<Group>Horizontal</Group>
 	<ScalingMode>Normal</ScalingMode>
@@ -144,7 +144,6 @@
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<VerticalStretch>false</VerticalStretch>
 													<ValuesPicture>
@@ -158,7 +157,6 @@
 													<DataPath>ТаблицаДублей.Наименование</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>30</Width>
 													<ContextMenu name="ТаблицаДублейНаименованиеКонтекстноеМеню" id="80"/>
 													<ExtendedTooltip name="ТаблицаДублейНаименованиеРасширеннаяПодсказка" id="81"/>
@@ -174,7 +172,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>17</Width>
 											<ContextMenu name="ТаблицаДублейНаименованиеПолноеКонтекстноеМеню" id="120"/>
 											<ExtendedTooltip name="ТаблицаДублейНаименованиеПолноеРасширеннаяПодсказка" id="121"/>
@@ -182,7 +179,6 @@
 										<InputField name="ТаблицаДублейАртикул" id="111">
 											<DataPath>ТаблицаДублей.Артикул</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<ContextMenu name="ТаблицаДублейАртикулКонтекстноеМеню" id="112"/>
 											<ExtendedTooltip name="ТаблицаДублейАртикулРасширеннаяПодсказка" id="113"/>
@@ -190,7 +186,6 @@
 										<InputField name="ТаблицаДублейХарактеристика" id="122">
 											<DataPath>ТаблицаДублей.Характеристика</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТаблицаДублейХарактеристикаКонтекстноеМеню" id="123"/>
 											<ExtendedTooltip name="ТаблицаДублейХарактеристикаРасширеннаяПодсказка" id="124"/>
 										</InputField>
@@ -203,14 +198,12 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТаблицаДублейАртикулХарактеристикиКонтекстноеМеню" id="126"/>
 											<ExtendedTooltip name="ТаблицаДублейАртикулХарактеристикиРасширеннаяПодсказка" id="127"/>
 										</InputField>
 										<InputField name="ТаблицаДублейКод" id="67">
 											<DataPath>ТаблицаДублей.Код</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ТаблицаДублейКодКонтекстноеМеню" id="68"/>
@@ -220,7 +213,6 @@
 											<DataPath>ТаблицаДублей.Тип</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТаблицаДублейТипКонтекстноеМеню" id="88"/>
 											<ExtendedTooltip name="ТаблицаДублейТипРасширеннаяПодсказка" id="89"/>
 										</InputField>

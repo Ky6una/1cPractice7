@@ -1,9 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Width>97</Width>
 	<Height>34</Height>
 	<CommandBarLocation>Bottom</CommandBarLocation>
-	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -106,7 +105,6 @@
 				<InputField name="ДетализацияПричинПоСотрудникамФИО" id="120">
 					<DataPath>ДетализацияПричинПоСотрудникам.ФИО</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДетализацияПричинПоСотрудникамФИОКонтекстноеМеню" id="121"/>
 					<ExtendedTooltip name="ДетализацияПричинПоСотрудникамФИОРасширеннаяПодсказка" id="122"/>
 					<Events>
@@ -116,7 +114,6 @@
 				<InputField name="ДетализацияПричинПоСотрудникамСНИЛС" id="123">
 					<DataPath>ДетализацияПричинПоСотрудникам.СНИЛС</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>12</Width>
 					<Mask>999-999-999 99</Mask>
 					<ContextMenu name="ДетализацияПричинПоСотрудникамСНИЛСКонтекстноеМеню" id="124"/>
@@ -125,7 +122,6 @@
 				<InputField name="ДетализацияПричинПоСотрудникамОклад" id="126">
 					<DataPath>ДетализацияПричинПоСотрудникам.Оклад</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>9</Width>
 					<ContextMenu name="ДетализацияПричинПоСотрудникамОкладКонтекстноеМеню" id="127"/>
 					<ExtendedTooltip name="ДетализацияПричинПоСотрудникамОкладРасширеннаяПодсказка" id="128"/>
@@ -133,7 +129,6 @@
 				<InputField name="ДетализацияПричинПоСотрудникамСтавка" id="129">
 					<DataPath>ДетализацияПричинПоСотрудникам.Ставка</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>9</Width>
 					<ContextMenu name="ДетализацияПричинПоСотрудникамСтавкаКонтекстноеМеню" id="130"/>
 					<ExtendedTooltip name="ДетализацияПричинПоСотрудникамСтавкаРасширеннаяПодсказка" id="131"/>
@@ -141,7 +136,6 @@
 				<InputField name="ДетализацияПричинПоСотрудникамСредняяСуммаВыплат" id="143">
 					<DataPath>ДетализацияПричинПоСотрудникам.СредняяСуммаВыплат</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДетализацияПричинПоСотрудникамСредняяСуммаВыплатКонтекстноеМеню" id="144"/>
 					<ExtendedTooltip name="ДетализацияПричинПоСотрудникамСредняяСуммаВыплатРасширеннаяПодсказка" id="145"/>
 				</InputField>
@@ -149,7 +143,6 @@
 					<DataPath>ДетализацияПричинПоСотрудникам.Причина</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<AutoCellHeight>true</AutoCellHeight>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>35</Width>
 					<ChoiceButton>true</ChoiceButton>
 					<ContextMenu name="ПричинаКонтекстноеМеню" id="133"/>

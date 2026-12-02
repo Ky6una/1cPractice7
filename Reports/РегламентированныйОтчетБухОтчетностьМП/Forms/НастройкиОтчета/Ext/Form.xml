@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -21,7 +21,6 @@
 		<ExcludedCommand>SaveValues</ExcludedCommand>
 		<ExcludedCommand>Yes</ExcludedCommand>
 	</CommandSet>
-	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<ChildItems>
@@ -158,6 +157,7 @@
 						<CheckBoxField name="РазрешитьВстроеннуюПечать" id="23">
 							<DataPath>РазрешитьВстроеннуюПечать</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="РазрешитьВстроеннуюПечатьКонтекстноеМеню" id="24"/>
 							<ExtendedTooltip name="РазрешитьВстроеннуюПечатьExtendedTooltip" id="74"/>
 							<Events>
@@ -167,6 +167,7 @@
 						<CheckBoxField name="ОтключитьСчетчикСтраниц" id="33">
 							<DataPath>ОтключитьСчетчикСтраниц</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтключитьСчетчикСтраницКонтекстноеМеню" id="34"/>
 							<ExtendedTooltip name="ОтключитьСчетчикСтраницExtendedTooltip" id="75"/>
 							<Events>
@@ -176,6 +177,7 @@
 						<CheckBoxField name="ОтключитьАвтоматическийРасчет" id="47">
 							<DataPath>ОтключитьАвтоматическийРасчет</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтключитьАвтоматическийРасчетКонтекстноеМеню" id="48"/>
 							<ExtendedTooltip name="ОтключитьАвтоматическийРасчетExtendedTooltip" id="76"/>
 							<Events>
@@ -185,6 +187,7 @@
 						<CheckBoxField name="ОтклВыборЗначений" id="35">
 							<DataPath>ОтклВыборЗначений</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтклВыборЗначенийКонтекстноеМеню" id="36"/>
 							<ExtendedTooltip name="ОтклВыборЗначенийExtendedTooltip" id="77"/>
 							<Events>
@@ -194,6 +197,7 @@
 						<CheckBoxField name="СохранятьРасшифровкуАвтозаполнения" id="62">
 							<DataPath>СохранятьРасшифровкуАвтозаполнения</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СохранятьРасшифровкуАвтозаполненияКонтекстноеМеню" id="63"/>
 							<ExtendedTooltip name="СохранятьРасшифровкуАвтозаполненияExtendedTooltip" id="78"/>
 							<Events>
@@ -222,6 +226,7 @@
 								<CheckBoxField name="ФлажокАвтосохранение" id="37">
 									<DataPath>ФлажокАвтосохранение</DataPath>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ФлажокАвтосохранениеКонтекстноеМеню" id="38"/>
 									<ExtendedTooltip name="ФлажокАвтосохранениеExtendedTooltip" id="80"/>
 									<Events>
@@ -257,6 +262,7 @@
 						<CheckBoxField name="ПроверятьСоотношенияПриПечатиИВыгрузки" id="42">
 							<DataPath>ПроверятьСоотношенияПриПечатиИВыгрузки</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПроверятьСоотношенияПриПечатиИВыгрузкиКонтекстноеМеню" id="43"/>
 							<ExtendedTooltip name="ПроверятьСоотношенияПриПечатиИВыгрузкиExtendedTooltip" id="83"/>
 							<Events>
@@ -272,6 +278,7 @@
 									<v8:content>Флажок регулирует автоматическое формирование показателя выгрузки ВарФОтч в зависимости от значений вида документа (первичный/корректирующий) и номера корректировки.</v8:content>
 								</v8:item>
 							</ToolTip>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтключитьАвтоматическоеУправлениеВариантамиКонтекстноеМеню" id="32"/>
 							<ExtendedTooltip name="ОтключитьАвтоматическоеУправлениеВариантамиExtendedTooltip" id="84"/>
 							<Events>
@@ -300,7 +307,7 @@
 							<SkipOnInput>false</SkipOnInput>
 							<Width>60</Width>
 							<HeightInTableRows>10</HeightInTableRows>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -402,7 +409,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>18</Width>
 									<ContextMenu name="ДеревоПредставлениеКонтекстноеМеню" id="8"/>
 									<ExtendedTooltip name="ДеревоПредставлениеExtendedTooltip" id="90"/>
@@ -416,7 +422,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ДеревоПоказатьСтраницуКонтекстноеМеню" id="12"/>
 									<ExtendedTooltip name="ДеревоПоказатьСтраницуExtendedTooltip" id="91"/>
 								</CheckBoxField>

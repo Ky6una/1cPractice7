@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -9,7 +9,6 @@
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>None</CommandBarLocation>
 	<ConversationsRepresentation>DontShow</ConversationsRepresentation>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
@@ -32,7 +31,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаПоказыватьРасширеннаяПодсказка" id="2"/>
 			<ChildItems>
@@ -43,6 +42,7 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОстаткиКонтекстноеМеню" id="4"/>
 					<ExtendedTooltip name="ОстаткиРасширеннаяПодсказка" id="5"/>
 				</CheckBoxField>
@@ -53,6 +53,7 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЦеныКонтекстноеМеню" id="7"/>
 					<ExtendedTooltip name="ЦеныРасширеннаяПодсказка" id="8"/>
 				</CheckBoxField>
@@ -83,6 +84,7 @@
 				<CheckBoxField name="ПоказыватьМинимальныеЦены" id="128">
 					<DataPath>ПоказыватьМинимальныеЦены</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьМинимальныеЦеныКонтекстноеМеню" id="129"/>
 					<ExtendedTooltip name="ПоказыватьМинимальныеЦеныРасширеннаяПодсказка" id="130"/>
 				</CheckBoxField>
@@ -177,7 +179,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаОтображениеЦеныРасширеннаяПодсказка" id="82"/>
 			<ChildItems>
@@ -235,6 +237,7 @@
 					</Title>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЦенаВсегдаНаДатуДокументаКонтекстноеМеню" id="146"/>
 					<ExtendedTooltip name="ЦенаВсегдаНаДатуДокументаРасширеннаяПодсказка" id="147">
 						<Title formatted="true">
@@ -282,7 +285,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаПоискПоШтрихКодуРасширеннаяПодсказка" id="87"/>
 			<ChildItems>
@@ -352,7 +355,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаПоискРасширеннаяПодсказка" id="95"/>
 			<ChildItems>
@@ -499,7 +502,7 @@
 									<TitleFont ref="style:NormalTextFont" height="11" kind="StyleItem"/>
 									<Group>Vertical</Group>
 									<Behavior>Usual</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<ExtendedTooltip name="ГруппаДополнительныеОбластиПоискаРасширеннаяПодсказка" id="111">
 										<Title formatted="false">
 											<v8:item>
@@ -513,6 +516,7 @@
 											<DataPath>ПоискВШтрихКодах</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПоискВШтрихКодахКонтекстноеМеню" id="116"/>
 											<ExtendedTooltip name="ПоискВШтрихКодахРасширеннаяПодсказка" id="117">
 												<Title formatted="false">
@@ -526,18 +530,21 @@
 										<CheckBoxField name="ПоискВХарактеристиках" id="118">
 											<DataPath>ПоискВХарактеристиках</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПоискВХарактеристикахКонтекстноеМеню" id="119"/>
 											<ExtendedTooltip name="ПоискВХарактеристикахРасширеннаяПодсказка" id="120"/>
 										</CheckBoxField>
 										<CheckBoxField name="ПоискВДопСведениях" id="125">
 											<DataPath>ПоискВДопСведениях</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПоискВДопСведенияхКонтекстноеМеню" id="126"/>
 											<ExtendedTooltip name="ПоискВДопСведенияхРасширеннаяПодсказка" id="127"/>
 										</CheckBoxField>
 										<CheckBoxField name="ПоискВДопРеквизитахИСведениях" id="112">
 											<DataPath>ПоискВДопРеквизитахИСведениях</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПоискВДопРеквизитахИСведенияхКонтекстноеМеню" id="113"/>
 											<ExtendedTooltip name="ПоискВДопРеквизитахИСведенияхРасширеннаяПодсказка" id="114"/>
 										</CheckBoxField>
@@ -565,7 +572,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаЗапрашиватьРасширеннаяПодсказка" id="22"/>
 			<ChildItems>
@@ -599,6 +606,7 @@
 					<DataPath>ЗаполнятьКолонкуРезерв</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЗаполнятьКолонкуРезервКонтекстноеМеню" id="160"/>
 					<ExtendedTooltip name="ЗаполнятьКолонкуРезервРасширеннаяПодсказка" id="161">
 						<Title formatted="false">
@@ -750,12 +758,14 @@
 				<CheckBoxField name="БыстрыеТовары" id="37">
 					<DataPath>БыстрыеТовары</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="БыстрыеТоварыКонтекстноеМеню" id="38"/>
 					<ExtendedTooltip name="БыстрыеТоварыРасширеннаяПодсказка" id="39"/>
 				</CheckBoxField>
 				<CheckBoxField name="СравниватьНоменклатуруПоСвойствам" id="34">
 					<DataPath>СравниватьНоменклатуруПоСвойствам</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="СравниватьНоменклатуруПоСвойствамКонтекстноеМеню" id="35"/>
 					<ExtendedTooltip name="СравниватьНоменклатуруПоСвойствамРасширеннаяПодсказка" id="36"/>
 				</CheckBoxField>

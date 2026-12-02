@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -292,7 +292,7 @@
 									<ExtendedTooltip name="СтраницаОтчетКомиссионераГруппаСписокРасширеннаяПодсказка" id="478"/>
 									<ChildItems>
 										<Table name="СписокОтчетКомиссионера" id="174">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<DataPath>СписокОтчетКомиссионера</DataPath>
 											<RowPictureDataPath>СписокОтчетКомиссионера.DefaultPicture</RowPictureDataPath>
 											<Title>
@@ -1212,7 +1212,7 @@
 									<ExtendedTooltip name="СтраницаПередачаНаКомиссиюГруппаСписокРасширеннаяПодсказка" id="549"/>
 									<ChildItems>
 										<Table name="СписокПередачаНаКомиссию" id="155">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>СписокПередачаНаКомиссию</DataPath>
 											<RowPictureDataPath>СписокПередачаНаКомиссию.DefaultPicture</RowPictureDataPath>
@@ -1863,7 +1863,7 @@
 									<ExtendedTooltip name="СтраницаПереоценкаУКомиссионераГруппаСписокРасширеннаяПодсказка" id="407"/>
 									<ChildItems>
 										<Table name="СписокПереоценкаУКомиссионера" id="187">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<DataPath>СписокПереоценкаУКомиссионера</DataPath>
 											<RowPictureDataPath>СписокПереоценкаУКомиссионера.DefaultPicture</RowPictureDataPath>
 											<Title>
@@ -2519,7 +2519,7 @@
 									<ExtendedTooltip name="СтраницаСписаниеУКомиссионераГруппаСписокРасширеннаяПодсказка" id="358"/>
 									<ChildItems>
 										<Table name="СписокСписаниеУКомиссионера" id="200">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<DataPath>СписокСписаниеУКомиссионера</DataPath>
 											<RowPictureDataPath>СписокСписаниеУКомиссионера.DefaultPicture</RowPictureDataPath>
 											<Title>
@@ -3234,7 +3234,7 @@
 									<ExtendedTooltip name="СтраницаВозвратОтКомиссионераГруппаСписокРасширеннаяПодсказка" id="910"/>
 									<ChildItems>
 										<Table name="СписокВозвратОтКомиссионера" id="992">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>СписокВозвратОтКомиссионера</DataPath>
 											<RowPictureDataPath>СписокВозвратОтКомиссионера.DefaultPicture</RowPictureDataPath>
@@ -3966,7 +3966,7 @@
 									<ExtendedTooltip name="СтраницаВыкупКомиссионеромГруппаСписокРасширеннаяПодсказка" id="1388"/>
 									<ChildItems>
 										<Table name="СписокВыкупКомиссионером" id="1476">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<DataPath>СписокВыкупКомиссионером</DataPath>
 											<RowPictureDataPath>СписокВыкупКомиссионером.DefaultPicture</RowPictureDataPath>
 											<Title>
@@ -4825,7 +4825,7 @@
 									<ExtendedTooltip name="СтраницаВозвратВыкупленногоОтКомиссионераГруппаСписокРасширеннаяПодсказка" id="1723"/>
 									<ChildItems>
 										<Table name="СписокВозвратВыкупленногоОтКомиссионера" id="1724">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>СписокВозвратВыкупленногоОтКомиссионера</DataPath>
 											<RowPictureDataPath>СписокВозвратВыкупленногоОтКомиссионера.DefaultPicture</RowPictureDataPath>
@@ -6432,7 +6432,7 @@
 											<Representation>List</Representation>
 											<CommandBarLocation>None</CommandBarLocation>
 											<DefaultItem>true</DefaultItem>
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<InitialTreeView>ExpandTopLevel</InitialTreeView>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>Список</DataPath>

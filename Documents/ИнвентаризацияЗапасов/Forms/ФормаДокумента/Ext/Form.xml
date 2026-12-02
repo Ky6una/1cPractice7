@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -145,7 +145,6 @@
 						<InputField name="СтруктурнаяЕдиница" id="1">
 							<DataPath>Объект.СтруктурнаяЕдиница</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
 							<Wrap>false</Wrap>
@@ -160,7 +159,6 @@
 							<DataPath>Объект.Ячейка</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>25</MaxWidth>
 							<Wrap>false</Wrap>
@@ -952,6 +950,7 @@
 										<xr:Ref>CommonPicture.ВнешняяКомпонентаДоступна</xr:Ref>
 										<xr:LoadTransparent>false</xr:LoadTransparent>
 									</HeaderPicture>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗапасыПометкаКонтекстноеМеню" id="339"/>
 									<ExtendedTooltip name="ЗапасыПометкаРасширеннаяПодсказка" id="340"/>
 								</CheckBoxField>
@@ -959,7 +958,6 @@
 									<DataPath>Объект.Запасы.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>4</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -970,7 +968,6 @@
 									<DataPath>Объект.Запасы.Номенклатура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ЗапасыНоменклатураКонтекстноеМеню" id="13"/>
@@ -983,7 +980,6 @@
 								<InputField name="ЗапасыХарактеристика" id="14">
 									<DataPath>Объект.Запасы.Характеристика</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<Wrap>false</Wrap>
 									<CreateButton>false</CreateButton>
@@ -993,7 +989,6 @@
 								<InputField name="ЗапасыПартия" id="16">
 									<DataPath>Объект.Запасы.Партия</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ЗапасыПартияКонтекстноеМеню" id="17"/>
@@ -1014,7 +1009,6 @@
 											<DataPath>Объект.Запасы.СтатусыСерийНоменклатуры</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>1</Width>
 											<ValuesPicture>
 												<xr:Ref>CommonPicture.СтатусыСерийНоменклатуры</xr:Ref>
@@ -1027,7 +1021,6 @@
 											<DataPath>Объект.Запасы.СерииНоменклатуры</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
@@ -1043,7 +1036,6 @@
 									<DataPath>Объект.Запасы.Отклонение</DataPath>
 									<Enabled>false</Enabled>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<TextEdit>false</TextEdit>
 									<ContextMenu name="ЗапасыОтклонениеКонтекстноеМеню" id="70"/>
@@ -1053,7 +1045,6 @@
 									<DataPath>Объект.Запасы.Излишки</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗапасыИзлишкиКонтекстноеМеню" id="322"/>
 									<ExtendedTooltip name="ЗапасыИзлишкиРасширеннаяПодсказка" id="323"/>
 								</InputField>
@@ -1061,7 +1052,7 @@
 									<DataPath>Объект.Запасы.ИзлишкиСоответствуетОтбору</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗапасыИзлишкиСоответствуетОтборуКонтекстноеМеню" id="328"/>
 									<ExtendedTooltip name="ЗапасыИзлишкиСоответствуетОтборуРасширеннаяПодсказка" id="329"/>
 								</CheckBoxField>
@@ -1069,7 +1060,6 @@
 									<DataPath>Объект.Запасы.Недостача</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗапасыНедосдачаКонтекстноеМеню" id="325"/>
 									<ExtendedTooltip name="ЗапасыНедосдачаРасширеннаяПодсказка" id="326"/>
 								</InputField>
@@ -1077,7 +1067,7 @@
 									<DataPath>Объект.Запасы.НедостачаСоответствуетОтбору</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗапасыНедостачаСоответствуетОтборуКонтекстноеМеню" id="459"/>
 									<ExtendedTooltip name="ЗапасыНедостачаСоответствуетОтборуРасширеннаяПодсказка" id="460"/>
 								</CheckBoxField>
@@ -1085,14 +1075,13 @@
 									<DataPath>Объект.Запасы.ОтклонениеСоответствуетОтбору</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗапасыОтклонениеСоответствуетОтборуКонтекстноеМеню" id="462"/>
 									<ExtendedTooltip name="ЗапасыОтклонениеСоответствуетОтборуРасширеннаяПодсказка" id="463"/>
 								</CheckBoxField>
 								<InputField name="ЗапасыКоличество" id="18">
 									<DataPath>Объект.Запасы.Количество</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1106,7 +1095,6 @@
 									<DataPath>Объект.Запасы.КоличествоУчет</DataPath>
 									<Enabled>false</Enabled>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>13</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1116,7 +1104,6 @@
 								<InputField name="ЗапасыЕдиницаИзмерения" id="22">
 									<DataPath>Объект.Запасы.ЕдиницаИзмерения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>6</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1135,7 +1122,6 @@
 								<InputField name="ЗапасыЦена" id="24">
 									<DataPath>Объект.Запасы.Цена</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1148,7 +1134,6 @@
 								<InputField name="ЗапасыСумма" id="26">
 									<DataPath>Объект.Запасы.Сумма</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1162,7 +1147,6 @@
 									<DataPath>Объект.Запасы.СуммаУчет</DataPath>
 									<Enabled>false</Enabled>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>11</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1215,7 +1199,6 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>50</MaxWidth>
 					<MultiLine>true</MultiLine>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
@@ -70,7 +70,6 @@
 							</Title>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ListChoiceMode>true</ListChoiceMode>
 							<ChoiceList>
 								<xr:Item>
@@ -273,6 +272,7 @@
 										<CheckBoxField name="Весовой" id="223">
 											<DataPath>Объект.Весовой</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ВесовойКонтекстноеМеню" id="224"/>
 											<ExtendedTooltip name="ВесовойРасширеннаяПодсказка" id="225"/>
 											<Events>
@@ -296,6 +296,7 @@
 												</v8:item>
 											</ToolTip>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ЗапретитьВводДробногоКоличестваКонтекстноеМеню" id="375"/>
 											<ExtendedTooltip name="ЗапретитьВводДробногоКоличестваРасширеннаяПодсказка" id="376"/>
 											<Events>
@@ -342,7 +343,7 @@
 			<HorizontalStretch>false</HorizontalStretch>
 			<Group>Horizontal</Group>
 			<Behavior>Usual</Behavior>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ГруппаСвойстваНоменклатурыХарактеристикиРасширеннаяПодсказка" id="38"/>
@@ -357,7 +358,7 @@
 					<Group>Vertical</Group>
 					<Behavior>Usual</Behavior>
 					<Collapsed>true</Collapsed>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<ShowLeftMargin>false</ShowLeftMargin>
 					<United>false</United>
 					<ExtendedTooltip name="ГруппаСвойстваРасширеннаяПодсказка" id="212"/>
@@ -417,7 +418,7 @@
 							<MaxWidth>40</MaxWidth>
 							<RowSelectionMode>Row</RowSelectionMode>
 							<HorizontalScrollBar>DontUse</HorizontalScrollBar>
-							<VerticalLinesBWA>false</VerticalLinesBWA>
+							<VerticalLines>false</VerticalLines>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -516,7 +517,6 @@
 									</Title>
 									<TitleFont ref="style:NormalTextFont" kind="StyleItem"/>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СвойстваНоменклатурыЗаголовокКонтекстноеМеню" id="88"/>
 									<ExtendedTooltip name="СвойстваНоменклатурыЗаголовокРасширеннаяПодсказка" id="89"/>
 								</InputField>
@@ -524,7 +524,6 @@
 									<DataPath>СвойстваНоменклатуры.ТипЗначения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СвойстваНоменклатурыТипЗначенияКонтекстноеМеню" id="91"/>
 									<ExtendedTooltip name="СвойстваНоменклатурыТипЗначенияРасширеннаяПодсказка" id="92"/>
 								</InputField>
@@ -542,7 +541,7 @@
 					<Group>Vertical</Group>
 					<Behavior>Usual</Behavior>
 					<Collapsed>true</Collapsed>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<ShowLeftMargin>false</ShowLeftMargin>
 					<United>false</United>
 					<ExtendedTooltip name="ГруппаХарактеристикиРасширеннаяПодсказка" id="214"/>
@@ -600,7 +599,7 @@
 							<MaxWidth>40</MaxWidth>
 							<RowSelectionMode>Row</RowSelectionMode>
 							<HorizontalScrollBar>DontUse</HorizontalScrollBar>
-							<VerticalLinesBWA>false</VerticalLinesBWA>
+							<VerticalLines>false</VerticalLines>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -701,7 +700,6 @@
 									</Title>
 									<TitleFont ref="style:NormalTextFont" kind="StyleItem"/>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СвойстваХарактеристикиЗаголовокКонтекстноеМеню" id="114"/>
 									<ExtendedTooltip name="СвойстваХарактеристикиЗаголовокРасширеннаяПодсказка" id="115"/>
 								</InputField>
@@ -709,7 +707,6 @@
 									<DataPath>СвойстваХарактеристики.ТипЗначения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СвойстваХарактеристикиТипЗначенияКонтекстноеМеню" id="117"/>
 									<ExtendedTooltip name="СвойстваХарактеристикиТипЗначенияРасширеннаяПодсказка" id="118"/>
 								</InputField>
@@ -723,7 +720,7 @@
 									</ToolTip>
 									<ToolTipRepresentation>Balloon</ToolTipRepresentation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="СвойстваХарактеристикиСортироватьКонтекстноеМеню" id="229"/>
 									<ExtendedTooltip name="СвойстваХарактеристикиСортироватьРасширеннаяПодсказка" id="230">
 										<Title formatted="false">
@@ -750,7 +747,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаУчетнаяИнформацияРасширеннаяПодсказка" id="275"/>
 			<ChildItems>
@@ -901,7 +898,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаАкцизыРасширеннаяПодсказка" id="395"/>
 			<ChildItems>
@@ -915,6 +912,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПодакцизныйТоварКонтекстноеМеню" id="364"/>
 					<ExtendedTooltip name="ПодакцизныйТоварРасширеннаяПодсказка" id="365">
 						<Title formatted="false">
@@ -1034,7 +1032,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаЗакупкаПроизводствоРасширеннаяПодсказка" id="292"/>
 			<ChildItems>
@@ -1145,7 +1143,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаАлкогольнаяПродукцияРасширеннаяПодсказка" id="163"/>
 			<ChildItems>
@@ -1200,6 +1198,7 @@
 				<CheckBoxField name="ПродаетсяВРозлив" id="383">
 					<DataPath>Объект.ПродаетсяВРозлив</DataPath>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПродаетсяВРозливКонтекстноеМеню" id="384"/>
 					<ExtendedTooltip name="ПродаетсяВРозливРасширеннаяПодсказка" id="385">
 						<Title formatted="false">
@@ -1225,7 +1224,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаМаркировкаРасширеннаяПодсказка" id="321"/>
 			<ChildItems>
@@ -1375,7 +1374,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ExtendedTooltip name="ГруппаПродукцияИСРасширеннаяПодсказка" id="359"/>
 			<ChildItems>
 				<InputField name="ВидПродукцииИС" id="360">
@@ -1401,7 +1400,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаВЕТИСРасширеннаяПодсказка" id="234"/>
 			<ChildItems>
@@ -1421,6 +1420,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПодконтрольнаяПродукцияВЕТИСКонтекстноеМеню" id="257"/>
 					<ExtendedTooltip name="ПодконтрольнаяПродукцияВЕТИСРасширеннаяПодсказка" id="258"/>
 					<Events>
@@ -1451,6 +1451,7 @@
 						<CheckBoxField name="АвтоматическиГенерироватьПартии" id="250">
 							<DataPath>Объект.АвтоматическиГенерироватьПартии</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="АвтоматическиГенерироватьПартииКонтекстноеМеню" id="251"/>
 							<ExtendedTooltip name="АвтоматическиГенерироватьПартииРасширеннаяПодсказка" id="252"/>
 							<Events>
@@ -1466,6 +1467,7 @@
 								</v8:item>
 							</Title>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьИдентификаторПартииВЕТИСПартииКонтекстноеМеню" id="242"/>
 							<ExtendedTooltip name="ИспользоватьИдентификаторПартииВЕТИСПартииРасширеннаяПодсказка" id="243"/>
 							<Events>
@@ -1481,6 +1483,7 @@
 								</v8:item>
 							</Title>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьПроизводителяВЕТИСПартииКонтекстноеМеню" id="236"/>
 							<ExtendedTooltip name="ИспользоватьПроизводителяВЕТИСПартииРасширеннаяПодсказка" id="237"/>
 							<Events>
@@ -1496,6 +1499,7 @@
 								</v8:item>
 							</Title>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьЗаписьСкладскогоЖурналаВЕТИСПартииКонтекстноеМеню" id="239"/>
 							<ExtendedTooltip name="ИспользоватьЗаписьСкладскогоЖурналаВЕТИСПартииРасширеннаяПодсказка" id="240"/>
 							<Events>
@@ -1533,6 +1537,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИспользоватьСрокГодностиПартииКонтекстноеМеню" id="248"/>
 									<ExtendedTooltip name="ИспользоватьСрокГодностиПартииРасширеннаяПодсказка" id="249"/>
 									<Events>
@@ -1560,6 +1565,7 @@
 								<CheckBoxField name="ИспользоватьДатуПроизводстваПартии" id="244">
 									<DataPath>Объект.ИспользоватьДатуПроизводстваПартии</DataPath>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИспользоватьДатуПроизводстваПартииКонтекстноеМеню" id="245"/>
 									<ExtendedTooltip name="ИспользоватьДатуПроизводстваПартииРасширеннаяПодсказка" id="246"/>
 									<Events>
@@ -1582,7 +1588,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаХранениеРасширеннаяПодсказка" id="297"/>
 			<ChildItems>
@@ -1661,7 +1667,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаПрайсЛистРасширеннаяПодсказка" id="305"/>
 			<ChildItems>
@@ -1700,7 +1706,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="ГруппаСчетовУчетаРасширеннаяПодсказка" id="310"/>
 			<ChildItems>

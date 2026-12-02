@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -547,6 +547,7 @@
 		<CheckBoxField name="ФлагБлокировкиДокумента" id="369">
 			<DataPath>ФлагБлокировкиДокумента</DataPath>
 			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ФлагБлокировкиДокументаКонтекстноеМеню" id="370"/>
 			<ExtendedTooltip name="ФлагБлокировкиДокументаРасширеннаяПодсказка" id="371"/>
 			<Events>
@@ -637,7 +638,6 @@
 				<LabelField name="ДосрочноеНазначениеПенсииНомерСтроки" id="413">
 					<DataPath>Объект.ДосрочноеНазначениеПенсии.LineNumber</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>1</Width>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ДосрочноеНазначениеПенсииНомерСтрокиКонтекстноеМеню" id="414"/>
@@ -646,35 +646,30 @@
 				<InputField name="ДосрочноеНазначениеПенсииПодразделение" id="416">
 					<DataPath>Объект.ДосрочноеНазначениеПенсии.Подразделение</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДосрочноеНазначениеПенсииПодразделениеКонтекстноеМеню" id="417"/>
 					<ExtendedTooltip name="ДосрочноеНазначениеПенсииПодразделениеРасширеннаяПодсказка" id="418"/>
 				</InputField>
 				<InputField name="ДосрочноеНазначениеПенсииДолжность" id="419">
 					<DataPath>Объект.ДосрочноеНазначениеПенсии.Должность</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДосрочноеНазначениеПенсииДолжностьКонтекстноеМеню" id="420"/>
 					<ExtendedTooltip name="ДосрочноеНазначениеПенсииДолжностьРасширеннаяПодсказка" id="421"/>
 				</InputField>
 				<InputField name="ДосрочноеНазначениеПенсииКоличествоРабочихМест" id="422">
 					<DataPath>Объект.ДосрочноеНазначениеПенсии.КоличествоРабочихМест</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДосрочноеНазначениеПенсииКоличествоРабочихМестКонтекстноеМеню" id="423"/>
 					<ExtendedTooltip name="ДосрочноеНазначениеПенсииКоличествоРабочихМестРасширеннаяПодсказка" id="424"/>
 				</InputField>
 				<InputField name="ДосрочноеНазначениеПенсииКоличествоРаботающих" id="425">
 					<DataPath>Объект.ДосрочноеНазначениеПенсии.КоличествоРаботающих</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДосрочноеНазначениеПенсииКоличествоРаботающихКонтекстноеМеню" id="426"/>
 					<ExtendedTooltip name="ДосрочноеНазначениеПенсииКоличествоРаботающихРасширеннаяПодсказка" id="427"/>
 				</InputField>
 				<InputField name="ДосрочноеНазначениеПенсииХарактерВыполняемыхРабот" id="428">
 					<DataPath>Объект.ДосрочноеНазначениеПенсии.ХарактерВыполняемыхРабот</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>27</Width>
 					<ContextMenu name="ДосрочноеНазначениеПенсииХарактерВыполняемыхРаботКонтекстноеМеню" id="429"/>
 					<ExtendedTooltip name="ДосрочноеНазначениеПенсииХарактерВыполняемыхРаботРасширеннаяПодсказка" id="430"/>
@@ -682,7 +677,6 @@
 				<InputField name="ДосрочноеНазначениеПенсииПервичныеДокументы" id="431">
 					<DataPath>Объект.ДосрочноеНазначениеПенсии.ПервичныеДокументы</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>25</Width>
 					<ContextMenu name="ДосрочноеНазначениеПенсииПервичныеДокументыКонтекстноеМеню" id="432"/>
 					<ExtendedTooltip name="ДосрочноеНазначениеПенсииПервичныеДокументыРасширеннаяПодсказка" id="433"/>
@@ -690,7 +684,6 @@
 				<InputField name="ДосрочноеНазначениеПенсииОсобыеУсловияТруда" id="483">
 					<DataPath>Объект.ДосрочноеНазначениеПенсии.ОсобыеУсловияТруда</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ChoiceParameterLinks>
 						<xr:Link>
 							<xr:Name>Отбор.ОтчетныйПериод</xr:Name>
@@ -704,7 +697,6 @@
 				<InputField name="ДосрочноеНазначениеПенсииОснованиеДосрочногоНазначенияПенсии" id="486">
 					<DataPath>Объект.ДосрочноеНазначениеПенсии.ОснованиеДосрочногоНазначенияПенсии</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ChoiceParameterLinks>
 						<xr:Link>
 							<xr:Name>Отбор.ОтчетныйПериод</xr:Name>
@@ -718,7 +710,6 @@
 				<InputField name="ДосрочноеНазначениеПенсииКодПозицииСписка" id="437">
 					<DataPath>Объект.ДосрочноеНазначениеПенсии.КодПозицииСписка</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДосрочноеНазначениеПенсииКодПозицииСпискаКонтекстноеМеню" id="438"/>
 					<ExtendedTooltip name="ДосрочноеНазначениеПенсииКодПозицииСпискаРасширеннаяПодсказка" id="439"/>
 				</InputField>
@@ -787,7 +778,6 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Height>1</Height>
 					<VerticalStretch>false</VerticalStretch>
 					<MultiLine>false</MultiLine>
@@ -799,7 +789,6 @@
 				<InputField name="Ответственный" id="180">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="181"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="225"/>
 				</InputField>

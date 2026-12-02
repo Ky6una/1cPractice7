@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Width>69</Width>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
@@ -328,8 +328,8 @@
 									<Representation>Tree</Representation>
 									<ReadOnly>true</ReadOnly>
 									<Header>false</Header>
-									<HorizontalLinesBWA>false</HorizontalLinesBWA>
-									<VerticalLinesBWA>false</VerticalLinesBWA>
+									<HorizontalLines>false</HorizontalLines>
+									<VerticalLines>false</VerticalLines>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
 									<InitialTreeView>ExpandAllLevels</InitialTreeView>
 									<EnableStartDrag>true</EnableStartDrag>
@@ -388,7 +388,6 @@
 										<InputField name="СодержимоеТранспортныхСообщенийТип" id="30">
 											<DataPath>СодержимоеТранспортныхСообщений.Тип</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СодержимоеТранспортныхСообщенийТипКонтекстноеМеню" id="31"/>
 											<ExtendedTooltip name="СодержимоеТранспортныхСообщенийТипExtendedTooltip" id="137"/>
 										</InputField>
@@ -396,7 +395,6 @@
 											<DataPath>СодержимоеТранспортныхСообщений.Имя</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СодержимоеТранспортныхСообщенийИмяКонтекстноеМеню" id="33"/>
 											<ExtendedTooltip name="СодержимоеТранспортныхСообщенийИмяExtendedTooltip" id="138"/>
 										</InputField>
@@ -404,7 +402,6 @@
 											<DataPath>СодержимоеТранспортныхСообщений.СообщениеВладелец</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СодержимоеТранспортныхСообщенийСообщениеВладелецКонтекстноеМеню" id="35"/>
 											<ExtendedTooltip name="СодержимоеТранспортныхСообщенийСообщениеВладелецExtendedTooltip" id="139"/>
 										</InputField>
@@ -412,7 +409,6 @@
 											<DataPath>СодержимоеТранспортныхСообщений.ЭЦПСертификат</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СодержимоеТранспортныхСообщенийЭЦПСертификатКонтекстноеМеню" id="37"/>
 											<ExtendedTooltip name="СодержимоеТранспортныхСообщенийЭЦПСертификатExtendedTooltip" id="140"/>
 										</InputField>
@@ -420,7 +416,6 @@
 											<DataPath>СодержимоеТранспортныхСообщений.ЭЦПЭтоПодписьАбонента</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СодержимоеТранспортныхСообщенийЭЦПЭтоПодписьАбонентаКонтекстноеМеню" id="39"/>
 											<ExtendedTooltip name="СодержимоеТранспортныхСообщенийЭЦПЭтоПодписьАбонентаExtendedTooltip" id="141"/>
 										</InputField>
@@ -428,7 +423,6 @@
 											<DataPath>СодержимоеТранспортныхСообщений.ЭЦПСтатусПроверки</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СодержимоеТранспортныхСообщенийЭЦПСтатусПроверкиКонтекстноеМеню" id="41"/>
 											<ExtendedTooltip name="СодержимоеТранспортныхСообщенийЭЦПСтатусПроверкиExtendedTooltip" id="142"/>
 										</InputField>
@@ -436,7 +430,6 @@
 											<DataPath>СодержимоеТранспортныхСообщений.ТипФайлаОтчетности</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СодержимоеТранспортныхСообщенийТипФайлаОтчетностиКонтекстноеМеню" id="43"/>
 											<ExtendedTooltip name="СодержимоеТранспортныхСообщенийТипФайлаОтчетностиExtendedTooltip" id="143"/>
 										</InputField>
@@ -552,7 +545,7 @@
 									<ReadOnly>true</ReadOnly>
 									<ChangeRowSet>false</ChangeRowSet>
 									<ChangeRowOrder>false</ChangeRowOrder>
-									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
 									<EnableStartDrag>true</EnableStartDrag>
 									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>СодержимоеТранспортныхКонтейнеров</DataPath>

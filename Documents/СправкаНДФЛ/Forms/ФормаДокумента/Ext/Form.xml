@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -88,7 +88,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<SpinButton>true</SpinButton>
@@ -107,7 +106,6 @@
 										<InputField name="Организация" id="807">
 											<DataPath>Объект.Организация</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОрганизацияКонтекстноеМеню" id="808"/>
 											<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="878"/>
 											<Events>
@@ -230,7 +228,6 @@
 										<InputField name="Дата" id="818">
 											<DataPath>Объект.Date</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<EditFormat>
 												<v8:item>
@@ -247,7 +244,6 @@
 										<InputField name="Номер" id="820">
 											<DataPath>Объект.Number</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НомерКонтекстноеМеню" id="821"/>
 											<ExtendedTooltip name="НомерExtendedTooltip" id="890"/>
@@ -400,7 +396,6 @@
 												<InputField name="СведенияОДоходахПоСтавке13МесяцНалоговогоПериода" id="770">
 													<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ListChoiceMode>true</ListChoiceMode>
@@ -434,7 +429,6 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>6</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<OpenButton>false</OpenButton>
@@ -454,7 +448,6 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>17</Width>
 															<ContextMenu name="СведенияОДоходахПоСтавке13СуммаДоходаКонтекстноеМеню" id="775"/>
 															<ExtendedTooltip name="СведенияОДоходахПоСтавке13СуммаДоходаРасширеннаяПодсказка" id="934"/>
@@ -486,7 +479,6 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>6</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ClearButton>false</ClearButton>
@@ -506,7 +498,6 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<ContextMenu name="СведенияОДоходахПоСтавке13СуммаВычетаКонтекстноеМеню" id="779"/>
 															<ExtendedTooltip name="СведенияОДоходахПоСтавке13СуммаВычетаРасширеннаяПодсказка" id="936"/>
@@ -598,7 +589,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -614,7 +604,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СведенияОВычетахСуммаВычетаКонтекстноеМеню" id="785"/>
 													<ExtendedTooltip name="СведенияОВычетахСуммаВычетаExtendedTooltip" id="940"/>
 													<Events>
@@ -695,7 +684,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>12</Width>
 															<ContextMenu name="УведомленияНОоПравеНаВычетыГруппаВычетаКонтекстноеМеню" id="1456"/>
 															<ExtendedTooltip name="УведомленияНОоПравеНаВычетыГруппаВычетаРасширеннаяПодсказка" id="1457"/>
@@ -703,21 +691,18 @@
 														<InputField name="УведомленияНОоПравеНаВычетыДатаУведомления" id="1446">
 															<DataPath>Объект.УведомленияНОоПравеНаВычеты.ДатаУведомления</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="УведомленияНОоПравеНаВычетыДатаУведомленияКонтекстноеМеню" id="1447"/>
 															<ExtendedTooltip name="УведомленияНОоПравеНаВычетыДатаУведомленияРасширеннаяПодсказка" id="1448"/>
 														</InputField>
 														<InputField name="УведомленияНОоПравеНаВычетыНомерУведомления" id="1449">
 															<DataPath>Объект.УведомленияНОоПравеНаВычеты.НомерУведомления</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="УведомленияНОоПравеНаВычетыНомерУведомленияКонтекстноеМеню" id="1450"/>
 															<ExtendedTooltip name="УведомленияНОоПравеНаВычетыНомерУведомленияРасширеннаяПодсказка" id="1451"/>
 														</InputField>
 														<InputField name="УведомленияНОоПравеНаВычетыКодНалоговогоОрганаУведомления" id="1452">
 															<DataPath>Объект.УведомленияНОоПравеНаВычеты.КодНалоговогоОрганаУведомления</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="УведомленияНОоПравеНаВычетыКодНалоговогоОрганаУведомленияКонтекстноеМеню" id="1453"/>
 															<ExtendedTooltip name="УведомленияНОоПравеНаВычетыКодНалоговогоОрганаУведомленияРасширеннаяПодсказка" id="1454"/>
 														</InputField>
@@ -1026,7 +1011,6 @@
 										<InputField name="СведенияОДоходахПоСтавке30МесяцНалоговогоПериода" id="1159">
 											<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ListChoiceMode>true</ListChoiceMode>
@@ -1066,7 +1050,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -1086,7 +1069,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>17</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке30СуммаДоходаКонтекстноеМеню" id="1168"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке30СуммаДоходаРасширеннаяПодсказка" id="1169"/>
@@ -1124,7 +1106,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ClearButton>false</ClearButton>
@@ -1144,7 +1125,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке30СуммаВычетаКонтекстноеМеню" id="1176"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке30СуммаВычетаРасширеннаяПодсказка" id="1177"/>
@@ -1450,7 +1430,6 @@
 										<InputField name="СведенияОДоходахПоСтавке35МесяцНалоговогоПериода" id="1193">
 											<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ListChoiceMode>true</ListChoiceMode>
@@ -1490,7 +1469,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -1518,7 +1496,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>17</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке35СуммаДоходаКонтекстноеМеню" id="1202"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке35СуммаДоходаРасширеннаяПодсказка" id="1203"/>
@@ -1556,7 +1533,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ClearButton>false</ClearButton>
@@ -1576,7 +1552,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке35СуммаВычетаКонтекстноеМеню" id="1210"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке35СуммаВычетаРасширеннаяПодсказка" id="1211"/>
@@ -1888,7 +1863,6 @@
 												<InputField name="СведенияОДоходахПоСтавке15МесяцНалоговогоПериода" id="1227">
 													<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ListChoiceMode>true</ListChoiceMode>
@@ -1928,7 +1902,6 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>6</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<OpenButton>false</OpenButton>
@@ -1948,7 +1921,6 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>17</Width>
 															<ContextMenu name="СведенияОДоходахПоСтавке15СуммаДоходаКонтекстноеМеню" id="1236"/>
 															<ExtendedTooltip name="СведенияОДоходахПоСтавке15СуммаДоходаРасширеннаяПодсказка" id="1237"/>
@@ -1986,7 +1958,6 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>6</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ClearButton>false</ClearButton>
@@ -2006,7 +1977,6 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<ContextMenu name="СведенияОДоходахПоСтавке15СуммаВычетаКонтекстноеМеню" id="1244"/>
 															<ExtendedTooltip name="СведенияОДоходахПоСтавке15СуммаВычетаРасширеннаяПодсказка" id="1245"/>
@@ -2098,7 +2068,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -2114,7 +2083,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СведенияОВычетахПоСтавке15СуммаВычетаКонтекстноеМеню" id="2055"/>
 													<ExtendedTooltip name="СведенияОВычетахПоСтавке15СуммаВычетаРасширеннаяПодсказка" id="2056"/>
 													<Events>
@@ -2430,7 +2398,6 @@
 										<InputField name="СведенияОДоходахПоСтавке09МесяцНалоговогоПериода" id="1261">
 											<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ListChoiceMode>true</ListChoiceMode>
@@ -2470,7 +2437,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -2490,7 +2456,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>17</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке09СуммаДоходаКонтекстноеМеню" id="1270"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке09СуммаДоходаРасширеннаяПодсказка" id="1271"/>
@@ -2528,7 +2493,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ClearButton>false</ClearButton>
@@ -2548,7 +2512,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке09СуммаВычетаКонтекстноеМеню" id="1278"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке09СуммаВычетаРасширеннаяПодсказка" id="1279"/>
@@ -2854,7 +2817,6 @@
 										<InputField name="СведенияОДоходахПоСтавке10МесяцНалоговогоПериода" id="1487">
 											<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ListChoiceMode>true</ListChoiceMode>
@@ -2894,7 +2856,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -2914,7 +2875,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>17</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке10СуммаДоходаКонтекстноеМеню" id="1496"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке10СуммаДоходаРасширеннаяПодсказка" id="1497"/>
@@ -2952,7 +2912,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ClearButton>false</ClearButton>
@@ -2972,7 +2931,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке10СуммаВычетаКонтекстноеМеню" id="1504"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке10СуммаВычетаРасширеннаяПодсказка" id="1505"/>
@@ -3289,7 +3247,6 @@
 										<InputField name="СведенияОДоходахПоСтавке05МесяцНалоговогоПериода" id="1557">
 											<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ListChoiceMode>true</ListChoiceMode>
@@ -3329,7 +3286,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -3349,7 +3305,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>17</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке05СуммаДоходаКонтекстноеМеню" id="1566"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке05СуммаДоходаРасширеннаяПодсказка" id="1567"/>
@@ -3387,7 +3342,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ClearButton>false</ClearButton>
@@ -3407,7 +3361,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке05СуммаВычетаКонтекстноеМеню" id="1574"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке05СуммаВычетаРасширеннаяПодсказка" id="1575"/>
@@ -3713,7 +3666,6 @@
 										<InputField name="СведенияОДоходахПоСтавке03МесяцНалоговогоПериода" id="1627">
 											<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ListChoiceMode>true</ListChoiceMode>
@@ -3753,7 +3705,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -3773,7 +3724,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>17</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке03СуммаДоходаКонтекстноеМеню" id="1636"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке03СуммаДоходаРасширеннаяПодсказка" id="1637"/>
@@ -3811,7 +3761,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ClearButton>false</ClearButton>
@@ -3831,7 +3780,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке03СуммаВычетаКонтекстноеМеню" id="1644"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке03СуммаВычетаРасширеннаяПодсказка" id="1645"/>
@@ -4137,7 +4085,6 @@
 										<InputField name="СведенияОДоходахПоСтавке06МесяцНалоговогоПериода" id="1697">
 											<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ListChoiceMode>true</ListChoiceMode>
@@ -4177,7 +4124,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -4197,7 +4143,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>17</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке06СуммаДоходаКонтекстноеМеню" id="1706"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке06СуммаДоходаРасширеннаяПодсказка" id="1707"/>
@@ -4235,7 +4180,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ClearButton>false</ClearButton>
@@ -4255,7 +4199,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке06СуммаВычетаКонтекстноеМеню" id="1714"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке06СуммаВычетаРасширеннаяПодсказка" id="1715"/>
@@ -4555,7 +4498,6 @@
 										<InputField name="СведенияОДоходахПоСтавке07МесяцНалоговогоПериода" id="1767">
 											<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ListChoiceMode>true</ListChoiceMode>
@@ -4595,7 +4537,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -4615,7 +4556,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>17</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке07СуммаДоходаКонтекстноеМеню" id="1776"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке07СуммаДоходаРасширеннаяПодсказка" id="1777"/>
@@ -4653,7 +4593,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ClearButton>false</ClearButton>
@@ -4673,7 +4612,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке07СуммаВычетаКонтекстноеМеню" id="1784"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке07СуммаВычетаРасширеннаяПодсказка" id="1785"/>
@@ -4973,7 +4911,6 @@
 										<InputField name="СведенияОДоходахПоСтавке12МесяцНалоговогоПериода" id="1907">
 											<DataPath>Объект.СведенияОДоходах.МесяцНалоговогоПериодаСтрокой</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ListChoiceMode>true</ListChoiceMode>
@@ -5013,7 +4950,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<OpenButton>false</OpenButton>
@@ -5033,7 +4969,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>17</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке12СуммаДоходаКонтекстноеМеню" id="1916"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке12СуммаДоходаРасширеннаяПодсказка" id="1917"/>
@@ -5071,7 +5006,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>6</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ClearButton>false</ClearButton>
@@ -5091,7 +5025,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="СведенияОДоходахПоСтавке12СуммаВычетаКонтекстноеМеню" id="1924"/>
 													<ExtendedTooltip name="СведенияОДоходахПоСтавке12СуммаВычетаРасширеннаяПодсказка" id="1925"/>
@@ -5410,7 +5343,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<FixingInTable>Left</FixingInTable>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>7</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ДоходыНалогиНДФЛСтавкаКонтекстноеМеню" id="1020"/>
@@ -5425,7 +5357,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<Format>
 												<v8:item>
@@ -5454,7 +5385,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<Format>
 												<v8:item>
@@ -5477,7 +5407,6 @@
 										<InputField name="ДоходыНалогиИсчислено" id="1028">
 											<DataPath>ДоходыНалоги.Исчислено</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>9</Width>
 											<Format>
 												<v8:item>
@@ -5500,7 +5429,6 @@
 										<InputField name="ДоходыНалогиУдержано" id="1031">
 											<DataPath>ДоходыНалоги.Удержано</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>9</Width>
 											<Format>
 												<v8:item>
@@ -5523,7 +5451,6 @@
 										<InputField name="ДоходыНалогиНеУдержано" id="1034">
 											<DataPath>ДоходыНалоги.НеУдержано</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<Format>
 												<v8:item>
@@ -5552,7 +5479,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>13</Width>
 											<Format>
 												<v8:item>
@@ -5575,7 +5501,6 @@
 										<InputField name="ДоходыНалогиПеречислено" id="1040">
 											<DataPath>ДоходыНалоги.Перечислено</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<Format>
 												<v8:item>
@@ -6257,7 +6182,6 @@
 				<InputField name="Телефон" id="830">
 					<DataPath>Объект.Телефон</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>8</Width>
 					<ContextMenu name="ТелефонКонтекстноеМеню" id="831"/>
 					<ExtendedTooltip name="ТелефонExtendedTooltip" id="895"/>
@@ -6294,7 +6218,6 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Height>1</Height>
 					<VerticalStretch>false</VerticalStretch>
 					<MultiLine>true</MultiLine>
@@ -6305,7 +6228,6 @@
 				<InputField name="Ответственный" id="846">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="847"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="891"/>
 				</InputField>

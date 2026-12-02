@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -77,7 +77,6 @@
 											<Border width="1">
 												<v8ui:style xsi:type="v8ui:ControlBorderType">Single</v8ui:style>
 											</Border>
-											<PictureColor>#999999</PictureColor>
 											<ContextMenu name="ПредложениеПеретащитьИзображениеКонтекстноеМеню" id="10"/>
 											<ExtendedTooltip name="ПредложениеПеретащитьИзображениеРасширеннаяПодсказка" id="11"/>
 											<Events>
@@ -102,7 +101,7 @@
 											<Group>AlwaysHorizontal</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<ShowLeftMargin>false</ShowLeftMargin>
 											<ExtendedTooltip name="ГруппаПодсказкаРасширеннаяПодсказка" id="309"/>
 											<ChildItems>
@@ -228,14 +227,12 @@
 												<InputField name="ФайлыНаименование" id="29">
 													<DataPath>Файлы.Наименование</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ФайлыНаименованиеКонтекстноеМеню" id="30"/>
 													<ExtendedTooltip name="ФайлыНаименованиеРасширеннаяПодсказка" id="31"/>
 												</InputField>
 												<InputField name="ФайлыОписание" id="47">
 													<DataPath>Файлы.Описание</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ФайлыОписаниеКонтекстноеМеню" id="48"/>
 													<ExtendedTooltip name="ФайлыОписаниеРасширеннаяПодсказка" id="49"/>
 												</InputField>
@@ -332,7 +329,6 @@
 																<InputField name="ЗагружаемыеФайлыOzonТекстЗаголовка" id="305">
 																	<DataPath>ЗагружаемыеФайлыOzon.ТекстЗаголовка</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ЗагружаемыеФайлыOzonТекстЗаголовкаКонтекстноеМеню" id="306"/>
 																	<ExtendedTooltip name="ЗагружаемыеФайлыOzonТекстЗаголовкаРасширеннаяПодсказка" id="307"/>
 																</InputField>
@@ -348,14 +344,12 @@
 																		<InputField name="ЗагружаемыеФайлыOzonОписание1" id="293">
 																			<DataPath>ЗагружаемыеФайлыOzon.Описание1</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗагружаемыеФайлыOzonОписание1КонтекстноеМеню" id="294"/>
 																			<ExtendedTooltip name="ЗагружаемыеФайлыOzonОписание1РасширеннаяПодсказка" id="295"/>
 																		</InputField>
 																		<InputField name="ЗагружаемыеФайлыOzonОписание2" id="296">
 																			<DataPath>ЗагружаемыеФайлыOzon.Описание2</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗагружаемыеФайлыOzonОписание2КонтекстноеМеню" id="297"/>
 																			<ExtendedTooltip name="ЗагружаемыеФайлыOzonОписание2РасширеннаяПодсказка" id="298"/>
 																		</InputField>
@@ -373,14 +367,12 @@
 																		<InputField name="ЗагружаемыеФайлыOzonДокумент" id="287">
 																			<DataPath>ЗагружаемыеФайлыOzon.Документ</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗагружаемыеФайлыOzonДокументКонтекстноеМеню" id="288"/>
 																			<ExtendedTooltip name="ЗагружаемыеФайлыOzonДокументРасширеннаяПодсказка" id="289"/>
 																		</InputField>
 																		<InputField name="ЗагружаемыеФайлыOzonДокументПредставление2" id="302">
 																			<DataPath>ЗагружаемыеФайлыOzon.ДокументПредставление2</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ЗагружаемыеФайлыOzonДокументПредставление2КонтекстноеМеню" id="303"/>
 																			<ExtendedTooltip name="ЗагружаемыеФайлыOzonДокументПредставление2РасширеннаяПодсказка" id="304"/>
 																		</InputField>
@@ -391,7 +383,6 @@
 														<InputField name="ЗагружаемыеФайлыOzonОписание" id="263">
 															<DataPath>ЗагружаемыеФайлыOzon.Описание</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<TextColor>#C0C0C0</TextColor>
 															<ContextMenu name="ЗагружаемыеФайлыOzonОписаниеКонтекстноеМеню" id="264"/>
 															<ExtendedTooltip name="ЗагружаемыеФайлыOzonОписаниеРасширеннаяПодсказка" id="265"/>
@@ -401,7 +392,7 @@
 												<CheckBoxField name="ЗагружаемыеФайлыOzonЗагружать" id="260">
 													<DataPath>ЗагружаемыеФайлыOzon.Загружать</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЗагружаемыеФайлыOzonЗагружатьКонтекстноеМеню" id="261"/>
 													<ExtendedTooltip name="ЗагружаемыеФайлыOzonЗагружатьРасширеннаяПодсказка" id="262"/>
 												</CheckBoxField>

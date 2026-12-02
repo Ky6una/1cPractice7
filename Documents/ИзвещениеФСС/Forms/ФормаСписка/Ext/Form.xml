@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<CommandSet>
 		<ExcludedCommand>Copy</ExcludedCommand>
@@ -48,6 +48,7 @@
 				<CheckBoxField name="ИзвещенияВРаботе" id="154">
 					<DataPath>ИзвещенияВРаботе</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИзвещенияВРаботеКонтекстноеМеню" id="155"/>
 					<ExtendedTooltip name="ИзвещенияВРаботеРасширеннаяПодсказка" id="156"/>
 					<Events>
@@ -219,7 +220,7 @@
 			<CommandBarLocation>None</CommandBarLocation>
 			<DefaultItem>true</DefaultItem>
 			<ChangeRowOrder>false</ChangeRowOrder>
-			<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
 			<InitialTreeView>ExpandTopLevel</InitialTreeView>
 			<EnableStartDrag>true</EnableStartDrag>
 			<DataPath>Список</DataPath>
@@ -376,6 +377,7 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОбработаноКонтекстноеМеню" id="34"/>
 					<ExtendedTooltip name="ОбработаноРасширеннаяПодсказка" id="35"/>
 				</CheckBoxField>
@@ -453,6 +455,7 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЗагруженоКонтекстноеМеню" id="43"/>
 					<ExtendedTooltip name="ЗагруженоРасширеннаяПодсказка" id="44"/>
 				</CheckBoxField>
@@ -469,6 +472,7 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ТребуетсяПодтверждениеКонтекстноеМеню" id="46"/>
 					<ExtendedTooltip name="ТребуетсяПодтверждениеРасширеннаяПодсказка" id="47"/>
 				</CheckBoxField>
@@ -519,6 +523,7 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОпределятьАвтоматическиКонтекстноеМеню" id="99"/>
 					<ExtendedTooltip name="ОпределятьАвтоматическиРасширеннаяПодсказка" id="100"/>
 				</CheckBoxField>
@@ -543,6 +548,7 @@
 					<UserVisible>
 						<xr:Common>false</xr:Common>
 					</UserVisible>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ВРаботеКонтекстноеМеню" id="190"/>
 					<ExtendedTooltip name="ВРаботеРасширеннаяПодсказка" id="191"/>
 				</CheckBoxField>

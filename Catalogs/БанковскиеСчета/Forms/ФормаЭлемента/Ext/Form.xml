@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -99,7 +99,6 @@
 							<DataPath>Объект.Owner</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<InputHint>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -118,7 +117,6 @@
 								</v8:item>
 							</ToolTip>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<InputHint>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -137,7 +135,6 @@
 							<DataPath>Объект.НомерСчета</DataPath>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<EditTextUpdate>OnValueChange</EditTextUpdate>
 							<ContextMenu name="НомерСчетаКонтекстноеМеню" id="10"/>
@@ -195,7 +192,6 @@
 							<DataPath>Объект.ВидСчета</DataPath>
 							<SkipOnInput>true</SkipOnInput>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>12</MaxWidth>
 							<HorizontalStretch>false</HorizontalStretch>
@@ -263,7 +259,6 @@
 							<DataPath>Объект.ВалютаДенежныхСредств</DataPath>
 							<SkipOnInput>true</SkipOnInput>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>12</MaxWidth>
 							<HorizontalStretch>false</HorizontalStretch>
@@ -378,7 +373,6 @@
 									</ToolTip>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<DropListButton>true</DropListButton>
 									<ChoiceListButton>true</ChoiceListButton>
@@ -416,6 +410,7 @@
 										</v8:item>
 									</ToolTip>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИспользуетсяБанкДляРасчетовКонтекстноеМеню" id="48"/>
 									<ExtendedTooltip name="ИспользуетсяБанкДляРасчетовExtendedTooltip" id="112">
 										<AutoMaxWidth>false</AutoMaxWidth>
@@ -440,7 +435,6 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<InputHint>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -526,6 +520,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РедактироватьТекстПлательщикаКонтекстноеМеню" id="87"/>
 									<ExtendedTooltip name="РедактироватьТекстПлательщикаExtendedTooltip" id="126"/>
 									<Events>
@@ -558,7 +553,6 @@
 											<DataPath>Объект.ВариантУказанияКПП</DataPath>
 											<TitleLocation>Top</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<RadioButtonType>Auto</RadioButtonType>
 											<ColumnsCount>1</ColumnsCount>
 											<ChoiceList>
@@ -586,7 +580,6 @@
 											<DataPath>Объект.ВариантВыводаМесяца</DataPath>
 											<TitleLocation>Top</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<RadioButtonType>Auto</RadioButtonType>
 											<ColumnsCount>1</ColumnsCount>
 											<ChoiceList>
@@ -616,7 +609,7 @@
 									<DataPath>Объект.СуммаБезКопеек</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="СуммаБезКопеекКонтекстноеМеню" id="26"/>
 									<ExtendedTooltip name="СуммаБезКопеекExtendedTooltip" id="131"/>
 								</CheckBoxField>
@@ -643,6 +636,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РедактироватьТекстПолучателяКонтекстноеМеню" id="89"/>
 									<ExtendedTooltip name="РедактироватьТекстПолучателяExtendedTooltip" id="133"/>
 									<Events>
@@ -714,7 +708,6 @@
 						<InputField name="ДатаОткрытия" id="29">
 							<DataPath>Объект.ДатаОткрытия</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<ContextMenu name="ДатаОткрытияКонтекстноеМеню" id="30"/>
 							<ExtendedTooltip name="ДатаОткрытияExtendedTooltip" id="140"/>
@@ -722,7 +715,6 @@
 						<InputField name="ДатаЗакрытия" id="31">
 							<DataPath>Объект.ДатаЗакрытия</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<ContextMenu name="ДатаЗакрытияКонтекстноеМеню" id="32"/>
 							<ExtendedTooltip name="ДатаЗакрытияExtendedTooltip" id="141"/>
@@ -737,7 +729,6 @@
 							</ToolTip>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Height>1</Height>
 							<Wrap>false</Wrap>
 							<InputHint>
@@ -770,6 +761,7 @@
 									<DataPath>Объект.Недействителен</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НедействителенКонтекстноеМеню" id="178"/>
 									<ExtendedTooltip name="НедействителенРасширеннаяПодсказка" id="179">
 										<Title formatted="true">

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTitle>false</AutoTitle>
 	<Group>Horizontal</Group>
 	<CommandBarLocation>None</CommandBarLocation>
@@ -21,7 +21,6 @@
 		<ExcludedCommand>SaveValues</ExcludedCommand>
 		<ExcludedCommand>Yes</ExcludedCommand>
 	</CommandSet>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
@@ -78,7 +77,7 @@
 									<Group>Horizontal</Group>
 									<Behavior>Usual</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>None</Representation>
 									<ShowLeftMargin>false</ShowLeftMargin>
 									<ShowTitle>false</ShowTitle>
@@ -87,6 +86,7 @@
 										<CheckBoxField name="ОтборПокупатель" id="80">
 											<DataPath>ОтборПокупатель</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОтборПокупательКонтекстноеМеню" id="81"/>
 											<ExtendedTooltip name="ОтборПокупательРасширеннаяПодсказка" id="82"/>
 											<Events>
@@ -96,6 +96,7 @@
 										<CheckBoxField name="ОтборПоставщик" id="83">
 											<DataPath>ОтборПоставщик</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОтборПоставщикКонтекстноеМеню" id="84"/>
 											<ExtendedTooltip name="ОтборПоставщикРасширеннаяПодсказка" id="85"/>
 											<Events>
@@ -105,6 +106,7 @@
 										<CheckBoxField name="ОтборПрочиеОтношения" id="86">
 											<DataPath>ОтборПрочиеОтношения</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОтборПрочиеОтношенияКонтекстноеМеню" id="87"/>
 											<ExtendedTooltip name="ОтборПрочиеОтношенияРасширеннаяПодсказка" id="88"/>
 											<Events>
@@ -648,7 +650,7 @@
 									<CommandBarLocation>None</CommandBarLocation>
 									<DefaultItem>true</DefaultItem>
 									<ChoiceMode>true</ChoiceMode>
-									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
 									<EnableStartDrag>true</EnableStartDrag>
 									<EnableDrag>true</EnableDrag>
 									<FileDragMode>AsFile</FileDragMode>
@@ -1087,8 +1089,6 @@
 													</Title>
 													<TitleLocation>None</TitleLocation>
 													<CellHyperlink>true</CellHyperlink>
-													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Hyperlink>true</Hyperlink>
 													<ValuesPicture>
 														<xr:Ref>CommonPicture.ИерархияГоловнойСписок</xr:Ref>
@@ -1106,8 +1106,6 @@
 														</v8:item>
 													</Title>
 													<CellHyperlink>true</CellHyperlink>
-													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Hiperlink>true</Hiperlink>
 													<ContextMenu name="ОсновныеСведенияГоловнойКонтекстноеМеню" id="651"/>
 													<ExtendedTooltip name="ОсновныеСведенияГоловнойРасширеннаяПодсказка" id="652"/>
@@ -1326,7 +1324,7 @@
 															<Group>Vertical</Group>
 															<Behavior>Usual</Behavior>
 															<Collapsed>true</Collapsed>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>None</Representation>
 															<ShowLeftMargin>false</ShowLeftMargin>
 															<ShowTitle>false</ShowTitle>
@@ -1361,7 +1359,7 @@
 															<Group>Vertical</Group>
 															<Behavior>Usual</Behavior>
 															<Collapsed>true</Collapsed>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>None</Representation>
 															<ShowLeftMargin>false</ShowLeftMargin>
 															<ShowTitle>false</ShowTitle>
@@ -1458,7 +1456,7 @@
 															<Group>Vertical</Group>
 															<Behavior>Usual</Behavior>
 															<Collapsed>true</Collapsed>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>None</Representation>
 															<ShowLeftMargin>false</ShowLeftMargin>
 															<ShowTitle>false</ShowTitle>
@@ -1494,7 +1492,7 @@
 															<Group>Vertical</Group>
 															<Behavior>Usual</Behavior>
 															<Collapsed>true</Collapsed>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>None</Representation>
 															<ShowLeftMargin>false</ShowLeftMargin>
 															<ShowTitle>false</ShowTitle>
@@ -1571,7 +1569,7 @@
 													<Group>Vertical</Group>
 													<Behavior>Collapsible</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Button</ControlRepresentation>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<ShowLeftMargin>false</ShowLeftMargin>
 													<ExtendedTooltip name="ИерархияРасширеннаяПодсказка" id="114"/>
 													<ChildItems>
@@ -1585,8 +1583,8 @@
 															<RowSelectionMode>Row</RowSelectionMode>
 															<Header>false</Header>
 															<HorizontalScrollBar>DontUse</HorizontalScrollBar>
-															<HorizontalLinesBWA>false</HorizontalLinesBWA>
-															<VerticalLinesBWA>false</VerticalLinesBWA>
+															<HorizontalLines>false</HorizontalLines>
+															<VerticalLines>false</VerticalLines>
 															<VerticalStretch>false</VerticalStretch>
 															<EnableStartDrag>true</EnableStartDrag>
 															<EnableDrag>true</EnableDrag>
@@ -1730,7 +1728,6 @@
 																	<ReadOnly>true</ReadOnly>
 																	<EditMode>EnterOnInput</EditMode>
 																	<AutoCellHeight>true</AutoCellHeight>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ОтборИерархияПредставлениеГруппыКонтекстноеМеню" id="111"/>
 																	<ExtendedTooltip name="ОтборИерархияПредставлениеГруппыРасширеннаяПодсказка" id="112"/>
 																</InputField>
@@ -1772,8 +1769,8 @@
 															<Header>false</Header>
 															<HorizontalScrollBar>DontUse</HorizontalScrollBar>
 															<VerticalScrollBar>DontUse</VerticalScrollBar>
-															<HorizontalLinesBWA>false</HorizontalLinesBWA>
-															<VerticalLinesBWA>false</VerticalLinesBWA>
+															<HorizontalLines>false</HorizontalLines>
+															<VerticalLines>false</VerticalLines>
 															<AutoInsertNewRow>true</AutoInsertNewRow>
 															<VerticalStretch>false</VerticalStretch>
 															<EnableStartDrag>true</EnableStartDrag>
@@ -1836,7 +1833,6 @@
 																				<InputField name="ТаблицаСвязейПериод" id="682">
 																					<DataPath>ТаблицаСвязей.Период</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>2</Width>
 																					<ContextMenu name="ТаблицаСвязейПериодКонтекстноеМеню" id="683"/>
 																					<ExtendedTooltip name="ТаблицаСвязейПериодРасширеннаяПодсказка" id="684"/>
@@ -1844,7 +1840,6 @@
 																				<InputField name="ТаблицаСвязейДолжность" id="688">
 																					<DataPath>ТаблицаСвязей.Должность</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>3</Width>
 																					<ContextMenu name="ТаблицаСвязейДолжностьКонтекстноеМеню" id="689"/>
 																					<ExtendedTooltip name="ТаблицаСвязейДолжностьРасширеннаяПодсказка" id="690"/>
@@ -1854,7 +1849,6 @@
 																		<InputField name="ТаблицаСвязейАвтор" id="685">
 																			<DataPath>ТаблицаСвязей.Автор</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<Width>5</Width>
 																			<ContextMenu name="ТаблицаСвязейАвторКонтекстноеМеню" id="686"/>
 																			<ExtendedTooltip name="ТаблицаСвязейАвторРасширеннаяПодсказка" id="687"/>

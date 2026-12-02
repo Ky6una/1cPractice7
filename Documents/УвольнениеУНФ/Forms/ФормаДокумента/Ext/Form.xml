@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -315,7 +315,6 @@
 								<InputField name="СотрудникиНомерСтроки" id="6">
 									<DataPath>Объект.Сотрудники.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="СотрудникиНомерСтрокиКонтекстноеМеню" id="7"/>
 									<ExtendedTooltip name="СотрудникиНомерСтрокиExtendedTooltip" id="51"/>
@@ -333,7 +332,6 @@
 										<InputField name="СотрудникиСотрудник" id="8">
 											<DataPath>Объект.Сотрудники.Сотрудник</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Wrap>false</Wrap>
 											<ContextMenu name="СотрудникиСотрудникКонтекстноеМеню" id="9"/>
 											<ExtendedTooltip name="СотрудникиСотрудникExtendedTooltip" id="52"/>
@@ -344,7 +342,6 @@
 										<InputField name="СотрудникиСотрудникКод" id="32">
 											<DataPath>Объект.Сотрудники.Сотрудник.Code</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>7</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<Wrap>false</Wrap>
@@ -356,7 +353,6 @@
 								<InputField name="СотрудникиПериод" id="10">
 									<DataPath>Объект.Сотрудники.Период</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>14</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>14</MaxWidth>
@@ -367,7 +363,6 @@
 								<InputField name="СотрудникиОснованиеУвольнения" id="12">
 									<DataPath>Объект.Сотрудники.ОснованиеУвольнения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="СотрудникиОснованиеУвольненияКонтекстноеМеню" id="13"/>
 									<ExtendedTooltip name="СотрудникиОснованиеУвольненияExtendedTooltip" id="55"/>
@@ -375,21 +370,19 @@
 								<CheckBoxField name="СотрудникиОтозватьПравоПодписи" id="105">
 									<DataPath>Объект.Сотрудники.ОтозватьПравоПодписи</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="СотрудникиОтозватьПравоПодписиКонтекстноеМеню" id="106"/>
 									<ExtendedTooltip name="СотрудникиОтозватьПравоПодписиРасширеннаяПодсказка" id="107"/>
 								</CheckBoxField>
 								<InputField name="СотрудникиПодразделение" id="113">
 									<DataPath>Объект.Сотрудники.Подразделение</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СотрудникиПодразделениеКонтекстноеМеню" id="114"/>
 									<ExtendedTooltip name="СотрудникиПодразделениеРасширеннаяПодсказка" id="115"/>
 								</InputField>
 								<InputField name="СотрудникиДолжность" id="116">
 									<DataPath>Объект.Сотрудники.Должность</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СотрудникиДолжностьКонтекстноеМеню" id="117"/>
 									<ExtendedTooltip name="СотрудникиДолжностьРасширеннаяПодсказка" id="118"/>
 								</InputField>
@@ -472,7 +465,6 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>49</MaxWidth>
 					<MultiLine>true</MultiLine>

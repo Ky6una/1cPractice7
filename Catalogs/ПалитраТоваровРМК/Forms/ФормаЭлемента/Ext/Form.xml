@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<CommandSet>
 		<ExcludedCommand>ChangeHistory</ExcludedCommand>
@@ -38,7 +38,6 @@
 		<InputField name="Наименование" id="1">
 			<DataPath>Объект.Description</DataPath>
 			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<AutoMaxWidth>false</AutoMaxWidth>
 			<ContextMenu name="НаименованиеКонтекстноеМеню" id="2"/>
 			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="3"/>
@@ -84,6 +83,7 @@
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
 					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="СлужебнаяКонтекстноеМеню" id="285"/>
 					<ExtendedTooltip name="СлужебнаяРасширеннаяПодсказка" id="286"/>
 					<Events>
@@ -395,7 +395,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИерархияТоваровИмяЭлементаКонтекстноеМеню" id="154"/>
 									<ExtendedTooltip name="ИерархияТоваровИмяЭлементаРасширеннаяПодсказка" id="155"/>
 								</InputField>
@@ -409,14 +408,12 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИерархияТоваровКатегорияРазмещенияКонтекстноеМеню" id="210"/>
 									<ExtendedTooltip name="ИерархияТоваровКатегорияРазмещенияРасширеннаяПодсказка" id="211"/>
 								</InputField>
 								<InputField name="ИерархияТоваровНоменклатура" id="156">
 									<DataPath>ИерархияТоваров.Номенклатура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИерархияТоваровНоменклатураКонтекстноеМеню" id="157"/>
 									<ExtendedTooltip name="ИерархияТоваровНоменклатураРасширеннаяПодсказка" id="158"/>
 									<Events>
@@ -426,7 +423,6 @@
 								<InputField name="ИерархияТоваровХарактеристика" id="159">
 									<DataPath>ИерархияТоваров.Характеристика</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИерархияТоваровХарактеристикаКонтекстноеМеню" id="160"/>
 									<ExtendedTooltip name="ИерархияТоваровХарактеристикаРасширеннаяПодсказка" id="161"/>
 									<Events>
@@ -437,7 +433,6 @@
 								<InputField name="ИерархияТоваровУпаковка" id="263">
 									<DataPath>ИерархияТоваров.Упаковка</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИерархияТоваровУпаковкаКонтекстноеМеню" id="264"/>
 									<ExtendedTooltip name="ИерархияТоваровУпаковкаРасширеннаяПодсказка" id="265"/>
 									<Events>
@@ -454,7 +449,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ListChoiceMode>true</ListChoiceMode>
 									<ChoiceList>
 										<xr:Item>
@@ -486,7 +480,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИерархияТоваровИзображениеЭлементаКонтекстноеМеню" id="163"/>
 									<ExtendedTooltip name="ИерархияТоваровИзображениеЭлементаРасширеннаяПодсказка" id="164"/>
 									<Events>
@@ -497,14 +490,12 @@
 									<DataPath>ИерархияТоваров.Шрифт</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИерархияТоваровШрифтКонтекстноеМеню" id="166"/>
 									<ExtendedTooltip name="ИерархияТоваровШрифтРасширеннаяПодсказка" id="167"/>
 								</InputField>
 								<InputField name="ИерархияТоваровЦветШрифта" id="168">
 									<DataPath>ИерархияТоваров.ЦветШрифта</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИерархияТоваровЦветШрифтаКонтекстноеМеню" id="169"/>
 									<ExtendedTooltip name="ИерархияТоваровЦветШрифтаРасширеннаяПодсказка" id="170"/>
 								</InputField>
@@ -517,7 +508,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИерархияТоваровЦветФонаКонтекстноеМеню" id="172"/>
 									<ExtendedTooltip name="ИерархияТоваровЦветФонаРасширеннаяПодсказка" id="173"/>
 								</InputField>
@@ -525,7 +515,7 @@
 									<DataPath>ИерархияТоваров.ХарактеристикиИспользуются</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИерархияТоваровХарактеристикиИспользуютсяКонтекстноеМеню" id="243"/>
 									<ExtendedTooltip name="ИерархияТоваровХарактеристикиИспользуютсяРасширеннаяПодсказка" id="244"/>
 								</CheckBoxField>
@@ -533,7 +523,7 @@
 									<DataPath>ИерархияТоваров.ЭтоКатегория</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИерархияТоваровЭтоКатегорияКонтекстноеМеню" id="246"/>
 									<ExtendedTooltip name="ИерархияТоваровЭтоКатегорияРасширеннаяПодсказка" id="247"/>
 								</CheckBoxField>
@@ -541,14 +531,13 @@
 									<DataPath>ИерархияТоваров.НомерИзображения</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ИерархияТоваровНомерИзображенияКонтекстноеМеню" id="249"/>
 									<ExtendedTooltip name="ИерархияТоваровНомерИзображенияРасширеннаяПодсказка" id="250"/>
 								</InputField>
 								<CheckBoxField name="ИерархияТоваровСкрыватьОстаток" id="266">
 									<DataPath>ИерархияТоваров.СкрыватьОстаток</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИерархияТоваровСкрыватьОстатокКонтекстноеМеню" id="267"/>
 									<ExtendedTooltip name="ИерархияТоваровСкрыватьОстатокРасширеннаяПодсказка" id="268"/>
 								</CheckBoxField>
@@ -608,7 +597,6 @@
 													<TitleLocation>Top</TitleLocation>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ChoiceButton>false</ChoiceButton>
 													<SpinButton>true</SpinButton>
 													<ContextMenu name="КоличествоЭлементовВРядуКонтекстноеМеню" id="221"/>
@@ -644,7 +632,6 @@
 											<TitleLocation>Top</TitleLocation>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ChoiceButton>false</ChoiceButton>
 											<SpinButton>true</SpinButton>
 											<ContextMenu name="МинимальнаяВысотаЭлементаКонтекстноеМеню" id="224"/>

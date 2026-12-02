@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -140,7 +140,6 @@
 						<InputField name="Наименование" id="4">
 							<DataPath>Объект.Description</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>50</Width>
 							<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
 							<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
@@ -313,6 +312,7 @@
 														<CheckBoxField name="ОтправлятьВТранслите" id="225">
 															<DataPath>Объект.ОтправлятьВТранслите</DataPath>
 															<TitleLocation>Right</TitleLocation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ОтправлятьВТранслитеКонтекстноеМеню" id="226"/>
 															<ExtendedTooltip name="ОтправлятьВТранслитеРасширеннаяПодсказка" id="227"/>
 														</CheckBoxField>
@@ -371,7 +371,7 @@
 								</v8:item>
 							</Title>
 							<Behavior>Usual</Behavior>
-							<ControlRepresentation>Button</ControlRepresentation>
+							<ControlRepresentation>Picture</ControlRepresentation>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ГруппаДоступРасширеннаяПодсказка" id="290"/>
@@ -669,6 +669,7 @@
 										<CheckBoxField name="ОтправлятьВТранслитеСкрытыйВыравнивание" id="235">
 											<DataPath>Объект.ОтправлятьВТранслите</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОтправлятьВТранслитеСкрытыйВыравниваниеКонтекстноеМеню" id="236"/>
 											<ExtendedTooltip name="ОтправлятьВТранслитеСкрытыйВыравниваниеРасширеннаяПодсказка" id="237"/>
 										</CheckBoxField>
@@ -680,8 +681,8 @@
 							<Representation>Tree</Representation>
 							<ChangeRowOrder>false</ChangeRowOrder>
 							<Header>false</Header>
-							<HorizontalLinesBWA>false</HorizontalLinesBWA>
-							<VerticalLinesBWA>false</VerticalLinesBWA>
+							<HorizontalLines>false</HorizontalLines>
+							<VerticalLines>false</VerticalLines>
 							<InitialTreeView>ExpandTopLevel</InitialTreeView>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -868,7 +869,6 @@
 											</Title>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="РеквизитыПредставлениеКонтекстноеМеню" id="73"/>
 											<ExtendedTooltip name="РеквизитыПредставлениеРасширеннаяПодсказка" id="74"/>
 										</InputField>
@@ -882,7 +882,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="РеквизитыФорматКонтекстноеМеню" id="285"/>
 											<ExtendedTooltip name="РеквизитыФорматРасширеннаяПодсказка" id="286"/>
 										</InputField>
@@ -1009,8 +1008,8 @@
 									<SelectionMode>SingleRow</SelectionMode>
 									<RowSelectionMode>Row</RowSelectionMode>
 									<Header>false</Header>
-									<HorizontalLinesBWA>false</HorizontalLinesBWA>
-									<VerticalLinesBWA>false</VerticalLinesBWA>
+									<HorizontalLines>false</HorizontalLines>
+									<VerticalLines>false</VerticalLines>
 									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>Вложения</DataPath>
 									<Title>
@@ -1140,7 +1139,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ThreeState>true</ThreeState>
 											<ContextMenu name="ВложенияВыбранКонтекстноеМеню" id="149"/>
 											<ExtendedTooltip name="ВложенияВыбранРасширеннаяПодсказка" id="150"/>
@@ -1167,7 +1165,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Hyperlink>true</Hyperlink>
 													<ValuesPicture>
 														<xr:Ref>CommonPicture.КоллекцияПиктограммФайлов</xr:Ref>
@@ -1188,7 +1185,6 @@
 													</Title>
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ChooseType>false</ChooseType>
 													<ContextMenu name="ВложенияПредставлениеКонтекстноеМеню" id="106"/>
 													<ExtendedTooltip name="ВложенияПредставлениеРасширеннаяПодсказка" id="107"/>
@@ -1234,12 +1230,14 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="УпаковатьВАрхивКонтекстноеМеню" id="276"/>
 											<ExtendedTooltip name="УпаковатьВАрхивРасширеннаяПодсказка" id="277"/>
 										</CheckBoxField>
 										<CheckBoxField name="ДобавлятьПрисоединенныеФайлы" id="364">
 											<DataPath>Объект.ДобавлятьПрисоединенныеФайлы</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ДобавлятьПрисоединенныеФайлыКонтекстноеМеню" id="365"/>
 											<ExtendedTooltip name="ДобавлятьПрисоединенныеФайлыРасширеннаяПодсказка" id="366"/>
 										</CheckBoxField>
@@ -1247,6 +1245,7 @@
 											<DataPath>Объект.ТранслитерироватьИменаФайлов</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ТранслитерироватьИменаФайловКонтекстноеМеню" id="350"/>
 											<ExtendedTooltip name="ТранслитерироватьИменаФайловРасширеннаяПодсказка" id="351"/>
 										</CheckBoxField>
@@ -1261,6 +1260,7 @@
 												</v8:item>
 											</ToolTip>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПодписьИПечатьКонтекстноеМеню" id="362"/>
 											<ExtendedTooltip name="ПодписьИПечатьРасширеннаяПодсказка" id="363"/>
 										</CheckBoxField>

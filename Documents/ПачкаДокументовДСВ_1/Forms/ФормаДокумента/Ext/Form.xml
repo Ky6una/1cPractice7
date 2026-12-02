@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<CommandSet>
 		<ExcludedCommand>Post</ExcludedCommand>
@@ -126,6 +126,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ФлагБлокировкиДокументаКонтекстноеМеню" id="198"/>
 									<ExtendedTooltip name="ФлагБлокировкиДокументаРасширеннаяПодсказка" id="199"/>
 									<Events>
@@ -303,7 +304,6 @@
 					<DataPath>Объект.Сотрудники.LineNumber</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>1</Width>
 					<ContextMenu name="СотрудникиНомерСтрокиКонтекстноеМеню" id="120"/>
 					<ExtendedTooltip name="СотрудникиНомерСтрокиExtendedTooltip" id="152"/>
@@ -312,7 +312,6 @@
 					<DataPath>Объект.Сотрудники.Сотрудник</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FixingInTable>Left</FixingInTable>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СотрудникиСотрудникКонтекстноеМеню" id="103"/>
 					<ExtendedTooltip name="СотрудникиСотрудникExtendedTooltip" id="154"/>
 					<Events>
@@ -322,7 +321,6 @@
 				<InputField name="СотрудникиДатаЗаполнения" id="114">
 					<DataPath>Объект.Сотрудники.ДатаЗаполнения</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="СотрудникиДатаЗаполненияКонтекстноеМеню" id="115"/>
 					<ExtendedTooltip name="СотрудникиДатаЗаполненияExtendedTooltip" id="162"/>
 				</InputField>
@@ -330,7 +328,6 @@
 					<DataPath>Объект.Сотрудники.СтраховойНомерПФР</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Mask>999-999-999 99</Mask>
 					<ContextMenu name="СотрудникиСтраховойНомерПФРКонтекстноеМеню" id="111"/>
 					<ExtendedTooltip name="СотрудникиСтраховойНомерПФРExtendedTooltip" id="155"/>
@@ -339,7 +336,6 @@
 					<DataPath>Объект.Сотрудники.Фамилия</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<ContextMenu name="СотрудникиФамилияКонтекстноеМеню" id="105"/>
 					<ExtendedTooltip name="СотрудникиФамилияExtendedTooltip" id="157"/>
@@ -348,7 +344,6 @@
 					<DataPath>Объект.Сотрудники.Имя</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<ContextMenu name="СотрудникиИмяКонтекстноеМеню" id="107"/>
 					<ExtendedTooltip name="СотрудникиИмяExtendedTooltip" id="159"/>
@@ -357,7 +352,6 @@
 					<DataPath>Объект.Сотрудники.Отчество</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<ContextMenu name="СотрудникиОтчествоКонтекстноеМеню" id="109"/>
 					<ExtendedTooltip name="СотрудникиОтчествоExtendedTooltip" id="160"/>
@@ -372,7 +366,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>50</Width>
 					<ContextMenu name="СотрудникиАдресДляИнформированияКонтекстноеМеню" id="113"/>
 					<ExtendedTooltip name="СотрудникиАдресДляИнформированияExtendedTooltip" id="161"/>
@@ -414,7 +407,6 @@
 				<InputField name="Ответственный" id="127">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="128"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="142"/>
 				</InputField>

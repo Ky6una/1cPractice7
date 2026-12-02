@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTitle>false</AutoTitle>
 	<CommandSet>
 		<ExcludedCommand>Delete</ExcludedCommand>
@@ -136,6 +136,7 @@
 							<DataPath>Объект.ФорматДокументаСоответствуетТребованиям</DataPath>
 							<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ФорматДокументаСоответствуетТребованиямКонтекстноеМеню" id="365"/>
 							<ExtendedTooltip name="ФорматДокументаСоответствуетТребованиямРасширеннаяПодсказка" id="366"/>
 						</CheckBoxField>
@@ -355,7 +356,6 @@
 							</Title>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="11"/>
 							<ExtendedTooltip name="ФизическоеЛицоРасширеннаяПодсказка" id="12">
 								<AutoMaxWidth>false</AutoMaxWidth>
@@ -390,6 +390,7 @@
 						<CheckBoxField name="ТребуетсяПодписьОрганизации" id="234">
 							<DataPath>ТребуетсяПодписьОрганизации</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ТребуетсяПодписьОрганизацииКонтекстноеМеню" id="235"/>
 							<ExtendedTooltip name="ТребуетсяПодписьОрганизацииРасширеннаяПодсказка" id="236"/>
 						</CheckBoxField>
@@ -461,7 +462,6 @@
 													<TitleLocation>None</TitleLocation>
 													<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ChoiceParameterLinks>
 														<xr:Link>
 															<xr:Name>Отбор.ДатаПримененияОтбора</xr:Name>
@@ -712,7 +712,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ЭлектронныеПодписиСотрудниковКомуВыданСертификатКонтекстноеМеню" id="273"/>
 											<ExtendedTooltip name="ЭлектронныеПодписиСотрудниковКомуВыданСертификатРасширеннаяПодсказка" id="274"/>
 										</LabelField>
@@ -731,7 +730,6 @@
 													<DataPath>ЭлектронныеПодписи.РезультатСогласования</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ЭлектронныеПодписиСотрудниковРезультатСогласованияКонтекстноеМеню" id="305"/>
@@ -747,7 +745,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ЭлектронныеПодписиСотрудниковДатаПодписиКонтекстноеМеню" id="276"/>
@@ -761,7 +758,6 @@
 												<xr:Common>false</xr:Common>
 											</UserVisible>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ЭлектронныеПодписиСотрудниковКомментарийКонтекстноеМеню" id="279"/>
 											<ExtendedTooltip name="ЭлектронныеПодписиСотрудниковКомментарийРасширеннаяПодсказка" id="280"/>
 										</LabelField>
@@ -780,7 +776,6 @@
 													<DataPath>ЭлектронныеПодписи.Статус</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="ЭлектронныеПодписиСотрудниковСтатусКонтекстноеМеню" id="284"/>
 													<ExtendedTooltip name="ЭлектронныеПодписиСотрудниковСтатусРасширеннаяПодсказка" id="285"/>
@@ -790,7 +785,6 @@
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЭлектронныеПодписиСотрудниковОписаниеОшибкиКонтекстноеМеню" id="287"/>
 													<ExtendedTooltip name="ЭлектронныеПодписиСотрудниковОписаниеОшибкиРасширеннаяПодсказка" id="288"/>
 												</LabelField>
@@ -798,7 +792,6 @@
 													<DataPath>ЭлектронныеПодписи.ДатаПроверкиПодписи</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="ЭлектронныеПодписиСотрудниковДатаПроверкиПодписиКонтекстноеМеню" id="290"/>
 													<ExtendedTooltip name="ЭлектронныеПодписиСотрудниковДатаПроверкиПодписиРасширеннаяПодсказка" id="291"/>
@@ -888,7 +881,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ЭлектронныеПодписиКомуВыданСертификатКонтекстноеМеню" id="178"/>
 											<ExtendedTooltip name="ЭлектронныеПодписиКомуВыданСертификатРасширеннаяПодсказка" id="179"/>
 										</InputField>
@@ -907,7 +899,6 @@
 													<DataPath>ЭлектронныеПодписи.РезультатСогласования</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ЭлектронныеПодписиРезультатСогласованияКонтекстноеМеню" id="310"/>
@@ -923,7 +914,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ЭлектронныеПодписиДатаПодписиКонтекстноеМеню" id="181"/>
@@ -937,7 +927,6 @@
 												<xr:Common>false</xr:Common>
 											</UserVisible>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ЭлектронныеПодписиКомментарийКонтекстноеМеню" id="184"/>
 											<ExtendedTooltip name="ЭлектронныеПодписиКомментарийРасширеннаяПодсказка" id="185"/>
 										</InputField>
@@ -956,7 +945,6 @@
 													<DataPath>ЭлектронныеПодписи.Статус</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="ЭлектронныеПодписиСтатусКонтекстноеМеню" id="187"/>
 													<ExtendedTooltip name="ЭлектронныеПодписиСтатусРасширеннаяПодсказка" id="188"/>
@@ -966,7 +954,6 @@
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЭлектронныеПодписиОписаниеОшибкиКонтекстноеМеню" id="190"/>
 													<ExtendedTooltip name="ЭлектронныеПодписиОписаниеОшибкиРасширеннаяПодсказка" id="191"/>
 												</InputField>
@@ -974,7 +961,6 @@
 													<DataPath>ЭлектронныеПодписи.ДатаПроверкиПодписи</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="ЭлектронныеПодписиДатаПроверкиПодписиКонтекстноеМеню" id="193"/>
 													<ExtendedTooltip name="ЭлектронныеПодписиДатаПроверкиПодписиРасширеннаяПодсказка" id="194"/>
@@ -1018,7 +1004,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Hiperlink>true</Hiperlink>
 					<ContextMenu name="ОснованиеДокументаКонтекстноеМеню" id="20"/>
@@ -1111,7 +1096,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ИдентификаторДокументаКонтекстноеМеню" id="26"/>
 							<ExtendedTooltip name="ИдентификаторДокументаРасширеннаяПодсказка" id="27"/>
 						</InputField>
@@ -1125,7 +1109,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ИдентификаторЗаявкиКабинетСотрудникаКонтекстноеМеню" id="23"/>
 							<ExtendedTooltip name="ИдентификаторЗаявкиКабинетСотрудникаРасширеннаяПодсказка" id="24"/>
 						</InputField>

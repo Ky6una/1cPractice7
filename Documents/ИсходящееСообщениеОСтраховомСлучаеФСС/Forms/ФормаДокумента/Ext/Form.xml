@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -239,7 +239,6 @@
 						<InputField name="Организация" id="7">
 							<DataPath>Объект.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
 							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
 							<Events>
@@ -249,7 +248,6 @@
 						<InputField name="Сотрудник" id="28">
 							<DataPath>Объект.Сотрудник</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СотрудникКонтекстноеМеню" id="29"/>
 							<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="30"/>
 							<Events>
@@ -588,7 +586,6 @@
 										<InputField name="Дата" id="4">
 											<DataPath>Объект.Date</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>7</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -602,7 +599,6 @@
 										<InputField name="Номер" id="1">
 											<DataPath>Объект.Number</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>15</MaxWidth>
 											<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
@@ -629,6 +625,7 @@
 								<CheckBoxField name="Перерасчет" id="1645">
 									<DataPath>Объект.Перерасчет</DataPath>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПерерасчетКонтекстноеМеню" id="1646"/>
 									<ExtendedTooltip name="ПерерасчетРасширеннаяПодсказка" id="1647"/>
 									<Events>
@@ -729,7 +726,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Usual</Behavior>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
 			<ExtendedTooltip name="ОсновныеСведенияГруппаРасширеннаяПодсказка" id="540"/>
@@ -778,7 +775,7 @@
 					</ToolTip>
 					<Group>Vertical</Group>
 					<Behavior>Usual</Behavior>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
 					<ExtendedTooltip name="ОтпускПоУходуГруппаРасширеннаяПодсказка" id="1126"/>
@@ -843,7 +840,7 @@
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
 					<Collapsed>true</Collapsed>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="СведенияОЗастрахованномЛицеГруппаРасширеннаяПодсказка" id="875"/>
 					<ChildItems>
@@ -907,7 +904,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="СотрудникСНИЛСКонтекстноеМеню" id="565"/>
 									<ExtendedTooltip name="СотрудникСНИЛСРасширеннаяПодсказка" id="566"/>
@@ -957,7 +953,7 @@
 					</ToolTip>
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="СвидетельствоОРожденииГруппаРасширеннаяПодсказка" id="1253"/>
 					<ChildItems>
@@ -1077,7 +1073,7 @@
 					</ToolTip>
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="СправкаОРожденииГруппаРасширеннаяПодсказка" id="1700"/>
 					<ChildItems>
@@ -1171,7 +1167,7 @@
 					</ToolTip>
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="ИнойДокументОРожденииГруппаРасширеннаяПодсказка" id="1261"/>
 					<ChildItems>
@@ -1289,7 +1285,7 @@
 					</ToolTip>
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="АктоваяЗаписьОРожденииГруппаРасширеннаяПодсказка" id="1164"/>
 					<ChildItems>
@@ -1348,7 +1344,7 @@
 					</ToolTip>
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="РебенокГруппаРасширеннаяПодсказка" id="1178"/>
 					<ChildItems>
@@ -1483,7 +1479,7 @@
 					</ToolTip>
 					<Group>AlwaysHorizontal</Group>
 					<Behavior>Collapsible</Behavior>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>None</Representation>
 					<ExtendedTooltip name="СтраховательГруппаРасширеннаяПодсказка" id="1207"/>
 					<ChildItems>
@@ -1491,7 +1487,6 @@
 							<DataPath>Объект.Страхователь</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<MaxWidth>38</MaxWidth>
 							<ContextMenu name="СтраховательКонтекстноеМеню" id="392"/>
 							<ExtendedTooltip name="СтраховательРасширеннаяПодсказка" id="393"/>
@@ -1551,7 +1546,7 @@
 			<VerticalSpacing>Half</VerticalSpacing>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="СлужебныеПоляГруппаРасширеннаяПодсказка" id="254"/>
 			<ChildItems>
@@ -1592,7 +1587,6 @@
 						<InputField name="ИдентификаторСообщения" id="16">
 							<DataPath>Объект.ИдентификаторСообщения</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ИдентификаторСообщенияКонтекстноеМеню" id="17"/>
 							<ExtendedTooltip name="ИдентификаторСообщенияРасширеннаяПодсказка" id="18"/>
 						</InputField>
@@ -1669,7 +1663,6 @@
 						</v8:item>
 					</ToolTip>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="249"/>
 					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="250"/>
 				</InputField>
@@ -1677,7 +1670,6 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Height>1</Height>
 					<VerticalStretch>false</VerticalStretch>

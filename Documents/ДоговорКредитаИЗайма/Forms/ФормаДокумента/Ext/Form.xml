@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -166,7 +166,6 @@
 								<InputField name="Номер" id="5">
 									<DataPath>Объект.Number</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>false</HorizontalStretch>
@@ -188,7 +187,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>14</MaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
@@ -225,7 +223,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<HorizontalStretch>false</HorizontalStretch>
@@ -241,7 +238,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>14</MaxWidth>
 									<HorizontalStretch>true</HorizontalStretch>
@@ -263,7 +259,6 @@
 						<InputField name="Организация" id="25">
 							<DataPath>Объект.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>29</MaxWidth>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="26"/>
@@ -332,7 +327,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>15</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<Wrap>false</Wrap>
@@ -355,7 +349,6 @@
 											</ToolTip>
 											<ToolTipRepresentation>Balloon</ToolTipRepresentation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ПроцентнаяСтавкаГодоваяКонтекстноеМеню" id="222"/>
 											<ExtendedTooltip name="ПроцентнаяСтавкаГодоваяРасширеннаяПодсказка" id="223"/>
 											<Events>
@@ -397,7 +390,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>14</Width>
 											<Wrap>false</Wrap>
 											<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="230"/>
@@ -465,7 +457,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаПредоставленияКонтекстноеМеню" id="38"/>
 													<ExtendedTooltip name="ДатаПредоставленияРасширеннаяПодсказка" id="39"/>
 													<Events>
@@ -527,7 +518,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="41"/>
 													<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="42"/>
 													<Events>
@@ -653,7 +643,6 @@
 													<DataPath>Объект.ВариантПогашения</DataPath>
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<RadioButtonType>Tumbler</RadioButtonType>
 													<ChoiceList>
 														<xr:Item>
@@ -723,7 +712,6 @@
 												<InputField name="РазмерПлатежа" id="34">
 													<DataPath>Объект.РазмерПлатежа</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>14</MaxWidth>
 													<ContextMenu name="РазмерПлатежаКонтекстноеМеню" id="35"/>
@@ -753,7 +741,7 @@
 											<VerticalAlign>Center</VerticalAlign>
 											<GroupVerticalAlign>Center</GroupVerticalAlign>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПогашатьИзЗаработнойПлатыКонтекстноеМеню" id="29"/>
 											<ExtendedTooltip name="ПогашатьИзЗаработнойПлатыРасширеннаяПодсказка" id="30"/>
 											<Events>
@@ -777,6 +765,7 @@
 											<TitleLocation>Right</TitleLocation>
 											<VerticalAlign>Center</VerticalAlign>
 											<GroupVerticalAlign>Center</GroupVerticalAlign>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ВГоду360ДнейКонтекстноеМеню" id="365"/>
 											<ExtendedTooltip name="ВГоду360ДнейРасширеннаяПодсказка" id="366"/>
 											<Events>
@@ -863,7 +852,6 @@
 								<LabelField name="ГрафикПлатежейИНачисленийНомерСтроки" id="182">
 									<DataPath>Объект.ГрафикПлатежейИНачислений.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>3</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ГрафикПлатежейИНачисленийНомерСтрокиКонтекстноеМеню" id="183"/>
@@ -878,7 +866,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>11</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ГрафикПлатежейИНачисленийПериодКонтекстноеМеню" id="186"/>
@@ -887,7 +874,6 @@
 								<InputField name="ГрафикПлатежейИНачисленийСуммаОсновногоДолга" id="188">
 									<DataPath>Объект.ГрафикПлатежейИНачислений.СуммаОсновногоДолга</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ГрафикПлатежейИНачисленийСуммаОсновногоДолгаКонтекстноеМеню" id="189"/>
@@ -899,7 +885,6 @@
 								<InputField name="ГрафикПлатежейИНачисленийСуммаПроцентов" id="191">
 									<DataPath>Объект.ГрафикПлатежейИНачислений.СуммаПроцентов</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ГрафикПлатежейИНачисленийСуммаПроцентовКонтекстноеМеню" id="192"/>
@@ -911,7 +896,6 @@
 								<InputField name="ГрафикПлатежейИНачисленийСуммаКомиссии" id="194">
 									<DataPath>Объект.ГрафикПлатежейИНачислений.СуммаКомиссии</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ГрафикПлатежейИНачисленийСуммаКомиссииКонтекстноеМеню" id="195"/>
@@ -924,7 +908,6 @@
 									<DataPath>Объект.ГрафикПлатежейИНачислений.СуммаПлатежа</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ГрафикПлатежейИНачисленийСуммаПлатежаКонтекстноеМеню" id="212"/>
@@ -933,7 +916,6 @@
 								<InputField name="ГрафикПлатежейИНачисленийКомментарий" id="266">
 									<DataPath>Объект.ГрафикПлатежейИНачислений.Комментарий</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ГрафикПлатежейИНачисленийКомментарийКонтекстноеМеню" id="267"/>
 									<ExtendedTooltip name="ГрафикПлатежейИНачисленийКомментарийРасширеннаяПодсказка" id="268"/>
@@ -1004,7 +986,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СчетУчетаКонтекстноеМеню" id="18"/>
 													<ExtendedTooltip name="СчетУчетаРасширеннаяПодсказка" id="19"/>
 													<Events>

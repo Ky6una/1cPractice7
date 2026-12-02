@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -100,7 +100,6 @@
 										<InputField name="Наименование" id="5">
 											<DataPath>Объект.Description</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Wrap>false</Wrap>
 											<EditTextUpdate>OnValueChange</EditTextUpdate>
 											<ContextMenu name="НаименованиеКонтекстноеМеню" id="6"/>
@@ -113,7 +112,6 @@
 											</UserVisible>
 											<SkipOnInput>true</SkipOnInput>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Wrap>false</Wrap>
 											<ContextMenu name="КодКонтекстноеМеню" id="4"/>
 											<ExtendedTooltip name="КодExtendedTooltip" id="47"/>
@@ -138,7 +136,6 @@
 											<DataPath>Объект.Parent</DataPath>
 											<SkipOnInput>true</SkipOnInput>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Wrap>false</Wrap>
 											<ContextMenu name="РодительКонтекстноеМеню" id="8"/>
 											<ExtendedTooltip name="РодительExtendedTooltip" id="46"/>
@@ -239,7 +236,6 @@
 									<DataPath>Объект.Комментарий</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>96</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>47</MaxWidth>
@@ -714,21 +710,18 @@
 				<InputField name="ДоходыИРасходыПериод" id="135">
 					<DataPath>ДоходыИРасходы.Период</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДоходыИРасходыПериодКонтекстноеМеню" id="136"/>
 					<ExtendedTooltip name="ДоходыИРасходыПериодРасширеннаяПодсказка" id="137"/>
 				</InputField>
 				<InputField name="ДоходыИРасходыСтатья" id="126">
 					<DataPath>ДоходыИРасходы.Статья</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДоходыИРасходыСтатьяКонтекстноеМеню" id="127"/>
 					<ExtendedTooltip name="ДоходыИРасходыСтатьяРасширеннаяПодсказка" id="128"/>
 				</InputField>
 				<InputField name="ДоходыИРасходыДоход" id="129">
 					<DataPath>ДоходыИРасходы.Доход</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<TextColor>style:ЦветТекстаПоложительногоЗначения</TextColor>
 					<ContextMenu name="ДоходыИРасходыДоходКонтекстноеМеню" id="130"/>
 					<ExtendedTooltip name="ДоходыИРасходыДоходРасширеннаяПодсказка" id="131"/>
@@ -736,7 +729,6 @@
 				<InputField name="ДоходыИРасходыРасход" id="132">
 					<DataPath>ДоходыИРасходы.Расход</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<TextColor>style:SpecialTextColor</TextColor>
 					<ContextMenu name="ДоходыИРасходыРасходКонтекстноеМеню" id="133"/>
 					<ExtendedTooltip name="ДоходыИРасходыРасходРасширеннаяПодсказка" id="134"/>
@@ -764,6 +756,7 @@
 					<DataPath>Объект.Недействителен</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="НедействителенКонтекстноеМеню" id="78"/>
 					<ExtendedTooltip name="НедействителенРасширеннаяПодсказка" id="79">
 						<Title formatted="true">

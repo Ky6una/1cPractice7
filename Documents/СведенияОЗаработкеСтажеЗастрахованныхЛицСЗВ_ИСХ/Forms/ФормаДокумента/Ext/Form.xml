@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<CommandSet>
 		<ExcludedCommand>Post</ExcludedCommand>
@@ -434,6 +434,7 @@
 		<CheckBoxField name="ФлагБлокировкиДокумента" id="389">
 			<DataPath>ФлагБлокировкиДокумента</DataPath>
 			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ФлагБлокировкиДокументаКонтекстноеМеню" id="390"/>
 			<ExtendedTooltip name="ФлагБлокировкиДокументаРасширеннаяПодсказка" id="391"/>
 			<Events>
@@ -626,7 +627,6 @@
 									<DataPath>Объект.Сотрудники.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="СотрудникиНомерСтрокиКонтекстноеМеню" id="162"/>
@@ -635,7 +635,6 @@
 								<InputField name="СотрудникиСотрудник" id="377">
 									<DataPath>Объект.Сотрудники.Сотрудник</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СотрудникиСотрудникКонтекстноеМеню" id="378"/>
 									<ExtendedTooltip name="СотрудникиСотрудникРасширеннаяПодсказка" id="379"/>
 									<Events>
@@ -646,7 +645,6 @@
 									<DataPath>Объект.Сотрудники.СтраховойНомерПФР</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СотрудникиСтраховойНомерПФРКонтекстноеМеню" id="381"/>
 									<ExtendedTooltip name="СотрудникиСтраховойНомерПФРРасширеннаяПодсказка" id="382"/>
 								</InputField>
@@ -654,7 +652,6 @@
 									<DataPath>Объект.Сотрудники.ТипДоговора</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СотрудникиТипДоговораКонтекстноеМеню" id="384"/>
 									<ExtendedTooltip name="СотрудникиТипДоговораРасширеннаяПодсказка" id="385"/>
 								</InputField>
@@ -662,7 +659,6 @@
 									<DataPath>Объект.Сотрудники.Заработок</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СотрудникиЗаработокКонтекстноеМеню" id="372"/>
 									<ExtendedTooltip name="СотрудникиЗаработокРасширеннаяПодсказка" id="373"/>
 								</InputField>
@@ -670,7 +666,6 @@
 									<DataPath>Объект.Сотрудники.Начислено</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СотрудникиДоначисленоКонтекстноеМеню" id="369"/>
 									<ExtendedTooltip name="СотрудникиДоначисленоРасширеннаяПодсказка" id="370"/>
 								</InputField>
@@ -678,7 +673,6 @@
 									<DataPath>Объект.Сотрудники.Уплачено</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СотрудникиУплаченоКонтекстноеМеню" id="375"/>
 									<ExtendedTooltip name="СотрудникиУплаченоРасширеннаяПодсказка" id="376"/>
 								</InputField>
@@ -744,7 +738,6 @@
 								<InputField name="НачисленныеУплаченныеВзносыВидСтраховыхВзносов" id="454">
 									<DataPath>Объект.НачисленныеУплаченныеВзносы.ВидСтраховыхВзносов</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ListChoiceMode>true</ListChoiceMode>
 									<ContextMenu name="НачисленныеУплаченныеВзносыВидСтраховыхВзносовКонтекстноеМеню" id="455"/>
 									<ExtendedTooltip name="НачисленныеУплаченныеВзносыВидСтраховыхВзносовРасширеннаяПодсказка" id="456"/>
@@ -752,28 +745,24 @@
 								<InputField name="НачисленныеУплаченныеВзносыЗадолженностьНаНачалоПериода" id="414">
 									<DataPath>Объект.НачисленныеУплаченныеВзносы.ЗадолженностьНаНачалоПериода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НачисленныеУплаченныеВзносыЗадолженностьНаНачалоПериодаКонтекстноеМеню" id="415"/>
 									<ExtendedTooltip name="НачисленныеУплаченныеВзносыЗадолженностьНаНачалоПериодаРасширеннаяПодсказка" id="416"/>
 								</InputField>
 								<InputField name="НачисленныеУплаченныеВзносыНачислено" id="417">
 									<DataPath>Объект.НачисленныеУплаченныеВзносы.Начислено</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НачисленныеУплаченныеВзносыНачисленоКонтекстноеМеню" id="418"/>
 									<ExtendedTooltip name="НачисленныеУплаченныеВзносыНачисленоРасширеннаяПодсказка" id="419"/>
 								</InputField>
 								<InputField name="НачисленныеУплаченныеВзносыУплачено" id="420">
 									<DataPath>Объект.НачисленныеУплаченныеВзносы.Уплачено</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НачисленныеУплаченныеВзносыУплаченоКонтекстноеМеню" id="421"/>
 									<ExtendedTooltip name="НачисленныеУплаченныеВзносыУплаченоРасширеннаяПодсказка" id="422"/>
 								</InputField>
 								<InputField name="НачисленныеУплаченныеВзносыЗадолженностьНаКонецПериода" id="423">
 									<DataPath>Объект.НачисленныеУплаченныеВзносы.ЗадолженностьНаКонецПериода</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НачисленныеУплаченныеВзносыЗадолженностьНаКонецПериодаКонтекстноеМеню" id="424"/>
 									<ExtendedTooltip name="НачисленныеУплаченныеВзносыЗадолженностьНаКонецПериодаРасширеннаяПодсказка" id="425"/>
 								</InputField>
@@ -840,7 +829,6 @@
 										<InputField name="УплаченныеВзносыРасшифровкаГод" id="442">
 											<DataPath>Объект.УплаченныеВзносыРасшифровка.Год</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="УплаченныеВзносыРасшифровкаГодКонтекстноеМеню" id="443"/>
 											<ExtendedTooltip name="УплаченныеВзносыРасшифровкаГодРасширеннаяПодсказка" id="444"/>
 											<Events>
@@ -850,21 +838,18 @@
 										<InputField name="УплаченныеВзносыРасшифровкаНаСтраховуюПенсию" id="445">
 											<DataPath>Объект.УплаченныеВзносыРасшифровка.НаСтраховуюПенсию</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="УплаченныеВзносыРасшифровкаНаСтраховуюПенсиюКонтекстноеМеню" id="446"/>
 											<ExtendedTooltip name="УплаченныеВзносыРасшифровкаНаСтраховуюПенсиюРасширеннаяПодсказка" id="447"/>
 										</InputField>
 										<InputField name="УплаченныеВзносыРасшифровкаНаНакопительнуюПенсию" id="448">
 											<DataPath>Объект.УплаченныеВзносыРасшифровка.НаНакопительнуюПенсию</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="УплаченныеВзносыРасшифровкаНаНакопительнуюПенсиюКонтекстноеМеню" id="449"/>
 											<ExtendedTooltip name="УплаченныеВзносыРасшифровкаНаНакопительнуюПенсиюРасширеннаяПодсказка" id="450"/>
 										</InputField>
 										<InputField name="УплаченныеВзносыРасшифровкаПоТарифуСтраховыхВзносов" id="451">
 											<DataPath>Объект.УплаченныеВзносыРасшифровка.ПоТарифуСтраховыхВзносов</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="УплаченныеВзносыРасшифровкаПоТарифуСтраховыхВзносовКонтекстноеМеню" id="452"/>
 											<ExtendedTooltip name="УплаченныеВзносыРасшифровкаПоТарифуСтраховыхВзносовРасширеннаяПодсказка" id="453"/>
 										</InputField>
@@ -933,7 +918,6 @@
 								<LabelField name="ДосрочноеНазначениеПенсииНомерСтроки" id="490">
 									<DataPath>Объект.ДосрочноеНазначениеПенсии.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ДосрочноеНазначениеПенсииНомерСтрокиКонтекстноеМеню" id="491"/>
@@ -942,35 +926,30 @@
 								<InputField name="ДосрочноеНазначениеПенсииПодразделение" id="493">
 									<DataPath>Объект.ДосрочноеНазначениеПенсии.Подразделение</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДосрочноеНазначениеПенсииПодразделениеКонтекстноеМеню" id="494"/>
 									<ExtendedTooltip name="ДосрочноеНазначениеПенсииПодразделениеРасширеннаяПодсказка" id="495"/>
 								</InputField>
 								<InputField name="ДосрочноеНазначениеПенсииДолжность" id="496">
 									<DataPath>Объект.ДосрочноеНазначениеПенсии.Должность</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДосрочноеНазначениеПенсииДолжностьКонтекстноеМеню" id="497"/>
 									<ExtendedTooltip name="ДосрочноеНазначениеПенсииДолжностьРасширеннаяПодсказка" id="498"/>
 								</InputField>
 								<InputField name="ДосрочноеНазначениеПенсииКоличествоРабочихМест" id="499">
 									<DataPath>Объект.ДосрочноеНазначениеПенсии.КоличествоРабочихМест</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДосрочноеНазначениеПенсииКоличествоРабочихМестКонтекстноеМеню" id="500"/>
 									<ExtendedTooltip name="ДосрочноеНазначениеПенсииКоличествоРабочихМестРасширеннаяПодсказка" id="501"/>
 								</InputField>
 								<InputField name="ДосрочноеНазначениеПенсииКоличествоРаботающих" id="502">
 									<DataPath>Объект.ДосрочноеНазначениеПенсии.КоличествоРаботающих</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДосрочноеНазначениеПенсииКоличествоРаботающихКонтекстноеМеню" id="503"/>
 									<ExtendedTooltip name="ДосрочноеНазначениеПенсииКоличествоРаботающихРасширеннаяПодсказка" id="504"/>
 								</InputField>
 								<InputField name="ДосрочноеНазначениеПенсииХарактерВыполняемыхРабот" id="505">
 									<DataPath>Объект.ДосрочноеНазначениеПенсии.ХарактерВыполняемыхРабот</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>27</Width>
 									<ContextMenu name="ДосрочноеНазначениеПенсииХарактерВыполняемыхРаботКонтекстноеМеню" id="506"/>
 									<ExtendedTooltip name="ДосрочноеНазначениеПенсииХарактерВыполняемыхРаботРасширеннаяПодсказка" id="507"/>
@@ -978,7 +957,6 @@
 								<InputField name="ДосрочноеНазначениеПенсииПервичныеДокументы" id="508">
 									<DataPath>Объект.ДосрочноеНазначениеПенсии.ПервичныеДокументы</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>25</Width>
 									<ContextMenu name="ДосрочноеНазначениеПенсииПервичныеДокументыКонтекстноеМеню" id="509"/>
 									<ExtendedTooltip name="ДосрочноеНазначениеПенсииПервичныеДокументыРасширеннаяПодсказка" id="510"/>
@@ -986,7 +964,6 @@
 								<InputField name="ДосрочноеНазначениеПенсииОсобыеУсловияТруда" id="543">
 									<DataPath>Объект.ДосрочноеНазначениеПенсии.ОсобыеУсловияТруда</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ChoiceParameterLinks>
 										<xr:Link>
 											<xr:Name>Отбор.ОтчетныйПериод</xr:Name>
@@ -1000,7 +977,6 @@
 								<InputField name="ДосрочноеНазначениеПенсииОснованиеДосрочногоНазначенияПенсии" id="546">
 									<DataPath>Объект.ДосрочноеНазначениеПенсии.ОснованиеДосрочногоНазначенияПенсии</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ChoiceParameterLinks>
 										<xr:Link>
 											<xr:Name>Отбор.ОтчетныйПериод</xr:Name>
@@ -1014,7 +990,6 @@
 								<InputField name="ДосрочноеНазначениеПенсииКодПозицииСписка" id="514">
 									<DataPath>Объект.ДосрочноеНазначениеПенсии.КодПозицииСписка</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДосрочноеНазначениеПенсииКодПозицииСпискаКонтекстноеМеню" id="515"/>
 									<ExtendedTooltip name="ДосрочноеНазначениеПенсииКодПозицииСпискаРасширеннаяПодсказка" id="516"/>
 								</InputField>
@@ -1076,7 +1051,6 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Height>1</Height>
 					<VerticalStretch>false</VerticalStretch>
 					<MultiLine>false</MultiLine>
@@ -1088,7 +1062,6 @@
 				<InputField name="Ответственный" id="180">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="181"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="225"/>
 				</InputField>

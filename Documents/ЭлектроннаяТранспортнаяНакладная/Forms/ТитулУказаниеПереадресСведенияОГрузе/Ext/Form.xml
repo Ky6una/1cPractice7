@@ -1,8 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<CommandBarLocation>Bottom</CommandBarLocation>
-	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -91,7 +90,6 @@
 								</v8:item>
 							</ToolTip>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="ТитулУказаниеПереадресСтоимостьГрузаКонтекстноеМеню" id="20"/>
 							<ExtendedTooltip name="ТитулУказаниеПереадресСтоимостьГрузаРасширеннаяПодсказка" id="21"/>
@@ -129,7 +127,6 @@
 							<DataPath>СсылкаВалютаСтоимости</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>30</Width>
 							<ContextMenu name="СсылкаВалютаСтоимостиКонтекстноеМеню" id="28"/>
 							<ExtendedTooltip name="СсылкаВалютаСтоимостиРасширеннаяПодсказка" id="29"/>
@@ -235,7 +232,6 @@
 											<DataPath>ТитулУказаниеПереадресГрузы.ХранимыеДанныеГруз</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>30</Width>
 											<ContextMenu name="ХранимыеДанныеГрузКонтекстноеМеню" id="50"/>
 											<ExtendedTooltip name="ХранимыеДанныеГрузРасширеннаяПодсказка" id="51"/>
@@ -262,7 +258,6 @@
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
 											<ContextMenu name="ТитулУказаниеПереадресГрузыСостояниеГрузаКонтекстноеМеню" id="53"/>
@@ -284,7 +279,6 @@
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
 											<ContextMenu name="ТитулУказаниеПереадресГрузыКоличествоГрузовыхМестКонтекстноеМеню" id="59"/>
@@ -321,7 +315,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="ТитулУказаниеПереадресГрузыВысотаКонтекстноеМеню" id="70"/>
@@ -343,7 +336,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="ТитулУказаниеПереадресГрузыДлинаКонтекстноеМеню" id="73"/>
@@ -365,7 +357,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="ТитулУказаниеПереадресГрузыШиринаКонтекстноеМеню" id="76"/>
@@ -406,7 +397,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="ТитулУказаниеПереадресГрузыМассаНеттоКонтекстноеМеню" id="87"/>
 													<ExtendedTooltip name="ТитулУказаниеПереадресГрузыМассаНеттоРасширеннаяПодсказка" id="88"/>
@@ -427,7 +417,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="ТитулУказаниеПереадресГрузыМассаБруттоКонтекстноеМеню" id="90"/>
@@ -449,7 +438,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="ТитулУказаниеПереадресГрузыКоличествоПаллетКонтекстноеМеню" id="93"/>
 													<ExtendedTooltip name="ТитулУказаниеПереадресГрузыКоличествоПаллетРасширеннаяПодсказка" id="94"/>
@@ -470,7 +458,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<ContextMenu name="ТитулУказаниеПереадресГрузыМассаТарыКонтекстноеМеню" id="96"/>
 													<ExtendedTooltip name="ТитулУказаниеПереадресГрузыМассаТарыРасширеннаяПодсказка" id="97"/>
@@ -508,7 +495,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<AutoMarkIncomplete>true</AutoMarkIncomplete>
 													<ContextMenu name="ТитулУказаниеПереадресГрузыСтоимостьГрузаКонтекстноеМеню" id="101"/>
@@ -518,7 +504,6 @@
 													<DataPath>ТитулУказаниеПереадресГрузы.СсылкаВалютаСтоимостиГруза</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>30</Width>
 													<ContextMenu name="СсылкаВалютаСтоимостиГрузаКонтекстноеМеню" id="104"/>
 													<ExtendedTooltip name="СсылкаВалютаСтоимостиГрузаРасширеннаяПодсказка" id="105"/>
@@ -544,7 +529,6 @@
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ТитулУказаниеПереадресГрузыОбъемГрузаКонтекстноеМеню" id="56"/>
 											<ExtendedTooltip name="ТитулУказаниеПереадресГрузыОбъемГрузаРасширеннаяПодсказка" id="57"/>
@@ -559,8 +543,6 @@
 											</ToolTip>
 											<CellHyperlink>true</CellHyperlink>
 											<AutoCellHeight>true</AutoCellHeight>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>10</Width>
 											<ChoiceButton>false</ChoiceButton>
 											<TextEdit>false</TextEdit>
@@ -580,8 +562,6 @@
 											</ToolTip>
 											<CellHyperlink>true</CellHyperlink>
 											<AutoCellHeight>true</AutoCellHeight>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>10</Width>
 											<ChoiceButton>false</ChoiceButton>
 											<TextEdit>false</TextEdit>
@@ -601,8 +581,6 @@
 											</ToolTip>
 											<CellHyperlink>true</CellHyperlink>
 											<AutoCellHeight>true</AutoCellHeight>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>10</Width>
 											<ChoiceButton>false</ChoiceButton>
 											<TextEdit>false</TextEdit>
@@ -637,7 +615,6 @@
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>30</Width>
 													<ContextMenu name="СсылкаЗаказчикКонтекстноеМеню" id="109"/>
 													<ExtendedTooltip name="СсылкаЗаказчикРасширеннаяПодсказка" id="110"/>
@@ -655,8 +632,6 @@
 													</ToolTip>
 													<CellHyperlink>true</CellHyperlink>
 													<AutoCellHeight>true</AutoCellHeight>
-													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>10</Width>
 													<ChoiceButton>false</ChoiceButton>
 													<TextEdit>false</TextEdit>
@@ -684,7 +659,6 @@
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInFooter>false</ShowInFooter>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<ContextMenu name="ТитулУказаниеПереадресГрузыДругаяИнформацияКонтекстноеМеню" id="62"/>
 											<ExtendedTooltip name="ТитулУказаниеПереадресГрузыДругаяИнформацияРасширеннаяПодсказка" id="63"/>

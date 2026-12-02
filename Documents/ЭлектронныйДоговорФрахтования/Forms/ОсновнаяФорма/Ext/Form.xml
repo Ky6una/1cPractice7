@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -331,6 +331,7 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ВариантЗаФрахтователяПоДоверенностиКонтекстноеМеню" id="503"/>
 															<ExtendedTooltip name="ВариантЗаФрахтователяПоДоверенностиРасширеннаяПодсказка" id="504"/>
 															<Events>
@@ -376,7 +377,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>30</Width>
 															<AutoMarkIncomplete>true</AutoMarkIncomplete>
 															<ContextMenu name="СсылкаТитулФрахтователяСоставительКонтекстноеМеню" id="511"/>
@@ -483,7 +483,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>30</Width>
 															<AutoMarkIncomplete>true</AutoMarkIncomplete>
 															<ContextMenu name="СсылкаТитулФрахтователяФрахтовательКонтекстноеМеню" id="415"/>
@@ -537,7 +536,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>30</Width>
 															<AutoMarkIncomplete>true</AutoMarkIncomplete>
 															<ContextMenu name="СсылкаТитулФрахтователяФрахтовщикКонтекстноеМеню" id="423"/>
@@ -851,7 +849,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>5</Width>
 															<AutoMarkIncomplete>true</AutoMarkIncomplete>
 															<ContextMenu name="ТитулФрахтователяСрокиВыполненияПеревозкиКонтекстноеМеню" id="372"/>
@@ -899,7 +896,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>12</Width>
 															<AutoMarkIncomplete>true</AutoMarkIncomplete>
 															<ContextMenu name="ТитулФрахтователяДатаИВремяПодачиКонтекстноеМеню" id="431"/>
@@ -947,7 +943,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<AutoMaxHeight>false</AutoMaxHeight>
 															<MaxHeight>3</MaxHeight>
@@ -1004,7 +999,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<ChoiceButton>true</ChoiceButton>
 															<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -1061,7 +1055,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<AutoMaxHeight>false</AutoMaxHeight>
 															<MaxHeight>3</MaxHeight>
@@ -1266,7 +1259,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<AutoMaxHeight>false</AutoMaxHeight>
 															<MaxHeight>3</MaxHeight>
@@ -1375,6 +1367,7 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ВариантЗаФрахтовщикаПоДоверенностиКонтекстноеМеню" id="522"/>
 															<ExtendedTooltip name="ВариантЗаФрахтовщикаПоДоверенностиРасширеннаяПодсказка" id="523"/>
 															<Events>
@@ -1420,7 +1413,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>30</Width>
 															<AutoMarkIncomplete>true</AutoMarkIncomplete>
 															<ContextMenu name="СсылкаТитулФрахтовщикаСоставительКонтекстноеМеню" id="530"/>
@@ -1555,7 +1547,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<AutoMaxHeight>false</AutoMaxHeight>
 															<MaxHeight>3</MaxHeight>

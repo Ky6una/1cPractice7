@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -317,7 +317,6 @@
 									<DataPath>Объект.ВнеоборотныеАктивы.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>3</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -328,7 +327,6 @@
 									<DataPath>Объект.ВнеоборотныеАктивы.ВнеоборотныйАктив</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>25</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -341,7 +339,6 @@
 								<InputField name="ВнеоборотныеАктивыСтоимость" id="142">
 									<DataPath>Объект.ВнеоборотныеАктивы.Стоимость</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСтоимостьКонтекстноеМеню" id="143"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыСтоимостьExtendedTooltip" id="193"/>
@@ -352,7 +349,6 @@
 								<InputField name="ВнеоборотныеАктивыОстаточнаяСтоимость" id="144">
 									<DataPath>Объект.ВнеоборотныеАктивы.ОстаточнаяСтоимость</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыОстаточнаяСтоимостьКонтекстноеМеню" id="145"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыОстаточнаяСтоимостьExtendedTooltip" id="194"/>
@@ -363,7 +359,6 @@
 								<InputField name="ВнеоборотныеАктивыАмортизация" id="146">
 									<DataPath>Объект.ВнеоборотныеАктивы.Амортизация</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыАмортизацияКонтекстноеМеню" id="147"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыАмортизацияExtendedTooltip" id="195"/>
@@ -374,7 +369,6 @@
 								<InputField name="ВнеоборотныеАктивыАмортизацияЗаМесяц" id="148">
 									<DataPath>Объект.ВнеоборотныеАктивы.АмортизацияЗаМесяц</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыАмортизацияЗаМесяцКонтекстноеМеню" id="149"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыАмортизацияЗаМесяцExtendedTooltip" id="196"/>
@@ -385,7 +379,6 @@
 								<InputField name="ВнеоборотныеАктивыСумма" id="150">
 									<DataPath>Объект.ВнеоборотныеАктивы.Сумма</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСуммаКонтекстноеМеню" id="151"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыСуммаExtendedTooltip" id="197"/>
@@ -397,7 +390,6 @@
 									<DataPath>Объект.ВнеоборотныеАктивы.СтавкаНДС</DataPath>
 									<SkipOnInput>true</SkipOnInput>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСтавкаНДСКонтекстноеМеню" id="153"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыСтавкаНДСExtendedTooltip" id="198"/>
@@ -409,7 +401,6 @@
 									<DataPath>Объект.ВнеоборотныеАктивы.СуммаНДС</DataPath>
 									<SkipOnInput>true</SkipOnInput>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыСуммаНДСКонтекстноеМеню" id="155"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыСуммаНДСExtendedTooltip" id="199"/>
@@ -422,7 +413,6 @@
 									<ReadOnly>true</ReadOnly>
 									<SkipOnInput>true</SkipOnInput>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ВнеоборотныеАктивыВсегоКонтекстноеМеню" id="157"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыВсегоExtendedTooltip" id="200"/>
@@ -430,7 +420,6 @@
 								<InputField name="ВнеоборотныеАктивыПроект" id="346">
 									<DataPath>Объект.ВнеоборотныеАктивы.Проект</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВнеоборотныеАктивыПроектКонтекстноеМеню" id="347"/>
 									<ExtendedTooltip name="ВнеоборотныеАктивыПроектРасширеннаяПодсказка" id="348"/>
 								</InputField>
@@ -504,7 +493,6 @@
 									<DataPath>Объект.Предоплата.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ПредоплатаНомерСтрокиКонтекстноеМеню" id="260"/>
@@ -514,7 +502,6 @@
 									<DataPath>Объект.Предоплата.Документ</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ПредоплатаДокументКонтекстноеМеню" id="263"/>
@@ -524,7 +511,6 @@
 									<DataPath>Объект.Предоплата.СуммаРасчетов</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FooterDataPath>Объект.Предоплата.TotalСуммаРасчетов</FooterDataPath>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>13</Width>
 									<ContextMenu name="ПредоплатаСуммаРасчетовКонтекстноеМеню" id="266"/>
 									<ExtendedTooltip name="ПредоплатаСуммаРасчетовРасширеннаяПодсказка" id="267"/>
@@ -535,7 +521,6 @@
 								<InputField name="ПредоплатаКурс" id="268">
 									<DataPath>Объект.Предоплата.Курс</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>8</Width>
 									<ContextMenu name="ПредоплатаКурсКонтекстноеМеню" id="269"/>
 									<ExtendedTooltip name="ПредоплатаКурсРасширеннаяПодсказка" id="270"/>
@@ -550,7 +535,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>9</Width>
 									<ContextMenu name="ПредоплатаКратностьКонтекстноеМеню" id="272"/>
 									<ExtendedTooltip name="ПредоплатаКратностьРасширеннаяПодсказка" id="273"/>
@@ -565,7 +549,6 @@
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
 									<FooterDataPath>Объект.Предоплата.TotalСуммаПлатежа</FooterDataPath>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<ContextMenu name="ПредоплатаСуммаПлатежаКонтекстноеМеню" id="275"/>
 									<ExtendedTooltip name="ПредоплатаСуммаПлатежаРасширеннаяПодсказка" id="276"/>

@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Покупатели комиссионного товара</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -79,7 +79,6 @@
 							<DataPath>Объект.СчетаФактурыВыданныеПокупателям.LineNumber</DataPath>
 							<Visible>false</Visible>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>3</Width>
 							<ContextMenu name="СчетаФактурыВыданныеПокупателямНомерСтрокиКонтекстноеМеню" id="232"/>
 							<ExtendedTooltip name="СчетаФактурыВыданныеПокупателямНомерСтрокиРасширеннаяПодсказка" id="233"/>
@@ -89,7 +88,6 @@
 							<DefaultItem>true</DefaultItem>
 							<EditMode>EnterOnInput</EditMode>
 							<FixingInTable>Left</FixingInTable>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СчетаФактурыВыданныеПокупателямСчетФактураКонтекстноеМеню" id="238"/>
 							<ExtendedTooltip name="СчетаФактурыВыданныеПокупателямСчетФактураРасширеннаяПодсказка" id="239"/>
 							<Events>
@@ -100,7 +98,6 @@
 							<DataPath>Объект.СчетаФактурыВыданныеПокупателям.Покупатель</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СчетаФактурыВыданныеПокупателямПокупательКонтекстноеМеню" id="235"/>
 							<ExtendedTooltip name="СчетаФактурыВыданныеПокупателямПокупательРасширеннаяПодсказка" id="236"/>
 						</InputField>
@@ -108,28 +105,24 @@
 							<DataPath>Объект.СчетаФактурыВыданныеПокупателям.Субкомиссионер</DataPath>
 							<SkipOnInput>true</SkipOnInput>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СчетаФактурыВыданныеПокупателямСубкомиссионерКонтекстноеМеню" id="241"/>
 							<ExtendedTooltip name="СчетаФактурыВыданныеПокупателямСубкомиссионерРасширеннаяПодсказка" id="242"/>
 						</InputField>
 						<InputField name="СчетаФактурыВыданныеПокупателямСумма" id="243">
 							<DataPath>Объект.СчетаФактурыВыданныеПокупателям.Сумма</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СчетаФактурыВыданныеПокупателямСуммаКонтекстноеМеню" id="244"/>
 							<ExtendedTooltip name="СчетаФактурыВыданныеПокупателямСуммаРасширеннаяПодсказка" id="245"/>
 						</InputField>
 						<InputField name="СчетаФактурыВыданныеПокупателямНДС" id="246">
 							<DataPath>Объект.СчетаФактурыВыданныеПокупателям.НДС</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СчетаФактурыВыданныеПокупателямНДСКонтекстноеМеню" id="247"/>
 							<ExtendedTooltip name="СчетаФактурыВыданныеПокупателямНДСРасширеннаяПодсказка" id="248"/>
 						</InputField>
 						<InputField name="СчетаФактурыВыданныеПокупателямДополнительнаяИнформация" id="249">
 							<DataPath>Объект.СчетаФактурыВыданныеПокупателям.ДополнительнаяИнформация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СчетаФактурыВыданныеПокупателямДополнительнаяИнформацияКонтекстноеМеню" id="250"/>
 							<ExtendedTooltip name="СчетаФактурыВыданныеПокупателямДополнительнаяИнформацияРасширеннаяПодсказка" id="251"/>
 						</InputField>

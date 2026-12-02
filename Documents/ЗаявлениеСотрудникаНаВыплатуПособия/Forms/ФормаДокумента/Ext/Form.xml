@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -137,7 +137,6 @@
 										<InputField name="Дата" id="3">
 											<DataPath>Объект.Date</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
 											<ExtendedTooltip name="ДатаExtendedTooltip" id="511"/>
@@ -148,7 +147,6 @@
 										<InputField name="Номер" id="1">
 											<DataPath>Объект.Number</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 											<ExtendedTooltip name="НомерExtendedTooltip" id="512"/>
@@ -187,7 +185,6 @@
 						<InputField name="ВидПособия" id="13">
 							<DataPath>Объект.ВидПособия</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВидПособияКонтекстноеМеню" id="14"/>
 							<ExtendedTooltip name="ВидПособияExtendedTooltip" id="508"/>
 							<Events>
@@ -232,7 +229,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ChooseType>false</ChooseType>
 							<ContextMenu name="ДокументОснованиеКонтекстноеМеню" id="58"/>
 							<ExtendedTooltip name="ДокументОснованиеРасширеннаяПодсказка" id="517"/>
@@ -293,6 +289,7 @@
 						<CheckBoxField name="ИзмененыСведенияОЗастрахованномЛице" id="1090">
 							<DataPath>Объект.ИзмененыСведенияОЗастрахованномЛице</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИзмененыСведенияОЗастрахованномЛицеКонтекстноеМеню" id="1091"/>
 							<ExtendedTooltip name="ИзмененыСведенияОЗастрахованномЛицеРасширеннаяПодсказка" id="1092"/>
 						</CheckBoxField>
@@ -339,7 +336,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>30</MaxWidth>
@@ -362,7 +358,6 @@
 											</Title>
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>30</MaxWidth>
@@ -385,7 +380,6 @@
 											</Title>
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>30</MaxWidth>
@@ -442,7 +436,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ДатаРожденияПолучателяКонтекстноеМеню" id="36"/>
 													<ExtendedTooltip name="ДатаРожденияПолучателяExtendedTooltip" id="549"/>
@@ -456,7 +449,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="СНИЛСПолучателяКонтекстноеМеню" id="120"/>
 													<ExtendedTooltip name="СНИЛСПолучателяExtendedTooltip" id="547"/>
@@ -470,7 +462,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ИННПолучателяКонтекстноеМеню" id="118"/>
 													<ExtendedTooltip name="ИННПолучателяExtendedTooltip" id="548"/>
@@ -533,7 +524,7 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
-							<ControlRepresentation>Button</ControlRepresentation>
+							<ControlRepresentation>Picture</ControlRepresentation>
 							<Representation>None</Representation>
 							<ThroughAlign>DontUse</ThroughAlign>
 							<ExtendedTooltip name="ГруппаДокументыПолучателяПособияExtendedTooltip" id="555"/>
@@ -663,7 +654,7 @@
 							</Title>
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
-							<ControlRepresentation>Button</ControlRepresentation>
+							<ControlRepresentation>Picture</ControlRepresentation>
 							<Representation>None</Representation>
 							<ExtendedTooltip name="ГруппаДокументНаПроживаниеExtendedTooltip" id="570"/>
 							<ChildItems>
@@ -689,7 +680,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ВидДокументаНаПроживаниеКонтекстноеМеню" id="50"/>
 											<ExtendedTooltip name="ВидДокументаНаПроживаниеРасширеннаяПодсказка" id="571"/>
@@ -704,7 +694,6 @@
 											</Title>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="СерияДокументаНаПроживаниеКонтекстноеМеню" id="52"/>
 											<ExtendedTooltip name="СерияДокументаНаПроживаниеРасширеннаяПодсказка" id="573"/>
@@ -722,7 +711,6 @@
 											</Title>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>16</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НомерДокументаНаПроживаниеКонтекстноеМеню" id="54"/>
@@ -755,7 +743,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<ContextMenu name="ДатаВыдачиДокументаНаПроживаниеКонтекстноеМеню" id="56"/>
@@ -1077,6 +1064,7 @@
 							<DataPath>Объект.ПолучательНеЯвляетсяЗаявителем</DataPath>
 							<Visible>false</Visible>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПолучательНеЯвляетсяЗаявителемКонтекстноеМеню" id="421"/>
 							<ExtendedTooltip name="ПолучательНеЯвляетсяЗаявителемExtendedTooltip" id="584"/>
 							<Events>
@@ -1116,7 +1104,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ФамилияЗаявителяКонтекстноеМеню" id="8"/>
 									<ExtendedTooltip name="ФамилияЗаявителяExtendedTooltip" id="587"/>
@@ -1130,7 +1117,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ИмяЗаявителяКонтекстноеМеню" id="10"/>
 									<ExtendedTooltip name="ИмяЗаявителяExtendedTooltip" id="588"/>
@@ -1144,7 +1130,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ОтчествоЗаявителяКонтекстноеМеню" id="12"/>
 									<ExtendedTooltip name="ОтчествоЗаявителяExtendedTooltip" id="589"/>
@@ -1258,7 +1243,6 @@
 									</Title>
 									<TitleLocation>Left</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<RadioButtonType>Tumbler</RadioButtonType>
 									<ChoiceList>
 										<xr:Item>
@@ -1365,7 +1349,6 @@
 												<InputField name="Банк" id="19">
 													<DataPath>Объект.Банк</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="БанкКонтекстноеМеню" id="20"/>
 													<ExtendedTooltip name="БанкExtendedTooltip" id="529"/>
@@ -1382,7 +1365,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="БИКБанкаКонтекстноеМеню" id="24"/>
 													<ExtendedTooltip name="БИКБанкаExtendedTooltip" id="531"/>
 												</InputField>
@@ -1405,7 +1387,6 @@
 											<DataPath>Объект.НаименованиеБанка</DataPath>
 											<TitleLocation>Left</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MultiLine>true</MultiLine>
 											<ContextMenu name="НаименованиеБанкаКонтекстноеМеню" id="22"/>
@@ -1420,7 +1401,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="НомерЛицевогоСчетаКонтекстноеМеню" id="26"/>
 											<ExtendedTooltip name="НомерЛицевогоСчетаExtendedTooltip" id="534"/>
@@ -1597,7 +1577,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>14</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="НомерЛисткаНетрудоспособностиКонтекстноеМеню" id="473"/>
@@ -1612,7 +1591,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаЛисткаНетрудоспособностиКонтекстноеМеню" id="475"/>
 													<ExtendedTooltip name="ДатаЛисткаНетрудоспособностиExtendedTooltip" id="601"/>
 												</InputField>
@@ -1646,7 +1624,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ДатаНачалаОтпускаПоБеременностиИРодамКонтекстноеМеню" id="1080"/>
 													<ExtendedTooltip name="ДатаНачалаОтпускаПоБеременностиИРодамРасширеннаяПодсказка" id="1081"/>
@@ -1660,7 +1637,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ДатаОкончанияОтпускаПоБеременностиИРодамКонтекстноеМеню" id="1083"/>
 													<ExtendedTooltip name="ДатаОкончанияОтпускаПоБеременностиИРодамРасширеннаяПодсказка" id="1084"/>
@@ -1696,7 +1672,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаПриказаОбОтпускеПоБеременностиИРодамКонтекстноеМеню" id="1058"/>
 													<ExtendedTooltip name="ДатаПриказаОбОтпускеПоБеременностиИРодамРасширеннаяПодсказка" id="1059"/>
 												</InputField>
@@ -1709,7 +1684,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>20</MaxWidth>
 													<ContextMenu name="НомерПриказаОбОтпускеПоБеременностиИРодамКонтекстноеМеню" id="1061"/>
@@ -1815,7 +1789,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>11</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<HorizontalStretch>false</HorizontalStretch>
@@ -1831,7 +1804,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДатаСправкиОРожденииРебенкаКонтекстноеМеню" id="66"/>
 															<ExtendedTooltip name="ДатаСправкиОРожденииРебенкаExtendedTooltip" id="616"/>
 														</InputField>
@@ -1844,7 +1816,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="НомерСправкиОРожденииРебенкаКонтекстноеМеню" id="68"/>
 															<ExtendedTooltip name="НомерСправкиОРожденииРебенкаExtendedTooltip" id="617"/>
 														</InputField>
@@ -1874,7 +1845,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаСвидетельстваОРожденииКонтекстноеМеню" id="70"/>
 													<ExtendedTooltip name="ДатаСвидетельстваОРожденииExtendedTooltip" id="619"/>
 												</InputField>
@@ -1887,7 +1857,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СерияСвидетельстваОРожденииКонтекстноеМеню" id="72"/>
 													<ExtendedTooltip name="СерияСвидетельстваОРожденииExtendedTooltip" id="620"/>
 												</InputField>
@@ -1900,7 +1869,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="НомерСвидетельстваОРожденииКонтекстноеМеню" id="74"/>
 													<ExtendedTooltip name="НомерСвидетельстваОРожденииExtendedTooltip" id="621"/>
 												</InputField>
@@ -1928,7 +1896,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаИногоДокументаПодтверждающегоРождениеКонтекстноеМеню" id="76"/>
 													<ExtendedTooltip name="ДатаИногоДокументаПодтверждающегоРождениеExtendedTooltip" id="623"/>
 												</InputField>
@@ -1941,7 +1908,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="НомерИногоДокументаПодтверждающегоРождениеКонтекстноеМеню" id="78"/>
 													<ExtendedTooltip name="НомерИногоДокументаПодтверждающегоРождениеExtendedTooltip" id="624"/>
@@ -1977,7 +1943,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаРешенияОбУсыновленииКонтекстноеМеню" id="84"/>
 													<ExtendedTooltip name="ДатаРешенияОбУсыновленииExtendedTooltip" id="629"/>
 												</InputField>
@@ -1990,7 +1955,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="НомерРешенияОбУсыновленииКонтекстноеМеню" id="86"/>
 													<ExtendedTooltip name="НомерРешенияОбУсыновленииExtendedTooltip" id="630"/>
@@ -2019,7 +1983,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаРешенияОбОпекеКонтекстноеМеню" id="80"/>
 													<ExtendedTooltip name="ДатаРешенияОбОпекеExtendedTooltip" id="626"/>
 												</InputField>
@@ -2032,7 +1995,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="НомерРешенияОбОпекеКонтекстноеМеню" id="82"/>
 													<ExtendedTooltip name="НомерРешенияОбОпекеExtendedTooltip" id="627"/>
@@ -2061,7 +2023,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаДоговораОПередачеРебенкаВПриемнуюСемьюКонтекстноеМеню" id="88"/>
 													<ExtendedTooltip name="ДатаДоговораОПередачеРебенкаВПриемнуюСемьюExtendedTooltip" id="632"/>
 												</InputField>
@@ -2074,7 +2035,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="НомерДоговораОПередачеРебенкаВПриемнуюСемьюКонтекстноеМеню" id="90"/>
 													<ExtendedTooltip name="НомерДоговораОПередачеРебенкаВПриемнуюСемьюExtendedTooltip" id="633"/>
 												</InputField>
@@ -2165,7 +2125,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="НомерСправкиОНеполученииПособияОтОтцаКонтекстноеМеню" id="98"/>
 																	<ExtendedTooltip name="НомерСправкиОНеполученииПособияОтОтцаExtendedTooltip" id="639"/>
@@ -2179,7 +2138,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ДатаСправкиОНеполученииПособияОтОтцаКонтекстноеМеню" id="96"/>
 																	<ExtendedTooltip name="ДатаСправкиОНеполученииПособияОтОтцаExtendedTooltip" id="638"/>
 																</InputField>
@@ -2204,7 +2162,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="НомерСправкиОНеполученииПособияОтМатериКонтекстноеМеню" id="102"/>
 																	<ExtendedTooltip name="НомерСправкиОНеполученииПособияОтМатериExtendedTooltip" id="642"/>
@@ -2218,7 +2175,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ДатаСправкиОНеполученииПособияОтМатериКонтекстноеМеню" id="100"/>
 																	<ExtendedTooltip name="ДатаСправкиОНеполученииПособияОтМатериExtendedTooltip" id="641"/>
 																</InputField>
@@ -2262,7 +2218,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ДатаНачалаОтпускаПоУходуЗаРебенкомКонтекстноеМеню" id="150"/>
 													<ExtendedTooltip name="ДатаНачалаОтпускаПоУходуЗаРебенкомExtendedTooltip" id="655"/>
@@ -2276,7 +2231,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ДатаОкончанияОтпускаПоУходуЗаРебенкомКонтекстноеМеню" id="152"/>
 													<ExtendedTooltip name="ДатаОкончанияОтпускаПоУходуЗаРебенкомExtendedTooltip" id="656"/>
@@ -2312,7 +2266,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаПриказаОПредоставленииОтпускаПоУходуЗаРебенкомКонтекстноеМеню" id="146"/>
 													<ExtendedTooltip name="ДатаПриказаОПредоставленииОтпускаПоУходуЗаРебенкомExtendedTooltip" id="652"/>
 												</InputField>
@@ -2325,7 +2278,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="НомерПриказаОПредоставленииОтпускаПоУходуЗаРебенкомКонтекстноеМеню" id="148"/>
 													<ExtendedTooltip name="НомерПриказаОПредоставленииОтпускаПоУходуЗаРебенкомExtendedTooltip" id="653"/>
@@ -2363,7 +2315,6 @@
 													<TitleLocation>Left</TitleLocation>
 													<TitleHeight>1</TitleHeight>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаСвидетельстваОРожденииЕжемесячноеПособиеКонтекстноеМеню" id="267"/>
 													<ExtendedTooltip name="ДатаСвидетельстваОРожденииЕжемесячноеПособиеРасширеннаяПодсказка" id="658"/>
 												</InputField>
@@ -2376,7 +2327,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СерияСвидетельстваОРожденииЕжемесячноеПособиеКонтекстноеМеню" id="269"/>
 													<ExtendedTooltip name="СерияСвидетельстваОРожденииЕжемесячноеПособиеExtendedTooltip" id="659"/>
 												</InputField>
@@ -2389,7 +2339,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="НомерСвидетельстваОРожденииЕжемесячноеПособиеКонтекстноеМеню" id="271"/>
 													<ExtendedTooltip name="НомерСвидетельстваОРожденииЕжемесячноеПособиеExtendedTooltip" id="660"/>
 												</InputField>
@@ -2424,7 +2373,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаРешенияОбОпекеЕжемесячноеПособиеКонтекстноеМеню" id="283"/>
 													<ExtendedTooltip name="ДатаРешенияОбОпекеЕжемесячноеПособиеExtendedTooltip" id="662"/>
 												</InputField>
@@ -2437,7 +2385,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="НомерРешенияОбОпекеЕжемесячноеПособиеКонтекстноеМеню" id="281"/>
 													<ExtendedTooltip name="НомерРешенияОбОпекеЕжемесячноеПособиеExtendedTooltip" id="663"/>
@@ -2473,7 +2420,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаИногоДокументаПодтверждающегоРождениеЕжемесячноеПособиеКонтекстноеМеню" id="285"/>
 													<ExtendedTooltip name="ДатаИногоДокументаПодтверждающегоРождениеЕжемесячноеПособиеExtendedTooltip" id="665"/>
 												</InputField>
@@ -2486,7 +2432,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="НомерИногоДокументаПодтверждающегоРождениеЕжемесячноеПособиеКонтекстноеМеню" id="287"/>
 													<ExtendedTooltip name="НомерИногоДокументаПодтверждающегоРождениеЕжемесячноеПособиеExtendedTooltip" id="666"/>
@@ -2530,7 +2475,7 @@
 													</ToolTip>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НаличиеОдногоИзДокументовНаПредыдущихДетейКонтекстноеМеню" id="92"/>
 													<ExtendedTooltip name="НаличиеОдногоИзДокументовНаПредыдущихДетейExtendedTooltip" id="668"/>
 												</CheckBoxField>
@@ -2544,7 +2489,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="НаличиеСвидетельстваОСмертиПредыдущихДетейКонтекстноеМеню" id="94"/>
 													<ExtendedTooltip name="НаличиеСвидетельстваОСмертиПредыдущихДетейExtendedTooltip" id="669"/>
 												</CheckBoxField>
@@ -2573,7 +2518,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДатаСправкиОНеполученииПособияПоДругимМестамРаботыКонтекстноеМеню" id="104"/>
 													<ExtendedTooltip name="ДатаСправкиОНеполученииПособияПоДругимМестамРаботыExtendedTooltip" id="671"/>
 												</InputField>
@@ -2586,7 +2530,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="НомерСправкиОНеполученииПособияПоДругимМестамРаботыКонтекстноеМеню" id="106"/>
 													<ExtendedTooltip name="НомерСправкиОНеполученииПособияПоДругимМестамРаботыExtendedTooltip" id="672"/>
@@ -2705,7 +2648,6 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="НомерСправкиОНеполученииПособияОтМатериЕжемесячноеПособиеКонтекстноеМеню" id="315"/>
 																			<ExtendedTooltip name="НомерСправкиОНеполученииПособияОтМатериЕжемесячноеПособиеExtendedTooltip" id="679"/>
@@ -2719,7 +2661,6 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДатаСправкиОНеполученииПособияОтМатериЕжемесячноеПособиеКонтекстноеМеню" id="313"/>
 																			<ExtendedTooltip name="ДатаСправкиОНеполученииПособияОтМатериЕжемесячноеПособиеExtendedTooltip" id="678"/>
 																		</InputField>
@@ -2744,7 +2685,6 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="НомерСправкиОНеполученииПособияОтОтцаЕжемесячноеПособиеКонтекстноеМеню" id="320"/>
 																			<ExtendedTooltip name="НомерСправкиОНеполученииПособияОтОтцаЕжемесячноеПособиеExtendedTooltip" id="682"/>
@@ -2758,7 +2698,6 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДатаСправкиОНеполученииПособияОтОтцаЕжемесячноеПособиеКонтекстноеМеню" id="318"/>
 																			<ExtendedTooltip name="ДатаСправкиОНеполученииПособияОтОтцаЕжемесячноеПособиеExtendedTooltip" id="681"/>
 																		</InputField>
@@ -2795,7 +2734,6 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="НомерСправкиОНеполученииПособияОтОбоихОтОтцаКонтекстноеМеню" id="329"/>
 																					<ExtendedTooltip name="НомерСправкиОНеполученииПособияОтОбоихОтОтцаExtendedTooltip" id="686"/>
@@ -2809,7 +2747,6 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ДатаСправкиОНеполученииПособияОтОбоихОтОтцаКонтекстноеМеню" id="327"/>
 																					<ExtendedTooltip name="ДатаСправкиОНеполученииПособияОтОбоихОтОтцаExtendedTooltip" id="685"/>
 																				</InputField>
@@ -2837,7 +2774,6 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<ContextMenu name="НомерСправкиОНеполученииПособияОтОбоихОтМатериКонтекстноеМеню" id="325"/>
 																					<ExtendedTooltip name="НомерСправкиОНеполученииПособияОтОбоихОтМатериExtendedTooltip" id="689"/>
@@ -2851,7 +2787,6 @@
 																						</v8:item>
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ДатаСправкиОНеполученииПособияОтОбоихОтМатериКонтекстноеМеню" id="323"/>
 																					<ExtendedTooltip name="ДатаСправкиОНеполученииПособияОтОбоихОтМатериExtendedTooltip" id="688"/>
 																				</InputField>
@@ -2910,7 +2845,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ОтпускНаПериодЛеченияДатаКонтекстноеМеню" id="1140"/>
 													<ExtendedTooltip name="ОтпускНаПериодЛеченияДатаРасширеннаяПодсказка" id="1141"/>
 												</InputField>
@@ -2923,7 +2857,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>20</MaxWidth>
 													<ContextMenu name="ОтпускНаПериодЛеченияНомерКонтекстноеМеню" id="1143"/>
@@ -2959,7 +2892,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ОтпускНаПериодЛеченияДатаНачалаКонтекстноеМеню" id="1148"/>
 													<ExtendedTooltip name="ОтпускНаПериодЛеченияДатаНачалаРасширеннаяПодсказка" id="1149"/>
@@ -2973,7 +2905,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ОтпускНаПериодЛеченияДатаОкончанияКонтекстноеМеню" id="1151"/>
 													<ExtendedTooltip name="ОтпускНаПериодЛеченияДатаОкончанияРасширеннаяПодсказка" id="1152"/>
@@ -3010,7 +2941,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<Height>1</Height>
 							<ContextMenu name="НаименованиеТерриториальногоОрганаФССКонтекстноеМеню" id="6"/>
@@ -3041,7 +2971,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РегистрационныйНомерФССКонтекстноеМеню" id="1127"/>
 									<ExtendedTooltip name="РегистрационныйНомерФССExtendedTooltip" id="1128"/>
 								</InputField>
@@ -3083,7 +3012,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<ContextMenu name="НаименованиеОрганизацииКонтекстноеМеню" id="108"/>
 							<ExtendedTooltip name="НаименованиеОрганизацииExtendedTooltip" id="698"/>
@@ -3131,7 +3059,6 @@
 									</Title>
 									<TitleLocation>Top</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="УдалитьФИОУполномоченногоКонтекстноеМеню" id="172"/>
 									<ExtendedTooltip name="УдалитьФИОУполномоченногоРасширеннаяПодсказка" id="763"/>
 								</InputField>
@@ -3146,7 +3073,6 @@
 									</Title>
 									<TitleLocation>Top</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="УдалитьДолжностьУполномоченногоКонтекстноеМеню" id="170"/>
 									<ExtendedTooltip name="УдалитьДолжностьУполномоченногоРасширеннаяПодсказка" id="762"/>
@@ -3161,7 +3087,6 @@
 									</Title>
 									<TitleLocation>Top</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ChoiceButton>true</ChoiceButton>
@@ -3184,7 +3109,6 @@
 							<DataPath>Объект.ТипЗанятостиРаботника</DataPath>
 							<TitleLocation>Top</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<RadioButtonType>Auto</RadioButtonType>
 							<ColumnsCount>1</ColumnsCount>
 							<ChoiceList>
@@ -3279,6 +3203,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПерерасчетКонтекстноеМеню" id="975"/>
 											<ExtendedTooltip name="ПерерасчетРасширеннаяПодсказка" id="976"/>
 											<Events>
@@ -3505,7 +3430,6 @@
 													<DataPath>Объект.СреднийЗаработок.LineNumber</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<AutoMaxWidth>false</AutoMaxWidth>
 													<MaxWidth>1</MaxWidth>
 													<ContextMenu name="СреднийЗаработокНомерСтрокиКонтекстноеМеню" id="1167"/>
@@ -3514,7 +3438,6 @@
 												<InputField name="СреднийЗаработокПериодСтрокой" id="1214">
 													<DataPath>Объект.СреднийЗаработок.ПериодСтрокой</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ChoiceButton>true</ChoiceButton>
 													<SpinButton>true</SpinButton>
 													<ChoiceButtonPicture>
@@ -3534,14 +3457,12 @@
 												<InputField name="СреднийЗаработокСуммаВыплат" id="1172">
 													<DataPath>Объект.СреднийЗаработок.СуммаВыплат</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СреднийЗаработокСуммаВыплатКонтекстноеМеню" id="1173"/>
 													<ExtendedTooltip name="СреднийЗаработокСуммаВыплатРасширеннаяПодсказка" id="1174"/>
 												</InputField>
 												<InputField name="СреднийЗаработокКалендарныхДней" id="1175">
 													<DataPath>Объект.СреднийЗаработок.КалендарныхДней</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СреднийЗаработокКалендарныхДнейКонтекстноеМеню" id="1176"/>
 													<ExtendedTooltip name="СреднийЗаработокКалендарныхДнейРасширеннаяПодсказка" id="1177"/>
 												</InputField>
@@ -3670,14 +3591,12 @@
 										<InputField name="СреднийЗаработокЗаРасчетныйПериод" id="143">
 											<DataPath>Объект.СреднийЗаработокЗаРасчетныйПериод</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СреднийЗаработокЗаРасчетныйПериодКонтекстноеМеню" id="144"/>
 											<ExtendedTooltip name="СреднийЗаработокЗаРасчетныйПериодExtendedTooltip" id="705"/>
 										</InputField>
 										<InputField name="ДоляВремени" id="139">
 											<DataPath>Объект.ДоляВремени</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДоляВремениКонтекстноеМеню" id="140"/>
 											<ExtendedTooltip name="ДоляВремениРасширеннаяПодсказка" id="737"/>
 										</InputField>
@@ -3717,6 +3636,7 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СчитатьПоПравилам2010ГодаКонтекстноеМеню" id="340"/>
 													<ExtendedTooltip name="СчитатьПоПравилам2010ГодаExtendedTooltip" id="709"/>
 													<Events>
@@ -3752,7 +3672,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ЗамененыКалендарныеГодыРасчетаСреднегоЗаработкаКонтекстноеМеню" id="122"/>
 																	<ExtendedTooltip name="ЗамененыКалендарныеГодыРасчетаСреднегоЗаработкаExtendedTooltip" id="712"/>
 																	<Events>
@@ -3802,7 +3722,6 @@
 																								</v8:item>
 																							</Title>
 																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ПервыйЗамененныйГодКонтекстноеМеню" id="124"/>
 																							<ExtendedTooltip name="ПервыйЗамененныйГодExtendedTooltip" id="715"/>
 																						</InputField>
@@ -3815,7 +3734,6 @@
 																								</v8:item>
 																							</Title>
 																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ПервыйРасчетныйГодКонтекстноеМеню" id="128"/>
 																							<ExtendedTooltip name="ПервыйРасчетныйГодExtendedTooltip" id="716"/>
 																						</InputField>
@@ -3862,7 +3780,6 @@
 																								</v8:item>
 																							</Title>
 																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ВторойЗамененныйГодКонтекстноеМеню" id="126"/>
 																							<ExtendedTooltip name="ВторойЗамененныйГодExtendedTooltip" id="719"/>
 																						</InputField>
@@ -3875,7 +3792,6 @@
 																								</v8:item>
 																							</Title>
 																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ВторойРасчетныйГодКонтекстноеМеню" id="130"/>
 																							<ExtendedTooltip name="ВторойРасчетныйГодРасширеннаяПодсказка" id="720"/>
 																						</InputField>
@@ -3925,7 +3841,6 @@
 																								</v8:item>
 																							</Title>
 																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ПервыйРасчетныйГодБезЗаменыКонтекстноеМеню" id="459"/>
 																							<ExtendedTooltip name="ПервыйРасчетныйГодБезЗаменыExtendedTooltip" id="723"/>
 																						</InputField>
@@ -3964,7 +3879,6 @@
 																								</v8:item>
 																							</Title>
 																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ВторойРасчетныйГодБезЗаменыКонтекстноеМеню" id="465"/>
 																							<ExtendedTooltip name="ВторойРасчетныйГодБезЗаменыРасширеннаяПодсказка" id="726"/>
 																						</InputField>
@@ -4019,7 +3933,6 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДатаНачалаРасчетногоПериодаКонтекстноеМеню" id="132"/>
 																			<ExtendedTooltip name="ДатаНачалаРасчетногоПериодаExtendedTooltip" id="730"/>
 																		</InputField>
@@ -4032,7 +3945,6 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДатаОкончанияРасчетногоПериодаКонтекстноеМеню" id="134"/>
 																			<ExtendedTooltip name="ДатаОкончанияРасчетногоПериодаExtendedTooltip" id="731"/>
 																		</InputField>
@@ -4052,7 +3964,6 @@
 													</Title>
 													<TitleLocation>Left</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ЧислоКалендарныхДнейРасчетногоПериодаКонтекстноеМеню" id="136"/>
 													<ExtendedTooltip name="ЧислоКалендарныхДнейРасчетногоПериодаExtendedTooltip" id="732"/>
 												</InputField>
@@ -4089,7 +4000,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДолжностнойОкладКонтекстноеМеню" id="142"/>
 															<ExtendedTooltip name="ДолжностнойОкладExtendedTooltip" id="738"/>
 														</InputField>
@@ -4169,7 +4079,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="НеоплачиваемыйПериодДатаНачалаКонтекстноеМеню" id="162"/>
 															<ExtendedTooltip name="НеоплачиваемыйПериодДатаНачалаРасширеннаяПодсказка" id="747"/>
 														</InputField>
@@ -4182,7 +4091,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="НеоплачиваемыйПериодДатаОкончанияКонтекстноеМеню" id="164"/>
 															<ExtendedTooltip name="НеоплачиваемыйПериодДатаОкончанияРасширеннаяПодсказка" id="750"/>
 														</InputField>
@@ -4225,7 +4133,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПериодПростоя1ДатаНачалаКонтекстноеМеню" id="154"/>
 															<ExtendedTooltip name="ПериодПростоя1ДатаНачалаExtendedTooltip" id="754"/>
 														</InputField>
@@ -4238,7 +4145,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПериодПростоя1ДатаОкончанияКонтекстноеМеню" id="158"/>
 															<ExtendedTooltip name="ПериодПростоя1ДатаОкончанияExtendedTooltip" id="755"/>
 														</InputField>
@@ -4286,7 +4192,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПериодПростоя2ДатаНачалаКонтекстноеМеню" id="156"/>
 															<ExtendedTooltip name="ПериодПростоя2ДатаНачалаExtendedTooltip" id="758"/>
 														</InputField>
@@ -4299,7 +4204,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПериодПростоя2ДатаОкончанияКонтекстноеМеню" id="160"/>
 															<ExtendedTooltip name="ПериодПростоя2ДатаОкончанияExtendedTooltip" id="759"/>
 														</InputField>

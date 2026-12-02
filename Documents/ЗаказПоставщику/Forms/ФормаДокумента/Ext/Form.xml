@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -264,7 +264,6 @@
 								<InputField name="Контрагент" id="3">
 									<DataPath>Объект.Контрагент</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>23</MaxWidth>
 									<Wrap>false</Wrap>
@@ -295,7 +294,6 @@
 							<DataPath>Объект.Договор</DataPath>
 							<SkipOnInput>true</SkipOnInput>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<ContextMenu name="ДоговорКонтекстноеМеню" id="6"/>
 							<ExtendedTooltip name="ДоговорExtendedTooltip" id="262"/>
@@ -380,7 +378,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ДатаПоступленияКонтекстноеМеню" id="9"/>
 									<ExtendedTooltip name="ДатаПоступленияExtendedTooltip" id="264"/>
@@ -1056,7 +1053,7 @@
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗапасыПометкаКонтекстноеМеню" id="577"/>
 									<ExtendedTooltip name="ЗапасыПометкаРасширеннаяПодсказка" id="578"/>
 									<Events>
@@ -1067,7 +1064,6 @@
 									<DataPath>Объект.Запасы.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>4</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1078,7 +1074,6 @@
 									<DataPath>Объект.Запасы.НоменклатураПоставщика</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗапасыНоменклатураПоставщикаКонтекстноеМеню" id="1005"/>
 									<ExtendedTooltip name="ЗапасыНоменклатураПоставщикаРасширеннаяПодсказка" id="1006"/>
 									<Events>
@@ -1091,7 +1086,6 @@
 									<DataPath>Объект.Запасы.Номенклатура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ЗапасыНоменклатураКонтекстноеМеню" id="20"/>
@@ -1104,7 +1098,6 @@
 								<InputField name="ЗапасыХарактеристика" id="21">
 									<DataPath>Объект.Запасы.Характеристика</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<Wrap>false</Wrap>
 									<CreateButton>false</CreateButton>
@@ -1131,7 +1124,6 @@
 								<InputField name="ЗапасыКоличество" id="23">
 									<DataPath>Объект.Запасы.Количество</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ЗапасыКоличествоКонтекстноеМеню" id="24"/>
@@ -1144,14 +1136,12 @@
 									<DataPath>Объект.Запасы.НеПолучено</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗапасыНеПолученоКонтекстноеМеню" id="972"/>
 									<ExtendedTooltip name="ЗапасыНеПолученоРасширеннаяПодсказка" id="973"/>
 								</InputField>
 								<InputField name="ЗапасыЕдиницаИзмерения" id="27">
 									<DataPath>Объект.Запасы.ЕдиницаИзмерения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>6</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1169,7 +1159,6 @@
 								<InputField name="ЗапасыЦена" id="29">
 									<DataPath>Объект.Запасы.Цена</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ЗапасыЦенаКонтекстноеМеню" id="30"/>
@@ -1193,7 +1182,6 @@
 											<DataPath>Объект.Запасы.ПроцентСкидкиНаценки</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>4</Width>
 											<ChoiceButton>false</ChoiceButton>
 											<ContextMenu name="ЗапасыПроцентСкидкиНаценкиКонтекстноеМеню" id="604"/>
@@ -1206,7 +1194,6 @@
 											<DataPath>Объект.Запасы.СуммаСкидкиНаценки</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>6</Width>
 											<ContextMenu name="ЗапасыСуммаСкидкиНаценкиКонтекстноеМеню" id="777"/>
 											<ExtendedTooltip name="ЗапасыСуммаСкидкиНаценкиРасширеннаяПодсказка" id="778"/>
@@ -1220,7 +1207,6 @@
 									<DataPath>Объект.Запасы.Сумма</DataPath>
 									<SkipOnInput>true</SkipOnInput>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<Wrap>false</Wrap>
 									<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -1240,7 +1226,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>8</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1254,7 +1239,6 @@
 									<DataPath>Объект.Запасы.СуммаНДС</DataPath>
 									<SkipOnInput>true</SkipOnInput>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ЗапасыСуммаНДСКонтекстноеМеню" id="36"/>
@@ -1268,7 +1252,6 @@
 									<ReadOnly>true</ReadOnly>
 									<SkipOnInput>true</SkipOnInput>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ЗапасыВсегоКонтекстноеМеню" id="40"/>
@@ -1277,7 +1260,6 @@
 								<InputField name="ЗапасыСпецификация" id="765">
 									<DataPath>Объект.Запасы.Спецификация</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<DropListButton>false</DropListButton>
 									<ChoiceButton>true</ChoiceButton>
 									<ChoiceButtonRepresentation>ShowInDropListAndInInputField</ChoiceButtonRepresentation>
@@ -1287,7 +1269,6 @@
 								<InputField name="ЗапасыДатаПоступления" id="37">
 									<DataPath>Объект.Запасы.ДатаПоступления</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>14</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="ЗапасыДатаПоступленияКонтекстноеМеню" id="38"/>
@@ -1296,14 +1277,12 @@
 								<InputField name="ЗапасыЗаказПокупателя" id="779">
 									<DataPath>Объект.Запасы.ЗаказПокупателя</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗапасыЗаказПокупателяКонтекстноеМеню" id="780"/>
 									<ExtendedTooltip name="ЗапасыЗаказПокупателяРасширеннаяПодсказка" id="781"/>
 								</InputField>
 								<InputField name="ЗапасыВес" id="998">
 									<DataPath>Объект.Запасы.Вес</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗапасыВесКонтекстноеМеню" id="999"/>
 									<ExtendedTooltip name="ЗапасыВесРасширеннаяПодсказка" id="1000"/>
 									<Events>
@@ -1313,7 +1292,6 @@
 								<InputField name="ЗапасыОбъем" id="1001">
 									<DataPath>Объект.Запасы.Объем</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗапасыОбъемКонтекстноеМеню" id="1002"/>
 									<ExtendedTooltip name="ЗапасыОбъемРасширеннаяПодсказка" id="1003"/>
 									<Events>
@@ -1323,7 +1301,6 @@
 								<InputField name="ЗапасыСтруктурнаяЕдиницаРезерв" id="854">
 									<DataPath>Объект.Запасы.СтруктурнаяЕдиницаРезерв</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗапасыСтруктурнаяЕдиницаРезервКонтекстноеМеню" id="855"/>
 									<ExtendedTooltip name="ЗапасыСтруктурнаяЕдиницаРезервРасширеннаяПодсказка" id="856"/>
 								</InputField>
@@ -1347,9 +1324,6 @@
 													<EditMode>EnterOnInput</EditMode>
 													<CellHyperlink>true</CellHyperlink>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
-													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>3</Width>
 													<Hyperlink>true</Hyperlink>
 													<ValuesPicture>
@@ -1380,9 +1354,6 @@
 															<EditMode>EnterOnInput</EditMode>
 															<CellHyperlink>true</CellHyperlink>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>3</Width>
 															<Hiperlink>true</Hiperlink>
 															<ContextMenu name="ЗапасыКоличествоОтменыКонтекстноеМеню" id="952"/>
@@ -1393,9 +1364,6 @@
 															<EditMode>EnterOnInput</EditMode>
 															<CellHyperlink>true</CellHyperlink>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>3</Width>
 															<Hiperlink>true</Hiperlink>
 															<ContextMenu name="ЗапасыЕдиницаИзмеренияДоОтменыКонтекстноеМеню" id="955"/>
@@ -1408,7 +1376,6 @@
 										<InputField name="ЗапасыПричинаОтмены" id="960">
 											<DataPath>Объект.Запасы.ПричинаОтмены</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ЗапасыПричинаОтменыКонтекстноеМеню" id="961"/>
 											<ExtendedTooltip name="ЗапасыПричинаОтменыРасширеннаяПодсказка" id="962"/>
 											<Events>
@@ -1425,9 +1392,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
-											<AutoEditMode>true</AutoEditMode>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Hiperlink>true</Hiperlink>
 											<ContextMenu name="ЗапасыПричинаОтменыДатаЗапретаКонтекстноеМеню" id="958"/>
 											<ExtendedTooltip name="ЗапасыПричинаОтменыДатаЗапретаРасширеннаяПодсказка" id="959"/>
@@ -1446,7 +1410,7 @@
 							<Group>Vertical</Group>
 							<Behavior>Collapsible</Behavior>
 							<Collapsed>true</Collapsed>
-							<ControlRepresentation>Button</ControlRepresentation>
+							<ControlRepresentation>Picture</ControlRepresentation>
 							<Representation>None</Representation>
 							<ShowLeftMargin>false</ShowLeftMargin>
 							<TitleDataPath>ЗаголовокГруппыОтмененныхТоваров</TitleDataPath>
@@ -1530,9 +1494,6 @@
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
-											<AutoEditMode>true</AutoEditMode>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Hiperlink>true</Hiperlink>
 											<ContextMenu name="ОтмененныеЗапасыВернутьТоварКонтекстноеМеню" id="907"/>
 											<ExtendedTooltip name="ОтмененныеЗапасыВернутьТоварРасширеннаяПодсказка" id="908"/>
@@ -1540,7 +1501,6 @@
 										<InputField name="ОтмененныеЗапасыПричинаОтмены" id="909">
 											<DataPath>Объект.ОтмененныеЗапасы.ПричинаОтмены</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОтмененныеЗапасыПричинаОтменыКонтекстноеМеню" id="910"/>
 											<ExtendedTooltip name="ОтмененныеЗапасыПричинаОтменыРасширеннаяПодсказка" id="911"/>
 										</InputField>
@@ -1554,9 +1514,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
-											<AutoEditMode>true</AutoEditMode>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Hiperlink>true</Hiperlink>
 											<ContextMenu name="ОтмененныеЗапасыПричинаОтменыДатаЗапретаКонтекстноеМеню" id="913"/>
 											<ExtendedTooltip name="ОтмененныеЗапасыПричинаОтменыДатаЗапретаРасширеннаяПодсказка" id="914"/>
@@ -1564,7 +1521,6 @@
 										<InputField name="ОтмененныеЗапасыНоменклатура" id="915">
 											<DataPath>Объект.ОтмененныеЗапасы.Номенклатура</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОтмененныеЗапасыНоменклатураКонтекстноеМеню" id="916"/>
 											<ExtendedTooltip name="ОтмененныеЗапасыНоменклатураРасширеннаяПодсказка" id="917"/>
 										</InputField>
@@ -1572,7 +1528,6 @@
 											<DataPath>Объект.ОтмененныеЗапасы.Характеристика</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОтмененныеЗапасыХарактеристикаКонтекстноеМеню" id="919"/>
 											<ExtendedTooltip name="ОтмененныеЗапасыХарактеристикаРасширеннаяПодсказка" id="920"/>
 										</InputField>
@@ -1580,7 +1535,6 @@
 											<DataPath>Объект.ОтмененныеЗапасы.Количество</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОтмененныеЗапасыКоличествоКонтекстноеМеню" id="922"/>
 											<ExtendedTooltip name="ОтмененныеЗапасыКоличествоРасширеннаяПодсказка" id="923"/>
 										</InputField>
@@ -1588,7 +1542,6 @@
 											<DataPath>Объект.ОтмененныеЗапасы.Цена</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОтмененныеЗапасыЦенаКонтекстноеМеню" id="925"/>
 											<ExtendedTooltip name="ОтмененныеЗапасыЦенаРасширеннаяПодсказка" id="926"/>
 										</InputField>
@@ -1596,7 +1549,6 @@
 											<DataPath>Объект.ОтмененныеЗапасы.Спецификация</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОтмененныеЗапасыСпецификацияКонтекстноеМеню" id="928"/>
 											<ExtendedTooltip name="ОтмененныеЗапасыСпецификацияРасширеннаяПодсказка" id="929"/>
 										</InputField>
@@ -1604,7 +1556,6 @@
 											<DataPath>Объект.ОтмененныеЗапасы.ДатаОтмены</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОтмененныеЗапасыДатаОтменыКонтекстноеМеню" id="931"/>
 											<ExtendedTooltip name="ОтмененныеЗапасыДатаОтменыРасширеннаяПодсказка" id="932"/>
 										</InputField>
@@ -1612,7 +1563,6 @@
 											<DataPath>Объект.ОтмененныеЗапасы.Автор</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОтмененныеЗапасыАвторКонтекстноеМеню" id="934"/>
 											<ExtendedTooltip name="ОтмененныеЗапасыАвторРасширеннаяПодсказка" id="935"/>
 										</InputField>
@@ -1802,7 +1752,6 @@
 									<DataPath>Объект.Материалы.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>4</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1813,7 +1762,6 @@
 									<DataPath>Объект.Материалы.Номенклатура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<FixingInTable>Left</FixingInTable>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<Height>1</Height>
 									<Wrap>false</Wrap>
@@ -1827,7 +1775,6 @@
 								<InputField name="МатериалыХарактеристика" id="51">
 									<DataPath>Объект.Материалы.Характеристика</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<Wrap>false</Wrap>
 									<CreateButton>false</CreateButton>
@@ -1840,7 +1787,6 @@
 								<InputField name="МатериалыЕдиницаИзмерения" id="57">
 									<DataPath>Объект.Материалы.ЕдиницаИзмерения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>6</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Wrap>false</Wrap>
@@ -1857,7 +1803,6 @@
 								<InputField name="МатериалыКоличество" id="53">
 									<DataPath>Объект.Материалы.Количество</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="МатериалыКоличествоКонтекстноеМеню" id="54"/>
@@ -1893,7 +1838,6 @@
 												</v8:item>
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>8</Width>
 											<ContextMenu name="МатериалыМожноОтгрузитьКонтекстноеМеню" id="1020"/>
 											<ExtendedTooltip name="МатериалыМожноОтгрузитьРасширеннаяПодсказка" id="1021"/>
@@ -1901,7 +1845,6 @@
 										<InputField name="МатериалыСтруктурнаяЕдиницаРезервОстатки" id="857">
 											<DataPath>Объект.Материалы.СтруктурнаяЕдиницаРезерв</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="МатериалыСтруктурнаяЕдиницаРезервОстаткиКонтекстноеМеню" id="858"/>
 											<ExtendedTooltip name="МатериалыСтруктурнаяЕдиницаРезервОстаткиРасширеннаяПодсказка" id="859"/>
 											<Events>
@@ -1925,7 +1868,6 @@
 												</v8:item>
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>8</Width>
 											<Format>
 												<v8:item>
@@ -1954,7 +1896,6 @@
 												</v8:item>
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>8</Width>
 											<ContextMenu name="МатериалыНеОбеспеченоКонтекстноеМеню" id="1026"/>
 											<ExtendedTooltip name="МатериалыНеОбеспеченоРасширеннаяПодсказка" id="1027"/>
@@ -1969,7 +1910,6 @@
 												</v8:item>
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>8</Width>
 											<Format>
 												<v8:item>
@@ -2008,7 +1948,6 @@
 												</v8:item>
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<ContextMenu name="МатериалыЗарезервированоКонтекстноеМеню" id="1034"/>
 											<ExtendedTooltip name="МатериалыЗарезервированоРасширеннаяПодсказка" id="1035"/>
@@ -2031,9 +1970,6 @@
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
-											<AutoEditMode>true</AutoEditMode>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>11</Width>
 											<Format>
 												<v8:item>
@@ -2062,9 +1998,6 @@
 											</ToolTip>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
-											<AutoEditMode>true</AutoEditMode>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>8</Width>
 											<Format>
 												<v8:item>
@@ -2087,7 +2020,6 @@
 								<InputField name="МатериалыРезерв" id="55">
 									<DataPath>Объект.Материалы.Резерв</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="МатериалыРезервКонтекстноеМеню" id="56"/>
@@ -2099,7 +2031,6 @@
 								<InputField name="МатериалыСтруктурнаяЕдиницаРезерв" id="1053">
 									<DataPath>Объект.Материалы.СтруктурнаяЕдиницаРезерв</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="МатериалыСтруктурнаяЕдиницаРезервКонтекстноеМеню" id="1054"/>
 									<ExtendedTooltip name="МатериалыСтруктурнаяЕдиницаРезервРасширеннаяПодсказка" id="1055"/>
 									<Events>
@@ -2110,15 +2041,12 @@
 									<DataPath>Объект.Материалы.ОстатокОбщий</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<CellHyperlink>true</CellHyperlink>
-									<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-									<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 									<ContextMenu name="МатериалыОстатокОбщийКонтекстноеМеню" id="1051"/>
 									<ExtendedTooltip name="МатериалыОстатокОбщийРасширеннаяПодсказка" id="1052"/>
 								</InputField>
 								<InputField name="МатериалыДатаПотребности" id="93">
 									<DataPath>Объект.Материалы.ДатаОтгрузки</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>14</Width>
 									<Wrap>false</Wrap>
 									<ContextMenu name="МатериалыДатаПотребностиКонтекстноеМеню" id="94"/>
@@ -2127,7 +2055,6 @@
 								<InputField name="МатериалыЗаказПокупателя" id="782">
 									<DataPath>Объект.Материалы.ЗаказПокупателя</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="МатериалыЗаказПокупателяКонтекстноеМеню" id="783"/>
 									<ExtendedTooltip name="МатериалыЗаказПокупателяРасширеннаяПодсказка" id="784"/>
 									<Events>
@@ -2223,6 +2150,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗапланироватьОплатуКонтекстноеМеню" id="693"/>
 									<ExtendedTooltip name="ЗапланироватьОплатуРасширеннаяПодсказка" id="694"/>
 									<Events>
@@ -2421,6 +2349,7 @@
 										</v8:item>
 									</ToolTip>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РезервироватьДенежныеСредстваКонтекстноеМеню" id="788"/>
 									<ExtendedTooltip name="РезервироватьДенежныеСредстваРасширеннаяПодсказка" id="789"/>
 								</CheckBoxField>
@@ -2473,7 +2402,6 @@
 										<LabelField name="СписокПлатежныйКалендарьНомерСтроки" id="742">
 											<DataPath>Объект.ПлатежныйКалендарь.LineNumber</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>4</Width>
 											<ContextMenu name="СписокПлатежныйКалендарьНомерСтрокиКонтекстноеМеню" id="743"/>
 											<ExtendedTooltip name="СписокПлатежныйКалендарьНомерСтрокиExtendedTooltip" id="744"/>
@@ -2481,7 +2409,6 @@
 										<InputField name="СписокПлатежныйКалендарьДатаОплаты" id="745">
 											<DataPath>Объект.ПлатежныйКалендарь.ДатаОплаты</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="СписокПлатежныйКалендарьДатаОплатыКонтекстноеМеню" id="746"/>
 											<ExtendedTooltip name="СписокПлатежныйКалендарьДатаОплатыExtendedTooltip" id="747"/>
@@ -2495,7 +2422,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>8</Width>
 											<ContextMenu name="СписокПлатежныйКалендарьПроцентОплатыКонтекстноеМеню" id="749"/>
 											<ExtendedTooltip name="СписокПлатежныйКалендарьПроцентОплатыExtendedTooltip" id="750"/>
@@ -2506,7 +2432,6 @@
 										<InputField name="СписокПлатежныйКалендарьСуммаОплаты" id="751">
 											<DataPath>Объект.ПлатежныйКалендарь.СуммаОплаты</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<ContextMenu name="СписокПлатежныйКалендарьСуммаОплатыКонтекстноеМеню" id="752"/>
 											<ExtendedTooltip name="СписокПлатежныйКалендарьСуммаОплатыExtendedTooltip" id="753"/>
@@ -2517,7 +2442,6 @@
 										<InputField name="СписокПлатежныйКалендарьСуммаНДСОплаты" id="754">
 											<DataPath>Объект.ПлатежныйКалендарь.СуммаНДСОплаты</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<ContextMenu name="СписокПлатежныйКалендарьСуммаНДСОплатыКонтекстноеМеню" id="755"/>
 											<ExtendedTooltip name="СписокПлатежныйКалендарьСуммаНДСОплатыExtendedTooltip" id="756"/>
@@ -2530,7 +2454,6 @@
 											<Enabled>false</Enabled>
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СписокПлатежныйКалендарьРастяжениеКонтекстноеМеню" id="758"/>
 											<ExtendedTooltip name="СписокПлатежныйКалендарьРастяжениеРасширеннаяПодсказка" id="759"/>
 										</InputField>
@@ -2755,7 +2678,6 @@
 							<DataPath>Объект.Комментарий</DataPath>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>51</MaxWidth>
 							<Height>1</Height>

@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -48,7 +48,6 @@
 				<InputField name="Владелец" id="5">
 					<DataPath>Объект.Owner</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>55</MaxWidth>
 					<ContextMenu name="ВладелецКонтекстноеМеню" id="6"/>
@@ -69,7 +68,6 @@
 			</Title>
 			<ToolTipRepresentation>Button</ToolTipRepresentation>
 			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<AutoMaxWidth>false</AutoMaxWidth>
 			<MaxWidth>55</MaxWidth>
 			<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
@@ -116,7 +114,6 @@
 				</v8:item>
 			</Title>
 			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<AutoMaxWidth>false</AutoMaxWidth>
 			<MaxWidth>55</MaxWidth>
 			<ContextMenu name="ВалютаДенежныхСредствКонтекстноеМеню" id="12"/>
@@ -132,7 +129,6 @@
 			</ToolTip>
 			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
 			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<AutoMaxWidth>false</AutoMaxWidth>
 			<MaxWidth>55</MaxWidth>
 			<ContextMenu name="СтруктурнаяЕдиницаКонтекстноеМеню" id="8"/>
@@ -184,7 +180,6 @@
 		<InputField name="Наименование" id="3">
 			<DataPath>Объект.Description</DataPath>
 			<EditMode>EnterOnInput</EditMode>
-			<AutoEditMode>true</AutoEditMode>
 			<AutoMaxWidth>false</AutoMaxWidth>
 			<MaxWidth>55</MaxWidth>
 			<DropListButton>true</DropListButton>
@@ -227,6 +222,7 @@
 								</v8:item>
 							</Title>
 							<TitleLocation>Left</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьБезПодключенияОборудованияКонтекстноеМеню" id="22"/>
 							<ExtendedTooltip name="ИспользоватьБезПодключенияОборудованияExtendedTooltip" id="32"/>
 							<Events>
@@ -242,7 +238,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<MaxWidth>26</MaxWidth>
 							<ContextMenu name="ПодключаемоеОборудованиеКонтекстноеМеню" id="14"/>
 							<ExtendedTooltip name="ПодключаемоеОборудованиеExtendedTooltip" id="31"/>
@@ -353,6 +348,7 @@
 								</v8:item>
 							</ToolTip>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЗаполнятьОтветственногоВЧекеИзЗаказаКонтекстноеМеню" id="182"/>
 							<ExtendedTooltip name="ЗаполнятьОтветственногоВЧекеИзЗаказаРасширеннаяПодсказка" id="183"/>
 						</CheckBoxField>
@@ -375,7 +371,7 @@
 			<HorizontalStretch>true</HorizontalStretch>
 			<Group>Vertical</Group>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<United>false</United>
 			<ShowTitle>false</ShowTitle>
@@ -405,7 +401,7 @@
 			</Title>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ГруппаАвтоинкассацияРасширеннаяПодсказка" id="75"/>
 			<ChildItems>
@@ -426,6 +422,7 @@
 						<CheckBoxField name="СоздаватьВыемку" id="78">
 							<DataPath>Объект.СоздаватьВыемку</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СоздаватьВыемкуКонтекстноеМеню" id="79"/>
 							<ExtendedTooltip name="СоздаватьВыемкуРасширеннаяПодсказка" id="80"/>
 							<Events>
@@ -469,6 +466,7 @@
 						<CheckBoxField name="СоздаватьПоступлениеВКассу" id="81">
 							<DataPath>Объект.СоздаватьПоступлениеВКассу</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СоздаватьПоступлениеВКассуКонтекстноеМеню" id="82"/>
 							<ExtendedTooltip name="СоздаватьПоступлениеВКассуРасширеннаяПодсказка" id="83"/>
 							<Events>
@@ -505,12 +503,13 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<ExtendedTooltip name="ГруппаПечатьРасширеннаяПодсказка" id="101"/>
 			<ChildItems>
 				<CheckBoxField name="НеПечататьБумажныйЧек" id="111">
 					<DataPath>Объект.НеПечататьБумажныйЧек</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="НеПечататьБумажныйЧекКонтекстноеМеню" id="112"/>
 					<ExtendedTooltip name="НеПечататьБумажныйЧекРасширеннаяПодсказка" id="113"/>
 					<Events>
@@ -564,7 +563,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ГруппаАвторизацияРасширеннаяПодсказка" id="93"/>
 			<ChildItems>
@@ -584,6 +583,7 @@
 							<v8:content>При установке данного признака в РМК будет использоваться авторизация по ответственному</v8:content>
 						</v8:item>
 					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИспользоватьАвторизациюПоОтветственномуКонтекстноеМеню" id="95"/>
 					<ExtendedTooltip name="ИспользоватьАвторизациюПоОтветственномуРасширеннаяПодсказка" id="96"/>
 					<Events>
@@ -603,7 +603,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="РеквизитыККТРасширеннаяПодсказка" id="57"/>
 			<ChildItems>
@@ -712,7 +712,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ГруппаОФДРасширеннаяПодсказка" id="160"/>
 			<ChildItems>
@@ -740,6 +740,7 @@
 							<DataPath>Объект.СверятьСДаннымиОФД</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СверятьСДаннымиОФДКонтекстноеМеню" id="164"/>
 							<ExtendedTooltip name="СверятьСДаннымиОФДРасширеннаяПодсказка" id="165">
 								<Title formatted="true">

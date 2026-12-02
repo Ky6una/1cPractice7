@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -1374,7 +1374,7 @@
 													<Group>AlwaysHorizontal</Group>
 													<HorizontalAlign>Left</HorizontalAlign>
 													<Behavior>Usual</Behavior>
-													<ControlRepresentation>Button</ControlRepresentation>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<Representation>NormalSeparation</Representation>
 													<ShowLeftMargin>false</ShowLeftMargin>
 													<ExtendedTooltip name="ГруппаКонтактыРасширеннаяПодсказка" id="551"/>
@@ -1502,7 +1502,7 @@
 													<Group>AlwaysHorizontal</Group>
 													<Behavior>Usual</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Button</ControlRepresentation>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<Representation>NormalSeparation</Representation>
 													<ShowLeftMargin>false</ShowLeftMargin>
 													<ExtendedTooltip name="ГруппаСоциальныеСетиРасширеннаяПодсказка" id="655"/>
@@ -2102,7 +2102,7 @@
 													<Group>AlwaysHorizontal</Group>
 													<Behavior>Usual</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Button</ControlRepresentation>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<Representation>NormalSeparation</Representation>
 													<ShowLeftMargin>false</ShowLeftMargin>
 													<ExtendedTooltip name="ГруппаЮоидическаяИнформацияРасширеннаяПодсказка" id="1967"/>
@@ -2338,7 +2338,7 @@
 																	<Group>AlwaysHorizontal</Group>
 																	<Behavior>Usual</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<ExtendedTooltip name="ГруппаВыгрузкаДопРеквизитовРасширеннаяПодсказка" id="1364"/>
 																	<ChildItems>
 																		<LabelField name="НастройкиВыгрузкиРеквизитовПредставление" id="1365">
@@ -3046,7 +3046,7 @@
 													<TitleTextColor>style:ЦветШрифтаКомментарияКСостоянию</TitleTextColor>
 													<Group>AlwaysHorizontal</Group>
 													<Behavior>Usual</Behavior>
-													<ControlRepresentation>Button</ControlRepresentation>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<ShowLeftMargin>false</ShowLeftMargin>
 													<ExtendedTooltip name="ГруппаСпособыДоставкиРасширеннаяПодсказка" id="1308"/>
 													<ChildItems>
@@ -3100,7 +3100,7 @@
 																	<TitleTextColor>style:ЦветШрифтаКомментарияКСостоянию</TitleTextColor>
 																	<Group>AlwaysHorizontal</Group>
 																	<Behavior>Usual</Behavior>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<ShowTitle>false</ShowTitle>
 																	<ExtendedTooltip name="ГруппаДоставкаКурьеромНастройкиРасширеннаяПодсказка" id="1310"/>
 																	<ChildItems>
@@ -3250,7 +3250,7 @@
 																	<TitleTextColor>style:ЦветШрифтаКомментарияКСостоянию</TitleTextColor>
 																	<Group>AlwaysHorizontal</Group>
 																	<Behavior>Usual</Behavior>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<ShowTitle>false</ShowTitle>
 																	<ExtendedTooltip name="ГруппаОтправкаПоПочтеНастройкиРасширеннаяПодсказка" id="1343"/>
 																	<ChildItems>
@@ -3361,7 +3361,7 @@
 																	<TitleTextColor>style:ЦветШрифтаКомментарияКСостоянию</TitleTextColor>
 																	<Group>AlwaysHorizontal</Group>
 																	<Behavior>Usual</Behavior>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<ShowTitle>false</ShowTitle>
 																	<ExtendedTooltip name="ГруппаПунктыВыдачиРасширеннаяПодсказка" id="1421"/>
 																	<ChildItems>
@@ -3464,7 +3464,6 @@
 																						<InputField name="ПунктыВыдачиЗаказаПунктВыдачиЗаказа" id="1435">
 																							<DataPath>ПунктыВыдачиЗаказаТЗ.ПунктВыдачиЗаказа</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<ContextMenu name="ПунктыВыдачиЗаказаПунктВыдачиЗаказаКонтекстноеМеню" id="1436"/>
 																							<ExtendedTooltip name="ПунктыВыдачиЗаказаПунктВыдачиЗаказаРасширеннаяПодсказка" id="1437"/>
 																						</InputField>
@@ -3577,7 +3576,7 @@
 															<TitleTextColor>style:ЦветШрифтаКомментарияКСостоянию</TitleTextColor>
 															<Group>AlwaysHorizontal</Group>
 															<Behavior>Usual</Behavior>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>NormalSeparation</Representation>
 															<ShowLeftMargin>false</ShowLeftMargin>
 															<ExtendedTooltip name="СценарийЗаписиРасширеннаяПодсказка" id="737"/>
@@ -3597,7 +3596,7 @@
 																	<TitleTextColor>style:ЦветШрифтаКомментарияКСостоянию</TitleTextColor>
 																	<Group>Vertical</Group>
 																	<Behavior>Usual</Behavior>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<Representation>None</Representation>
 																	<ShowLeftMargin>false</ShowLeftMargin>
 																	<ShowTitle>false</ShowTitle>
@@ -3972,7 +3971,7 @@
 															<Group>AlwaysHorizontal</Group>
 															<Behavior>Usual</Behavior>
 															<Collapsed>true</Collapsed>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>NormalSeparation</Representation>
 															<ShowLeftMargin>false</ShowLeftMargin>
 															<ExtendedTooltip name="УправлениеЗаписямиРасширеннаяПодсказка" id="918"/>
@@ -4290,7 +4289,7 @@
 															<ChildrenAlign>ItemsLeftTitlesLeft</ChildrenAlign>
 															<Behavior>Usual</Behavior>
 															<Collapsed>true</Collapsed>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>NormalSeparation</Representation>
 															<ShowLeftMargin>false</ShowLeftMargin>
 															<ExtendedTooltip name="ИнтерфейсРасширеннаяПодсказка" id="739"/>
@@ -4469,6 +4468,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ИспользоватьГруппыУслугКонтекстноеМеню" id="652"/>
 																			<ExtendedTooltip name="ИспользоватьГруппыУслугРасширеннаяПодсказка" id="653"/>
 																			<Events>
@@ -4514,7 +4514,7 @@
 															<Group>AlwaysHorizontal</Group>
 															<Behavior>Usual</Behavior>
 															<Collapsed>true</Collapsed>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>NormalSeparation</Representation>
 															<ShowLeftMargin>false</ShowLeftMargin>
 															<ExtendedTooltip name="НастройкаУслугИРесурсовРасширеннаяПодсказка" id="868"/>
@@ -4693,7 +4693,7 @@
 																			<Height>7</Height>
 																			<AutoMaxHeight>false</AutoMaxHeight>
 																			<AutoMaxRowsCount>false</AutoMaxRowsCount>
-																			<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+																			<UseAlternationRowColor>true</UseAlternationRowColor>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<VerticalStretch>false</VerticalStretch>
 																			<EnableStartDrag>true</EnableStartDrag>
@@ -4891,7 +4891,6 @@
 																				<InputField name="НастройкиЗаписьНаУслугиБезРесурсаУслуга" id="1014">
 																					<DataPath>НастройкиЗаписьНаУслугиБезРесурса.Услуга</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<ChoiceParameters>
 																						<app:item name="Отбор.ТипНоменклатуры">
 																							<app:value xsi:type="FormChoiceListDesTimeValue">
@@ -4916,7 +4915,6 @@
 																					<DataPath>НастройкиЗаписьНаУслугиБезРесурса.Длительность</DataPath>
 																					<HorizontalAlign>Left</HorizontalAlign>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Format>
 																						<v8:item>
 																							<v8:lang>ru</v8:lang>
@@ -4996,6 +4994,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ИспользоватьОНас1КонтекстноеМеню" id="314"/>
 																			<ExtendedTooltip name="ИспользоватьОНас1РасширеннаяПодсказка" id="315"/>
 																			<Events>
@@ -5027,6 +5026,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ИспользоватьОнлайнЗапись2КонтекстноеМеню" id="311"/>
 																			<ExtendedTooltip name="ИспользоватьОнлайнЗапись2РасширеннаяПодсказка" id="312"/>
 																			<Events>
@@ -5058,6 +5058,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ИспользоватьЗаказТоваровКонтекстноеМеню" id="1297"/>
 																			<ExtendedTooltip name="ИспользоватьЗаказТоваровРасширеннаяПодсказка" id="1298"/>
 																			<Events>
@@ -5082,6 +5083,7 @@
 																			<Enabled>false</Enabled>
 																			<TitleTextColor>style:ПрошедшееСобытие</TitleTextColor>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ИспользоватьАкцииКонтекстноеМеню" id="317"/>
 																			<ExtendedTooltip name="ИспользоватьАкцииРасширеннаяПодсказка" id="318"/>
 																		</CheckBoxField>
@@ -5098,6 +5100,7 @@
 																			<Enabled>false</Enabled>
 																			<TitleTextColor>style:ПрошедшееСобытие</TitleTextColor>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ИспользоватьPUSHУведомленияКонтекстноеМеню" id="327"/>
 																			<ExtendedTooltip name="ИспользоватьPUSHУведомленияРасширеннаяПодсказка" id="328"/>
 																		</CheckBoxField>
@@ -5114,6 +5117,7 @@
 																			<Enabled>false</Enabled>
 																			<TitleTextColor>style:ПрошедшееСобытие</TitleTextColor>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="БонусыКонтекстноеМеню" id="415"/>
 																			<ExtendedTooltip name="БонусыРасширеннаяПодсказка" id="416"/>
 																		</CheckBoxField>
@@ -5785,7 +5789,6 @@
 															</NonselectedPictureText>
 															<BorderColor>#F2F2F2</BorderColor>
 															<FileDragMode>AsFile</FileDragMode>
-															<PictureColor>#000000</PictureColor>
 															<ContextMenu name="КнопкаНовостиСоздатьКонтекстноеМеню" id="2109"/>
 															<ExtendedTooltip name="КнопкаНовостиСоздатьРасширеннаяПодсказка" id="2110"/>
 														</PictureDecoration>
@@ -5809,7 +5812,6 @@
 																	<v8:content>Управление новостями</v8:content>
 																</v8:item>
 															</NonselectedPictureText>
-															<PictureColor>style:ГиперссылкаЦвет</PictureColor>
 															<ContextMenu name="КнопкаНовостиСоздатьГиперссылкаКонтекстноеМеню" id="2112"/>
 															<ExtendedTooltip name="КнопкаНовостиСоздатьГиперссылкаРасширеннаяПодсказка" id="2113"/>
 															<Events>
@@ -5926,7 +5928,6 @@
 																	<v8:content>Управление баннерами</v8:content>
 																</v8:item>
 															</NonselectedPictureText>
-															<PictureColor>style:ГиперссылкаЦвет</PictureColor>
 															<ContextMenu name="КнопкаУправлениеБаннерамиГиперссылкаКонтекстноеМеню" id="2144"/>
 															<ExtendedTooltip name="КнопкаУправлениеБаннерамиГиперссылкаРасширеннаяПодсказка" id="2145"/>
 															<Events>
@@ -6047,6 +6048,7 @@
 																</v8:item>
 															</Title>
 															<ToolTipRepresentation>None</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="УведомлениеОтправитьPushКонтекстноеМеню" id="2164"/>
 															<ExtendedTooltip name="УведомлениеОтправитьPushРасширеннаяПодсказка" id="2165"/>
 															<Events>
@@ -6082,6 +6084,7 @@
 																	<v8:content>Добавить подробное описание</v8:content>
 																</v8:item>
 															</Title>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="УведомлениеИспользоватьHTMLСтраницуКонтекстноеМеню" id="2170"/>
 															<ExtendedTooltip name="УведомлениеИспользоватьHTMLСтраницуРасширеннаяПодсказка" id="2171"/>
 															<Events>
@@ -6345,7 +6348,7 @@
 															<Width>41</Width>
 															<AutoMaxHeight>false</AutoMaxHeight>
 															<MaxHeight>10</MaxHeight>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<VerticalStretch>false</VerticalStretch>
 															<EnableStartDrag>true</EnableStartDrag>
 															<DataPath>Новости</DataPath>
@@ -6465,8 +6468,6 @@
 																	<CellHyperlink>true</CellHyperlink>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<ValuesPicture>
 																		<xr:Ref>StdPicture.Change</xr:Ref>
 																		<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -6485,8 +6486,6 @@
 																	<CellHyperlink>true</CellHyperlink>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<ValuesPicture>
 																		<xr:Ref>StdPicture.Delete</xr:Ref>
 																		<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -7112,7 +7111,7 @@
 													<Group>AlwaysHorizontal</Group>
 													<Behavior>Collapsible</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Button</ControlRepresentation>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<ExtendedTooltip name="ГруппаТокенДоступаРасширеннаяПодсказка" id="2413"/>
 													<ChildItems>
 														<InputField name="ТокенДоступа" id="2409">
@@ -7619,6 +7618,7 @@
 																			<DataPath>Объект.УсловияПриняты</DataPath>
 																			<TitleLocation>None</TitleLocation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="УсловияПринятыКонтекстноеМеню" id="2060"/>
 																			<ExtendedTooltip name="УсловияПринятыРасширеннаяПодсказка" id="2061"/>
 																			<Events>
@@ -7649,6 +7649,7 @@
 																			<DataPath>Объект.СоСпискомОзнакомлен</DataPath>
 																			<TitleLocation>None</TitleLocation>
 																			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="СоСпискомОзнакомленКонтекстноеМеню" id="2063"/>
 																			<ExtendedTooltip name="СоСпискомОзнакомленРасширеннаяПодсказка" id="2064"/>
 																			<Events>

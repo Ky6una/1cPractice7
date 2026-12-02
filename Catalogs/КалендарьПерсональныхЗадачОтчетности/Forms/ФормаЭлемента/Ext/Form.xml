@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
@@ -30,7 +30,6 @@
 						<InputField name="Задача" id="13">
 							<DataPath>Объект.Задача</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ЗадачаКонтекстноеМеню" id="14"/>
 							<ExtendedTooltip name="ЗадачаExtendedTooltip" id="37"/>
 							<Events>
@@ -65,21 +64,18 @@
 										<InputField name="ДатаНачалаИнформирования" id="5">
 											<DataPath>Объект.ДатаНачалаИнформирования</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДатаНачалаИнформированияКонтекстноеМеню" id="6"/>
 											<ExtendedTooltip name="ДатаНачалаИнформированияExtendedTooltip" id="41"/>
 										</InputField>
 										<InputField name="ДатаНачалаСобытия" id="7">
 											<DataPath>Объект.ДатаНачалаСобытия</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДатаНачалаСобытияКонтекстноеМеню" id="8"/>
 											<ExtendedTooltip name="ДатаНачалаСобытияExtendedTooltip" id="42"/>
 										</InputField>
 										<InputField name="ДатаОкончанияСобытия" id="9">
 											<DataPath>Объект.ДатаОкончанияСобытия</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДатаОкончанияСобытияКонтекстноеМеню" id="10"/>
 											<ExtendedTooltip name="ДатаОкончанияСобытияExtendedTooltip" id="43"/>
 										</InputField>
@@ -137,11 +133,13 @@
 									<ChildItems>
 										<CheckBoxField name="ПрименяетсяДляИП" id="30">
 											<DataPath>Объект.ПрименяетсяДляИП</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПрименяетсяДляИПКонтекстноеМеню" id="31"/>
 											<ExtendedTooltip name="ПрименяетсяДляИПExtendedTooltip" id="50"/>
 										</CheckBoxField>
 										<CheckBoxField name="ПрименяетсяДляООО" id="32">
 											<DataPath>Объект.ПрименяетсяДляООО</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПрименяетсяДляОООКонтекстноеМеню" id="33"/>
 											<ExtendedTooltip name="ПрименяетсяДляОООExtendedTooltip" id="51"/>
 										</CheckBoxField>
@@ -163,7 +161,6 @@
 						<TextDocumentField name="Комментарий" id="11">
 							<DataPath>Объект.Комментарий</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="КомментарийКонтекстноеМеню" id="12"/>
 							<ExtendedTooltip name="КомментарийExtendedTooltip" id="53"/>
 						</TextDocumentField>

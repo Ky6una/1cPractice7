@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -139,6 +139,7 @@
 							<v8:content>Предназначена для документооборота с ФНС</v8:content>
 						</v8:item>
 					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПредназначенаДляДокументооборотаСФНСКонтекстноеМеню" id="2"/>
 					<ExtendedTooltip name="ПредназначенаДляДокументооборотаСФНСExtendedTooltip" id="174"/>
 					<Events>
@@ -160,6 +161,7 @@
 							<v8:content>Предназначена для документооборота с Росстатом</v8:content>
 						</v8:item>
 					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПредназначенаДляДокументооборотаСФСГСКонтекстноеМеню" id="92"/>
 					<ExtendedTooltip name="ПредназначенаДляДокументооборотаСФСГСExtendedTooltip" id="176"/>
 					<Events>
@@ -181,6 +183,7 @@
 							<v8:content>Предназначена для документооборота с ПФР</v8:content>
 						</v8:item>
 					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПредназначенаДляДокументооборотаСПФРКонтекстноеМеню" id="4"/>
 					<ExtendedTooltip name="ПредназначенаДляДокументооборотаСПФРExtendedTooltip" id="175"/>
 					<Events>
@@ -202,6 +205,7 @@
 							<v8:content>Предназначена для документооборота с Банком России</v8:content>
 						</v8:item>
 					</ToolTip>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПредназначенаДляДокументооборотаСЦБКонтекстноеМеню" id="323"/>
 					<ExtendedTooltip name="ПредназначенаДляДокументооборотаСЦБРасширеннаяПодсказка" id="324"/>
 					<Events>
@@ -240,6 +244,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОбменНапрямуюКонтекстноеМеню" id="9"/>
 					<ExtendedTooltip name="ОбменНапрямуюExtendedTooltip" id="179"/>
 					<Events>
@@ -587,6 +592,7 @@
 													<v8:content>Требуется авторизация на сервере SMTP</v8:content>
 												</v8:item>
 											</ToolTip>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ТребуетсяSMTPАутентификацияКонтекстноеМеню" id="37"/>
 											<ExtendedTooltip name="ТребуетсяSMTPАутентификацияExtendedTooltip" id="206"/>
 											<Events>
@@ -914,7 +920,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ValuesPicture>
 												<xr:Ref>CommonPicture.ТипыСертификатовБРО</xr:Ref>
 												<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -926,7 +931,6 @@
 											<DataPath>СертификатыЛичные.Пользователь</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>30</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="СертификатыЛичныеПользовательКонтекстноеМеню" id="315"/>
@@ -943,9 +947,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
-											<AutoEditMode>true</AutoEditMode>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<TextColor>style:ЦветГиперссылкиБРО</TextColor>
 											<ContextMenu name="СертификатыЛичныеПредставлениеКонтекстноеМеню" id="318"/>
 											<ExtendedTooltip name="СертификатыЛичныеПредставлениеРасширеннаяПодсказка" id="319"/>
@@ -957,7 +958,6 @@
 											</UserVisible>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичныеОтпечатокКонтекстноеМеню" id="303"/>
 											<ExtendedTooltip name="СертификатыЛичныеОтпечатокРасширеннаяПодсказка" id="304"/>
 										</InputField>
@@ -968,7 +968,6 @@
 											</UserVisible>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичныеСодержимоеКонтекстноеМеню" id="306"/>
 											<ExtendedTooltip name="СертификатыЛичныеСодержимоеРасширеннаяПодсказка" id="307"/>
 										</InputField>
@@ -979,7 +978,6 @@
 											</UserVisible>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичныеКриптопровайдерКонтекстноеМеню" id="312"/>
 											<ExtendedTooltip name="СертификатыЛичныеКриптопровайдерРасширеннаяПодсказка" id="313"/>
 										</InputField>
@@ -990,7 +988,6 @@
 											</UserVisible>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичныеМодельХраненияЗакрытогоКлючаКонтекстноеМеню" id="331"/>
 											<ExtendedTooltip name="СертификатыЛичныеМодельХраненияЗакрытогоКлючаРасширеннаяПодсказка" id="332"/>
 										</InputField>
@@ -1001,7 +998,7 @@
 											</UserVisible>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="СертификатыЛичныеТекущийКонтекстноеМеню" id="309"/>
 											<ExtendedTooltip name="СертификатыЛичныеТекущийРасширеннаяПодсказка" id="310"/>
 										</CheckBoxField>
@@ -1012,7 +1009,7 @@
 											</UserVisible>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="СертификатыЛичныеЭлектроннаяПодписьВМоделиСервисаКонтекстноеМеню" id="334"/>
 											<ExtendedTooltip name="СертификатыЛичныеЭлектроннаяПодписьВМоделиСервисаРасширеннаяПодсказка" id="335"/>
 										</CheckBoxField>
@@ -1064,63 +1061,56 @@
 										<LabelField name="СертификатыЛичные1НомерСтроки" id="349">
 											<DataPath>Объект.СертификатыЛичные.LineNumber</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичные1НомерСтрокиКонтекстноеМеню" id="350"/>
 											<ExtendedTooltip name="СертификатыЛичные1НомерСтрокиРасширеннаяПодсказка" id="351"/>
 										</LabelField>
 										<InputField name="СертификатыЛичные1СерийныйНомер" id="352">
 											<DataPath>Объект.СертификатыЛичные.СерийныйНомер</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичные1СерийныйНомерКонтекстноеМеню" id="353"/>
 											<ExtendedTooltip name="СертификатыЛичные1СерийныйНомерРасширеннаяПодсказка" id="354"/>
 										</InputField>
 										<InputField name="СертификатыЛичные1ПоставщикCN" id="355">
 											<DataPath>Объект.СертификатыЛичные.ПоставщикCN</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичные1ПоставщикCNКонтекстноеМеню" id="356"/>
 											<ExtendedTooltip name="СертификатыЛичные1ПоставщикCNРасширеннаяПодсказка" id="357"/>
 										</InputField>
 										<InputField name="СертификатыЛичные1Отпечаток" id="358">
 											<DataPath>Объект.СертификатыЛичные.Отпечаток</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичные1ОтпечатокКонтекстноеМеню" id="359"/>
 											<ExtendedTooltip name="СертификатыЛичные1ОтпечатокРасширеннаяПодсказка" id="360"/>
 										</InputField>
 										<CheckBoxField name="СертификатыЛичные1Текущий" id="361">
 											<DataPath>Объект.СертификатыЛичные.Текущий</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="СертификатыЛичные1ТекущийКонтекстноеМеню" id="362"/>
 											<ExtendedTooltip name="СертификатыЛичные1ТекущийРасширеннаяПодсказка" id="363"/>
 										</CheckBoxField>
 										<InputField name="СертификатыЛичные1Криптопровайдер" id="364">
 											<DataPath>Объект.СертификатыЛичные.Криптопровайдер</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичные1КриптопровайдерКонтекстноеМеню" id="365"/>
 											<ExtendedTooltip name="СертификатыЛичные1КриптопровайдерРасширеннаяПодсказка" id="366"/>
 										</InputField>
 										<InputField name="СертификатыЛичные1Пользователь" id="367">
 											<DataPath>Объект.СертификатыЛичные.Пользователь</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичные1ПользовательКонтекстноеМеню" id="368"/>
 											<ExtendedTooltip name="СертификатыЛичные1ПользовательРасширеннаяПодсказка" id="369"/>
 										</InputField>
 										<InputField name="СертификатыЛичные1МодельХраненияЗакрытогоКлюча" id="370">
 											<DataPath>Объект.СертификатыЛичные.МодельХраненияЗакрытогоКлюча</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СертификатыЛичные1МодельХраненияЗакрытогоКлючаКонтекстноеМеню" id="371"/>
 											<ExtendedTooltip name="СертификатыЛичные1МодельХраненияЗакрытогоКлючаРасширеннаяПодсказка" id="372"/>
 										</InputField>
 										<CheckBoxField name="СертификатыЛичные1ЭлектроннаяПодписьВМоделиСервиса" id="373">
 											<DataPath>Объект.СертификатыЛичные.ЭлектроннаяПодписьВМоделиСервиса</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="СертификатыЛичные1ЭлектроннаяПодписьВМоделиСервисаКонтекстноеМеню" id="374"/>
 											<ExtendedTooltip name="СертификатыЛичные1ЭлектроннаяПодписьВМоделиСервисаРасширеннаяПодсказка" id="375"/>
 										</CheckBoxField>

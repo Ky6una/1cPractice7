@@ -1,16 +1,15 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Настройки прайс-листа</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<Customizable>false</Customizable>
 	<CommandBarLocation>Top</CommandBarLocation>
-	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Auto</HorizontalAlign>
 		<ChildItems>
@@ -215,6 +214,7 @@
 											<ChildItems>
 												<CheckBoxField name="ПредставлениеНоменклатурыИспользование" id="557">
 													<DataPath>ПрайсЛист.ПредставлениеНоменклатуры.Использование</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ПредставлениеНоменклатурыИспользованиеКонтекстноеМеню" id="558"/>
 													<ExtendedTooltip name="ПредставлениеНоменклатурыИспользованиеРасширеннаяПодсказка" id="559"/>
 												</CheckBoxField>
@@ -661,6 +661,7 @@
 														</InputField>
 														<CheckBoxField name="ПрайсЛистВидыЦенИспользование" id="322">
 															<DataPath>ПрайсЛист.ВидыЦен.Использование</DataPath>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПрайсЛистВидыЦенИспользованиеКонтекстноеМеню" id="323"/>
 															<ExtendedTooltip name="ПрайсЛистВидыЦенИспользованиеРасширеннаяПодсказка" id="324"/>
 														</CheckBoxField>
@@ -692,6 +693,7 @@
 									</Title>
 									<TitleLocation>Right</TitleLocation>
 									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПрайсЛистВыводитьЦенуСЕдиницейИзмеренияКонтекстноеМеню" id="333"/>
 									<ExtendedTooltip name="ПрайсЛистВыводитьЦенуСЕдиницейИзмеренияРасширеннаяПодсказка" id="334"/>
 								</CheckBoxField>
@@ -1044,6 +1046,7 @@
 										<CheckBoxField name="НастройкиОтборИспользование" id="448">
 											<DataPath>НастройкиОтбораНоменклатуры.Settings.Filter.Use</DataPath>
 											<TitleLocation>None</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НастройкиОтборИспользованиеКонтекстноеМеню" id="449"/>
 											<ExtendedTooltip name="НастройкиОтборИспользованиеРасширеннаяПодсказка" id="450"/>
 										</CheckBoxField>
@@ -1177,7 +1180,7 @@
 									<Width>20</Width>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>None</Representation>
 									<ShowLeftMargin>false</ShowLeftMargin>
 									<ExtendedTooltip name="ГруппаОтборыФлагиРасширеннаяПодсказка" id="596"/>
@@ -1192,6 +1195,7 @@
 												</v8:item>
 											</ToolTip>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИсключитьПустыеВидыЦенКонтекстноеМеню" id="598"/>
 											<ExtendedTooltip name="ИсключитьПустыеВидыЦенРасширеннаяПодсказка" id="599"/>
 										</CheckBoxField>
@@ -1199,6 +1203,7 @@
 											<DataPath>ПрайсЛист.НоменклатураБезЦен</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НоменклатураБезЦенКонтекстноеМеню" id="601"/>
 											<ExtendedTooltip name="НоменклатураБезЦенРасширеннаяПодсказка" id="602">
 												<Title formatted="false">
@@ -1213,6 +1218,7 @@
 											<DataPath>ПрайсЛист.ФормироватьПоНаличию</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормироватьПоНаличиюКонтекстноеМеню" id="604"/>
 											<ExtendedTooltip name="ФормироватьПоНаличиюРасширеннаяПодсказка" id="605">
 												<Title formatted="false">

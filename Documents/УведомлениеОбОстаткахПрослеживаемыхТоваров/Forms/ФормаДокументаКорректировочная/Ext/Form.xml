@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTitle>false</AutoTitle>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -501,7 +501,6 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<SpinButton>true</SpinButton>
 									<MinValue xsi:type="xs:decimal">1</MinValue>
@@ -560,7 +559,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Hiperlink>true</Hiperlink>
 							<ContextMenu name="ПервичныйДокументКонтекстноеМеню" id="20"/>
 							<ExtendedTooltip name="ПервичныйДокументРасширеннаяПодсказка" id="21"/>
@@ -655,7 +653,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КодТНВЭДКонтекстноеМеню" id="14"/>
 											<ExtendedTooltip name="КодТНВЭДРасширеннаяПодсказка" id="15"/>
 										</InputField>
@@ -818,7 +815,6 @@
 						<InputField name="Организация" id="7">
 							<DataPath>Объект.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
 							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
 						</InputField>
@@ -826,7 +822,6 @@
 							<DataPath>Объект.РНПТ</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="РНПТКонтекстноеМеню" id="17"/>
 							<ExtendedTooltip name="РНПТРасширеннаяПодсказка" id="18"/>
 						</InputField>
@@ -834,6 +829,7 @@
 							<DataPath>Объект.ПолученоПодтверждениеИзФНС</DataPath>
 							<Visible>false</Visible>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПолученоПодтверждениеИзФНСРучноеКонтекстноеМеню" id="285"/>
 							<ExtendedTooltip name="ПолученоПодтверждениеИзФНСРучноеРасширеннаяПодсказка" id="286"/>
 							<Events>
@@ -846,6 +842,7 @@
 								<xr:Common>false</xr:Common>
 							</UserVisible>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПолученоПодтверждениеИзФНСКонтекстноеМеню" id="269"/>
 							<ExtendedTooltip name="ПолученоПодтверждениеИзФНСРасширеннаяПодсказка" id="270"/>
 							<Events>
@@ -957,7 +954,6 @@
 								<LabelField name="ТоварыНомерСтроки" id="50">
 									<DataPath>Объект.Товары.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыНомерСтрокиКонтекстноеМеню" id="51"/>
 									<ExtendedTooltip name="ТоварыНомерСтрокиРасширеннаяПодсказка" id="52"/>
 								</LabelField>
@@ -966,7 +962,6 @@
 									<ReadOnly>true</ReadOnly>
 									<SkipOnInput>true</SkipOnInput>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>5</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>7</MaxWidth>
@@ -977,14 +972,12 @@
 								<InputField name="ТоварыХарактеристика" id="482">
 									<DataPath>Объект.Товары.Характеристика</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыХарактеристикаКонтекстноеМеню" id="483"/>
 									<ExtendedTooltip name="ТоварыХарактеристикаРасширеннаяПодсказка" id="484"/>
 								</InputField>
 								<InputField name="ТоварыПартия" id="485">
 									<DataPath>Объект.Товары.Партия</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыПартияКонтекстноеМеню" id="486"/>
 									<ExtendedTooltip name="ТоварыПартияРасширеннаяПодсказка" id="487"/>
 								</InputField>
@@ -1008,7 +1001,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>14</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекста</TextColor>
@@ -1023,7 +1015,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>14</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекста</TextColor>
@@ -1055,7 +1046,6 @@
 											<TitleLocation>Right</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ТоварыКоличествоКонтекстноеМеню" id="63"/>
 											<ExtendedTooltip name="ТоварыКоличествоРасширеннаяПодсказка" id="64"/>
@@ -1064,7 +1054,6 @@
 											<DataPath>Объект.Товары.КоличествоПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ТоварыКоличествоПослеИзмененияКонтекстноеМеню" id="237"/>
 											<ExtendedTooltip name="ТоварыКоличествоПослеИзмененияРасширеннаяПодсказка" id="238"/>
@@ -1090,7 +1079,6 @@
 											<TitleLocation>Right</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ТоварыКоличествоПрослеживаемостиКонтекстноеМеню" id="69"/>
 											<ExtendedTooltip name="ТоварыКоличествоПрослеживаемостиРасширеннаяПодсказка" id="70"/>
@@ -1099,7 +1087,6 @@
 											<DataPath>Объект.Товары.КоличествоПрослеживаемостиПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ТоварыКоличествоПрослеживаемостиПослеИзмененияКонтекстноеМеню" id="240"/>
 											<ExtendedTooltip name="ТоварыКоличествоПрослеживаемостиПослеИзмененияРасширеннаяПодсказка" id="241"/>
@@ -1128,7 +1115,6 @@
 											<TitleLocation>Right</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ТоварыСуммаКонтекстноеМеню" id="72"/>
 											<ExtendedTooltip name="ТоварыСуммаРасширеннаяПодсказка" id="73"/>
@@ -1137,7 +1123,6 @@
 											<DataPath>Объект.Товары.СуммаПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ТоварыСуммаПослеИзмененияКонтекстноеМеню" id="243"/>
 											<ExtendedTooltip name="ТоварыСуммаПослеИзмененияРасширеннаяПодсказка" id="244"/>
@@ -1157,7 +1142,6 @@
 											<DataPath>Объект.Товары.СтранаПроисхождения</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТоварыСтранаПроисхожденияКонтекстноеМеню" id="301"/>
 											<ExtendedTooltip name="ТоварыСтранаПроисхожденияРасширеннаяПодсказка" id="302"/>
 										</InputField>
@@ -1165,7 +1149,6 @@
 											<DataPath>Объект.Товары.СтранаПроисхожденияПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТоварыСтранаПроисхожденияПослеИзмененияКонтекстноеМеню" id="306"/>
 											<ExtendedTooltip name="ТоварыСтранаПроисхожденияПослеИзмененияРасширеннаяПодсказка" id="307"/>
 										</InputField>
@@ -1190,7 +1173,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТоварыКомиссионерКонтекстноеМеню" id="314"/>
 											<ExtendedTooltip name="ТоварыКомиссионерРасширеннаяПодсказка" id="315"/>
 										</InputField>
@@ -1198,7 +1180,6 @@
 											<DataPath>Объект.Товары.КомиссионерПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТоварыКомиссионерПослеИзмененияКонтекстноеМеню" id="311"/>
 											<ExtendedTooltip name="ТоварыКомиссионерПослеИзмененияРасширеннаяПодсказка" id="312"/>
 										</InputField>
@@ -1209,7 +1190,6 @@
 									<ReadOnly>true</ReadOnly>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ТоварыОтступКонтекстноеМеню" id="279"/>
@@ -1286,7 +1266,6 @@
 									<DataPath>Объект.Товары.LineNumber</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОсновныеСредстваНомерСтрокиКонтекстноеМеню" id="338"/>
 									<ExtendedTooltip name="ОсновныеСредстваНомерСтрокиРасширеннаяПодсказка" id="339"/>
 								</LabelField>
@@ -1295,7 +1274,6 @@
 									<ReadOnly>true</ReadOnly>
 									<SkipOnInput>true</SkipOnInput>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>5</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>7</MaxWidth>
@@ -1324,7 +1302,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>14</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекста</TextColor>
@@ -1340,7 +1317,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>14</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекста</TextColor>
@@ -1369,7 +1345,7 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОсновныеСредстваНаличиеОСКонтекстноеМеню" id="472"/>
 											<ExtendedTooltip name="ОсновныеСредстваНаличиеОСРасширеннаяПодсказка" id="473"/>
 										</CheckBoxField>
@@ -1383,7 +1359,7 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОсновныеСредстваНаличиеОСПослеИзмененияКонтекстноеМеню" id="477"/>
 											<ExtendedTooltip name="ОсновныеСредстваНаличиеОСПослеИзмененияРасширеннаяПодсказка" id="478"/>
 											<Events>
@@ -1408,7 +1384,6 @@
 											<TitleLocation>Right</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMarkIncomplete>false</AutoMarkIncomplete>
 											<ContextMenu name="ОсновныеСредстваСуммаКонтекстноеМеню" id="370"/>
@@ -1418,7 +1393,6 @@
 											<DataPath>Объект.Товары.СуммаПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoChoiceIncomplete>false</AutoChoiceIncomplete>
 											<ContextMenu name="ОсновныеСредстваСуммаПослеИзмененияКонтекстноеМеню" id="373"/>
@@ -1439,7 +1413,6 @@
 											<DataPath>Объект.Товары.СтранаПроисхождения</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОсновныеСредстваСтранаПроисхожденияКонтекстноеМеню" id="378"/>
 											<ExtendedTooltip name="ОсновныеСредстваСтранаПроисхожденияРасширеннаяПодсказка" id="379"/>
 										</InputField>
@@ -1447,7 +1420,6 @@
 											<DataPath>Объект.Товары.СтранаПроисхожденияПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОсновныеСредстваСтранаПроисхожденияПослеИзмененияКонтекстноеМеню" id="381"/>
 											<ExtendedTooltip name="ОсновныеСредстваСтранаПроисхожденияПослеИзмененияРасширеннаяПодсказка" id="382"/>
 										</InputField>
@@ -1458,7 +1430,6 @@
 									<ReadOnly>true</ReadOnly>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ОсновныеСредстваОтступКонтекстноеМеню" id="392"/>
@@ -1535,7 +1506,6 @@
 									<DataPath>Объект.Товары.LineNumber</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КомплектующиеОСНомерСтрокиКонтекстноеМеню" id="410"/>
 									<ExtendedTooltip name="КомплектующиеОСНомерСтрокиРасширеннаяПодсказка" id="411"/>
 								</LabelField>
@@ -1550,7 +1520,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<MaxWidth>7</MaxWidth>
 									<ContextMenu name="КомплектующиеОСНоменклатураКонтекстноеМеню" id="413"/>
 									<ExtendedTooltip name="КомплектующиеОСНоменклатураРасширеннаяПодсказка" id="414"/>
@@ -1559,7 +1528,6 @@
 									<DataPath>Объект.Товары.ОсновноеСредство</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КомплектующиеОСОсновноеСредствоКонтекстноеМеню" id="469"/>
 									<ExtendedTooltip name="КомплектующиеОСОсновноеСредствоРасширеннаяПодсказка" id="470"/>
 								</InputField>
@@ -1584,7 +1552,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>14</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекста</TextColor>
@@ -1600,7 +1567,6 @@
 											<HorizontalAlign>Right</HorizontalAlign>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>14</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<TextColor>style:ЗаголовкиСтрокЦветТекста</TextColor>
@@ -1626,7 +1592,6 @@
 											<TitleLocation>Right</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="КомплектующиеОСКоличествоКонтекстноеМеню" id="426"/>
 											<ExtendedTooltip name="КомплектующиеОСКоличествоРасширеннаяПодсказка" id="427"/>
@@ -1635,7 +1600,6 @@
 											<DataPath>Объект.Товары.КоличествоПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="КомплектующиеОСКоличествоПослеИзмененияКонтекстноеМеню" id="429"/>
 											<ExtendedTooltip name="КомплектующиеОСКоличествоПослеИзмененияРасширеннаяПодсказка" id="430"/>
@@ -1661,7 +1625,6 @@
 											<TitleLocation>Right</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="КомплектующиеОСКоличествоПрослеживаемостиКонтекстноеМеню" id="434"/>
 											<ExtendedTooltip name="КомплектующиеОСКоличествоПрослеживаемостиРасширеннаяПодсказка" id="435"/>
@@ -1670,7 +1633,6 @@
 											<DataPath>Объект.Товары.КоличествоПрослеживаемостиПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="КомплектующиеОСКоличествоПрослеживаемостиПослеИзмененияКонтекстноеМеню" id="437"/>
 											<ExtendedTooltip name="КомплектующиеОСКоличествоПрослеживаемостиПослеИзмененияРасширеннаяПодсказка" id="438"/>
@@ -1693,7 +1655,6 @@
 											<TitleLocation>Right</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
 											<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMarkIncomplete>false</AutoMarkIncomplete>
 											<ContextMenu name="КомплектующиеОССуммаКонтекстноеМеню" id="442"/>
@@ -1703,7 +1664,6 @@
 											<DataPath>Объект.Товары.СуммаПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMarkIncomplete>false</AutoMarkIncomplete>
 											<ContextMenu name="КомплектующиеОССуммаПослеИзмененияКонтекстноеМеню" id="445"/>
@@ -1724,7 +1684,6 @@
 											<DataPath>Объект.Товары.СтранаПроисхождения</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КомплектующиеОССтранаПроисхожденияКонтекстноеМеню" id="450"/>
 											<ExtendedTooltip name="КомплектующиеОССтранаПроисхожденияРасширеннаяПодсказка" id="451"/>
 										</InputField>
@@ -1732,7 +1691,6 @@
 											<DataPath>Объект.Товары.СтранаПроисхожденияПослеИзменения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КомплектующиеОССтранаПроисхожденияПослеИзмененияКонтекстноеМеню" id="453"/>
 											<ExtendedTooltip name="КомплектующиеОССтранаПроисхожденияПослеИзмененияРасширеннаяПодсказка" id="454"/>
 										</InputField>
@@ -1743,7 +1701,6 @@
 									<ReadOnly>true</ReadOnly>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="КомплектующиеОСОтступКонтекстноеМеню" id="464"/>
@@ -1777,7 +1734,6 @@
 				<InputField name="Комментарий" id="25">
 					<DataPath>Объект.Комментарий</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="КомментарийКонтекстноеМеню" id="26"/>
 					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="27"/>
 				</InputField>

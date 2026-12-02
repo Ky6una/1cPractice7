@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -73,7 +73,6 @@
 						<InputField name="Наименование" id="3">
 							<DataPath>Объект.Description</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<ChoiceButton>true</ChoiceButton>
 							<ChoiceButtonPicture>
@@ -177,7 +176,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>10</MaxWidth>
 									<Wrap>false</Wrap>
@@ -324,7 +322,6 @@
 											<TextColor>style:ЦветТекстаНевыбраннойКартинки</TextColor>
 											<Font ref="style:NormalTextFont" kind="StyleItem"/>
 											<FileDragMode>AsFile</FileDragMode>
-											<PictureColor>style:ЦветТекстаНевыбраннойКартинки</PictureColor>
 											<ContextMenu name="АдресКартинкиКонтекстноеМеню" id="103">
 												<ChildItems>
 													<Button name="АдресКартинкиКонтекстноеМенюУстановитьИзображениеОсновным" id="107">
@@ -665,14 +662,12 @@
 							<DataPath>Свойства_ТаблицаСвойстваИЗначения.Наименование</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="Свойства_ТаблицаСвойстваИЗначенияНаименованиеКонтекстноеМеню" id="78"/>
 							<ExtendedTooltip name="Свойства_ТаблицаСвойстваИЗначенияНаименованиеРасширеннаяПодсказка" id="79"/>
 						</InputField>
 						<InputField name="Свойства_ТаблицаСвойстваИЗначенияЗначение" id="80">
 							<DataPath>Свойства_ТаблицаСвойстваИЗначения.Значение</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<Format>
 								<v8:item>
@@ -723,7 +718,6 @@
 					</UserVisible>
 					<SkipOnInput>true</SkipOnInput>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Wrap>false</Wrap>
 					<DropListButton>true</DropListButton>
 					<ChoiceButton>false</ChoiceButton>
@@ -745,6 +739,7 @@
 					<DataPath>ПрименитьЦеныНоменклатуры</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПрименитьЦеныНоменклатурыКонтекстноеМеню" id="50"/>
 					<ExtendedTooltip name="ПрименитьЦеныНоменклатурыРасширеннаяПодсказка" id="51">
 						<Title formatted="false">
@@ -792,6 +787,7 @@
 						</v8:item>
 					</Title>
 					<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="НедействителенКонтекстноеМеню" id="117"/>
 					<ExtendedTooltip name="НедействителенРасширеннаяПодсказка" id="118">
 						<Title formatted="true">

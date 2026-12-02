@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<MobileDeviceCommandBarContent>
@@ -302,7 +302,7 @@
 							<SkipOnInput>false</SkipOnInput>
 							<DefaultItem>true</DefaultItem>
 							<ChoiceMode>true</ChoiceMode>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
 							<FileDragMode>AsFile</FileDragMode>
@@ -647,6 +647,7 @@
 											<v8:content>Договор эквайринга</v8:content>
 										</v8:item>
 									</Title>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЭтоДоговорЭквайрингаКонтекстноеМеню" id="294"/>
 									<ExtendedTooltip name="ЭтоДоговорЭквайрингаРасширеннаяПодсказка" id="295"/>
 								</CheckBoxField>
@@ -661,6 +662,7 @@
 											<v8:content>Договор обслуживания</v8:content>
 										</v8:item>
 									</Title>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЭтоДоговорОбслуживанияКонтекстноеМеню" id="118"/>
 									<ExtendedTooltip name="ЭтоДоговорОбслуживанияРасширеннаяПодсказка" id="119"/>
 								</CheckBoxField>
@@ -766,7 +768,7 @@
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Button</ControlRepresentation>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowLeftMargin>false</ShowLeftMargin>
 													<ShowTitle>false</ShowTitle>
@@ -801,7 +803,7 @@
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Button</ControlRepresentation>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowLeftMargin>false</ShowLeftMargin>
 													<ShowTitle>false</ShowTitle>
@@ -868,7 +870,7 @@
 													<Group>Vertical</Group>
 													<Behavior>Usual</Behavior>
 													<Collapsed>true</Collapsed>
-													<ControlRepresentation>Button</ControlRepresentation>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowLeftMargin>false</ShowLeftMargin>
 													<ShowTitle>false</ShowTitle>
@@ -924,6 +926,7 @@
 																	<v8:content>Подписан</v8:content>
 																</v8:item>
 															</Title>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ОтборДоговорПодписанКонтекстноеМеню" id="237"/>
 															<ExtendedTooltip name="ОтборДоговорПодписанРасширеннаяПодсказка" id="238"/>
 															<Events>
@@ -976,7 +979,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ShowLeftMargin>false</ShowLeftMargin>
 											<ExtendedTooltip name="НастройкиФормыРасширеннаяПодсказка" id="280"/>
@@ -1007,7 +1010,7 @@
 												</v8:item>
 											</Title>
 											<Behavior>Collapsible</Behavior>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<ShowLeftMargin>false</ShowLeftMargin>
 											<ExtendedTooltip name="КатегорииОтборРасширеннаяПодсказка" id="297"/>
 											<ChildItems>
@@ -1017,8 +1020,8 @@
 													<Height>7</Height>
 													<Header>false</Header>
 													<HorizontalScrollBar>DontUse</HorizontalScrollBar>
-													<HorizontalLinesBWA>false</HorizontalLinesBWA>
-													<VerticalLinesBWA>false</VerticalLinesBWA>
+													<HorizontalLines>false</HorizontalLines>
+													<VerticalLines>false</VerticalLines>
 													<EnableStartDrag>true</EnableStartDrag>
 													<DataPath>ОтборКатегории</DataPath>
 													<SearchStringLocation>None</SearchStringLocation>
@@ -1083,7 +1086,6 @@
 															<DataPath>ОтборКатегории.Представление</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ОтборКатегорииПредставлениеКонтекстноеМеню" id="315"/>
 															<ExtendedTooltip name="ОтборКатегорииПредставлениеРасширеннаяПодсказка" id="316"/>
 														</InputField>

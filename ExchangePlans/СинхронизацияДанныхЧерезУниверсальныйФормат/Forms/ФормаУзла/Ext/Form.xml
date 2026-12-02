@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
@@ -628,6 +628,7 @@
 											<DataPath>Объект.АвтоматическиЗачитыватьАвансы</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="АвтоматическиЗачитыватьАвансыКонтекстноеМеню" id="228"/>
 											<ExtendedTooltip name="АвтоматическиЗачитыватьАвансыРасширеннаяПодсказка" id="229">
 												<AutoMaxWidth>false</AutoMaxWidth>
@@ -656,6 +657,7 @@
 											<DataPath>Объект.ПереноситьЗаказыКакСчетаНаОплату</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПереноситьЗаказыКакСчетаНаОплатуКонтекстноеМеню" id="249"/>
 											<ExtendedTooltip name="ПереноситьЗаказыКакСчетаНаОплатуРасширеннаяПодсказка" id="250">
 												<AutoMaxWidth>false</AutoMaxWidth>
@@ -685,6 +687,7 @@
 											<DataPath>Объект.ПереноситьКатегорииКакВидыНоменклатуры</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПереноситьКатегорииКакВидыНоменклатурыКонтекстноеМеню" id="371"/>
 											<ExtendedTooltip name="ПереноситьКатегорииКакВидыНоменклатурыРасширеннаяПодсказка" id="372">
 												<AutoMaxWidth>false</AutoMaxWidth>
@@ -721,6 +724,7 @@
 										<CheckBoxField name="ВыгружатьНаОбобщенныйСклад" id="397">
 											<DataPath>Объект.ВыгружатьНаОбобщенныйСклад</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ВыгружатьНаОбобщенныйСкладКонтекстноеМеню" id="398"/>
 											<ExtendedTooltip name="ВыгружатьНаОбобщенныйСкладРасширеннаяПодсказка" id="399"/>
 											<Events>
@@ -750,6 +754,7 @@
 											<DataPath>Объект.НеВыгружатьПеремещенияЗапасов</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НеВыгружатьПеремещенияЗапасовКонтекстноеМеню" id="395"/>
 											<ExtendedTooltip name="НеВыгружатьПеремещенияЗапасовРасширеннаяПодсказка" id="396">
 												<AutoMaxWidth>false</AutoMaxWidth>
@@ -784,6 +789,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьОтборПоВидамЦенКонтекстноеМеню" id="376"/>
 											<ExtendedTooltip name="ИспользоватьОтборПоВидамЦенРасширеннаяПодсказка" id="377"/>
 											<Events>
@@ -822,6 +828,7 @@
 										<CheckBoxField name="ВыгружатьОстаткиНоменклатуры" id="383">
 											<DataPath>Объект.ВыгружатьОстаткиНоменклатуры</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ВыгружатьОстаткиНоменклатурыКонтекстноеМеню" id="384"/>
 											<ExtendedTooltip name="ВыгружатьОстаткиНоменклатурыРасширеннаяПодсказка" id="385"/>
 											<Events>
@@ -881,6 +888,7 @@
 												</v8:item>
 											</ToolTip>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ВыгружатьИзображенияНоменклатурыКонтекстноеМеню" id="406"/>
 											<ExtendedTooltip name="ВыгружатьИзображенияНоменклатурыExtendedTooltip" id="407"/>
 											<Events>
@@ -1021,7 +1029,6 @@
 						<InputField name="Код" id="1">
 							<DataPath>Объект.Code</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<ContextMenu name="КодКонтекстноеМеню" id="2"/>
 							<ExtendedTooltip name="КодExtendedTooltip" id="222"/>
@@ -1029,7 +1036,6 @@
 						<InputField name="Наименование" id="3">
 							<DataPath>Объект.Description</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Wrap>false</Wrap>
 							<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
 							<ExtendedTooltip name="НаименованиеExtendedTooltip" id="223"/>
@@ -1131,7 +1137,6 @@
 									<DataPath>Объект.ReceivedNo</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="НомерПринятогоКонтекстноеМеню" id="8"/>
 									<ExtendedTooltip name="НомерПринятогоExtendedTooltip" id="225"/>
@@ -1140,7 +1145,6 @@
 									<DataPath>Объект.SentNo</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Wrap>false</Wrap>
 									<ContextMenu name="НомерОтправленногоКонтекстноеМеню" id="6"/>
 									<ExtendedTooltip name="НомерОтправленногоExtendedTooltip" id="226"/>
@@ -1163,6 +1167,7 @@
 									<DataPath>Объект.ПропускатьНекорректныеОбъектыПриВыгрузке</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПропускатьНекорректныеОбъектыПриВыгрузкеКонтекстноеМеню" id="364"/>
 									<ExtendedTooltip name="ПропускатьНекорректныеОбъектыПриВыгрузкеРасширеннаяПодсказка" id="365">
 										<AutoMaxWidth>false</AutoMaxWidth>

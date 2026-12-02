@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -280,7 +280,6 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<OpenButton>false</OpenButton>
@@ -300,7 +299,6 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>17</Width>
 																	<ContextMenu name="СведенияОДоходахСуммаДоходаКонтекстноеМеню" id="775"/>
 																	<ExtendedTooltip name="СведенияОДоходахСуммаДоходаExtendedTooltip" id="934"/>
@@ -332,7 +330,6 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>6</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ClearButton>false</ClearButton>
@@ -352,7 +349,6 @@
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>10</Width>
 																	<ContextMenu name="СведенияОДоходахСуммаВычетаКонтекстноеМеню" id="779"/>
 																	<ExtendedTooltip name="СведенияОДоходахСуммаВычетаExtendedTooltip" id="936"/>
@@ -444,7 +440,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>6</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<OpenButton>false</OpenButton>
@@ -460,7 +455,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="СведенияОВычетахСуммаВычетаКонтекстноеМеню" id="785"/>
 															<ExtendedTooltip name="СведенияОВычетахСуммаВычетаExtendedTooltip" id="940"/>
 															<Events>
@@ -550,7 +544,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<FixingInTable>Left</FixingInTable>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>7</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ДоходыНалогиНДФЛСтавкаКонтекстноеМеню" id="1020"/>
@@ -565,7 +558,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<Format>
 												<v8:item>
@@ -594,7 +586,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<Format>
 												<v8:item>
@@ -617,7 +608,6 @@
 										<InputField name="ДоходыНалогиИсчислено" id="1028">
 											<DataPath>ДоходыНалоги.Исчислено</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>9</Width>
 											<Format>
 												<v8:item>
@@ -640,7 +630,6 @@
 										<InputField name="ДоходыНалогиУдержано" id="1031">
 											<DataPath>ДоходыНалоги.Удержано</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>9</Width>
 											<Format>
 												<v8:item>
@@ -663,7 +652,6 @@
 										<InputField name="ДоходыНалогиНеУдержано" id="1034">
 											<DataPath>ДоходыНалоги.НеУдержано</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>11</Width>
 											<Format>
 												<v8:item>
@@ -692,7 +680,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>13</Width>
 											<Format>
 												<v8:item>
@@ -715,7 +702,6 @@
 										<InputField name="ДоходыНалогиПеречислено" id="1040">
 											<DataPath>ДоходыНалоги.Перечислено</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>12</Width>
 											<Format>
 												<v8:item>

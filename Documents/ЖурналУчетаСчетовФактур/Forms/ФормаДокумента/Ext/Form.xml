@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -371,7 +371,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ИФНСКонтекстноеМеню" id="17"/>
 							<ExtendedTooltip name="ИФНСРасширеннаяПодсказка" id="18"/>
 						</InputField>
@@ -441,7 +440,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>10</MaxWidth>
 									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
@@ -456,7 +454,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>14</MaxWidth>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
@@ -473,7 +470,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>29</MaxWidth>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
@@ -551,14 +547,12 @@
 								<LabelField name="ВыставленныеСчетаФактурыНомерСтроки" id="45">
 									<DataPath>Объект.ВыставленныеСчетаФактуры.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыНомерСтрокиКонтекстноеМеню" id="46"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыНомерСтрокиРасширеннаяПодсказка" id="47"/>
 								</LabelField>
 								<InputField name="ВыставленныеСчетаФактурыСчетФактура" id="105">
 									<DataPath>Объект.ВыставленныеСчетаФактуры.СчетФактура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыСчетФактураКонтекстноеМеню" id="106"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыСчетФактураРасширеннаяПодсказка" id="107"/>
 									<Events>
@@ -568,21 +562,18 @@
 								<InputField name="ВыставленныеСчетаФактурыДатаПередачиПолучения" id="48">
 									<DataPath>Объект.ВыставленныеСчетаФактуры.ДатаПередачиПолучения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыДатаПередачиПолученияКонтекстноеМеню" id="49"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыДатаПередачиПолученияРасширеннаяПодсказка" id="50"/>
 								</InputField>
 								<InputField name="ВыставленныеСчетаФактурыКодВидаОперации" id="54">
 									<DataPath>Объект.ВыставленныеСчетаФактуры.КодВидаОперации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыКодВидаОперацииКонтекстноеМеню" id="55"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыКодВидаОперацииРасширеннаяПодсказка" id="56"/>
 								</InputField>
 								<InputField name="ВыставленныеСчетаФактурыНомерСчетаФактуры" id="57">
 									<DataPath>Объект.ВыставленныеСчетаФактуры.НомерСчетаФактуры</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<ContextMenu name="ВыставленныеСчетаФактурыНомерСчетаФактурыКонтекстноеМеню" id="58"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыНомерСчетаФактурыРасширеннаяПодсказка" id="59"/>
@@ -590,7 +581,6 @@
 								<InputField name="ВыставленныеСчетаФактурыДатаСчетаФактуры" id="60">
 									<DataPath>Объект.ВыставленныеСчетаФактуры.ДатаСчетаФактуры</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыДатаСчетаФактурыКонтекстноеМеню" id="61"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыДатаСчетаФактурыРасширеннаяПодсказка" id="62"/>
 								</InputField>
@@ -600,7 +590,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыНомерКорректировочногоСчетаФактурыКонтекстноеМеню" id="64"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыНомерКорректировочногоСчетаФактурыРасширеннаяПодсказка" id="65"/>
 								</InputField>
@@ -610,7 +599,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыДатаКорректировочногоСчетаФактурыКонтекстноеМеню" id="67"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыДатаКорректировочногоСчетаФактурыРасширеннаяПодсказка" id="68"/>
 								</InputField>
@@ -620,7 +608,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыНомерИсправленияКонтекстноеМеню" id="70"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыНомерИсправленияРасширеннаяПодсказка" id="71"/>
 								</InputField>
@@ -630,14 +617,12 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыДатаИсправленияКонтекстноеМеню" id="73"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыДатаИсправленияРасширеннаяПодсказка" id="74"/>
 								</InputField>
 								<InputField name="ВыставленныеСчетаФактурыКонтрагент" id="200">
 									<DataPath>Объект.ВыставленныеСчетаФактуры.Контрагент</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыКонтрагентКонтекстноеМеню" id="201"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыКонтрагентРасширеннаяПодсказка" id="202"/>
 								</InputField>
@@ -650,14 +635,12 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыСчетФактураПолученныйКонтекстноеМеню" id="233"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыСчетФактураПолученныйРасширеннаяПодсказка" id="234"/>
 								</InputField>
 								<InputField name="ВыставленныеСчетаФактурыВалюта" id="81">
 									<DataPath>Объект.ВыставленныеСчетаФактуры.Валюта</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>7</Width>
 									<ContextMenu name="ВыставленныеСчетаФактурыВалютаКонтекстноеМеню" id="82"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыВалютаРасширеннаяПодсказка" id="83"/>
@@ -665,14 +648,12 @@
 								<InputField name="ВыставленныеСчетаФактурыСуммаДокумента" id="84">
 									<DataPath>Объект.ВыставленныеСчетаФактуры.СуммаДокумента</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыСуммаДокументаКонтекстноеМеню" id="85"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыСуммаДокументаРасширеннаяПодсказка" id="86"/>
 								</InputField>
 								<InputField name="ВыставленныеСчетаФактурыСуммаНДС" id="87">
 									<DataPath>Объект.ВыставленныеСчетаФактуры.СуммаНДС</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыСуммаНДСКонтекстноеМеню" id="88"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыСуммаНДСРасширеннаяПодсказка" id="89"/>
 								</InputField>
@@ -682,7 +663,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыСуммаДокументаРазницаУменьшениеКонтекстноеМеню" id="91"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыСуммаДокументаРазницаУменьшениеРасширеннаяПодсказка" id="92"/>
 								</InputField>
@@ -692,7 +672,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыСуммаДокументаРазницаУвеличениеКонтекстноеМеню" id="94"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыСуммаДокументаРазницаУвеличениеРасширеннаяПодсказка" id="95"/>
 								</InputField>
@@ -702,7 +681,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыСуммаНДСРазницаУменьшениеКонтекстноеМеню" id="97"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыСуммаНДСРазницаУменьшениеРасширеннаяПодсказка" id="98"/>
 								</InputField>
@@ -712,7 +690,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыставленныеСчетаФактурыСуммаНДСРазницаУвеличениеКонтекстноеМеню" id="100"/>
 									<ExtendedTooltip name="ВыставленныеСчетаФактурыСуммаНДСРазницаУвеличениеРасширеннаяПодсказка" id="101"/>
 								</InputField>
@@ -720,7 +697,6 @@
 									<DataPath>Объект.ВыставленныеСчетаФактуры.РНПТ</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Hiperlink>true</Hiperlink>
 									<TextColor>style:ГиперссылкаТабличнойЧасти</TextColor>
 									<ContextMenu name="ВыставленныеСчетаФактурыРНПТКонтекстноеМеню" id="238"/>
@@ -786,14 +762,12 @@
 								<LabelField name="ПолученныеСчетаФактурыНомерСтроки" id="123">
 									<DataPath>Объект.ПолученныеСчетаФактуры.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыНомерСтрокиКонтекстноеМеню" id="124"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыНомерСтрокиРасширеннаяПодсказка" id="125"/>
 								</LabelField>
 								<InputField name="ПолученныеСчетаФактурыСчетФактура" id="183">
 									<DataPath>Объект.ПолученныеСчетаФактуры.СчетФактура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыСчетФактураКонтекстноеМеню" id="184"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыСчетФактураРасширеннаяПодсказка" id="185"/>
 									<Events>
@@ -803,21 +777,18 @@
 								<InputField name="ПолученныеСчетаФактурыДатаПередачиПолучения" id="126">
 									<DataPath>Объект.ПолученныеСчетаФактуры.ДатаПередачиПолучения</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыДатаПередачиПолученияКонтекстноеМеню" id="127"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыДатаПередачиПолученияРасширеннаяПодсказка" id="128"/>
 								</InputField>
 								<InputField name="ПолученныеСчетаФактурыКодВидаОперации" id="132">
 									<DataPath>Объект.ПолученныеСчетаФактуры.КодВидаОперации</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыКодВидаОперацииКонтекстноеМеню" id="133"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыКодВидаОперацииРасширеннаяПодсказка" id="134"/>
 								</InputField>
 								<InputField name="ПолученныеСчетаФактурыНомерСчетаФактуры" id="135">
 									<DataPath>Объект.ПолученныеСчетаФактуры.НомерСчетаФактуры</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>20</Width>
 									<ContextMenu name="ПолученныеСчетаФактурыНомерСчетаФактурыКонтекстноеМеню" id="136"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыНомерСчетаФактурыРасширеннаяПодсказка" id="137"/>
@@ -825,7 +796,6 @@
 								<InputField name="ПолученныеСчетаФактурыДатаСчетаФактуры" id="138">
 									<DataPath>Объект.ПолученныеСчетаФактуры.ДатаСчетаФактуры</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыДатаСчетаФактурыКонтекстноеМеню" id="139"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыДатаСчетаФактурыРасширеннаяПодсказка" id="140"/>
 								</InputField>
@@ -835,7 +805,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыНомерКорректировочногоСчетаФактурыКонтекстноеМеню" id="142"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыНомерКорректировочногоСчетаФактурыРасширеннаяПодсказка" id="143"/>
 								</InputField>
@@ -845,7 +814,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыДатаКорректировочногоСчетаФактурыКонтекстноеМеню" id="145"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыДатаКорректировочногоСчетаФактурыРасширеннаяПодсказка" id="146"/>
 								</InputField>
@@ -855,7 +823,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыНомерИсправленияКонтекстноеМеню" id="148"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыНомерИсправленияРасширеннаяПодсказка" id="149"/>
 								</InputField>
@@ -865,21 +832,18 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыДатаИсправленияКонтекстноеМеню" id="151"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыДатаИсправленияРасширеннаяПодсказка" id="152"/>
 								</InputField>
 								<InputField name="ПолученныеСчетаФактурыКонтрагент" id="203">
 									<DataPath>Объект.ПолученныеСчетаФактуры.Контрагент</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыКонтрагентКонтекстноеМеню" id="204"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыКонтрагентРасширеннаяПодсказка" id="205"/>
 								</InputField>
 								<InputField name="ПолученныеСчетаФактурыВалюта" id="159">
 									<DataPath>Объект.ПолученныеСчетаФактуры.Валюта</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>7</Width>
 									<ContextMenu name="ПолученныеСчетаФактурыВалютаКонтекстноеМеню" id="160"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыВалютаРасширеннаяПодсказка" id="161"/>
@@ -887,14 +851,12 @@
 								<InputField name="ПолученныеСчетаФактурыСуммаДокумента" id="162">
 									<DataPath>Объект.ПолученныеСчетаФактуры.СуммаДокумента</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыСуммаДокументаКонтекстноеМеню" id="163"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыСуммаДокументаРасширеннаяПодсказка" id="164"/>
 								</InputField>
 								<InputField name="ПолученныеСчетаФактурыСуммаНДС" id="165">
 									<DataPath>Объект.ПолученныеСчетаФактуры.СуммаНДС</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ПолученныеСчетаФактурыСуммаНДСКонтекстноеМеню" id="166"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыСуммаНДСРасширеннаяПодсказка" id="167"/>
@@ -905,7 +867,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыСуммаДокументаРазницаУменьшениеКонтекстноеМеню" id="169"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыСуммаДокументаРазницаУменьшениеРасширеннаяПодсказка" id="170"/>
 								</InputField>
@@ -915,7 +876,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыСуммаДокументаРазницаУвеличениеКонтекстноеМеню" id="172"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыСуммаДокументаРазницаУвеличениеРасширеннаяПодсказка" id="173"/>
 								</InputField>
@@ -925,7 +885,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыСуммаНДСРазницаУменьшениеКонтекстноеМеню" id="175"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыСуммаНДСРазницаУменьшениеРасширеннаяПодсказка" id="176"/>
 								</InputField>
@@ -935,7 +894,6 @@
 										<xr:Common>false</xr:Common>
 									</UserVisible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПолученныеСчетаФактурыСуммаНДСРазницаУвеличениеКонтекстноеМеню" id="178"/>
 									<ExtendedTooltip name="ПолученныеСчетаФактурыСуммаНДСРазницаУвеличениеРасширеннаяПодсказка" id="179"/>
 								</InputField>
@@ -943,7 +901,6 @@
 									<DataPath>Объект.ПолученныеСчетаФактуры.РНПТ</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Hiperlink>true</Hiperlink>
 									<TextColor>style:ГиперссылкаТабличнойЧасти</TextColor>
 									<ContextMenu name="ПолученныеСчетаФактурыРНПТКонтекстноеМеню" id="241"/>
@@ -998,7 +955,6 @@
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>true</HorizontalStretch>
 					<InputHint>
 						<v8:item>
@@ -1018,7 +974,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Height>1</Height>
 					<MultiLine>true</MultiLine>
 					<ChoiceButton>true</ChoiceButton>

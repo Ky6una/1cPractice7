@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
 			<Button name="ФормаПроверитьПересеченияШаблонов" id="98">
@@ -76,49 +76,42 @@
 					<DataPath>ТаблицаШаблонов.КлючСвязи</DataPath>
 					<Visible>false</Visible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаШаблоновКлючСвязиКонтекстноеМеню" id="79"/>
 					<ExtendedTooltip name="ТаблицаШаблоновКлючСвязиРасширеннаяПодсказка" id="80"/>
 				</InputField>
 				<InputField name="ТаблицаШаблоновШаблонШтрихкода" id="14">
 					<DataPath>ТаблицаШаблонов.ШаблонШтрихкода</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаШаблоновШаблонШтрихкодаКонтекстноеМеню" id="15"/>
 					<ExtendedTooltip name="ТаблицаШаблоновШаблонШтрихкодаРасширеннаяПодсказка" id="16"/>
 				</InputField>
 				<InputField name="ТаблицаШаблоновДополнительноеОписание" id="17">
 					<DataPath>ТаблицаШаблонов.ДополнительноеОписание</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаШаблоновДополнительноеОписаниеКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="ТаблицаШаблоновДополнительноеОписаниеРасширеннаяПодсказка" id="19"/>
 				</InputField>
 				<InputField name="ТаблицаШаблоновШаблон" id="20">
 					<DataPath>ТаблицаШаблонов.Шаблон</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаШаблоновШаблонКонтекстноеМеню" id="21"/>
 					<ExtendedTooltip name="ТаблицаШаблоновШаблонРасширеннаяПодсказка" id="22"/>
 				</InputField>
 				<InputField name="ТаблицаШаблоновНачалоДиапазона" id="23">
 					<DataPath>ТаблицаШаблонов.НачалоДиапазона</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаШаблоновНачалоДиапазонаКонтекстноеМеню" id="24"/>
 					<ExtendedTooltip name="ТаблицаШаблоновНачалоДиапазонаРасширеннаяПодсказка" id="25"/>
 				</InputField>
 				<InputField name="ТаблицаШаблоновКонецДиапазона" id="26">
 					<DataPath>ТаблицаШаблонов.КонецДиапазона</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаШаблоновКонецДиапазонаКонтекстноеМеню" id="27"/>
 					<ExtendedTooltip name="ТаблицаШаблоновКонецДиапазонаРасширеннаяПодсказка" id="28"/>
 				</InputField>
 				<InputField name="ТаблицаШаблоновДлинаШтрихкода" id="81">
 					<DataPath>ТаблицаШаблонов.ДлинаШтрихкода</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаШаблоновДлинаШтрихкодаКонтекстноеМеню" id="82"/>
 					<ExtendedTooltip name="ТаблицаШаблоновДлинаШтрихкодаРасширеннаяПодсказка" id="83"/>
 				</InputField>
@@ -126,7 +119,7 @@
 					<DataPath>ТаблицаШаблонов.ЕстьОшибки</DataPath>
 					<Visible>false</Visible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ТаблицаШаблоновЕстьОшибкиКонтекстноеМеню" id="85"/>
 					<ExtendedTooltip name="ТаблицаШаблоновЕстьОшибкиРасширеннаяПодсказка" id="86"/>
 				</CheckBoxField>
@@ -134,14 +127,13 @@
 					<DataPath>ТаблицаШаблонов.ЕстьПересечениеШаблонов</DataPath>
 					<Visible>false</Visible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ТаблицаШаблоновЕстьПересечениеШаблоновКонтекстноеМеню" id="101"/>
 					<ExtendedTooltip name="ТаблицаШаблоновЕстьПересечениеШаблоновРасширеннаяПодсказка" id="102"/>
 				</CheckBoxField>
 				<InputField name="ТаблицаШаблоновКоличествоОшибок" id="87">
 					<DataPath>ТаблицаШаблонов.КоличествоОшибок</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаШаблоновКоличествоОшибокКонтекстноеМеню" id="88"/>
 					<ExtendedTooltip name="ТаблицаШаблоновКоличествоОшибокРасширеннаяПодсказка" id="89"/>
 				</InputField>
@@ -192,14 +184,12 @@
 					<DataPath>ТаблицаОшибок.КлючСвязи</DataPath>
 					<Visible>false</Visible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаОшибокКлючСвязиКонтекстноеМеню" id="48"/>
 					<ExtendedTooltip name="ТаблицаОшибокКлючСвязиРасширеннаяПодсказка" id="49"/>
 				</InputField>
 				<InputField name="ТаблицаОшибокШтрихкод" id="50">
 					<DataPath>ТаблицаОшибок.Штрихкод</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаОшибокШтрихкодКонтекстноеМеню" id="51"/>
 					<ExtendedTooltip name="ТаблицаОшибокШтрихкодРасширеннаяПодсказка" id="52"/>
 				</InputField>
@@ -211,21 +201,18 @@
 				<InputField name="ТаблицаОшибокХарактеристика" id="61">
 					<DataPath>ТаблицаОшибок.Характеристика</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаОшибокХарактеристикаКонтекстноеМеню" id="62"/>
 					<ExtendedTooltip name="ТаблицаОшибокХарактеристикаРасширеннаяПодсказка" id="63"/>
 				</InputField>
 				<InputField name="ТаблицаОшибокУпаковка" id="64">
 					<DataPath>ТаблицаОшибок.Упаковка</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаОшибокУпаковкаКонтекстноеМеню" id="65"/>
 					<ExtendedTooltip name="ТаблицаОшибокУпаковкаРасширеннаяПодсказка" id="66"/>
 				</InputField>
 				<InputField name="ТаблицаОшибокСерия" id="103">
 					<DataPath>ТаблицаОшибок.Серия</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаОшибокСерияКонтекстноеМеню" id="104"/>
 					<ExtendedTooltip name="ТаблицаОшибокСерияРасширеннаяПодсказка" id="105"/>
 				</InputField>
@@ -233,14 +220,12 @@
 					<DataPath>ТаблицаОшибок.Партия</DataPath>
 					<Visible>false</Visible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаОшибокПартияКонтекстноеМеню" id="107"/>
 					<ExtendedTooltip name="ТаблицаОшибокПартияРасширеннаяПодсказка" id="108"/>
 				</InputField>
 				<InputField name="ТаблицаОшибокТипОбъекта" id="73">
 					<DataPath>ТаблицаОшибок.ТипОбъекта</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТаблицаОшибокТипОбъектаКонтекстноеМеню" id="74"/>
 					<ExtendedTooltip name="ТаблицаОшибокТипОбъектаРасширеннаяПодсказка" id="75"/>
 				</InputField>

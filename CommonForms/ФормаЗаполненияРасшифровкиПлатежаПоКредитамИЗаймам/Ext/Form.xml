@@ -1,12 +1,11 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<VerticalSpacing>Half</VerticalSpacing>
 	<Customizable>false</Customizable>
 	<CommandBarLocation>None</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Center</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -160,21 +159,19 @@
 					<DataPath>ДанныеПлатежа.Отметка</DataPath>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ДанныеПлатежаОтметкаКонтекстноеМеню" id="183"/>
 					<ExtendedTooltip name="ДанныеПлатежаОтметкаРасширеннаяПодсказка" id="184"/>
 				</CheckBoxField>
 				<InputField name="ДанныеПлатежаОписание" id="179">
 					<DataPath>ДанныеПлатежа.Описание</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДанныеПлатежаОписаниеКонтекстноеМеню" id="180"/>
 					<ExtendedTooltip name="ДанныеПлатежаОписаниеРасширеннаяПодсказка" id="181"/>
 				</InputField>
 				<InputField name="ДанныеПлатежаДатаПлатежа" id="167">
 					<DataPath>ДанныеПлатежа.ДатаПлатежа</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>11</Width>
 					<ContextMenu name="ДанныеПлатежаДатаПлатежаКонтекстноеМеню" id="168"/>
 					<ExtendedTooltip name="ДанныеПлатежаДатаПлатежаРасширеннаяПодсказка" id="169"/>
@@ -188,7 +185,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>14</Width>
 					<ContextMenu name="ДанныеПлатежаСуммаОсновногоДолгаКонтекстноеМеню" id="171"/>
 					<ExtendedTooltip name="ДанныеПлатежаСуммаОсновногоДолгаРасширеннаяПодсказка" id="172"/>
@@ -202,7 +198,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>11</Width>
 					<ContextMenu name="ДанныеПлатежаСуммаПроцентовКонтекстноеМеню" id="174"/>
 					<ExtendedTooltip name="ДанныеПлатежаСуммаПроцентовРасширеннаяПодсказка" id="175"/>
@@ -216,7 +211,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>11</Width>
 					<ContextMenu name="ДанныеПлатежаСуммаКомиссииКонтекстноеМеню" id="177"/>
 					<ExtendedTooltip name="ДанныеПлатежаСуммаКомиссииРасширеннаяПодсказка" id="178"/>
@@ -247,6 +241,7 @@
 						</v8:item>
 					</ToolTip>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОчищатьТабличнуюЧастьПриЗаполненииКонтекстноеМеню" id="79"/>
 					<ExtendedTooltip name="ОчищатьТабличнуюЧастьПриЗаполненииРасширеннаяПодсказка" id="80"/>
 				</CheckBoxField>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
@@ -46,14 +46,12 @@
 						<InputField name="Организация" id="7">
 							<DataPath>Объект.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
 							<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="68"/>
 						</InputField>
 						<InputField name="ФизическоеЛицо" id="9">
 							<DataPath>Объект.Сотрудник</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ФизическоеЛицоКонтекстноеМеню" id="10"/>
 							<ExtendedTooltip name="ФизическоеЛицоExtendedTooltip" id="77"/>
 							<Events>
@@ -91,7 +89,6 @@
 								<InputField name="Дата" id="3">
 									<DataPath>Объект.Date</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
 									<ExtendedTooltip name="ДатаExtendedTooltip" id="73"/>
@@ -99,7 +96,6 @@
 								<InputField name="Номер" id="1">
 									<DataPath>Объект.Number</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 									<ExtendedTooltip name="НомерExtendedTooltip" id="74"/>
@@ -181,6 +177,7 @@
 				<CheckBoxField name="ИзменитьВычетыНаДетей" id="49">
 					<DataPath>Объект.ИзменитьВычетыНаДетей</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИзменитьВычетыНаДетейКонтекстноеМеню" id="50"/>
 					<ExtendedTooltip name="ИзменитьВычетыНаДетейExtendedTooltip" id="79"/>
 					<Events>
@@ -240,7 +237,6 @@
 						<LabelField name="ВычетыНаДетейНомерСтроки" id="20">
 							<DataPath>Объект.ВычетыНаДетей.LineNumber</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВычетыНаДетейНомерСтрокиКонтекстноеМеню" id="21"/>
 							<ExtendedTooltip name="ВычетыНаДетейНомерСтрокиExtendedTooltip" id="81"/>
 						</LabelField>
@@ -253,7 +249,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>6</Width>
 							<ContextMenu name="ВычетыНаДетейКодВычетаКонтекстноеМеню" id="23"/>
 							<ExtendedTooltip name="ВычетыНаДетейКодВычетаExtendedTooltip" id="82"/>
@@ -266,14 +261,12 @@
 							<ReadOnly>true</ReadOnly>
 							<TitleLocation>None</TitleLocation>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВычетыНаДетейКодВычетаИнфоКонтекстноеМеню" id="56"/>
 							<ExtendedTooltip name="ВычетыНаДетейКодВычетаИнфоExtendedTooltip" id="83"/>
 						</InputField>
 						<InputField name="ВычетыНаДетейДействуетДоСтрокой" id="53">
 							<DataPath>Объект.ВычетыНаДетей.ДействуетДоСтрокой</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ChoiceButton>true</ChoiceButton>
 							<SpinButton>true</SpinButton>
@@ -296,7 +289,6 @@
 						<InputField name="ВычетыНаДетейДокументПодтверждающийПравоНаВычет" id="105">
 							<DataPath>Объект.ВычетыНаДетей.ДокументПодтверждающийПравоНаВычет</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ВычетыНаДетейДокументПодтверждающийПравоНаВычетКонтекстноеМеню" id="106"/>
 							<ExtendedTooltip name="ВычетыНаДетейДокументПодтверждающийПравоНаВычетРасширеннаяПодсказка" id="107"/>
 						</InputField>
@@ -319,6 +311,7 @@
 				<CheckBoxField name="ИзменитьЛичныйВычет" id="51">
 					<DataPath>Объект.ИзменитьЛичныйВычет</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИзменитьЛичныйВычетКонтекстноеМеню" id="52"/>
 					<ExtendedTooltip name="ИзменитьЛичныйВычетExtendedTooltip" id="86"/>
 					<Events>
@@ -341,7 +334,6 @@
 					</ToolTip>
 					<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>10</Width>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="КодВычетаЛичныйКонтекстноеМеню" id="12"/>
@@ -403,7 +395,6 @@
 					<DataPath>Объект.Комментарий</DataPath>
 					<TitleLocation>Left</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Height>1</Height>
 					<VerticalStretch>false</VerticalStretch>
 					<MultiLine>true</MultiLine>
@@ -414,7 +405,6 @@
 				<InputField name="Ответственный" id="58">
 					<DataPath>Объект.Ответственный</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="59"/>
 					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="75"/>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<CommandBarLocation>None</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
@@ -10,7 +10,6 @@
 			<xr:Value xsi:type="xs:string">103:02023637-7868-4a5f-8576-835a76e0c9ba</xr:Value>
 		</xr:Item>
 	</MobileDeviceCommandBarContent>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
@@ -252,7 +251,7 @@
 									<ExtendedTooltip name="СтраницаПриходныйОрдерГруппаСписокРасширеннаяПодсказка" id="195"/>
 									<ChildItems>
 										<Table name="СписокПриходныйОрдер" id="196">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>СписокПриходныйОрдер</DataPath>
 											<RowPictureDataPath>СписокПриходныйОрдер.DefaultPicture</RowPictureDataPath>
@@ -674,7 +673,7 @@
 					<ExtendedTooltip name="СтраницаДокументыКПоступлениюРасширеннаяПодсказка" id="433"/>
 					<ChildItems>
 						<Table name="СписокДокументыКПоступлению" id="434">
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<EnableStartDrag>true</EnableStartDrag>
 							<DataPath>СписокДокументыКПоступлению</DataPath>
 							<RowPictureDataPath>~СписокДокументыКПоступлению.DefaultPicture</RowPictureDataPath>
@@ -1073,7 +1072,7 @@
 									<ExtendedTooltip name="СтраницаРасходныйОрдерГруппаСписокРасширеннаяПодсказка" id="287"/>
 									<ChildItems>
 										<Table name="СписокРасходныйОрдер" id="288">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>СписокРасходныйОрдер</DataPath>
 											<RowPictureDataPath>СписокРасходныйОрдер.DefaultPicture</RowPictureDataPath>
@@ -1489,7 +1488,7 @@
 					<ExtendedTooltip name="СтраницаДокументыКОтгрузкеРасширеннаяПодсказка" id="488"/>
 					<ChildItems>
 						<Table name="СписокДокументыКОтгрузке" id="489">
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<EnableStartDrag>true</EnableStartDrag>
 							<DataPath>СписокДокументыКОтгрузке</DataPath>
 							<RowPictureDataPath>~СписокДокументыКОтгрузке.DefaultPicture</RowPictureDataPath>
@@ -2080,7 +2079,7 @@
 											<Representation>List</Representation>
 											<SkipOnInput>false</SkipOnInput>
 											<DefaultItem>true</DefaultItem>
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<FileDragMode>AsFile</FileDragMode>
 											<DataPath>Список</DataPath>

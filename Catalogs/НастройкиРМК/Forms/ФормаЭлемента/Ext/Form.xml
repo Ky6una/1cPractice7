@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
@@ -25,21 +25,18 @@
 				<InputField name="Код" id="1">
 					<DataPath>Объект.Code</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
 					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
 				</InputField>
 				<InputField name="Наименование" id="4">
 					<DataPath>Объект.Description</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
 					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
 				</InputField>
 				<InputField name="РабочееМесто" id="7">
 					<DataPath>Объект.РабочееМесто</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="РабочееМестоКонтекстноеМеню" id="8"/>
 					<ExtendedTooltip name="РабочееМестоРасширеннаяПодсказка" id="9"/>
 				</InputField>
@@ -189,7 +186,6 @@
 								<LabelField name="БыстрыеТоварыНомерСтроки" id="29">
 									<DataPath>Объект.БыстрыеТовары.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>4</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="БыстрыеТоварыНомерСтрокиКонтекстноеМеню" id="30"/>
@@ -198,7 +194,6 @@
 								<InputField name="БыстрыеТоварыНоменклатура" id="32">
 									<DataPath>Объект.БыстрыеТовары.Номенклатура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ChoiceParameters>
 										<app:item name="Дополнительно.ТипВладельца">
 											<app:value xsi:type="FormChoiceListDesTimeValue">
@@ -216,7 +211,6 @@
 								<InputField name="БыстрыеТоварыХарактеристика" id="35">
 									<DataPath>Объект.БыстрыеТовары.Характеристика</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="БыстрыеТоварыХарактеристикаКонтекстноеМеню" id="36"/>
 									<ExtendedTooltip name="БыстрыеТоварыХарактеристикаРасширеннаяПодсказка" id="37"/>
 								</InputField>
@@ -233,7 +227,6 @@
 										<InputField name="БыстрыеТоварыСочетаниеКлавиш" id="38">
 											<DataPath>Объект.БыстрыеТовары.СочетаниеКлавиш</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>19</Width>
 											<ChoiceButton>true</ChoiceButton>
 											<TextEdit>false</TextEdit>
@@ -253,14 +246,13 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="БыстрыеТоварыОтключеноКонтекстноеМеню" id="48"/>
 											<ExtendedTooltip name="БыстрыеТоварыОтключеноРасширеннаяПодсказка" id="49"/>
 										</CheckBoxField>
 										<InputField name="БыстрыеТоварыЗаголовок" id="41">
 											<DataPath>Объект.БыстрыеТовары.Заголовок</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="БыстрыеТоварыЗаголовокКонтекстноеМеню" id="42"/>
 											<ExtendedTooltip name="БыстрыеТоварыЗаголовокРасширеннаяПодсказка" id="43"/>
 										</InputField>
@@ -274,7 +266,6 @@
 											</ToolTip>
 											<ToolTipRepresentation>Balloon</ToolTipRepresentation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="БыстрыеТоварыПолеСортировкиКонтекстноеМеню" id="45"/>
 											<ExtendedTooltip name="БыстрыеТоварыПолеСортировкиРасширеннаяПодсказка" id="46"/>
 										</InputField>
@@ -361,7 +352,6 @@
 								<LabelField name="КнопкиНижнейПанелиНомерСтроки" id="75">
 									<DataPath>Объект.КнопкиНижнейПанели.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>4</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="КнопкиНижнейПанелиНомерСтрокиКонтекстноеМеню" id="76"/>
@@ -370,7 +360,6 @@
 								<InputField name="КнопкиНижнейПанелиЗаголовокКнопки" id="81">
 									<DataPath>Объект.КнопкиНижнейПанели.ЗаголовокКнопки</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>30</Width>
 									<ContextMenu name="КнопкиНижнейПанелиЗаголовокКнопкиКонтекстноеМеню" id="82"/>
 									<ExtendedTooltip name="КнопкиНижнейПанелиЗаголовокКнопкиРасширеннаяПодсказка" id="83"/>
@@ -378,7 +367,6 @@
 								<InputField name="КнопкиНижнейПанелиСочетаниеКлавиш" id="127">
 									<DataPath>Объект.КнопкиНижнейПанели.СочетаниеКлавиш</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>16</Width>
 									<ChoiceButton>true</ChoiceButton>
 									<TextEdit>false</TextEdit>
@@ -393,7 +381,6 @@
 									<DataPath>Объект.КнопкиНижнейПанели.ИмяКнопки</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="КнопкиНижнейПанелиИмяКнопкиКонтекстноеМеню" id="112"/>
 									<ExtendedTooltip name="КнопкиНижнейПанелиИмяКнопкиРасширеннаяПодсказка" id="113"/>
 								</InputField>
@@ -584,7 +571,6 @@
 								<LabelField name="РаспределениеНоменклатурыНомерСтроки" id="190">
 									<DataPath>Объект.РаспределениеНоменклатуры.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>4</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="РаспределениеНоменклатурыНомерСтрокиКонтекстноеМеню" id="191"/>
@@ -593,7 +579,6 @@
 								<InputField name="РаспределениеНоменклатурыГруппаНоменклатуры" id="193">
 									<DataPath>Объект.РаспределениеНоменклатуры.ГруппаНоменклатуры</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РаспределениеНоменклатурыГруппаНоменклатурыКонтекстноеМеню" id="194"/>
 									<ExtendedTooltip name="РаспределениеНоменклатурыГруппаНоменклатурыРасширеннаяПодсказка" id="195"/>
 									<Events>
@@ -603,7 +588,6 @@
 								<InputField name="РаспределениеНоменклатурыКатегорияНоменклатуры" id="196">
 									<DataPath>Объект.РаспределениеНоменклатуры.КатегорияНоменклатуры</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РаспределениеНоменклатурыКатегорияНоменклатурыКонтекстноеМеню" id="197"/>
 									<ExtendedTooltip name="РаспределениеНоменклатурыКатегорияНоменклатурыРасширеннаяПодсказка" id="198"/>
 									<Events>
@@ -628,7 +612,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="РаспределениеНоменклатурыСпециальныйНалоговыйРежимКонтекстноеМеню" id="202"/>
 											<ExtendedTooltip name="РаспределениеНоменклатурыСпециальныйНалоговыйРежимРасширеннаяПодсказка" id="203"/>
 											<Events>
@@ -638,7 +621,6 @@
 										<InputField name="РаспределениеНоменклатурыПатент" id="204">
 											<DataPath>Объект.РаспределениеНоменклатуры.Патент</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="РаспределениеНоменклатурыПатентКонтекстноеМеню" id="205"/>
 											<ExtendedTooltip name="РаспределениеНоменклатурыПатентРасширеннаяПодсказка" id="206"/>
 										</InputField>
@@ -647,7 +629,6 @@
 								<InputField name="РаспределениеНоменклатурыКассаККМ" id="207">
 									<DataPath>Объект.РаспределениеНоменклатуры.КассаККМ</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РаспределениеНоменклатурыКассаККМКонтекстноеМеню" id="208"/>
 									<ExtendedTooltip name="РаспределениеНоменклатурыКассаККМРасширеннаяПодсказка" id="209"/>
 								</InputField>
@@ -655,7 +636,7 @@
 									<DataPath>Объект.РаспределениеНоменклатуры.УчетНДС</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РаспределениеНоменклатурыУчетНДСКонтекстноеМеню" id="260"/>
 									<ExtendedTooltip name="РаспределениеНоменклатурыУчетНДСРасширеннаяПодсказка" id="261"/>
 									<Events>
@@ -752,14 +733,12 @@
 								<LabelField name="СтруктурныеЕдиницыНомерСтроки" id="244">
 									<DataPath>Объект.СтруктурныеЕдиницы.LineNumber</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СтруктурныеЕдиницыНомерСтрокиКонтекстноеМеню" id="245"/>
 									<ExtendedTooltip name="СтруктурныеЕдиницыНомерСтрокиРасширеннаяПодсказка" id="246"/>
 								</LabelField>
 								<InputField name="СтруктурныеЕдиницыСтруктурнаяЕдиница" id="247">
 									<DataPath>Объект.СтруктурныеЕдиницы.СтруктурнаяЕдиница</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СтруктурныеЕдиницыСтруктурнаяЕдиницаКонтекстноеМеню" id="248"/>
 									<ExtendedTooltip name="СтруктурныеЕдиницыСтруктурнаяЕдиницаРасширеннаяПодсказка" id="249"/>
 								</InputField>
@@ -784,16 +763,19 @@
 									<v8:content>Не показывать при открытии РМК форму выбора кассы ККМ, а сразу открывать РМК</v8:content>
 								</v8:item>
 							</Title>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="НеПоказыватьПриОткрытииФормуВыбораКассыКонтекстноеМеню" id="133"/>
 							<ExtendedTooltip name="НеПоказыватьПриОткрытииФормуВыбораКассыРасширеннаяПодсказка" id="134"/>
 						</CheckBoxField>
 						<CheckBoxField name="СверятьИтогиНаЭТПриЗакрытииСмены" id="139">
 							<DataPath>Объект.СверятьИтогиНаЭТПриЗакрытииСмены</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СверятьИтогиНаЭТПриЗакрытииСменыКонтекстноеМеню" id="140"/>
 							<ExtendedTooltip name="СверятьИтогиНаЭТПриЗакрытииСменыРасширеннаяПодсказка" id="141"/>
 						</CheckBoxField>
 						<CheckBoxField name="ПечататьТоварныйЧекПоУмолчанию" id="142">
 							<DataPath>Объект.ПечататьТоварныйЧекПоУмолчанию</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПечататьТоварныйЧекПоУмолчаниюКонтекстноеМеню" id="143"/>
 							<ExtendedTooltip name="ПечататьТоварныйЧекПоУмолчаниюРасширеннаяПодсказка" id="144"/>
 						</CheckBoxField>
@@ -807,6 +789,7 @@
 								</v8:item>
 							</ToolTip>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПоискНоменклатурыПоШтрихКодуКонтекстноеМеню" id="160"/>
 							<ExtendedTooltip name="ПоискНоменклатурыПоШтрихКодуРасширеннаяПодсказка" id="161"/>
 						</CheckBoxField>

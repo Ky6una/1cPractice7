@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -477,9 +477,9 @@
 							<ChangeRowSet>false</ChangeRowSet>
 							<ChangeRowOrder>false</ChangeRowOrder>
 							<Header>false</Header>
-							<HorizontalLinesBWA>false</HorizontalLinesBWA>
-							<VerticalLinesBWA>false</VerticalLinesBWA>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<HorizontalLines>false</HorizontalLines>
+							<VerticalLines>false</VerticalLines>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<SearchOnInput>DontUse</SearchOnInput>
 							<InitialListView>Beginning</InitialListView>
 							<FileDragMode>AsFile</FileDragMode>
@@ -555,7 +555,6 @@
 								<InputField name="ТаблицаНовоеДата" id="1478">
 									<DataPath>Новое.Дата</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<Format>
@@ -582,9 +581,6 @@
 											<EditMode>EnterOnInput</EditMode>
 											<CellHyperlink>true</CellHyperlink>
 											<AutoCellHeight>true</AutoCellHeight>
-											<AutoEditMode>true</AutoEditMode>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Width>38</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MultiLine>true</MultiLine>
@@ -596,7 +592,6 @@
 											<DataPath>Новое.Наименование</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<AutoCellHeight>true</AutoCellHeight>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>38</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<MultiLine>true</MultiLine>
@@ -609,9 +604,6 @@
 									<DataPath>Новое.Статус</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<CellHyperlink>true</CellHyperlink>
-									<AutoEditMode>true</AutoEditMode>
-									<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-									<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 									<Width>20</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ТаблицаНовоеСтатусКонтекстноеМеню" id="1490"/>
@@ -620,7 +612,6 @@
 								<PictureField name="ТаблицаНовоеЕстьКритическиеОшибкиОтправки" id="1776">
 									<DataPath>Новое.ЕстьКритическиеОшибкиОтправки</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>2</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ValuesPicture>
@@ -634,7 +625,6 @@
 								<InputField name="ТаблицаНовоеКонтролирующийОрган" id="1492">
 									<DataPath>Новое.КонтролирующийОрган</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ТаблицаНовоеКонтролирующийОрганКонтекстноеМеню" id="1493"/>
@@ -643,7 +633,6 @@
 								<InputField name="ТаблицаНовоеОрганизация" id="1495">
 									<DataPath>Новое.Организация</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ТаблицаНовоеОрганизацияКонтекстноеМеню" id="1496"/>
 									<ExtendedTooltip name="ТаблицаНовоеОрганизацияРасширеннаяПодсказка" id="1497"/>
@@ -651,7 +640,6 @@
 								<InputField name="ТаблицаНовоеЗаголовокБлока" id="1498">
 									<DataPath>Новое.ЗаголовокБлока</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>50</Width>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ТаблицаНовоеЗаголовокБлокаКонтекстноеМеню" id="1499"/>
@@ -1443,7 +1431,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>18</Width>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ОтчетыНаименованиеКонтекстноеМеню" id="26"/>
@@ -1492,7 +1479,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>12</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="ОтчетыПериодКонтекстноеМеню" id="29"/>
@@ -1515,7 +1501,6 @@
 														</v8:item>
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>7</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<TextColor>#868686</TextColor>
@@ -1550,8 +1535,6 @@
 														</v8:item>
 													</Title>
 													<CellHyperlink>true</CellHyperlink>
-													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>20</Width>
 													<TextColor>style:ЦветШрифтаСтатусаОтправкиПриРучномВводе</TextColor>
 													<ContextMenu name="ОтчетыСтатусКонтекстноеМеню" id="38"/>
@@ -1595,7 +1578,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>22</Width>
 											<TextColor>style:ЦветВыделенияГосОргана</TextColor>
 											<ContextMenu name="ОтчетыГосОрганКонтекстноеМеню" id="41"/>
@@ -1614,7 +1596,6 @@
 									<HorizontalAlign>Left</HorizontalAlign>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInFooter>false</ShowInFooter>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>13</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ОтчетыОрганизацияКонтекстноеМеню" id="35"/>
@@ -1629,7 +1610,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>3</Width>
 									<HorizontalStretch>true</HorizontalStretch>
 									<ContextMenu name="ОтчетыКомментарийКонтекстноеМеню" id="50"/>
@@ -1777,7 +1757,7 @@
 							</ChildItems>
 						</UsualGroup>
 						<Table name="Уведомления" id="930">
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<InitialListView>End</InitialListView>
 							<EnableDrag>true</EnableDrag>
 							<FileDragMode>AsFile</FileDragMode>
@@ -2403,8 +2383,6 @@
 														</v8:item>
 													</Title>
 													<CellHyperlink>true</CellHyperlink>
-													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>20</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Hiperlink>true</Hiperlink>
@@ -2511,7 +2489,7 @@
 							</ChildItems>
 						</UsualGroup>
 						<Table name="Письма" id="841">
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<InitialListView>End</InitialListView>
 							<EnableStartDrag>true</EnableStartDrag>
 							<FileDragMode>AsFile</FileDragMode>
@@ -2902,8 +2880,6 @@
 														</v8:item>
 													</Title>
 													<CellHyperlink>true</CellHyperlink>
-													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>20</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Hiperlink>true</Hiperlink>
@@ -3028,7 +3004,7 @@
 							</ChildItems>
 						</UsualGroup>
 						<Table name="Сверки" id="655">
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<InitialListView>End</InitialListView>
 							<EnableStartDrag>true</EnableStartDrag>
 							<FileDragMode>AsFile</FileDragMode>
@@ -3601,8 +3577,6 @@
 											<HorizontalAlign>Left</HorizontalAlign>
 											<CellHyperlink>true</CellHyperlink>
 											<ShowInHeader>false</ShowInHeader>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Hiperlink>true</Hiperlink>
 											<TextColor>style:ЦветГиперссылкиБРО</TextColor>
 											<ContextMenu name="СверкиЕстьОтветКонтекстноеМеню" id="735"/>
@@ -3674,8 +3648,6 @@
 														</v8:item>
 													</Title>
 													<CellHyperlink>true</CellHyperlink>
-													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>20</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Hiperlink>true</Hiperlink>
@@ -4158,7 +4130,7 @@
 							</ChildItems>
 						</CommandBar>
 						<Table name="ЕГРЮЛ" id="742">
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<InitialListView>End</InitialListView>
 							<EnableStartDrag>true</EnableStartDrag>
 							<FileDragMode>AsFile</FileDragMode>
@@ -4350,8 +4322,6 @@
 											<DataPath>ЕГРЮЛ.ЕстьОтвет</DataPath>
 											<CellHyperlink>true</CellHyperlink>
 											<ShowInHeader>false</ShowInHeader>
-											<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-											<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 											<Hiperlink>true</Hiperlink>
 											<TextColor>style:ЦветГиперссылкиБРО</TextColor>
 											<ContextMenu name="ЕГРЮЛЕстьОтветКонтекстноеМеню" id="762"/>
@@ -4389,8 +4359,6 @@
 														</v8:item>
 													</Title>
 													<CellHyperlink>true</CellHyperlink>
-													<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-													<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 													<Width>20</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Hiperlink>true</Hiperlink>
@@ -4650,7 +4618,7 @@
 											</ChildItems>
 										</UsualGroup>
 										<Table name="Требования" id="2428">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<InitialListView>End</InitialListView>
 											<EnableStartDrag>true</EnableStartDrag>
 											<FileDragMode>AsFile</FileDragMode>
@@ -5126,8 +5094,6 @@
 																</v8:item>
 															</Title>
 															<CellHyperlink>true</CellHyperlink>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>15</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<Hiperlink>true</Hiperlink>
@@ -5255,8 +5221,6 @@
 																	<DataPath>Входящие.СтатусОтвета</DataPath>
 																	<CellHyperlink>true</CellHyperlink>
 																	<ShowInHeader>false</ShowInHeader>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Width>10</Width>
 																	<MaxWidth>10</MaxWidth>
 																	<HorizontalStretch>false</HorizontalStretch>
@@ -5329,7 +5293,7 @@
 											</Events>
 										</InputField>
 										<Table name="ВходящиеПисьма" id="1066">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<InitialListView>End</InitialListView>
 											<EnableStartDrag>true</EnableStartDrag>
 											<FileDragMode>AsFile</FileDragMode>
@@ -5689,8 +5653,6 @@
 															<CellHyperlink>true</CellHyperlink>
 															<ShowInHeader>false</ShowInHeader>
 															<ShowInFooter>false</ShowInFooter>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hiperlink>true</Hiperlink>
 															<TextColor>style:ЦветГиперссылкиБРО</TextColor>
 															<ContextMenu name="ВходящиеЕстьОтветКонтекстноеМеню" id="1467"/>
@@ -5718,8 +5680,6 @@
 																		</v8:item>
 																	</Title>
 																	<CellHyperlink>true</CellHyperlink>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Width>20</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Hiperlink>true</Hiperlink>
@@ -5812,7 +5772,7 @@
 											</Events>
 										</InputField>
 										<Table name="Рассылки" id="2017">
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<InitialListView>End</InitialListView>
 											<EnableStartDrag>true</EnableStartDrag>
 											<FileDragMode>AsFile</FileDragMode>
@@ -6131,8 +6091,6 @@
 															<CellHyperlink>true</CellHyperlink>
 															<ShowInHeader>false</ShowInHeader>
 															<ShowInFooter>false</ShowInFooter>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hiperlink>true</Hiperlink>
 															<TextColor>style:ЦветГиперссылкиБРО</TextColor>
 															<ContextMenu name="РассылкаЕстьОтветКонтекстноеМеню" id="2039"/>
@@ -6184,8 +6142,6 @@
 																		</v8:item>
 																	</Title>
 																	<CellHyperlink>true</CellHyperlink>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Width>20</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Hiperlink>true</Hiperlink>
