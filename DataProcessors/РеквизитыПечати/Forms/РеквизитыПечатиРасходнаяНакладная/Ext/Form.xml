@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<VerticalSpacing>Single</VerticalSpacing>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -141,7 +141,7 @@
 			<VerticalSpacing>Half</VerticalSpacing>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="ГруппаОснованиеПечатиРасширеннаяПодсказка" id="104"/>
 			<ChildItems>
@@ -287,7 +287,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="ГруппаБанкКассаРасширеннаяПодсказка" id="51"/>
 			<ChildItems>
@@ -330,7 +330,7 @@
 			</Title>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="ГруппаПодписиОтветственныхРасширеннаяПодсказка" id="30"/>
 			<ChildItems>
@@ -474,7 +474,7 @@
 			</ToolTip>
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="ГруппаГрузыРасширеннаяПодсказка" id="65"/>
 			<ChildItems>
@@ -710,7 +710,7 @@
 			<VerticalSpacing>OneAndHalf</VerticalSpacing>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="ГруппаУсловияРасширеннаяПодсказка" id="139"/>
 			<ChildItems>
@@ -1002,7 +1002,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="ГруппаДоверенностьРасширеннаяПодсказка" id="88"/>
 			<ChildItems>
@@ -1078,7 +1078,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="ГруппаПеревозкаРасширеннаяПодсказка" id="116"/>
 			<ChildItems>
@@ -1333,7 +1333,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ExtendedTooltip name="ГруппаПечатьУслугВУПДИСчетФактуреРасширеннаяПодсказка" id="301"/>
 			<ChildItems>
@@ -1347,6 +1347,7 @@
 					</Title>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОставлятьПустымКоличествоВУПДКонтекстноеМеню" id="303"/>
 					<ExtendedTooltip name="ОставлятьПустымКоличествоВУПДРасширеннаяПодсказка" id="304">
 						<Title formatted="false">

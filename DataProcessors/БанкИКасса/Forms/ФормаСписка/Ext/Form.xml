@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -14,7 +14,6 @@
 		<ExcludedCommand>Create</ExcludedCommand>
 		<ExcludedCommand>CreateByParameter</ExcludedCommand>
 	</CommandSet>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -484,7 +483,7 @@
 												<Table name="СписокБанковскиеВыписки" id="1">
 													<Representation>List</Representation>
 													<SkipOnInput>false</SkipOnInput>
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>СписокБанковскиеВыписки</DataPath>
@@ -1052,6 +1051,7 @@
 																			<UserVisible>
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПроведенКонтекстноеМеню" id="1877"/>
 																			<ExtendedTooltip name="ПроведенРасширеннаяПодсказка" id="1878"/>
 																		</CheckBoxField>
@@ -1060,6 +1060,7 @@
 																			<UserVisible>
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="УчитыватьВНУКонтекстноеМеню" id="1962"/>
 																			<ExtendedTooltip name="УчитыватьВНУРасширеннаяПодсказка" id="1963"/>
 																		</CheckBoxField>
@@ -1512,6 +1513,7 @@
 																		<CheckBoxField name="ОтборБанк" id="1135" DisplayImportance="VeryLow">
 																			<DataPath>ОтборБанк</DataPath>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ОтборБанкКонтекстноеМеню" id="1136"/>
 																			<ExtendedTooltip name="ОтборБанкРасширеннаяПодсказка" id="1137"/>
 																			<Events>
@@ -1526,6 +1528,7 @@
 																		<CheckBoxField name="ОтборКасса" id="1138" DisplayImportance="VeryLow">
 																			<DataPath>ОтборКасса</DataPath>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ОтборКассаКонтекстноеМеню" id="1139"/>
 																			<ExtendedTooltip name="ОтборКассаРасширеннаяПодсказка" id="1140"/>
 																			<Events>
@@ -1556,6 +1559,7 @@
 																				</v8:item>
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ОтборПоступленияКонтекстноеМеню" id="1125"/>
 																			<ExtendedTooltip name="ОтборПоступленияРасширеннаяПодсказка" id="1126"/>
 																			<Events>
@@ -1571,6 +1575,7 @@
 																				</v8:item>
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ОтборРасходКонтекстноеМеню" id="1128"/>
 																			<ExtendedTooltip name="ОтборРасходРасширеннаяПодсказка" id="1129"/>
 																			<Events>
@@ -1588,6 +1593,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ОтборПеремещенияКонтекстноеМеню" id="1473"/>
 																	<ExtendedTooltip name="ОтборПеремещенияРасширеннаяПодсказка" id="1474"/>
 																	<Events>
@@ -2128,8 +2134,8 @@
 															<Header>false</Header>
 															<HorizontalScrollBar>DontUse</HorizontalScrollBar>
 															<VerticalScrollBar>DontUse</VerticalScrollBar>
-															<HorizontalLinesBWA>false</HorizontalLinesBWA>
-															<VerticalLinesBWA>false</VerticalLinesBWA>
+															<HorizontalLines>false</HorizontalLines>
+															<VerticalLines>false</VerticalLines>
 															<HorizontalStretch>false</HorizontalStretch>
 															<VerticalStretch>false</VerticalStretch>
 															<FileDragMode>AsFile</FileDragMode>
@@ -2179,7 +2185,6 @@
 																	<DataPath>ТаблицаИтогов.Показатель</DataPath>
 																	<ReadOnly>true</ReadOnly>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>11</Width>
 																	<ContextMenu name="ТаблицаИтоговПоказательКонтекстноеМеню" id="1492"/>
 																	<ExtendedTooltip name="ТаблицаИтоговПоказательРасширеннаяПодсказка" id="1493"/>
@@ -2189,7 +2194,6 @@
 																	<ReadOnly>true</ReadOnly>
 																	<EditMode>EnterOnInput</EditMode>
 																	<FixingInTable>Right</FixingInTable>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>12</Width>
 																	<Format>
 																		<v8:item>
@@ -2454,7 +2458,7 @@
 									<ChildItems>
 										<Table name="СписокПлатежныхПоручений" id="832">
 											<CommandBarLocation>None</CommandBarLocation>
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<FileDragMode>AsFile</FileDragMode>
 											<DataPath>СписокПлатежныхПоручений</DataPath>
@@ -2530,6 +2534,7 @@
 													<UserVisible>
 														<xr:Common>false</xr:Common>
 													</UserVisible>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СписокПлатежныхПорученийПометкаУдаленияКонтекстноеМеню" id="1874"/>
 													<ExtendedTooltip name="СписокПлатежныхПорученийПометкаУдаленияРасширеннаяПодсказка" id="1875"/>
 												</CheckBoxField>
@@ -2545,6 +2550,7 @@
 															<v8:content>Оплачено</v8:content>
 														</v8:item>
 													</ToolTip>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СписокПлатежныхПорученийОплаченоКонтекстноеМеню" id="912"/>
 													<ExtendedTooltip name="СписокПлатежныхПорученийОплаченоРасширеннаяПодсказка" id="913"/>
 												</CheckBoxField>
@@ -2849,6 +2855,7 @@
 													<UserVisible>
 														<xr:Common>false</xr:Common>
 													</UserVisible>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СписокПлатежныхПорученийПроведенКонтекстноеМеню" id="855"/>
 													<ExtendedTooltip name="СписокПлатежныхПорученийПроведенРасширеннаяПодсказка" id="856"/>
 												</CheckBoxField>
@@ -3502,7 +3509,7 @@
 							<ExtendedTooltip name="ГруппаСписокИПраваяПанельРасширеннаяПодсказка" id="1111"/>
 							<ChildItems>
 								<Table name="СписокОперацииПоПлатежнымКартам" id="984">
-									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
 									<EnableStartDrag>true</EnableStartDrag>
 									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>СписокОперацииПоПлатежнымКартам</DataPath>
@@ -3565,6 +3572,7 @@
 											<UserVisible>
 												<xr:Common>false</xr:Common>
 											</UserVisible>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="СписокОперацииПоПлатежнымКартамПроведенКонтекстноеМеню" id="1007"/>
 											<ExtendedTooltip name="СписокОперацииПоПлатежнымКартамПроведенРасширеннаяПодсказка" id="1008"/>
 										</CheckBoxField>

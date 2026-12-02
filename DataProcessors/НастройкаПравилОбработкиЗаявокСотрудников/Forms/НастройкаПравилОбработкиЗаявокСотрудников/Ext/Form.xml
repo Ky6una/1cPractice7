@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 		<ChildItems>
@@ -51,6 +51,7 @@
 				</v8:item>
 			</ToolTip>
 			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ЗавершатьЗаявкиСотрудникаПослеПодписанияСправкиКонтекстноеМеню" id="114"/>
 			<ExtendedTooltip name="ЗавершатьЗаявкиСотрудникаПослеПодписанияСправкиРасширеннаяПодсказка" id="115"/>
 			<Events>
@@ -252,7 +253,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoChoiceIncomplete>true</AutoChoiceIncomplete>
 							<AutoMarkIncomplete>true</AutoMarkIncomplete>
 							<ContextMenu name="НастройкиПравилРольИсполнителяКонтекстноеМеню" id="15"/>
@@ -267,7 +267,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НастройкиПравилСписокПользователейКонтекстноеМеню" id="90"/>
 							<ExtendedTooltip name="НастройкиПравилСписокПользователейРасширеннаяПодсказка" id="91"/>
 							<Events>
@@ -284,9 +283,6 @@
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
 							<CellHyperlink>true</CellHyperlink>
-							<AutoEditMode>true</AutoEditMode>
-							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<Hiperlink>true</Hiperlink>
 							<ContextMenu name="НастройкиПравилГиперссылкаКонтекстноеМеню" id="182"/>
 							<ExtendedTooltip name="НастройкиПравилГиперссылкаРасширеннаяПодсказка" id="183"/>
@@ -343,7 +339,6 @@
 							<DataPath>Items.НастройкиПравил.CurrentData.СтруктураПредприятия.Подразделение</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НастройкиПравилСтруктураПредприятияПодразделениеКонтекстноеМеню" id="35"/>
 							<ExtendedTooltip name="НастройкиПравилСтруктураПредприятияПодразделениеРасширеннаяПодсказка" id="36"/>
 						</InputField>
@@ -356,7 +351,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НастройкиПравилСтруктураПредприятияСписокПользователейКонтекстноеМеню" id="44"/>
 							<ExtendedTooltip name="НастройкиПравилСтруктураПредприятияСписокПользователейРасширеннаяПодсказка" id="45"/>
 							<Events>
@@ -367,7 +361,6 @@
 						<InputField name="НастройкиПравилСтруктураПредприятияИзмененоВручную" id="51">
 							<Visible>false</Visible>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НастройкиПравилСтруктураПредприятияИзмененоВручнуюКонтекстноеМеню" id="52"/>
 							<ExtendedTooltip name="НастройкиПравилСтруктураПредприятияИзмененоВручнуюРасширеннаяПодсказка" id="53"/>
 						</InputField>
@@ -419,7 +412,6 @@
 							<DataPath>Items.НастройкиПравил.CurrentData.Этапы.Этап</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НастройкиПравилЭтапыЭтапКонтекстноеМеню" id="130"/>
 							<ExtendedTooltip name="НастройкиПравилЭтапыЭтапРасширеннаяПодсказка" id="131"/>
 						</InputField>
@@ -442,9 +434,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<CellHyperlink>true</CellHyperlink>
-									<AutoEditMode>true</AutoEditMode>
-									<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-									<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 									<Hiperlink>true</Hiperlink>
 									<ContextMenu name="НастройкиПравилЭтапыГиперссылкаКонтекстноеМеню" id="165"/>
 									<ExtendedTooltip name="НастройкиПравилЭтапыГиперссылкаРасширеннаяПодсказка" id="166"/>
@@ -462,14 +451,13 @@
 										<InputField name="НастройкиПравилЭтапыСрокЗадачи" id="132">
 											<DataPath>Items.НастройкиПравил.CurrentData.Этапы.СрокЗадачи</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="НастройкиПравилЭтапыСрокЗадачиКонтекстноеМеню" id="133"/>
 											<ExtendedTooltip name="НастройкиПравилЭтапыСрокЗадачиРасширеннаяПодсказка" id="134"/>
 										</InputField>
 										<CheckBoxField name="НастройкиПравилЭтапыТребуетсяПодпись" id="135">
 											<DataPath>Items.НастройкиПравил.CurrentData.Этапы.ТребуетсяПодпись</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НастройкиПравилЭтапыТребуетсяПодписьКонтекстноеМеню" id="136"/>
 											<ExtendedTooltip name="НастройкиПравилЭтапыТребуетсяПодписьРасширеннаяПодсказка" id="137"/>
 										</CheckBoxField>
@@ -525,7 +513,6 @@
 							<DataPath>Items.НастройкиПравилСтруктураПредприятия.CurrentData.Этапы.Этап</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="НастройкиПравилСтруктураПредприятияЭтапыЭтапКонтекстноеМеню" id="152"/>
 							<ExtendedTooltip name="НастройкиПравилСтруктураПредприятияЭтапыЭтапРасширеннаяПодсказка" id="153"/>
 						</InputField>
@@ -548,9 +535,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<CellHyperlink>true</CellHyperlink>
-									<AutoEditMode>true</AutoEditMode>
-									<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-									<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 									<Hiperlink>true</Hiperlink>
 									<ContextMenu name="НастройкиПравилСтруктураПредприятияЭтапыГиперссылкаКонтекстноеМеню" id="168"/>
 									<ExtendedTooltip name="НастройкиПравилСтруктураПредприятияЭтапыГиперссылкаРасширеннаяПодсказка" id="169"/>
@@ -568,14 +552,13 @@
 										<InputField name="НастройкиПравилСтруктураПредприятияЭтапыСрокЗадачи" id="154">
 											<DataPath>Items.НастройкиПравилСтруктураПредприятия.CurrentData.Этапы.СрокЗадачи</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="НастройкиПравилСтруктураПредприятияЭтапыСрокЗадачиКонтекстноеМеню" id="155"/>
 											<ExtendedTooltip name="НастройкиПравилСтруктураПредприятияЭтапыСрокЗадачиРасширеннаяПодсказка" id="156"/>
 										</InputField>
 										<CheckBoxField name="НастройкиПравилСтруктураПредприятияЭтапыТребуетсяПодпись" id="157">
 											<DataPath>Items.НастройкиПравилСтруктураПредприятия.CurrentData.Этапы.ТребуетсяПодпись</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НастройкиПравилСтруктураПредприятияЭтапыТребуетсяПодписьКонтекстноеМеню" id="158"/>
 											<ExtendedTooltip name="НастройкиПравилСтруктураПредприятияЭтапыТребуетсяПодписьРасширеннаяПодсказка" id="159"/>
 										</CheckBoxField>
@@ -609,6 +592,7 @@
 						</v8:item>
 					</Title>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ПоказыватьРасформированныеКонтекстноеМеню" id="179"/>
 					<ExtendedTooltip name="ПоказыватьРасформированныеРасширеннаяПодсказка" id="180"/>
 					<Events>

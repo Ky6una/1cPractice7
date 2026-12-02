@@ -1,10 +1,9 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<Customizable>false</Customizable>
 	<CommandBarLocation>None</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
@@ -38,7 +37,6 @@
 						<InputField name="ЗарплатныйПроект" id="3">
 							<DataPath>Объект.ЗарплатныйПроект</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<QuickChoice>false</QuickChoice>
 							<ChoiceParameterLinks>
 								<xr:Link>
@@ -64,7 +62,6 @@
 						<InputField name="Подразделение" id="5">
 							<DataPath>Объект.Подразделение</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ChoiceParameterLinks>
 								<xr:Link>
 									<xr:Name>Отбор.Владелец</xr:Name>
@@ -416,8 +413,6 @@
 								</v8:item>
 							</Title>
 							<CellHyperlink>true</CellHyperlink>
-							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<Width>15</Width>
 							<ContextMenu name="ЗачислениеЗарплатыКомандаКонтекстноеМеню" id="481"/>
 							<ExtendedTooltip name="ЗачислениеЗарплатыКомандаExtendedTooltip" id="635"/>
@@ -602,7 +597,6 @@
 							<DataPath>Объект.ОткрытиеЛицевыхСчетов.ФизическоеЛицо</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMarkIncomplete>true</AutoMarkIncomplete>
 							<ContextMenu name="ОткрытиеЛицевыхСчетовФизическоеЛицоКонтекстноеМеню" id="582"/>
 							<ExtendedTooltip name="ОткрытиеЛицевыхСчетовФизическоеЛицоExtendedTooltip" id="663"/>
@@ -611,7 +605,6 @@
 							<DataPath>Объект.ОткрытиеЛицевыхСчетов.Состояние</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ОткрытиеЛицевыхСчетовСостояниеКонтекстноеМеню" id="584"/>
 							<ExtendedTooltip name="ОткрытиеЛицевыхСчетовСостояниеExtendedTooltip" id="664"/>
 						</InputField>
@@ -619,9 +612,6 @@
 							<DataPath>Объект.ОткрытиеЛицевыхСчетов.Команда</DataPath>
 							<EditMode>EnterOnInput</EditMode>
 							<CellHyperlink>true</CellHyperlink>
-							<AutoEditMode>true</AutoEditMode>
-							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<Hiperlink>true</Hiperlink>
 							<ContextMenu name="ОткрытиеЛицевыхСчетовКомандаКонтекстноеМеню" id="586"/>
 							<ExtendedTooltip name="ОткрытиеЛицевыхСчетовКомандаExtendedTooltip" id="665"/>
@@ -779,21 +769,18 @@
 							<DataPath>Объект.ЗакрытиеЛицевыхСчетов.Сотрудник</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ЗакрытиеЛицевыхСчетовСотрудникКонтекстноеМеню" id="593"/>
 							<ExtendedTooltip name="ЗакрытиеЛицевыхСчетовСотрудникExtendedTooltip" id="683"/>
 						</InputField>
 						<InputField name="ЗакрытиеЛицевыхСчетовДатаЗакрытия" id="594">
 							<DataPath>Объект.ЗакрытиеЛицевыхСчетов.ДатаЗакрытия</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ЗакрытиеЛицевыхСчетовДатаЗакрытияКонтекстноеМеню" id="595"/>
 							<ExtendedTooltip name="ЗакрытиеЛицевыхСчетовДатаЗакрытияExtendedTooltip" id="684"/>
 						</InputField>
 						<InputField name="ЗакрытиеЛицевыхСчетовЛицевойСчет" id="596">
 							<DataPath>Объект.ЗакрытиеЛицевыхСчетов.ЛицевойСчет</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ЗакрытиеЛицевыхСчетовЛицевойСчетКонтекстноеМеню" id="597"/>
 							<ExtendedTooltip name="ЗакрытиеЛицевыхСчетовЛицевойСчетExtendedTooltip" id="685"/>
 						</InputField>

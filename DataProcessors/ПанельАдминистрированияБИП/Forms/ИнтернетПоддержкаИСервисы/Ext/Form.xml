@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Customizable>false</Customizable>
 	<CommandSet>
 		<ExcludedCommand>Abort</ExcludedCommand>
@@ -77,7 +77,7 @@
 					</Title>
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>NormalSeparation</Representation>
 					<ChildItemsWidth>Equal</ChildItemsWidth>
 					<ExtendedTooltip name="ГруппаНастройкиРасширеннаяПодсказка" id="1723"/>
@@ -208,7 +208,7 @@
 			<Group>AlwaysHorizontal</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ChildItemsWidth>Equal</ChildItemsWidth>
 			<ExtendedTooltip name="ГруппаКлассификаторыExtendedTooltip" id="1638"/>
@@ -225,7 +225,7 @@
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
 					<Collapsed>true</Collapsed>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>NormalSeparation</Representation>
 					<ChildItemsWidth>Equal</ChildItemsWidth>
 					<ShowTitle>false</ShowTitle>
@@ -437,6 +437,7 @@
 									<DataPath>ИспользоватьВебСервисАдресов</DataPath>
 									<Visible>false</Visible>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИспользоватьВебСервисАдресовКонтекстноеМеню" id="2099"/>
 									<ExtendedTooltip name="ИспользоватьВебСервисАдресовРасширеннаяПодсказка" id="2100"/>
 									<Events>
@@ -487,7 +488,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ГруппаНовостиРасширеннаяПодсказка" id="1745"/>
 			<ChildItems>
@@ -529,6 +530,7 @@
 										</v8:item>
 									</ToolTip>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВключитьРаботуСНовостямиКонтекстноеМеню" id="1749"/>
 									<ExtendedTooltip name="ВключитьРаботуСНовостямиРасширеннаяПодсказка" id="1750">
 										<VerticalAlign>Top</VerticalAlign>
@@ -651,7 +653,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ChildItemsWidth>Equal</ChildItemsWidth>
 			<ExtendedTooltip name="ГруппаОбновлениеПрограммыРасширеннаяПодсказка" id="1756"/>
@@ -1014,6 +1016,7 @@
 										</v8:item>
 									</ToolTip>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗагружатьИУстанавливатьИсправленияАвтоматическиКонтекстноеМеню" id="1889"/>
 									<ExtendedTooltip name="ЗагружатьИУстанавливатьИсправленияАвтоматическиРасширеннаяПодсказка" id="1890"/>
 									<Events>
@@ -1091,6 +1094,7 @@
 									</Title>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ДетализироватьОбновлениеИБВЖурналеРегистрацииКонтекстноеМеню" id="1794"/>
 									<ExtendedTooltip name="ДетализироватьОбновлениеИБВЖурналеРегистрацииExtendedTooltip" id="1795">
 										<Title formatted="false">
@@ -1131,7 +1135,7 @@
 			<Group>AlwaysHorizontal</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ChildItemsWidth>Equal</ChildItemsWidth>
 			<ExtendedTooltip name="ГруппаПроверкаКонтрагентовРасширеннаяПодсказка" id="1805"/>
@@ -1155,6 +1159,7 @@
 							</Title>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьАвтоматическуюПроверкуКонтрагентовКонтекстноеМеню" id="1809"/>
 							<ExtendedTooltip name="ИспользоватьАвтоматическуюПроверкуКонтрагентовРасширеннаяПодсказка" id="1810">
 								<AutoMaxWidth>false</AutoMaxWidth>
@@ -1207,7 +1212,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ГруппаСПАРКРискиРасширеннаяПодсказка" id="1800"/>
 			<ChildItems>
@@ -1221,6 +1226,7 @@
 					</Title>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИспользоватьСервисСПАРКРискиКонтекстноеМеню" id="1802"/>
 					<ExtendedTooltip name="ИспользоватьСервисСПАРКРискиРасширеннаяПодсказка" id="1803">
 						<Width>44</Width>
@@ -1248,7 +1254,7 @@
 			<Group>AlwaysHorizontal</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ГруппаОбсужденияРасширеннаяПодсказка" id="1819"/>
 			<ChildItems>
@@ -1322,7 +1328,7 @@
 			<Group>AlwaysHorizontal</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ChildItemsWidth>Equal</ChildItemsWidth>
 			<ExtendedTooltip name="ГруппаСклоненияРасширеннаяПодсказка" id="1706"/>
@@ -1346,6 +1352,7 @@
 							</Title>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьСервисСклоненияMorpherКонтекстноеМеню" id="1710"/>
 							<ExtendedTooltip name="ИспользоватьСервисСклоненияMorpherРасширеннаяПодсказка" id="1711">
 								<AutoMaxWidth>false</AutoMaxWidth>
@@ -1406,7 +1413,7 @@
 			<Group>Vertical</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ChildItemsWidth>Equal</ChildItemsWidth>
 			<ExtendedTooltip name="ГруппаЦентрМониторингаРасширеннаяПодсказка" id="1664"/>
@@ -1633,7 +1640,7 @@
 			<Group>AlwaysHorizontal</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ГруппаВнешниеКомпонентыРасширеннаяПодсказка" id="1717"/>
 			<ChildItems>
@@ -1649,7 +1656,7 @@
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
 					<Collapsed>true</Collapsed>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>NormalSeparation</Representation>
 					<ChildItemsWidth>Equal</ChildItemsWidth>
 					<ShowTitle>false</ShowTitle>
@@ -1842,7 +1849,7 @@
 			<Group>AlwaysHorizontal</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ГруппаСистемаБыстрыхПлатежейРасширеннаяПодсказка" id="1922"/>
 			<ChildItems>
@@ -1977,7 +1984,7 @@
 			<Group>AlwaysHorizontal</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ExtendedTooltip name="ГруппаИнтеграцияСКоннектРасширеннаяПодсказка" id="1926"/>
 			<ChildItems>
@@ -1993,6 +2000,7 @@
 							<DataPath>ИспользоватьКоннект</DataPath>
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьКоннектКонтекстноеМеню" id="1930"/>
 							<ExtendedTooltip name="ИспользоватьКоннектРасширеннаяПодсказка" id="1931">
 								<Title formatted="false">
@@ -2049,7 +2057,7 @@
 			<Group>AlwaysHorizontal</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ChildItemsWidth>Equal</ChildItemsWidth>
 			<ExtendedTooltip name="ГруппаОнлайнОплатыРасширеннаяПодсказка" id="1949"/>
@@ -2084,6 +2092,7 @@
 								</v8:item>
 							</ToolTip>
 							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьОнлайнОплатыКонтекстноеМеню" id="1953"/>
 							<ExtendedTooltip name="ИспользоватьОнлайнОплатыРасширеннаяПодсказка" id="1954"/>
 							<Events>
@@ -2111,6 +2120,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИспользоватьАвтоматическоеПолучениеУведомленияОтОнлайнОплатКонтекстноеМеню" id="1960"/>
 									<ExtendedTooltip name="ИспользоватьАвтоматическоеПолучениеУведомленияОтОнлайнОплатРасширеннаяПодсказка" id="1961"/>
 									<Events>
@@ -2226,7 +2236,7 @@
 			<Group>AlwaysHorizontal</Group>
 			<Behavior>Collapsible</Behavior>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>NormalSeparation</Representation>
 			<ChildItemsWidth>Equal</ChildItemsWidth>
 			<ExtendedTooltip name="ГруппаРегламентированныеОтчетыРасширеннаяПодсказка" id="1995"/>
@@ -2243,7 +2253,7 @@
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
 					<Collapsed>true</Collapsed>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<Representation>NormalSeparation</Representation>
 					<ChildItemsWidth>Equal</ChildItemsWidth>
 					<ShowTitle>false</ShowTitle>

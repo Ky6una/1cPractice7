@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -21,7 +21,6 @@
 		<ExcludedCommand>SaveValues</ExcludedCommand>
 		<ExcludedCommand>Yes</ExcludedCommand>
 	</CommandSet>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
@@ -241,7 +240,7 @@
 											<DataPath>ВидыЦен.Использование</DataPath>
 											<DefaultItem>true</DefaultItem>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ВидыЦенИспользованиеКонтекстноеМеню" id="199"/>
 											<ExtendedTooltip name="ВидыЦенИспользованиеРасширеннаяПодсказка" id="200"/>
 											<Events>
@@ -252,7 +251,6 @@
 											<DataPath>ВидыЦен.Представление</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>35</Width>
 											<ContextMenu name="ВидыЦенПредставлениеКонтекстноеМеню" id="202"/>
 											<ExtendedTooltip name="ВидыЦенПредставлениеРасширеннаяПодсказка" id="203"/>
@@ -261,7 +259,6 @@
 											<DataPath>ВидыЦен.Вид</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>25</Width>
 											<ContextMenu name="ВидыЦенВидКонтекстноеМеню" id="214"/>
 											<ExtendedTooltip name="ВидыЦенВидРасширеннаяПодсказка" id="215"/>
@@ -311,7 +308,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<ShowTitle>false</ShowTitle>
 									<ExtendedTooltip name="ГруппаОсновныеНастройкиРасширеннаяПодсказка" id="240"/>
 									<ChildItems>
@@ -357,7 +354,7 @@
 									<HorizontalStretch>true</HorizontalStretch>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="ГруппаУправлениеВидимостьюРасширеннаяПодсказка" id="220"/>
 									<ChildItems>
@@ -395,6 +392,7 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПоказыватьХарактеристикиКонтекстноеМеню" id="222">
 																<ChildItems>
 																	<Button name="ПоказыватьХарактеристикиКонтекстноеМенюУстановитьФлажки" id="420">
@@ -474,6 +472,7 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПоказыватьНедействительныеХарактеристикиКонтекстноеМеню" id="475"/>
 															<ExtendedTooltip name="ПоказыватьНедействительныеХарактеристикиРасширеннаяПодсказка" id="476"/>
 														</CheckBoxField>
@@ -490,6 +489,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПоказыватьДействующуюЦенуКонтекстноеМеню" id="234">
 												<ChildItems>
 													<Button name="ПоказыватьДействующуюЦенуКонтекстноеМенюУстановитьФлажки" id="416">
@@ -515,6 +515,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПоказыватьОтклонениеЦенКонтекстноеМеню" id="231">
 												<ChildItems>
 													<Button name="ПоказыватьОтклонениеЦенКонтекстноеМенюУстановитьФлажки" id="424">
@@ -540,6 +541,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПоказыватьЕдиницыИзмеренияКонтекстноеМеню" id="225">
 												<ChildItems>
 													<Button name="ПоказыватьЕдиницыИзмеренияКонтекстноеМенюУстановитьФлажки" id="428">
@@ -565,6 +567,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПоказыватьЗависимыеЦеныКонтекстноеМеню" id="228">
 												<ChildItems>
 													<Button name="ПоказыватьЗависимыеЦеныКонтекстноеМенюУстановитьФлажки" id="432">
@@ -594,12 +597,13 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<ExtendedTooltip name="ГруппаПрочиеНастройкиРасширеннаяПодсказка" id="354"/>
 									<ChildItems>
 										<CheckBoxField name="ПодтверждениеЗакрытияПомощника" id="355">
 											<DataPath>ЗакрытьПомощникБезПодтверждения</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПодтверждениеЗакрытияПомощникаКонтекстноеМеню" id="356"/>
 											<ExtendedTooltip name="ПодтверждениеЗакрытияПомощникаРасширеннаяПодсказка" id="357"/>
 											<Events>
@@ -937,7 +941,6 @@
 															<DataPath>ТЧНоменклатура.Номенклатура</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ТЧНоменклатураНоменклатураКонтекстноеМеню" id="302"/>
 															<ExtendedTooltip name="ТЧНоменклатураНоменклатураРасширеннаяПодсказка" id="303"/>
 														</InputField>
@@ -1088,7 +1091,6 @@
 															</UserVisible>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ТЧХарактеристикиНоменклатураКонтекстноеМеню" id="296"/>
 															<ExtendedTooltip name="ТЧХарактеристикиНоменклатураРасширеннаяПодсказка" id="297"/>
 														</InputField>
@@ -1096,7 +1098,6 @@
 															<DataPath>ТЧХарактеристики.Характеристика</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ТЧХарактеристикиХарактеристикаКонтекстноеМеню" id="299"/>
 															<ExtendedTooltip name="ТЧХарактеристикиХарактеристикаРасширеннаяПодсказка" id="300"/>
 														</InputField>
@@ -1202,6 +1203,7 @@
 											<DataPath>ЗаписыватьНовыеЦеныПоверхУстановленных</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ЗаписыватьНовыеЦеныПоверхУстановленныхКонтекстноеМеню" id="217"/>
 											<ExtendedTooltip name="ЗаписыватьНовыеЦеныПоверхУстановленныхРасширеннаяПодсказка" id="218">
 												<Title formatted="false">
@@ -1222,6 +1224,7 @@
 											<DataPath>УстанавливатьХарактеристикамБезЦен</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="УстанавливатьХарактеристикамБезЦенКонтекстноеМеню" id="381"/>
 											<ExtendedTooltip name="УстанавливатьХарактеристикамБезЦенРасширеннаяПодсказка" id="382">
 												<Title formatted="false">
@@ -1256,7 +1259,7 @@
 											</Title>
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<ShowLeftMargin>false</ShowLeftMargin>
 											<ExtendedTooltip name="ГруппаВыбранныеВидыЦенРасширеннаяПодсказка" id="403"/>
 											<ChildItems>
@@ -1266,8 +1269,8 @@
 													<ChangeRowOrder>false</ChangeRowOrder>
 													<Width>47</Width>
 													<Header>false</Header>
-													<HorizontalLinesBWA>false</HorizontalLinesBWA>
-													<VerticalLinesBWA>false</VerticalLinesBWA>
+													<HorizontalLines>false</HorizontalLines>
+													<VerticalLines>false</VerticalLines>
 													<AutoInsertNewRow>true</AutoInsertNewRow>
 													<HorizontalStretch>false</HorizontalStretch>
 													<FileDragMode>AsFile</FileDragMode>
@@ -1326,7 +1329,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ТекущиеВидыЦенПометкаКонтекстноеМеню" id="400"/>
 															<ExtendedTooltip name="ТекущиеВидыЦенПометкаРасширеннаяПодсказка" id="401"/>
 														</CheckBoxField>
@@ -1340,7 +1343,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ТекущиеВидыЦенПредставлениеКонтекстноеМеню" id="397"/>
 															<ExtendedTooltip name="ТекущиеВидыЦенПредставлениеРасширеннаяПодсказка" id="398"/>
 														</InputField>

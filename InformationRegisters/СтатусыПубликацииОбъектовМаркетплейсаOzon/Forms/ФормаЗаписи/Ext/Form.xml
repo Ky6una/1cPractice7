@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -991,7 +991,6 @@
 															<DataPath>ДеревоРеквизитов.Уровень</DataPath>
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>1</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<MaxWidth>1</MaxWidth>
@@ -1006,7 +1005,6 @@
 															<DataPath>ДеревоРеквизитов.НаименованиеАтрибутаМаркетплейса</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>13</Width>
 															<ContextMenu name="ДеревоРеквизитовНаименованиеАтрибутаМаркетплейсаКонтекстноеМеню" id="52"/>
 															<ExtendedTooltip name="ДеревоРеквизитовНаименованиеАтрибутаМаркетплейсаРасширеннаяПодсказка" id="53"/>
@@ -1027,7 +1025,6 @@
 															<DataPath>ДеревоРеквизитов.ИзменилсяРеквизит1С</DataPath>
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ValuesPicture>
 																<xr:Ref>CommonPicture.УровеньДоступаРедактирование</xr:Ref>
 																<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1039,7 +1036,6 @@
 															<DataPath>ДеревоРеквизитов.ЗначениеРеквизита1С</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>15</Width>
 															<ContextMenu name="ДеревоРеквизитовЗначениеРеквизита1СКонтекстноеМеню" id="58"/>
 															<ExtendedTooltip name="ДеревоРеквизитовЗначениеРеквизита1СРасширеннаяПодсказка" id="59"/>
@@ -1067,7 +1063,6 @@
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
 															<ShowInFooter>false</ShowInFooter>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>1</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<MaxWidth>1</MaxWidth>
@@ -1086,7 +1081,6 @@
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
 															<ShowInFooter>false</ShowInFooter>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>1</Width>
 															<ContextMenu name="ДеревоРеквизитовЗначенияАтрибутаМаркетплейсаКонтекстноеМеню" id="576"/>
 															<ExtendedTooltip name="ДеревоРеквизитовЗначенияАтрибутаМаркетплейсаРасширеннаяПодсказка" id="577"/>
@@ -1097,7 +1091,6 @@
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
 															<ShowInFooter>false</ShowInFooter>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>1</Width>
 															<Height>1</Height>
 															<MultiLine>true</MultiLine>
@@ -1117,7 +1110,7 @@
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
 															<ShowInFooter>false</ShowInFooter>
-															<AutoEditMode>true</AutoEditMode>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ДеревоРеквизитовЗначениеАтрибутаМаркетплейсаБулевоКонтекстноеМеню" id="571"/>
 															<ExtendedTooltip name="ДеревоРеквизитовЗначениеАтрибутаМаркетплейсаБулевоРасширеннаяПодсказка" id="572"/>
 															<Events>
@@ -1131,7 +1124,6 @@
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
 															<ShowInFooter>false</ShowInFooter>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>1</Width>
 															<ContextMenu name="ДеревоРеквизитовИдентификаторЗначенияАтрибутаМаркетплейсаКонтекстноеМеню" id="599"/>
 															<ExtendedTooltip name="ДеревоРеквизитовИдентификаторЗначенияАтрибутаМаркетплейсаРасширеннаяПодсказка" id="600"/>
@@ -1141,7 +1133,6 @@
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>1</Width>
 															<AutoMaxWidth>false</AutoMaxWidth>
 															<MaxWidth>1</MaxWidth>
@@ -1444,7 +1435,6 @@
 															<DataPath>ДеревоАтрибутов.Уровень</DataPath>
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ValuesPicture>
 																<xr:Ref>CommonPicture.ПиктограммыЭлементов</xr:Ref>
 																<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1456,7 +1446,6 @@
 															<DataPath>ДеревоАтрибутов.НаименованиеАтрибутаМаркетплейса</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>15</Width>
 															<ContextMenu name="ДеревоАтрибутовНаименованиеАтрибутаМаркетплейсаКонтекстноеМеню" id="639"/>
 															<ExtendedTooltip name="ДеревоАтрибутовНаименованиеАтрибутаМаркетплейсаРасширеннаяПодсказка" id="640"/>
@@ -1467,7 +1456,6 @@
 													<DataPath>ДеревоАтрибутов.ПредставлениеРеквизита1С</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>15</Width>
 													<ContextMenu name="ДеревоАтрибутовПредставлениеРеквизита1СКонтекстноеМеню" id="648"/>
 													<ExtendedTooltip name="ДеревоАтрибутовПредставлениеРеквизита1СРасширеннаяПодсказка" id="649"/>
@@ -1477,7 +1465,6 @@
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInFooter>false</ShowInFooter>
-													<AutoEditMode>true</AutoEditMode>
 													<ValuesPicture>
 														<xr:Ref>CommonPicture.ПиктограммыТиповДанных</xr:Ref>
 														<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1543,6 +1530,7 @@
 												</v8:item>
 											</ToolTip>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОбъединяетсяКонтекстноеМеню" id="481"/>
 											<ExtendedTooltip name="ОбъединяетсяРасширеннаяПодсказка" id="482"/>
 											<Events>
@@ -1922,7 +1910,7 @@
 											<Visible>false</Visible>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ТаблицаФайловВыгружатьНаСайтКонтекстноеМеню" id="822"/>
 											<ExtendedTooltip name="ТаблицаФайловВыгружатьНаСайтРасширеннаяПодсказка" id="823"/>
 										</CheckBoxField>
@@ -1942,7 +1930,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<ValuesPicture>
 														<xr:Ref>CommonPicture.КоллекцияШаровБЭД</xr:Ref>
 														<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -1955,7 +1942,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<ShowInHeader>false</ShowInHeader>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаФайловСтатусКонтекстноеМеню" id="862"/>
 													<ExtendedTooltip name="ТаблицаФайловСтатусРасширеннаяПодсказка" id="863"/>
 												</InputField>
@@ -1966,7 +1952,7 @@
 											<Visible>false</Visible>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ТаблицаФайловЭтоИзображениеКонтекстноеМеню" id="865"/>
 											<ExtendedTooltip name="ТаблицаФайловЭтоИзображениеРасширеннаяПодсказка" id="866"/>
 										</CheckBoxField>
@@ -1974,7 +1960,6 @@
 											<DataPath>ТаблицаФайлов.Файл</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТаблицаФайловФайлКонтекстноеМеню" id="816"/>
 											<ExtendedTooltip name="ТаблицаФайловФайлРасширеннаяПодсказка" id="817"/>
 										</InputField>
@@ -1982,7 +1967,6 @@
 											<DataPath>ТаблицаФайлов.Владелец</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТаблицаФайловВладелецКонтекстноеМеню" id="857"/>
 											<ExtendedTooltip name="ТаблицаФайловВладелецРасширеннаяПодсказка" id="858"/>
 										</InputField>
@@ -1990,7 +1974,6 @@
 											<DataPath>ТаблицаФайлов.КартинкаАдрес</DataPath>
 											<Visible>false</Visible>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТаблицаФайловКартинкаАдресКонтекстноеМеню" id="828"/>
 											<ExtendedTooltip name="ТаблицаФайловКартинкаАдресРасширеннаяПодсказка" id="829"/>
 										</InputField>
@@ -1999,7 +1982,6 @@
 											<Visible>false</Visible>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТаблицаФайловРасширениеКонтекстноеМеню" id="868"/>
 											<ExtendedTooltip name="ТаблицаФайловРасширениеРасширеннаяПодсказка" id="869"/>
 										</InputField>
@@ -2007,7 +1989,6 @@
 											<DataPath>ТаблицаФайлов.ПубличнаяСсылка</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТаблицаФайловПубличнаяСсылкаКонтекстноеМеню" id="854"/>
 											<ExtendedTooltip name="ТаблицаФайловПубличнаяСсылкаРасширеннаяПодсказка" id="855"/>
 										</InputField>
@@ -2015,7 +1996,6 @@
 											<DataPath>ТаблицаФайлов.ОписаниеОшибки</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ТаблицаФайловОписаниеОшибкиКонтекстноеМеню" id="848"/>
 											<ExtendedTooltip name="ТаблицаФайловОписаниеОшибкиРасширеннаяПодсказка" id="849"/>
 										</InputField>

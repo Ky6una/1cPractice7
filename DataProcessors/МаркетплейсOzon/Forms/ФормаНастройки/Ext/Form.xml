@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -1608,7 +1608,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Usual</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>None</Representation>
 											<ShowTitle>false</ShowTitle>
 											<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="975"/>
@@ -2308,7 +2308,7 @@
 											<VerticalSpacing>None</VerticalSpacing>
 											<VerticalAlign>Center</VerticalAlign>
 											<Behavior>Usual</Behavior>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>None</Representation>
 											<ShowTitle>false</ShowTitle>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -2599,14 +2599,12 @@
 																									<DataPath>ТаблицаСкладов.НаименованиеСкладаМаркетплейса</DataPath>
 																									<ReadOnly>true</ReadOnly>
 																									<EditMode>EnterOnInput</EditMode>
-																									<AutoEditMode>true</AutoEditMode>
 																									<ContextMenu name="ТаблицаСкладовНаименованиеСкладаМаркетплейсаКонтекстноеМеню" id="1661"/>
 																									<ExtendedTooltip name="ТаблицаСкладовНаименованиеСкладаМаркетплейсаРасширеннаяПодсказка" id="1662"/>
 																								</InputField>
 																								<InputField name="ТаблицаСкладовСклад1С" id="1663">
 																									<DataPath>ТаблицаСкладов.Склад1С</DataPath>
 																									<EditMode>EnterOnInput</EditMode>
-																									<AutoEditMode>true</AutoEditMode>
 																									<ContextMenu name="ТаблицаСкладовСклад1СКонтекстноеМеню" id="1664"/>
 																									<ExtendedTooltip name="ТаблицаСкладовСклад1СРасширеннаяПодсказка" id="1665"/>
 																									<Events>
@@ -2617,7 +2615,7 @@
 																									<DataPath>ТаблицаСкладов.ЭтоRealFBS</DataPath>
 																									<ReadOnly>true</ReadOnly>
 																									<EditMode>EnterOnInput</EditMode>
-																									<AutoEditMode>true</AutoEditMode>
+																									<CheckBoxType>Auto</CheckBoxType>
 																									<ContextMenu name="ТаблицаСкладовЭтоRealFBSКонтекстноеМеню" id="1667"/>
 																									<ExtendedTooltip name="ТаблицаСкладовЭтоRealFBSРасширеннаяПодсказка" id="1668"/>
 																								</CheckBoxField>
@@ -2714,7 +2712,7 @@
 																							<MaxWidth>150</MaxWidth>
 																							<Height>1</Height>
 																							<HeightInTableRows>1</HeightInTableRows>
-																							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+																							<UseAlternationRowColor>true</UseAlternationRowColor>
 																							<EnableStartDrag>true</EnableStartDrag>
 																							<DataPath>РегистрОграничениеОстатка</DataPath>
 																							<CommandSet>
@@ -3164,7 +3162,7 @@
 											<VerticalAlign>Center</VerticalAlign>
 											<Behavior>Usual</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>None</Representation>
 											<ShowTitle>false</ShowTitle>
 											<BackColor>style:ToolTipBackColor</BackColor>
@@ -3215,7 +3213,7 @@
 															<Group>Vertical</Group>
 															<VerticalSpacing>Half</VerticalSpacing>
 															<Behavior>Collapsible</Behavior>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>None</Representation>
 															<ExtendedTooltip name="Группа38РасширеннаяПодсказка" id="1088"/>
 															<ChildItems>
@@ -4072,8 +4070,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<CellHyperlink>true</CellHyperlink>
-																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<ContextMenu name="ТоварыИдентификаторПубликацииКонтекстноеМеню" id="1746"/>
 																			<ExtendedTooltip name="ТоварыИдентификаторПубликацииРасширеннаяПодсказка" id="1747"/>
 																		</LabelField>
@@ -4092,8 +4088,6 @@
 																				</v8:item>
 																			</ToolTip>
 																			<CellHyperlink>true</CellHyperlink>
-																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<ContextMenu name="ТоварыИдентификаторТовараКонтекстноеМеню" id="1749"/>
 																			<ExtendedTooltip name="ТоварыИдентификаторТовараРасширеннаяПодсказка" id="1750"/>
 																		</LabelField>
@@ -4132,6 +4126,7 @@
 																	<ChildItems>
 																		<CheckBoxField name="ТоварыВыгружатьПоНастройкамУчетнойЗаписи" id="2298">
 																			<DataPath>Товары.ВыгружатьПоНастройкамУчетнойЗаписи</DataPath>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ТоварыВыгружатьПоНастройкамУчетнойЗаписиКонтекстноеМеню" id="2299"/>
 																			<ExtendedTooltip name="ТоварыВыгружатьПоНастройкамУчетнойЗаписиРасширеннаяПодсказка" id="2300"/>
 																		</CheckBoxField>
@@ -4143,6 +4138,7 @@
 																					<v8:content>Описание товара и изображения</v8:content>
 																				</v8:item>
 																			</Title>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ТоварыВыгружатьОписаниеТовараКонтекстноеМеню" id="2276"/>
 																			<ExtendedTooltip name="ТоварыВыгружатьОписаниеТовараРасширеннаяПодсказка" id="2277"/>
 																		</CheckBoxField>
@@ -4154,6 +4150,7 @@
 																					<v8:content>Цены</v8:content>
 																				</v8:item>
 																			</Title>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ТоварыВыгружатьЦеныКонтекстноеМеню" id="2279"/>
 																			<ExtendedTooltip name="ТоварыВыгружатьЦеныРасширеннаяПодсказка" id="2280"/>
 																		</CheckBoxField>
@@ -4165,6 +4162,7 @@
 																					<v8:content>Остатки</v8:content>
 																				</v8:item>
 																			</Title>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ТоварыВыгружатьОстаткиКонтекстноеМеню" id="2282"/>
 																			<ExtendedTooltip name="ТоварыВыгружатьОстаткиРасширеннаяПодсказка" id="2283"/>
 																		</CheckBoxField>

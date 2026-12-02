@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -68,8 +68,8 @@
 							<SelectionMode>SingleRow</SelectionMode>
 							<RowSelectionMode>Row</RowSelectionMode>
 							<Header>false</Header>
-							<HorizontalLinesBWA>false</HorizontalLinesBWA>
-							<VerticalLinesBWA>false</VerticalLinesBWA>
+							<HorizontalLines>false</HorizontalLines>
+							<VerticalLines>false</VerticalLines>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<InitialTreeView>ExpandAllLevels</InitialTreeView>
 							<EnableStartDrag>true</EnableStartDrag>
@@ -141,7 +141,7 @@
 									<DataPath>НастройкаПорядка.Используется</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НастройкаПорядкаИспользуетсяКонтекстноеМеню" id="45"/>
 									<ExtendedTooltip name="НастройкаПорядкаИспользуетсяРасширеннаяПодсказка" id="46"/>
 									<Events>
@@ -152,7 +152,6 @@
 									<DataPath>НастройкаПорядка.Представление</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="НастройкаПорядкаПредставлениеКонтекстноеМеню" id="48"/>
 									<ExtendedTooltip name="НастройкаПорядкаПредставлениеРасширеннаяПодсказка" id="49"/>
 								</InputField>
@@ -178,6 +177,7 @@
 					<DataPath>Запись.ВыводитьПолныеФИОВСписочныхПечатныхФормах</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ВыводитьПолныеФИОВСписочныхПечатныхФормахКонтекстноеМеню" id="2"/>
 					<ExtendedTooltip name="ВыводитьПолныеФИОВСписочныхПечатныхФормахРасширеннаяПодсказка" id="3">
 						<AutoMaxWidth>false</AutoMaxWidth>
@@ -195,6 +195,7 @@
 					<DataPath>Запись.УдалятьПрефиксыОрганизацииИИБИзНомеровКадровыхПриказов</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="УдалятьПрефиксыОрганизацииИИБИзНомеровКадровыхПриказовКонтекстноеМеню" id="5"/>
 					<ExtendedTooltip name="УдалятьПрефиксыОрганизацииИИБИзНомеровКадровыхПриказовРасширеннаяПодсказка" id="6">
 						<AutoMaxWidth>false</AutoMaxWidth>
@@ -212,6 +213,7 @@
 					<DataPath>Запись.ВыводитьПолнуюИерархиюПодразделений</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ВыводитьПолнуюИерархиюПодразделенийКонтекстноеМеню" id="8"/>
 					<ExtendedTooltip name="ВыводитьПолнуюИерархиюПодразделенийРасширеннаяПодсказка" id="9">
 						<AutoMaxWidth>false</AutoMaxWidth>

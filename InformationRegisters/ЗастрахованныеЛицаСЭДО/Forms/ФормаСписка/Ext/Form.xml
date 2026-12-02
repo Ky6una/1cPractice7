@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<AutoTitle>false</AutoTitle>
 	<AutoURL>false</AutoURL>
@@ -952,7 +952,7 @@
 		<Table name="Список" id="100">
 			<Representation>List</Representation>
 			<ChangeRowSet>false</ChangeRowSet>
-			<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
 			<EnableStartDrag>true</EnableStartDrag>
 			<DataPath>Список</DataPath>
 			<Title>
@@ -1149,8 +1149,6 @@
 				<LabelField name="СписокНесоответствие" id="513">
 					<DataPath>Список.Несоответствие</DataPath>
 					<CellHyperlink>true</CellHyperlink>
-					<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-					<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 					<Width>13</Width>
 					<Hiperlink>true</Hiperlink>
 					<ContextMenu name="СписокНесоответствиеКонтекстноеМеню" id="514"/>
@@ -1164,8 +1162,6 @@
 						<xr:Ref>StdPicture.EventLog</xr:Ref>
 						<xr:LoadTransparent>true</xr:LoadTransparent>
 					</HeaderPicture>
-					<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-					<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 					<Width>3</Width>
 					<Hiperlink>true</Hiperlink>
 					<ContextMenu name="СписокКоличествоВходящихДокументовКонтекстноеМеню" id="517"/>
@@ -1326,6 +1322,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СписокРаботаетКонтекстноеМеню" id="500"/>
 							<ExtendedTooltip name="СписокРаботаетРасширеннаяПодсказка" id="501"/>
 						</CheckBoxField>
@@ -1334,6 +1331,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СписокУволенКонтекстноеМеню" id="503"/>
 							<ExtendedTooltip name="СписокУволенРасширеннаяПодсказка" id="504"/>
 						</CheckBoxField>
@@ -1342,6 +1340,7 @@
 							<UserVisible>
 								<xr:Common>false</xr:Common>
 							</UserVisible>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="СписокЕстьКадровыеДанныеСотрудникаКонтекстноеМеню" id="494"/>
 							<ExtendedTooltip name="СписокЕстьКадровыеДанныеСотрудникаРасширеннаяПодсказка" id="495"/>
 						</CheckBoxField>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -9,7 +9,6 @@
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>None</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
@@ -653,6 +652,7 @@
 													<ChildItems>
 														<CheckBoxField name="НеПрямыеРасчеты" id="141">
 															<DataPath>НеПрямыеРасчеты</DataPath>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="НеПрямыеРасчетыКонтекстноеМеню" id="142"/>
 															<ExtendedTooltip name="НеПрямыеРасчетыРасширеннаяПодсказка" id="143"/>
 															<Events>
@@ -1001,6 +1001,7 @@
 															<v8:content>с наименованием договора по умолчанию</v8:content>
 														</v8:item>
 													</Title>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СНаименованиемОсновнойДоговорКонтекстноеМеню" id="297"/>
 													<ExtendedTooltip name="СНаименованиемОсновнойДоговорРасширеннаяПодсказка" id="298"/>
 													<Events>
@@ -1078,6 +1079,7 @@
 																<CheckBoxField name="ДоговорРасчетыВУсловныхЕдиницах" id="252">
 																	<DataPath>ДоговорРасчетыВУсловныхЕдиницах</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ДоговорРасчетыВУсловныхЕдиницахКонтекстноеМеню" id="253"/>
 																	<ExtendedTooltip name="ДоговорРасчетыВУсловныхЕдиницахРасширеннаяПодсказка" id="254"/>
 																</CheckBoxField>
@@ -1851,9 +1853,6 @@
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
 									<CellHyperlink>true</CellHyperlink>
-									<AutoEditMode>true</AutoEditMode>
-									<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-									<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 									<Width>50</Width>
 									<ContextMenu name="ТаблицаНайденныхДокументовДокументКонтекстноеМеню" id="359"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовДокументРасширеннаяПодсказка" id="360"/>
@@ -1862,7 +1861,6 @@
 									<DataPath>ТаблицаНайденныхДокументов.Номер</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>14</Width>
 									<ContextMenu name="ТаблицаНайденныхДокументовНомерВходящийКонтекстноеМеню" id="362"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовНомерВходящийРасширеннаяПодсказка" id="363"/>
@@ -1871,7 +1869,6 @@
 									<DataPath>ТаблицаНайденныхДокументов.Дата</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>11</Width>
 									<ContextMenu name="ТаблицаНайденныхДокументовДатаВходящаяКонтекстноеМеню" id="365"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовДатаВходящаяРасширеннаяПодсказка" id="366"/>
@@ -1879,7 +1876,6 @@
 								<InputField name="ТаблицаНайденныхДокументовДатаДок" id="488">
 									<DataPath>ТаблицаНайденныхДокументов.ДатаДок</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>9</Width>
 									<ContextMenu name="ТаблицаНайденныхДокументовДатаДокКонтекстноеМеню" id="489"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовДатаДокРасширеннаяПодсказка" id="490"/>
@@ -1888,7 +1884,6 @@
 									<DataPath>ТаблицаНайденныхДокументов.Сумма</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТаблицаНайденныхДокументовСуммаКонтекстноеМеню" id="368"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовСуммаРасширеннаяПодсказка" id="369"/>
 								</InputField>
@@ -1896,7 +1891,6 @@
 									<DataPath>ТаблицаНайденныхДокументов.ВидОперации</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТаблицаНайденныхДокументовВидОперацииКонтекстноеМеню" id="371"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовВидОперацииРасширеннаяПодсказка" id="372"/>
 								</InputField>
@@ -1904,7 +1898,6 @@
 									<DataPath>ТаблицаНайденныхДокументов.Контрагент</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТаблицаНайденныхДокументовКонтрагентКонтекстноеМеню" id="448"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовКонтрагентРасширеннаяПодсказка" id="449"/>
 								</InputField>
@@ -1921,7 +1914,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>30</Width>
 									<ContextMenu name="ТаблицаНайденныхДокументовСчетКонтрагентаКонтекстноеМеню" id="451"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовСчетКонтрагентаРасширеннаяПодсказка" id="452"/>
@@ -1935,7 +1927,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>30</Width>
 									<ContextMenu name="ТаблицаНайденныхДокументовСчетКонтрагентаНаименованиеКонтекстноеМеню" id="492"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовСчетКонтрагентаНаименованиеРасширеннаяПодсказка" id="493"/>
@@ -1950,7 +1941,6 @@
 										</v8:item>
 									</ToolTip>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТаблицаНайденныхДокументовСтатьяКонтекстноеМеню" id="454"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовСтатьяРасширеннаяПодсказка" id="455"/>
 								</InputField>
@@ -1958,7 +1948,6 @@
 									<DataPath>ТаблицаНайденныхДокументов.Корреспонденция</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТаблицаНайденныхДокументовКорреспонденцияКонтекстноеМеню" id="457"/>
 									<ExtendedTooltip name="ТаблицаНайденныхДокументовКорреспонденцияРасширеннаяПодсказка" id="458"/>
 								</InputField>
@@ -2200,6 +2189,7 @@
 								</v8:item>
 							</ToolTip>
 							<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПрименитьДляВсехСтрокКонтекстноеМеню" id="31"/>
 							<ExtendedTooltip name="ПрименитьДляВсехСтрокExtendedTooltip" id="68"/>
 						</CheckBoxField>

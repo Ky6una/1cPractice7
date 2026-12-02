@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<MobileDeviceCommandBarContent>
 		<xr:Item>
 			<xr:Presentation/>
@@ -44,7 +44,7 @@
 					<ExtendedTooltip name="ГруппаБонусныеПрограммыРасширеннаяПодсказка" id="4"/>
 					<ChildItems>
 						<Table name="БонусныеПрограммы" id="89">
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<EnableStartDrag>true</EnableStartDrag>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>БонусныеПрограммы</DataPath>
@@ -121,6 +121,7 @@
 											<v8:content>Бонусы на день рождения</v8:content>
 										</v8:item>
 									</Title>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="БонусныеПрограммыНачислятьБонусыНаДеньРожденияКонтекстноеМеню" id="124"/>
 									<ExtendedTooltip name="БонусныеПрограммыНачислятьБонусыНаДеньРожденияРасширеннаяПодсказка" id="125"/>
 								</CheckBoxField>
@@ -232,7 +233,7 @@
 						</UsualGroup>
 						<Table name="ПравилаНачисленияБонусов" id="9">
 							<Representation>Tree</Representation>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<InitialTreeView>ExpandAllLevels</InitialTreeView>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -329,6 +330,7 @@
 								</LabelField>
 								<CheckBoxField name="ПравилаНачисленияБонусовДействует" id="44">
 									<DataPath>ПравилаНачисленияБонусов.Действует</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПравилаНачисленияБонусовДействуетКонтекстноеМеню" id="45"/>
 									<ExtendedTooltip name="ПравилаНачисленияБонусовДействуетРасширеннаяПодсказка" id="46"/>
 								</CheckBoxField>
@@ -372,7 +374,7 @@
 					<ExtendedTooltip name="ГруппаАвтоматическоеОкруглениеРасширеннаяПодсказка" id="174"/>
 					<ChildItems>
 						<Table name="АвтоматическиеОкругления" id="212">
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
 							<FileDragMode>AsFile</FileDragMode>
@@ -439,6 +441,7 @@
 								</LabelField>
 								<CheckBoxField name="АвтоматическиеОкругленияДействует" id="228">
 									<DataPath>АвтоматическиеОкругления.Действует</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="АвтоматическиеОкругленияДействуетКонтекстноеМеню" id="229"/>
 									<ExtendedTooltip name="АвтоматическиеОкругленияДействуетРасширеннаяПодсказка" id="230"/>
 								</CheckBoxField>
@@ -504,7 +507,7 @@
 						<Table name="НачисленияИСписания" id="135">
 							<Representation>List</Representation>
 							<AutoMaxRowsCount>false</AutoMaxRowsCount>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<EnableStartDrag>true</EnableStartDrag>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>НачисленияИСписания</DataPath>

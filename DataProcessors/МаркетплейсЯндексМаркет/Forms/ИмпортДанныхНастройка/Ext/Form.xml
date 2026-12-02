@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -14,7 +14,6 @@
 	<AutoURL>false</AutoURL>
 	<Customizable>false</Customizable>
 	<CommandBarLocation>None</CommandBarLocation>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -228,6 +227,7 @@
 							</Title>
 							<TitleLocation>Right</TitleLocation>
 							<TitleHeight>1</TitleHeight>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОграничитьРазмерПорцииЗагрузкиДанныхКонтекстноеМеню" id="9"/>
 							<ExtendedTooltip name="ОграничитьРазмерПорцииЗагрузкиДанныхРасширеннаяПодсказка" id="10"/>
 							<Events>
@@ -322,6 +322,7 @@
 				<CheckBoxField name="ЗагрузитьЦеныПродажи" id="45">
 					<DataPath>ЗагрузитьЦеныПродажи</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЗагрузитьЦеныПродажиКонтекстноеМеню" id="46"/>
 					<ExtendedTooltip name="ЗагрузитьЦеныПродажиРасширеннаяПодсказка" id="47">
 						<Width>77</Width>
@@ -459,6 +460,7 @@
 								<CheckBoxField name="ЗаписатьЦеныОтдельнойКомандой" id="105">
 									<DataPath>ЗаписатьЦеныОтдельнойКомандой</DataPath>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ЗаписатьЦеныОтдельнойКомандойКонтекстноеМеню" id="106"/>
 									<ExtendedTooltip name="ЗаписатьЦеныОтдельнойКомандойРасширеннаяПодсказка" id="107"/>
 								</CheckBoxField>
@@ -528,6 +530,7 @@
 				<CheckBoxField name="СоздатьЭлементыНоменклатуры" id="30">
 					<DataPath>СоздатьЭлементыНоменклатуры</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="СоздатьЭлементыНоменклатурыКонтекстноеМеню" id="31"/>
 					<ExtendedTooltip name="СоздатьЭлементыНоменклатурыРасширеннаяПодсказка" id="32"/>
 					<Events>
@@ -660,6 +663,7 @@ If the check box is not selected, products with an empty item are skipped and pr
 										<CheckBoxField name="СоздатьИерархиюНоменклатуры" id="219">
 											<DataPath>СоздатьИерархиюНоменклатуры</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="СоздатьИерархиюНоменклатурыКонтекстноеМеню" id="220"/>
 											<ExtendedTooltip name="СоздатьИерархиюНоменклатурыРасширеннаяПодсказка" id="221"/>
 										</CheckBoxField>
@@ -728,6 +732,7 @@ If the check box is not selected, products with an empty item are skipped and pr
 										<CheckBoxField name="ПерезаполнитьЗначенияРеквизитовНоменклатуры" id="237">
 											<DataPath>ПерезаполнитьЗначенияРеквизитовНоменклатуры</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПерезаполнитьЗначенияРеквизитовНоменклатурыКонтекстноеМеню" id="238"/>
 											<ExtendedTooltip name="ПерезаполнитьЗначенияРеквизитовНоменклатурыРасширеннаяПодсказка" id="239"/>
 										</CheckBoxField>
@@ -795,6 +800,7 @@ If the check box is not selected, products with an empty item are skipped and pr
 										<CheckBoxField name="ЗагрузитьИзображения" id="97">
 											<DataPath>ЗагрузитьИзображения</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ЗагрузитьИзображенияКонтекстноеМеню" id="98"/>
 											<ExtendedTooltip name="ЗагрузитьИзображенияРасширеннаяПодсказка" id="99"/>
 										</CheckBoxField>
@@ -866,6 +872,7 @@ If the check box is not selected, products with an empty item are skipped and pr
 										<CheckBoxField name="СоздатьХарактеристикиНоменклатуры" id="150">
 											<DataPath>СоздатьХарактеристикиНоменклатуры</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="СоздатьХарактеристикиНоменклатурыКонтекстноеМеню" id="151"/>
 											<ExtendedTooltip name="СоздатьХарактеристикиНоменклатурыРасширеннаяПодсказка" id="152"/>
 										</CheckBoxField>
@@ -923,6 +930,7 @@ If the check box is not selected, products with an empty item are skipped and pr
 										<CheckBoxField name="СоздатьКатегорииНоменклатуры" id="168">
 											<DataPath>СоздатьКатегорииНоменклатуры</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="СоздатьКатегорииНоменклатурыКонтекстноеМеню" id="169"/>
 											<ExtendedTooltip name="СоздатьКатегорииНоменклатурыРасширеннаяПодсказка" id="170"/>
 											<Events>
@@ -982,6 +990,7 @@ If the check box is not selected, products with an empty item are skipped and pr
 										<CheckBoxField name="СоздатьИерархиюКатегорийНоменклатуры" id="193">
 											<DataPath>СоздатьИерархиюКатегорийНоменклатуры</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="СоздатьИерархиюКатегорийНоменклатурыКонтекстноеМеню" id="194"/>
 											<ExtendedTooltip name="СоздатьИерархиюКатегорийНоменклатурыРасширеннаяПодсказка" id="195"/>
 										</CheckBoxField>
@@ -1001,6 +1010,7 @@ If the check box is not selected, products with an empty item are skipped and pr
 				<CheckBoxField name="ЗагрузитьОписанияАрхивныхПозиций" id="206">
 					<DataPath>ЗагрузитьОписанияАрхивныхПозиций</DataPath>
 					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ЗагрузитьОписанияАрхивныхПозицийКонтекстноеМеню" id="207"/>
 					<ExtendedTooltip name="ЗагрузитьОписанияАрхивныхПозицийРасширеннаяПодсказка" id="208"/>
 				</CheckBoxField>
@@ -1058,6 +1068,7 @@ If the check box is not selected, products with an empty item are skipped and pr
 					<DataPath>СортироватьСтрокиДереваТоваров</DataPath>
 					<TitleLocation>Right</TitleLocation>
 					<TitleHeight>1</TitleHeight>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="СортироватьСтрокиДереваТоваровКонтекстноеМеню" id="23"/>
 					<ExtendedTooltip name="СортироватьСтрокиДереваТоваровРасширеннаяПодсказка" id="24"/>
 				</CheckBoxField>

@@ -1,9 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<SaveDataInSettings>UseList</SaveDataInSettings>
 	<CommandBarLocation>Bottom</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -126,6 +125,7 @@
 						<CheckBoxField name="ВыгружатьРеквизитыАлкогольнойПродукции" id="226">
 							<DataPath>ВыгружатьРеквизитыАлкогольнойПродукции</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ВыгружатьРеквизитыАлкогольнойПродукцииКонтекстноеМеню" id="227"/>
 							<ExtendedTooltip name="ВыгружатьРеквизитыАлкогольнойПродукцииРасширеннаяПодсказка" id="228"/>
 							<Events>
@@ -343,7 +343,6 @@
 						<LabelField name="ТоварыНомерСтроки" id="195">
 							<DataPath>Объект.Товары.LineNumber</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ТоварыНомерСтрокиКонтекстноеМеню" id="196"/>
 							<ExtendedTooltip name="ТоварыНомерСтрокиРасширеннаяПодсказка" id="197"/>
 						</LabelField>
@@ -361,7 +360,6 @@
 									<DataPath>Объект.Товары.Штрихкод</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыШтрихкодКонтекстноеМеню" id="31"/>
 									<ExtendedTooltip name="ТоварыШтрихкодExtendedTooltip" id="178"/>
 								</InputField>
@@ -369,7 +367,6 @@
 									<DataPath>Объект.Товары.Номенклатура</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="27"/>
 									<ExtendedTooltip name="ТоварыНоменклатураExtendedTooltip" id="179"/>
 								</InputField>
@@ -377,7 +374,6 @@
 									<DataPath>Объект.Товары.Характеристика</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыХарактеристикаКонтекстноеМеню" id="29"/>
 									<ExtendedTooltip name="ТоварыХарактеристикаExtendedTooltip" id="180"/>
 								</InputField>
@@ -385,14 +381,12 @@
 									<DataPath>Объект.Товары.Упаковка</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыУпаковкаКонтекстноеМеню" id="33"/>
 									<ExtendedTooltip name="ТоварыУпаковкаExtendedTooltip" id="181"/>
 								</InputField>
 								<InputField name="ТоварыКоличество" id="133">
 									<DataPath>Объект.Товары.Количество</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<ContextMenu name="ТоварыКоличествоКонтекстноеМеню" id="134"/>
 									<ExtendedTooltip name="ТоварыКоличествоExtendedTooltip" id="183"/>
@@ -402,7 +396,6 @@
 									<Visible>false</Visible>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыЦенаКонтекстноеМеню" id="132"/>
 									<ExtendedTooltip name="ТоварыЦенаExtendedTooltip" id="182"/>
 								</InputField>
@@ -422,7 +415,7 @@
 									<DataPath>Объект.Товары.Алкоголь</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ТоварыАлкогольКонтекстноеМеню" id="203"/>
 									<ExtendedTooltip name="ТоварыАлкогольРасширеннаяПодсказка" id="204"/>
 								</CheckBoxField>
@@ -430,7 +423,7 @@
 									<DataPath>Объект.Товары.Маркируемый</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ТоварыМаркируемыйКонтекстноеМеню" id="206"/>
 									<ExtendedTooltip name="ТоварыМаркируемыйРасширеннаяПодсказка" id="207"/>
 								</CheckBoxField>
@@ -444,7 +437,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыКодВидаАлкогольнойПродукцииКонтекстноеМеню" id="209"/>
 									<ExtendedTooltip name="ТоварыКодВидаАлкогольнойПродукцииРасширеннаяПодсказка" id="210"/>
 								</InputField>
@@ -452,7 +444,6 @@
 									<DataPath>Объект.Товары.ЕмкостьТары</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыЕмкостьТарыКонтекстноеМеню" id="212"/>
 									<ExtendedTooltip name="ТоварыЕмкостьТарыРасширеннаяПодсказка" id="213"/>
 								</InputField>
@@ -460,7 +451,6 @@
 									<DataPath>Объект.Товары.Крепость</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыКрепостьКонтекстноеМеню" id="215"/>
 									<ExtendedTooltip name="ТоварыКрепостьРасширеннаяПодсказка" id="216"/>
 								</InputField>
@@ -474,7 +464,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыИННПроизводителяКонтекстноеМеню" id="218"/>
 									<ExtendedTooltip name="ТоварыИННПроизводителяРасширеннаяПодсказка" id="219"/>
 								</InputField>
@@ -488,7 +477,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТоварыКПППроизводителяКонтекстноеМеню" id="221"/>
 									<ExtendedTooltip name="ТоварыКПППроизводителяРасширеннаяПодсказка" id="222"/>
 								</InputField>

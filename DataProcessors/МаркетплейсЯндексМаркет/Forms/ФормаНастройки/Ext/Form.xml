@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -1484,7 +1484,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Usual</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>None</Representation>
 											<ShowTitle>false</ShowTitle>
 											<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="975"/>
@@ -2191,7 +2191,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Usual</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>None</Representation>
 											<ShowTitle>false</ShowTitle>
 											<ExtendedTooltip name="ГруппаДополнительно1РасширеннаяПодсказка" id="1453"/>
@@ -2267,7 +2267,7 @@
 																			<v8:content>Даша (ассистент 1C)</v8:content>
 																		</v8:item>
 																	</CollapsedRepresentationTitle>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<Representation>None</Representation>
 																	<ExtendedTooltip name="Группа45РасширеннаяПодсказка" id="1462"/>
 																	<ChildItems>
@@ -2551,7 +2551,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<DropListButton>false</DropListButton>
 																	<ChoiceButton>true</ChoiceButton>
 																	<AutoChoiceIncomplete>true</AutoChoiceIncomplete>
@@ -2566,7 +2565,6 @@
 																<InputField name="ТаблицаСкладовИдентификаторКабинета" id="1661">
 																	<DataPath>ТаблицаСкладов.ИдентификаторКабинетаМаркетплейса</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>10</Width>
 																	<DropListButton>false</DropListButton>
 																	<ChoiceButton>true</ChoiceButton>
@@ -2585,7 +2583,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>15</Width>
 																	<AutoMaxWidth>false</AutoMaxWidth>
 																	<ContextMenu name="ТаблицаСкладовНаименованиеСкладаМаркетплейсаКонтекстноеМеню" id="1568"/>
@@ -2600,7 +2597,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																	<ContextMenu name="ТаблицаСкладовМодельКонтекстноеМеню" id="1642"/>
 																	<ExtendedTooltip name="ТаблицаСкладовМодельРасширеннаяПодсказка" id="1643"/>
@@ -2617,7 +2613,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>10</Width>
 																	<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																	<ContextMenu name="ТаблицаСкладовСкладМаркетплейсИдентификаторКонтекстноеМеню" id="1565"/>
@@ -2632,7 +2627,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>30</Width>
 																	<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																	<ContextMenu name="ТаблицаСкладовСклад1СКонтекстноеМеню" id="1571"/>
@@ -2647,7 +2641,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<AutoMarkIncomplete>true</AutoMarkIncomplete>
 																	<ContextMenu name="ТаблицаСкладовВидЦеныКонтекстноеМеню" id="1629"/>
 																	<ExtendedTooltip name="ТаблицаСкладовВидЦеныРасширеннаяПодсказка" id="1630"/>
@@ -2669,9 +2662,6 @@
 																	</ToolTip>
 																	<EditMode>EnterOnInput</EditMode>
 																	<CellHyperlink>true</CellHyperlink>
-																	<AutoEditMode>true</AutoEditMode>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Hiperlink>true</Hiperlink>
 																	<ContextMenu name="ТаблицаСкладовURLКонтекстноеМеню" id="1611"/>
 																	<ExtendedTooltip name="ТаблицаСкладовURLРасширеннаяПодсказка" id="1612"/>
@@ -2741,7 +2731,7 @@
 													<HorizontalStretch>true</HorizontalStretch>
 													<Group>AlwaysHorizontal</Group>
 													<Behavior>Usual</Behavior>
-													<ControlRepresentation>Button</ControlRepresentation>
+													<ControlRepresentation>Picture</ControlRepresentation>
 													<Representation>None</Representation>
 													<ShowTitle>false</ShowTitle>
 													<ExtendedTooltip name="ГруппаШапкаПодсказки2РасширеннаяПодсказка" id="1083"/>
@@ -2784,7 +2774,7 @@
 																	<v8:content>Даша (ассистент 1C)</v8:content>
 																</v8:item>
 															</CollapsedRepresentationTitle>
-															<ControlRepresentation>Button</ControlRepresentation>
+															<ControlRepresentation>Picture</ControlRepresentation>
 															<Representation>None</Representation>
 															<ExtendedTooltip name="Группа38РасширеннаяПодсказка" id="1088"/>
 															<ChildItems>
@@ -2861,7 +2851,7 @@
 										</UsualGroup>
 										<Table name="СтатусыПубликацииТоваровЯндексМаркет" id="255">
 											<HeightInTableRows>2</HeightInTableRows>
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<DataPath>СтатусыПубликацииТоваровЯндексМаркет</DataPath>
 											<AutoRefresh>false</AutoRefresh>

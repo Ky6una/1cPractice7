@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -7,11 +7,10 @@
 		</v8:item>
 	</Title>
 	<Width>82</Width>
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>None</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
@@ -943,14 +942,12 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ЗагружаемыеФайлыOzonПолноеИмяФайлаКонтекстноеМеню" id="1105"/>
 																	<ExtendedTooltip name="ЗагружаемыеФайлыOzonПолноеИмяФайлаРасширеннаяПодсказка" id="1106"/>
 																</InputField>
 																<InputField name="ЗагружаемыеФайлыOzonДата" id="1119">
 																	<DataPath>ЗагружаемыеФайлыOzon.Дата</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ЗагружаемыеФайлыOzonДатаКонтекстноеМеню" id="1120"/>
 																	<ExtendedTooltip name="ЗагружаемыеФайлыOzonДатаРасширеннаяПодсказка" id="1121"/>
 																</InputField>
@@ -965,7 +962,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ЗагружаемыеФайлыOzonКонтрагентКонтекстноеМеню" id="1114"/>
 															<ExtendedTooltip name="ЗагружаемыеФайлыOzonКонтрагентРасширеннаяПодсказка" id="1115"/>
 														</InputField>
@@ -981,21 +977,18 @@
 																<InputField name="ЗагружаемыеФайлыOzonСуммаПродаж" id="1131">
 																	<DataPath>ЗагружаемыеФайлыOzon.СуммаПродаж</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ЗагружаемыеФайлыOzonСуммаПродажКонтекстноеМеню" id="1132"/>
 																	<ExtendedTooltip name="ЗагружаемыеФайлыOzonСуммаПродажРасширеннаяПодсказка" id="1133"/>
 																</InputField>
 																<InputField name="ЗагружаемыеФайлыOzonСуммаВозвратов" id="1134">
 																	<DataPath>ЗагружаемыеФайлыOzon.СуммаВозвратов</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ЗагружаемыеФайлыOzonСуммаВозвратовКонтекстноеМеню" id="1135"/>
 																	<ExtendedTooltip name="ЗагружаемыеФайлыOzonСуммаВозвратовРасширеннаяПодсказка" id="1136"/>
 																</InputField>
 																<InputField name="ЗагружаемыеФайлыOzonСуммаСписания" id="1150">
 																	<DataPath>ЗагружаемыеФайлыOzon.СуммаСписания</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 																	<ContextMenu name="ЗагружаемыеФайлыOzonСуммаСписанияКонтекстноеМеню" id="1151"/>
 																	<ExtendedTooltip name="ЗагружаемыеФайлыOzonСуммаСписанияРасширеннаяПодсказка" id="1152"/>
@@ -1014,14 +1007,12 @@
 																<InputField name="ЗагружаемыеФайлыOzonОписание" id="1125">
 																	<DataPath>ЗагружаемыеФайлыOzon.Описание</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ЗагружаемыеФайлыOzonОписаниеКонтекстноеМеню" id="1126"/>
 																	<ExtendedTooltip name="ЗагружаемыеФайлыOzonОписаниеРасширеннаяПодсказка" id="1127"/>
 																</InputField>
 																<InputField name="ЗагружаемыеФайлыOzonКомментарий" id="1140">
 																	<DataPath>ЗагружаемыеФайлыOzon.Комментарий</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ЗагружаемыеФайлыOzonКомментарийКонтекстноеМеню" id="1141"/>
 																	<ExtendedTooltip name="ЗагружаемыеФайлыOzonКомментарийРасширеннаяПодсказка" id="1142"/>
 																</InputField>
@@ -1086,14 +1077,12 @@
 														<InputField name="СозданныеДокументыОписание" id="1098">
 															<DataPath>СозданныеДокументы.Описание</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="СозданныеДокументыОписаниеКонтекстноеМеню" id="1099"/>
 															<ExtendedTooltip name="СозданныеДокументыОписаниеРасширеннаяПодсказка" id="1100"/>
 														</InputField>
 														<InputField name="СозданныеДокументыТекстОшибки" id="1101">
 															<DataPath>СозданныеДокументы.ТекстОшибки</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="СозданныеДокументыТекстОшибкиКонтекстноеМеню" id="1102"/>
 															<ExtendedTooltip name="СозданныеДокументыТекстОшибкиРасширеннаяПодсказка" id="1103"/>
 														</InputField>
@@ -1463,7 +1452,7 @@
 									<Representation>List</Representation>
 									<Height>3</Height>
 									<HeightInTableRows>2</HeightInTableRows>
-									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
 									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>ТаблицаСопоставленияДанных</DataPath>
 									<Title>
@@ -1680,6 +1669,7 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ОбновлятьСуществующиеТЧКонтекстноеМеню" id="682"/>
 													<ExtendedTooltip name="ОбновлятьСуществующиеТЧРасширеннаяПодсказка" id="683"/>
 													<Events>
@@ -1714,6 +1704,7 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СоздаватьЕслиНеСопоставленоТЧКонтекстноеМеню" id="690"/>
 													<ExtendedTooltip name="СоздаватьЕслиНеСопоставленоТЧРасширеннаяПодсказка" id="691"/>
 													<Events>
@@ -2122,6 +2113,7 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ОбновлятьСуществующиеКонтекстноеМеню" id="770"/>
 													<ExtendedTooltip name="ОбновлятьСуществующиеРасширеннаяПодсказка" id="771"/>
 													<Events>
@@ -2161,6 +2153,7 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СоздаватьЕслиНеСопоставленоКонтекстноеМеню" id="778"/>
 													<ExtendedTooltip name="СоздаватьЕслиНеСопоставленоРасширеннаяПодсказка" id="779"/>
 													<Events>
@@ -2687,6 +2680,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОбновлятьСуществующиеРегистрСведенийКонтекстноеМеню" id="860"/>
 											<ExtendedTooltip name="ОбновлятьСуществующиеРегистрСведенийРасширеннаяПодсказка" id="861"/>
 											<Events>
@@ -2706,6 +2700,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="СоздаватьЕслиНеСопоставленоРегистрСведенийКонтекстноеМеню" id="866"/>
 											<ExtendedTooltip name="СоздаватьЕслиНеСопоставленоРегистрСведенийРасширеннаяПодсказка" id="867"/>
 											<Events>

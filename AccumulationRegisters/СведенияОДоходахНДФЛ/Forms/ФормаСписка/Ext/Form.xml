@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<ChildItems>
 		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
@@ -18,7 +18,7 @@
 			<Representation>List</Representation>
 			<CommandBarLocation>None</CommandBarLocation>
 			<DefaultItem>true</DefaultItem>
-			<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
 			<InitialTreeView>ExpandTopLevel</InitialTreeView>
 			<EnableStartDrag>true</EnableStartDrag>
 			<FileDragMode>AsFile</FileDragMode>
@@ -148,6 +148,7 @@
 				</LabelField>
 				<CheckBoxField name="ВключатьВДекларациюПоНалогуНаПрибыль" id="79">
 					<DataPath>Список.ВключатьВДекларациюПоНалогуНаПрибыль</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ВключатьВДекларациюПоНалогуНаПрибыльКонтекстноеМеню" id="80"/>
 					<ExtendedTooltip name="ВключатьВДекларациюПоНалогуНаПрибыльРасширеннаяПодсказка" id="81"/>
 				</CheckBoxField>
@@ -163,6 +164,7 @@
 				</LabelField>
 				<CheckBoxField name="ИсточникДоходаЗаПределамиРФ" id="43">
 					<DataPath>Список.ИсточникДоходаЗаПределамиРФ</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИсточникДоходаЗаПределамиРФКонтекстноеМеню" id="44"/>
 					<ExtendedTooltip name="ИсточникДоходаЗаПределамиРФРасширеннаяПодсказка" id="45"/>
 				</CheckBoxField>
@@ -188,6 +190,7 @@
 				</LabelField>
 				<CheckBoxField name="ДоходМежрасчетногоПериода" id="76">
 					<DataPath>Список.ДоходМежрасчетногоПериода</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ДоходМежрасчетногоПериодаКонтекстноеМеню" id="77"/>
 					<ExtendedTooltip name="ДоходМежрасчетногоПериодаРасширеннаяПодсказка" id="78"/>
 				</CheckBoxField>
@@ -198,6 +201,7 @@
 				</LabelField>
 				<CheckBoxField name="ДатаПолученияДоходаФиксирована" id="97">
 					<DataPath>Список.ДатаПолученияДоходаФиксирована</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ДатаПолученияДоходаФиксированаКонтекстноеМеню" id="98"/>
 					<ExtendedTooltip name="ДатаПолученияДоходаФиксированаРасширеннаяПодсказка" id="99"/>
 				</CheckBoxField>
@@ -213,6 +217,7 @@
 				</LabelField>
 				<CheckBoxField name="Сторно" id="112">
 					<DataPath>Список.Сторно</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="СторноКонтекстноеМеню" id="113"/>
 					<ExtendedTooltip name="СторноРасширеннаяПодсказка" id="114"/>
 				</CheckBoxField>
@@ -223,6 +228,7 @@
 				</LabelField>
 				<CheckBoxField name="НеУчитыватьДоходВ6НДФЛ" id="88">
 					<DataPath>Список.НеУчитыватьДоходВ6НДФЛ</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="НеУчитыватьДоходВ6НДФЛКонтекстноеМеню" id="89"/>
 					<ExtendedTooltip name="НеУчитыватьДоходВ6НДФЛРасширеннаяПодсказка" id="90"/>
 				</CheckBoxField>

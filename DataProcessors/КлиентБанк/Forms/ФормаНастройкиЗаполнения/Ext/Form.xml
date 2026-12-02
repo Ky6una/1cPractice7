@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Настройка обмена с клиентом банка</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -281,6 +281,7 @@
 								</v8:item>
 							</ToolTip>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="АнализироватьИсториюВыбораЗначенийРеквизитовКонтекстноеМеню" id="149"/>
 							<ExtendedTooltip name="АнализироватьИсториюВыбораЗначенийРеквизитовРасширеннаяПодсказка" id="150"/>
 							<Events>
@@ -303,6 +304,7 @@
 								</v8:item>
 							</ToolTip>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="АвтоматическиПодставлятьДокументыКонтекстноеМеню" id="141"/>
 							<ExtendedTooltip name="АвтоматическиПодставлятьДокументыРасширеннаяПодсказка" id="142"/>
 							<Events>
@@ -382,6 +384,7 @@
 										<CheckBoxField name="ПлатежноеПоручение" id="49">
 											<DataPath>Настр_ПлатежноеПоручение</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПлатежноеПоручениеКонтекстноеМеню" id="50"/>
 											<ExtendedTooltip name="ПлатежноеПоручениеExtendedTooltip" id="88"/>
 										</CheckBoxField>
@@ -389,6 +392,7 @@
 											<DataPath>Настр_ПлатежноеТребование</DataPath>
 											<Visible>false</Visible>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПлатежноеТребованиеКонтекстноеМеню" id="52"/>
 											<ExtendedTooltip name="ПлатежноеТребованиеExtendedTooltip" id="89"/>
 										</CheckBoxField>
@@ -416,6 +420,7 @@
 													<v8:content>Контролировать некорректные символы в номере</v8:content>
 												</v8:item>
 											</ToolTip>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="Настр_КонтролироватьНекорректныеСимволыВНомереКонтекстноеМеню" id="46"/>
 											<ExtendedTooltip name="Настр_КонтролироватьНекорректныеСимволыВНомереExtendedTooltip" id="92"/>
 										</CheckBoxField>
@@ -432,6 +437,7 @@
 												</v8:item>
 											</ToolTip>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="Настр_КонтролироватьБезопасностьОбменаСБанкомКонтекстноеМеню" id="131"/>
 											<ExtendedTooltip name="Настр_КонтролироватьБезопасностьОбменаСБанкомРасширеннаяПодсказка" id="132"/>
 										</CheckBoxField>
@@ -493,6 +499,7 @@
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="Настр_АвтоматическоеСозданиеНенайденныхЭлементовКонтекстноеМеню" id="102"/>
 													<ExtendedTooltip name="Настр_АвтоматическоеСозданиеНенайденныхЭлементовРасширеннаяПодсказка" id="103"/>
 													<Events>
@@ -510,6 +517,7 @@
 														</v8:item>
 													</ToolTip>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="Настр_ИспользоватьПомощникСозданияСправочниковКонтекстноеМеню" id="152"/>
 													<ExtendedTooltip name="Настр_ИспользоватьПомощникСозданияСправочниковРасширеннаяПодсказка" id="153"/>
 													<Events>
@@ -523,12 +531,14 @@
 											<Visible>false</Visible>
 											<TitleLocation>Right</TitleLocation>
 											<TitleHeight>2</TitleHeight>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="Настр_ПередЗагрузкойПоказыватьФормуОбменаСБанкомКонтекстноеМеню" id="113"/>
 											<ExtendedTooltip name="Настр_ПередЗагрузкойПоказыватьФормуОбменаСБанкомРасширеннаяПодсказка" id="114"/>
 										</CheckBoxField>
 										<CheckBoxField name="НеУдалятьДокументыКоторыхНетВВыписке" id="175">
 											<DataPath>Настр_НеУдалятьДокументыКоторыхНетВВыписке</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="НеУдалятьДокументыКоторыхНетВВыпискеКонтекстноеМеню" id="176"/>
 											<ExtendedTooltip name="НеУдалятьДокументыКоторыхНетВВыпискеРасширеннаяПодсказка" id="177"/>
 										</CheckBoxField>
@@ -548,12 +558,14 @@
 												<CheckBoxField name="ПроводитьПриЗагрузкеПоступлениеНаРасчетныйСчет" id="55">
 													<DataPath>Настр_ПроводитьПриЗагрузкеПоступлениеНаРасчетныйСчет</DataPath>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ПроводитьПриЗагрузкеПоступлениеНаРасчетныйСчетКонтекстноеМеню" id="56"/>
 													<ExtendedTooltip name="ПроводитьПриЗагрузкеПоступлениеНаРасчетныйСчетExtendedTooltip" id="96"/>
 												</CheckBoxField>
 												<CheckBoxField name="ПроводитьПриЗагрузкеСписаниеСРасчетногоСчета" id="57">
 													<DataPath>Настр_ПроводитьПриЗагрузкеСписаниеСРасчетногоСчета</DataPath>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ПроводитьПриЗагрузкеСписаниеСРасчетногоСчетаКонтекстноеМеню" id="58"/>
 													<ExtendedTooltip name="ПроводитьПриЗагрузкеСписаниеСРасчетногоСчетаExtendedTooltip" id="97"/>
 												</CheckBoxField>

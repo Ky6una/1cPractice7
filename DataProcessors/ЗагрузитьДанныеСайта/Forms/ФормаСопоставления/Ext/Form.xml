@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -16,6 +16,7 @@
 		<CheckBoxField name="ОтображатьТехническуюИнформацию" id="121">
 			<DataPath>ОтображатьТехническуюИнформацию</DataPath>
 			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
 			<ContextMenu name="ОтображатьТехническуюИнформациюКонтекстноеМеню" id="122"/>
 			<ExtendedTooltip name="ОтображатьТехническуюИнформациюРасширеннаяПодсказка" id="123"/>
 			<Events>
@@ -120,7 +121,6 @@
 									<DataPath>Объект.СопоставлениеКатегорий.LineNumber</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>2</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>4</MaxWidth>
@@ -131,14 +131,13 @@
 								<CheckBoxField name="СопоставлениеКатегорийЗагружать" id="34">
 									<DataPath>Объект.СопоставлениеКатегорий.Загружать</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="СопоставлениеКатегорийЗагружатьКонтекстноеМеню" id="35"/>
 									<ExtendedTooltip name="СопоставлениеКатегорийЗагружатьРасширеннаяПодсказка" id="36"/>
 								</CheckBoxField>
 								<InputField name="СопоставлениеКатегорийКатегория" id="19">
 									<DataPath>Объект.СопоставлениеКатегорий.Категория</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>15</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>15</MaxWidth>
@@ -150,7 +149,6 @@
 									<DataPath>Объект.СопоставлениеКатегорий.Наименование</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СопоставлениеКатегорийНаименованиеКонтекстноеМеню" id="23"/>
 									<ExtendedTooltip name="СопоставлениеКатегорийНаименованиеРасширеннаяПодсказка" id="24"/>
 								</InputField>
@@ -169,7 +167,6 @@
 										<InputField name="СопоставлениеКатегорийИд" id="25">
 											<DataPath>Объект.СопоставлениеКатегорий.Ид</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -181,7 +178,6 @@
 										<InputField name="СопоставлениеКатегорийСистемныйИд" id="28">
 											<DataPath>Объект.СопоставлениеКатегорий.СистемныйИд</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -193,7 +189,6 @@
 										<InputField name="СопоставлениеКатегорийКлассификаторИд" id="31">
 											<DataPath>Объект.СопоставлениеКатегорий.КлассификаторИд</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -292,7 +287,6 @@
 									<DataPath>Объект.СопоставлениеТоваров.LineNumber</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>2</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>4</MaxWidth>
@@ -303,14 +297,13 @@
 								<CheckBoxField name="СопоставлениеТоваровЗагружать" id="118">
 									<DataPath>Объект.СопоставлениеТоваров.Загружать</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="СопоставлениеТоваровЗагружатьКонтекстноеМеню" id="119"/>
 									<ExtendedTooltip name="СопоставлениеТоваровЗагружатьРасширеннаяПодсказка" id="120"/>
 								</CheckBoxField>
 								<InputField name="СопоставлениеТоваровНоменклатура" id="97">
 									<DataPath>Объект.СопоставлениеТоваров.Номенклатура</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СопоставлениеТоваровНоменклатураКонтекстноеМеню" id="98"/>
 									<ExtendedTooltip name="СопоставлениеТоваровНоменклатураРасширеннаяПодсказка" id="99"/>
 								</InputField>
@@ -318,7 +311,6 @@
 									<DataPath>Объект.СопоставлениеТоваров.Артикул</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>10</MaxWidth>
@@ -330,7 +322,6 @@
 									<DataPath>Объект.СопоставлениеТоваров.Наименование</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СопоставлениеТоваровНаименованиеКонтекстноеМеню" id="101"/>
 									<ExtendedTooltip name="СопоставлениеТоваровНаименованиеРасширеннаяПодсказка" id="102"/>
 								</InputField>
@@ -349,7 +340,6 @@
 										<InputField name="СопоставлениеТоваровИд" id="103">
 											<DataPath>Объект.СопоставлениеТоваров.Ид</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -361,7 +351,6 @@
 										<InputField name="СопоставлениеТоваровСистемныйИд" id="106">
 											<DataPath>Объект.СопоставлениеТоваров.СистемныйИд</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -373,7 +362,6 @@
 										<InputField name="СопоставлениеТоваровКлассификаторИд" id="109">
 											<DataPath>Объект.СопоставлениеТоваров.КлассификаторИд</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -385,7 +373,6 @@
 										<InputField name="СопоставлениеТоваровТипТовара" id="112">
 											<DataPath>Объект.СопоставлениеТоваров.ТипТовара</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -470,7 +457,6 @@
 									<DataPath>Объект.СопоставлениеСвойств.LineNumber</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>2</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>4</MaxWidth>
@@ -481,14 +467,13 @@
 								<CheckBoxField name="СопоставлениеСвойствЗагружать" id="78">
 									<DataPath>Объект.СопоставлениеСвойств.Загружать</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="СопоставлениеСвойствЗагружатьКонтекстноеМеню" id="79"/>
 									<ExtendedTooltip name="СопоставлениеСвойствЗагружатьРасширеннаяПодсказка" id="80"/>
 								</CheckBoxField>
 								<InputField name="СопоставлениеСвойствСвойство" id="57">
 									<DataPath>Объект.СопоставлениеСвойств.Свойство</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СопоставлениеСвойствСвойствоКонтекстноеМеню" id="58"/>
 									<ExtendedTooltip name="СопоставлениеСвойствСвойствоРасширеннаяПодсказка" id="59"/>
 								</InputField>
@@ -496,7 +481,6 @@
 									<DataPath>Объект.СопоставлениеСвойств.Наименование</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СопоставлениеСвойствНаименованиеКонтекстноеМеню" id="61"/>
 									<ExtendedTooltip name="СопоставлениеСвойствНаименованиеРасширеннаяПодсказка" id="62"/>
 								</InputField>
@@ -515,7 +499,6 @@
 										<InputField name="СопоставлениеСвойствИд" id="63">
 											<DataPath>Объект.СопоставлениеСвойств.Ид</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -527,7 +510,6 @@
 										<InputField name="СопоставлениеСвойствСистемныйИд" id="66">
 											<DataPath>Объект.СопоставлениеСвойств.СистемныйИд</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -539,7 +521,6 @@
 										<InputField name="СопоставлениеСвойствКлассификаторИд" id="69">
 											<DataPath>Объект.СопоставлениеСвойств.КлассификаторИд</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -551,7 +532,6 @@
 										<InputField name="СопоставлениеСвойствТипТовара" id="75">
 											<DataPath>Объект.СопоставлениеСвойств.ТипТовара</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<AutoMaxWidth>false</AutoMaxWidth>
 											<MaxWidth>10</MaxWidth>
@@ -563,7 +543,7 @@
 										<CheckBoxField name="СопоставлениеСвойствОбщее" id="72">
 											<DataPath>Объект.СопоставлениеСвойств.Общее</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<BackColor>style:ЦветТекстаНевыбраннойКартинки</BackColor>
 											<ContextMenu name="СопоставлениеСвойствОбщееКонтекстноеМеню" id="73"/>
 											<ExtendedTooltip name="СопоставлениеСвойствОбщееРасширеннаяПодсказка" id="74"/>

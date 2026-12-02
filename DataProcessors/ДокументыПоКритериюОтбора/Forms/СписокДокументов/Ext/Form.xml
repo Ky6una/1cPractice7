@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -135,6 +135,7 @@
 						<CheckBoxField name="ОтборЗаказыИСчета" id="111">
 							<DataPath>ОтборЗаказыИСчета</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтборЗаказыИСчетаКонтекстноеМеню" id="112"/>
 							<ExtendedTooltip name="ОтборЗаказыИСчетаРасширеннаяПодсказка" id="113"/>
 							<Events>
@@ -144,6 +145,7 @@
 						<CheckBoxField name="ОтборНакладные" id="114">
 							<DataPath>ОтборНакладные</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтборНакладныеКонтекстноеМеню" id="115"/>
 							<ExtendedTooltip name="ОтборНакладныеРасширеннаяПодсказка" id="116"/>
 							<Events>
@@ -153,6 +155,7 @@
 						<CheckBoxField name="ОтборОплаты" id="117">
 							<DataPath>ОтборОплаты</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтборОплатыКонтекстноеМеню" id="118"/>
 							<ExtendedTooltip name="ОтборОплатыРасширеннаяПодсказка" id="119"/>
 							<Events>
@@ -162,6 +165,7 @@
 						<CheckBoxField name="ОтборРозница" id="309">
 							<DataPath>ОтборРозница</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтборРозницаКонтекстноеМеню" id="310"/>
 							<ExtendedTooltip name="ОтборРозницаРасширеннаяПодсказка" id="311"/>
 							<Events>
@@ -171,6 +175,7 @@
 						<CheckBoxField name="ОтборСобытия" id="120">
 							<DataPath>ОтборСобытия</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтборСобытияКонтекстноеМеню" id="121"/>
 							<ExtendedTooltip name="ОтборСобытияРасширеннаяПодсказка" id="122"/>
 							<Events>
@@ -199,6 +204,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПроизвольныйОтборКонтекстноеМеню" id="206"/>
 									<ExtendedTooltip name="ПроизвольныйОтборРасширеннаяПодсказка" id="207"/>
 									<Events>
@@ -344,7 +350,7 @@
 					<Representation>List</Representation>
 					<SkipOnInput>false</SkipOnInput>
 					<AutoMaxWidth>false</AutoMaxWidth>
-					<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+					<UseAlternationRowColor>true</UseAlternationRowColor>
 					<AutoInsertNewRow>true</AutoInsertNewRow>
 					<InitialListView>End</InitialListView>
 					<EnableStartDrag>true</EnableStartDrag>
@@ -1011,7 +1017,6 @@
 								<InputField name="ТаблицаНомер" id="34">
 									<DataPath>ТаблицаДокументов.Номер</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>10</MaxWidth>
@@ -1024,7 +1029,6 @@
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>1</Width>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<ValuesPicture>
@@ -1040,7 +1044,6 @@
 						<InputField name="ТаблицаДата" id="36">
 							<DataPath>ТаблицаДокументов.Дата</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>10</MaxWidth>
@@ -1069,7 +1072,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>20</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>20</MaxWidth>
@@ -1086,7 +1088,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>10</MaxWidth>
@@ -1103,7 +1104,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>20</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>20</MaxWidth>
@@ -1114,14 +1114,12 @@
 						<InputField name="ТаблицаДокументовКонтрагент" id="396">
 							<DataPath>ТаблицаДокументов.Контрагент</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="ТаблицаДокументовКонтрагентКонтекстноеМеню" id="397"/>
 							<ExtendedTooltip name="ТаблицаДокументовКонтрагентРасширеннаяПодсказка" id="398"/>
 						</InputField>
 						<InputField name="ТаблицаДокументовОрганизация" id="67">
 							<DataPath>ТаблицаДокументов.Организация</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="ТаблицаДокументовОрганизацияКонтекстноеМеню" id="68"/>
@@ -1133,7 +1131,6 @@
 								<xr:Common>false</xr:Common>
 							</UserVisible>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>15</Width>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<MaxWidth>15</MaxWidth>
@@ -1147,7 +1144,6 @@
 								<xr:Common>false</xr:Common>
 							</UserVisible>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="ТаблицаДокументовОтветственныйКонтекстноеМеню" id="182"/>
@@ -1156,7 +1152,6 @@
 						<InputField name="ТаблицаДокументовКомментарий" id="184">
 							<DataPath>ТаблицаДокументов.Комментарий</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="ТаблицаДокументовКомментарийКонтекстноеМеню" id="185"/>

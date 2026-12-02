@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Width>80</Width>
 	<Height>15</Height>
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -292,7 +292,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>12</Width>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ChoiceButton>false</ChoiceButton>
@@ -305,7 +304,6 @@
 					<DataPath>Товары.Наименование</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТоварыНаименованиеКонтекстноеМеню" id="13"/>
 					<ExtendedTooltip name="ТоварыНаименованиеExtendedTooltip" id="99"/>
 				</InputField>
@@ -315,7 +313,6 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>22</Width>
 					<ContextMenu name="ТоварыНаименованиеПолноеКонтекстноеМеню" id="63"/>
 					<ExtendedTooltip name="ТоварыНаименованиеПолноеExtendedTooltip" id="100"/>
@@ -327,7 +324,6 @@
 					</UserVisible>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="7"/>
 					<ExtendedTooltip name="ТоварыНоменклатураExtendedTooltip" id="101"/>
 				</InputField>
@@ -338,14 +334,12 @@
 					</UserVisible>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТоварыХарактеристикаКонтекстноеМеню" id="9"/>
 					<ExtendedTooltip name="ТоварыХарактеристикаExtendedTooltip" id="102"/>
 				</InputField>
 				<InputField name="ТоварыПартия" id="66">
 					<DataPath>Товары.Партия</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТоварыПартияКонтекстноеМеню" id="67"/>
 					<ExtendedTooltip name="ТоварыПартияExtendedTooltip" id="103"/>
 				</InputField>
@@ -362,7 +356,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ТоварыЕдиницаИзмеренияКонтекстноеМеню" id="11"/>
 					<ExtendedTooltip name="ТоварыЕдиницаИзмеренияExtendedTooltip" id="104"/>
 				</InputField>
@@ -370,7 +363,6 @@
 					<DataPath>Товары.Цена</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ТоварыЦенаКонтекстноеМеню" id="17"/>
 					<ExtendedTooltip name="ТоварыЦенаExtendedTooltip" id="105"/>
@@ -379,7 +371,6 @@
 					<DataPath>Товары.Штрихкод</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ТоварыШтрихкодКонтекстноеМеню" id="19"/>
 					<ExtendedTooltip name="ТоварыШтрихкодExtendedTooltip" id="106"/>
@@ -388,7 +379,7 @@
 					<DataPath>Товары.Весовой</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ТоварыВесовойКонтекстноеМеню" id="32"/>
 					<ExtendedTooltip name="ТоварыВесовойExtendedTooltip" id="107"/>
 				</CheckBoxField>
@@ -402,7 +393,6 @@
 						</v8:item>
 					</Title>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>15</Width>
 					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="ТоварыТекстТребуетсяУказаниеСерийКонтекстноеМеню" id="65"/>
@@ -416,7 +406,7 @@
 					<ReadOnly>true</ReadOnly>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ТоварыИспользуетсяКонтекстноеМеню" id="5"/>
 					<ExtendedTooltip name="ТоварыИспользуетсяExtendedTooltip" id="109"/>
 				</CheckBoxField>

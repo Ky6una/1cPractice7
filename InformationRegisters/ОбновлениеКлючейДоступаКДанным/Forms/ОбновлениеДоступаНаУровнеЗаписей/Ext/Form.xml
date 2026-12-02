@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Width>80</Width>
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<AutoURL>false</AutoURL>
@@ -876,6 +876,7 @@
 обновления доступа</v8:content>
 								</v8:item>
 							</ToolTip>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="АвтообновлениеПрогрессаКонтекстноеМеню" id="80"/>
 							<ExtendedTooltip name="АвтообновлениеПрогрессаРасширеннаяПодсказка" id="81"/>
 							<Events>
@@ -918,7 +919,7 @@
 				</v8:item>
 			</CollapsedRepresentationTitle>
 			<Collapsed>true</Collapsed>
-			<ControlRepresentation>Button</ControlRepresentation>
+			<ControlRepresentation>Picture</ControlRepresentation>
 			<Representation>None</Representation>
 			<ShowLeftMargin>false</ShowLeftMargin>
 			<ExtendedTooltip name="КраткоПодробноРасширеннаяПодсказка" id="194"/>
@@ -971,6 +972,7 @@
 только по количеству обработанных списков.</v8:content>
 								</v8:item>
 							</ToolTip>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="РассчитыватьПоКоличествуДанныхКонтекстноеМеню" id="94"/>
 							<ExtendedTooltip name="РассчитыватьПоКоличествуДанныхРасширеннаяПодсказка" id="95"/>
 							<Events>
@@ -1005,6 +1007,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПоказыватьКоличествоЭлементовКонтекстноеМеню" id="280"/>
 									<ExtendedTooltip name="ПоказыватьКоличествоЭлементовРасширеннаяПодсказка" id="281"/>
 									<Events>
@@ -1020,6 +1023,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПоказыватьКоличествоКлючейДоступаКонтекстноеМеню" id="288"/>
 									<ExtendedTooltip name="ПоказыватьКоличествоКлючейДоступаРасширеннаяПодсказка" id="289"/>
 									<Events>
@@ -1035,6 +1039,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПоказыватьЗадержкуОбработкиКонтекстноеМеню" id="307"/>
 									<ExtendedTooltip name="ПоказыватьЗадержкуОбработкиРасширеннаяПодсказка" id="308"/>
 									<Events>
@@ -1050,6 +1055,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПоказыватьИмяТаблицыКонтекстноеМеню" id="291"/>
 									<ExtendedTooltip name="ПоказыватьИмяТаблицыРасширеннаяПодсказка" id="292"/>
 									<Events>
@@ -1065,6 +1071,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПоказыватьОбработанныеСпискиКонтекстноеМеню" id="285"/>
 									<ExtendedTooltip name="ПоказыватьОбработанныеСпискиРасширеннаяПодсказка" id="286"/>
 									<Events>
@@ -1193,7 +1200,6 @@
 								</v8:item>
 							</ToolTip>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>30</Width>
 							<ContextMenu name="СпискиСписокПредставлениеКонтекстноеМеню" id="19"/>
 							<ExtendedTooltip name="СпискиСписокПредставлениеРасширеннаяПодсказка" id="20"/>
@@ -1218,7 +1224,6 @@
 							</ToolTip>
 							<HorizontalAlign>Right</HorizontalAlign>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>6</Width>
 							<Format>
 								<v8:item>
@@ -1255,7 +1260,6 @@
 							</ToolTip>
 							<HorizontalAlign>Right</HorizontalAlign>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>6</Width>
 							<Format>
 								<v8:item>
@@ -1291,7 +1295,6 @@
 								</v8:item>
 							</ToolTip>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>8</Width>
 							<ContextMenu name="СпискиКоличествоЭлементовКонтекстноеМеню" id="34"/>
 							<ExtendedTooltip name="СпискиКоличествоЭлементовРасширеннаяПодсказка" id="35"/>
@@ -1316,7 +1319,6 @@
 								</v8:item>
 							</ToolTip>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>8</Width>
 							<ContextMenu name="СпискиКоличествоОбработанныхЭлементовКонтекстноеМеню" id="37"/>
 							<ExtendedTooltip name="СпискиКоличествоОбработанныхЭлементовРасширеннаяПодсказка" id="38"/>
@@ -1334,7 +1336,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>8</Width>
 							<ContextMenu name="СпискиКоличествоКлючейДоступаКонтекстноеМеню" id="40"/>
 							<ExtendedTooltip name="СпискиКоличествоКлючейДоступаРасширеннаяПодсказка" id="41"/>
@@ -1352,7 +1353,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>8</Width>
 							<ContextMenu name="СпискиКоличествоОбработанныхКлючейДоступаКонтекстноеМеню" id="43"/>
 							<ExtendedTooltip name="СпискиКоличествоОбработанныхКлючейДоступаРасширеннаяПодсказка" id="44"/>
@@ -1377,7 +1377,6 @@
 								</v8:item>
 							</ToolTip>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>7</Width>
 							<ContextMenu name="СпискиЗадержкаОбработкиСпискаКонтекстноеМеню" id="304"/>
 							<ExtendedTooltip name="СпискиЗадержкаОбработкиСпискаРасширеннаяПодсказка" id="305"/>
@@ -1393,7 +1392,6 @@
 								</v8:item>
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СпискиИмяТаблицыКонтекстноеМеню" id="22"/>
 							<ExtendedTooltip name="СпискиИмяТаблицыРасширеннаяПодсказка" id="23"/>
 						</InputField>

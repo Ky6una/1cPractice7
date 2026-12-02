@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -281,6 +281,7 @@
 												</v8:item>
 											</ToolTip>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ЭтоБюджетополучательКонтекстноеМеню" id="2690"/>
 											<ExtendedTooltip name="ЭтоБюджетополучательРасширеннаяПодсказка" id="2691"/>
 											<Events>
@@ -334,6 +335,7 @@
 																<CheckBoxField name="ИзменитьРеквизитыПодключенияК1СОтчетности" id="2131">
 																	<DataPath>ИзменитьРеквизитыПодключенияК1СОтчетности</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИзменитьРеквизитыПодключенияК1СОтчетностиКонтекстноеМеню" id="2132"/>
 																	<ExtendedTooltip name="ИзменитьРеквизитыПодключенияК1СОтчетностиExtendedTooltip" id="2133"/>
 																	<Events>
@@ -415,6 +417,7 @@
 																<CheckBoxField name="ИзменитьВладельцаСертификата" id="2090">
 																	<DataPath>ИзменитьВладельцаСертификата</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИзменитьВладельцаСертификатаКонтекстноеМеню" id="2091"/>
 																	<ExtendedTooltip name="ИзменитьВладельцаСертификатаExtendedTooltip" id="2092"/>
 																	<Events>
@@ -627,6 +630,7 @@
 																<CheckBoxField name="ИзменитьМестоХранения" id="2328">
 																	<DataPath>ИзменитьМестоХранения</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИзменитьМестоХраненияКонтекстноеМеню" id="2329"/>
 																	<ExtendedTooltip name="ИзменитьМестоХраненияРасширеннаяПодсказка" id="2330"/>
 																	<Events>
@@ -1393,6 +1397,7 @@
 																<CheckBoxField name="ИзменитьСоставКонтролирующихОрганов" id="2147">
 																	<DataPath>ИзменитьСоставКонтролирующихОрганов</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИзменитьСоставКонтролирующихОргановКонтекстноеМеню" id="2148"/>
 																	<ExtendedTooltip name="ИзменитьСоставКонтролирующихОргановExtendedTooltip" id="2149"/>
 																	<Events>
@@ -1462,6 +1467,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИзменитьНастройкиПользователейКонтекстноеМеню" id="2761"/>
 																	<ExtendedTooltip name="ИзменитьНастройкиПользователейРасширеннаяПодсказка" id="2762"/>
 																	<Events>
@@ -1549,6 +1555,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ИзменитьНастройкиПользователяКонтекстноеМеню" id="2827"/>
 																	<ExtendedTooltip name="ИзменитьНастройкиПользователяРасширеннаяПодсказка" id="2828"/>
 																	<Events>
@@ -1614,6 +1621,7 @@
 																<CheckBoxField name="ПродлитьЛицензиюНа1СОтчетность" id="2118">
 																	<DataPath>ПродлитьЛицензиюНа1СОтчетность</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПродлитьЛицензиюНа1СОтчетностьКонтекстноеМеню" id="2119"/>
 																	<ExtendedTooltip name="ПродлитьЛицензиюНа1СОтчетностьExtendedTooltip" id="2120"/>
 																	<Events>
@@ -1719,6 +1727,7 @@
 																<CheckBoxField name="ФлагПодключитьЭДО" id="1985">
 																	<DataPath>ПодключитьЭДО</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ФлагПодключитьЭДОКонтекстноеМеню" id="1986"/>
 																	<ExtendedTooltip name="ФлагПодключитьЭДОРасширеннаяПодсказка" id="1987"/>
 																	<Events>
@@ -1763,6 +1772,7 @@
 															<DataPath>ПереиздатьСертификатЭДО</DataPath>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ФлагПереиздатьСертификатЭДОКонтекстноеМеню" id="2009"/>
 															<ExtendedTooltip name="ФлагПереиздатьСертификатЭДОРасширеннаяПодсказка" id="2010">
 																<Title formatted="true">
@@ -2745,6 +2755,7 @@
 												<CheckBoxField name="ОсознаюУсловияОтправкиРасписки" id="2889">
 													<DataPath>ОсознаюУсловияОтправкиРасписки</DataPath>
 													<TitleLocation>None</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ОсознаюУсловияОтправкиРаспискиКонтекстноеМеню" id="2890"/>
 													<ExtendedTooltip name="ОсознаюУсловияОтправкиРаспискиРасширеннаяПодсказка" id="2891"/>
 												</CheckBoxField>
@@ -2924,7 +2935,6 @@
 									<DataPath>ТаблицаДанныхЗаявленияНаПодключение.НазваниеРеквизита</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>45</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ТаблицаДанныхЗаявленияНаПодключениеНазваниеРеквизитаКонтекстноеМеню" id="799"/>
@@ -2934,7 +2944,6 @@
 									<DataPath>ТаблицаДанныхЗаявленияНаПодключение.ЗначениеРеквизита</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ТаблицаДанныхЗаявленияНаПодключениеЗначениеРеквизитаКонтекстноеМеню" id="801"/>
 									<ExtendedTooltip name="ТаблицаДанныхЗаявленияНаПодключениеЗначениеРеквизитаExtendedTooltip" id="1183"/>
 								</InputField>

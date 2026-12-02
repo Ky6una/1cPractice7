@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<CommandBarLocation>None</CommandBarLocation>
 	<MobileDeviceCommandBarContent>
 		<xr:Item>
@@ -8,7 +8,6 @@
 			<xr:Value xsi:type="xs:string">КоманднаяПанельНастройки</xr:Value>
 		</xr:Item>
 	</MobileDeviceCommandBarContent>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnOpen">ПриОткрытии</Event>
@@ -279,6 +278,7 @@
 										</CommandBar>
 										<CheckBoxField name="ТолькоДефицит" id="9">
 											<DataPath>ТолькоДефицит</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ТолькоДефицитКонтекстноеМеню" id="10"/>
 											<ExtendedTooltip name="ТолькоДефицитExtendedTooltip" id="165"/>
 										</CheckBoxField>
@@ -363,7 +363,6 @@
 											<DataPath>Запасы.Номенклатура</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<FixingInTable>Left</FixingInTable>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<ContextMenu name="ЗапасыНоменклатураКонтекстноеМеню" id="15"/>
 											<ExtendedTooltip name="ЗапасыНоменклатураExtendedTooltip" id="168"/>
@@ -372,7 +371,6 @@
 											<DataPath>Запасы.Характеристика</DataPath>
 											<EditMode>EnterOnInput</EditMode>
 											<FixingInTable>Left</FixingInTable>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<ContextMenu name="ЗапасыХарактеристикаКонтекстноеМеню" id="17"/>
 											<ExtendedTooltip name="ЗапасыХарактеристикаExtendedTooltip" id="169"/>
@@ -380,7 +378,6 @@
 										<InputField name="ЗапасыДефицит" id="18" DisplayImportance="VeryHigh">
 											<DataPath>Запасы.Дефицит</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ЗапасыДефицитКонтекстноеМеню" id="19"/>
 											<ExtendedTooltip name="ЗапасыДефицитExtendedTooltip" id="170"/>
@@ -388,7 +385,6 @@
 										<InputField name="ЗапасыПросрочено" id="20" DisplayImportance="VeryHigh">
 											<DataPath>Запасы.Просрочено</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="ЗапасыПросроченоКонтекстноеМеню" id="21"/>
 											<ExtendedTooltip name="ЗапасыПросроченоExtendedTooltip" id="171"/>
@@ -540,7 +536,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<FixingInTable>Left</FixingInTable>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<ContextMenu name="РекомендацииНоменклатураКонтекстноеМеню" id="61"/>
 											<ExtendedTooltip name="РекомендацииНоменклатураExtendedTooltip" id="176"/>
@@ -550,7 +545,6 @@
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<FixingInTable>Left</FixingInTable>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>20</Width>
 											<ContextMenu name="РекомендацииХарактеристикаИсточникПополненияЗапасаКонтекстноеМеню" id="63"/>
 											<ExtendedTooltip name="РекомендацииХарактеристикаИсточникПополненияЗапасаExtendedTooltip" id="177"/>
@@ -559,7 +553,7 @@
 											<DataPath>Рекомендации.Выбран</DataPath>
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="РекомендацииВыбранКонтекстноеМеню" id="73"/>
 											<ExtendedTooltip name="РекомендацииВыбранExtendedTooltip" id="178"/>
 											<Events>
@@ -570,7 +564,6 @@
 											<DataPath>Рекомендации.ДатаПоступления</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>13</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="РекомендацииДатаПоступленияКонтекстноеМеню" id="67"/>
@@ -579,7 +572,6 @@
 										<InputField name="РекомендацииКоличество" id="64" DisplayImportance="VeryHigh">
 											<DataPath>Рекомендации.Количество</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="РекомендацииКоличествоКонтекстноеМеню" id="65"/>
 											<ExtendedTooltip name="РекомендацииКоличествоExtendedTooltip" id="180"/>
@@ -591,7 +583,6 @@
 											<DataPath>Рекомендации.Цена</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="РекомендацииЦенаКонтекстноеМеню" id="69"/>
 											<ExtendedTooltip name="РекомендацииЦенаExtendedTooltip" id="181"/>
@@ -600,7 +591,6 @@
 											<DataPath>Рекомендации.Сумма</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>10</Width>
 											<ContextMenu name="РекомендацииСуммаКонтекстноеМеню" id="71"/>
 											<ExtendedTooltip name="РекомендацииСуммаExtendedTooltip" id="182"/>
@@ -609,7 +599,6 @@
 											<DataPath>Рекомендации.Валюта</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>8</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="РекомендацииВалютаКонтекстноеМеню" id="75"/>
@@ -619,7 +608,6 @@
 											<DataPath>Рекомендации.ВидЦен</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="РекомендацииВидЦенКонтекстноеМеню" id="87"/>
 											<ExtendedTooltip name="РекомендацииВидЦенExtendedTooltip" id="184"/>
 										</InputField>
@@ -756,7 +744,6 @@
 											<DataPath>Заказы.Заказ</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ЗаказыЗаказКонтекстноеМеню" id="98"/>
 											<ExtendedTooltip name="ЗаказыЗаказExtendedTooltip" id="193"/>
 										</InputField>

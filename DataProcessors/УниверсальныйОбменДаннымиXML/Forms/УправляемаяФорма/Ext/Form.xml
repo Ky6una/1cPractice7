@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<SaveDataInSettings>UseList</SaveDataInSettings>
 	<AutoTitle>false</AutoTitle>
@@ -202,6 +202,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="АрхивироватьФайлКонтекстноеМеню" id="19"/>
 											<ExtendedTooltip name="АрхивироватьФайлExtendedTooltip" id="248"/>
 											<Events>
@@ -446,6 +447,7 @@
 																		</v8:item>
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="АутентификацияWindowsИнформационнойБазыДляПодключенияКонтекстноеМеню" id="30"/>
 																	<ExtendedTooltip name="АутентификацияWindowsИнформационнойБазыДляПодключенияExtendedTooltip" id="261"/>
 																	<Events>
@@ -703,7 +705,7 @@
 															<DataPath>Объект.ТаблицаПравилВыгрузки.Включить</DataPath>
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПометкаКонтекстноеМеню" id="141"/>
 															<ExtendedTooltip name="ПометкаExtendedTooltip" id="280"/>
 														</CheckBoxField>
@@ -711,7 +713,6 @@
 															<DataPath>Объект.ТаблицаПравилВыгрузки.Наименование</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ПВДКонтекстноеМеню" id="137"/>
 															<ExtendedTooltip name="ПВДExtendedTooltip" id="281"/>
 														</InputField>
@@ -726,7 +727,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ClearButton>true</ClearButton>
 													<ContextMenu name="СсылкаНаУзелОбменаКонтекстноеМеню" id="139"/>
 													<ExtendedTooltip name="СсылкаНаУзелОбменаExtendedTooltip" id="282"/>
@@ -735,7 +735,7 @@
 													<DataPath>Объект.ТаблицаПравилВыгрузки.ЭтоГруппа</DataPath>
 													<Visible>false</Visible>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ТаблицаПравилВыгрузкиЭтоГруппаКонтекстноеМеню" id="148"/>
 													<ExtendedTooltip name="ТаблицаПравилВыгрузкиЭтоГруппаExtendedTooltip" id="283"/>
 												</CheckBoxField>
@@ -812,14 +812,12 @@
 												<InputField name="ТаблицаНастройкиПараметровНаименование" id="143">
 													<DataPath>Объект.ТаблицаНастройкиПараметров.Наименование</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаНастройкиПараметровНаименованиеКонтекстноеМеню" id="144"/>
 													<ExtendedTooltip name="ТаблицаНастройкиПараметровНаименованиеExtendedTooltip" id="288"/>
 												</InputField>
 												<InputField name="ТаблицаНастройкиПараметровЗначение" id="145">
 													<DataPath>Объект.ТаблицаНастройкиПараметров.Значение</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ChoiceFoldersAndItems>FoldersAndItems</ChoiceFoldersAndItems>
 													<ChooseType>false</ChooseType>
 													<ContextMenu name="ТаблицаНастройкиПараметровЗначениеКонтекстноеМеню" id="146"/>
@@ -902,6 +900,7 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФлагРежимОтладкиОбработчиковВыгрузкиКонтекстноеМеню" id="55"/>
 													<ExtendedTooltip name="ФлагРежимОтладкиОбработчиковВыгрузкиExtendedTooltip" id="295"/>
 													<Events>
@@ -1017,6 +1016,7 @@
 						<CheckBoxField name="БезопаснаяЗагрузка" id="393">
 							<DataPath>Объект.БезопаснаяЗагрузка</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="БезопаснаяЗагрузкаКонтекстноеМеню" id="394"/>
 							<ExtendedTooltip name="БезопаснаяЗагрузкаРасширеннаяПодсказка" id="395"/>
 							<Events>
@@ -1056,6 +1056,7 @@
 						<CheckBoxField name="ИспользоватьТранзакции" id="72">
 							<DataPath>Объект.ИспользоватьТранзакции</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ИспользоватьТранзакцииКонтекстноеМеню" id="73"/>
 							<ExtendedTooltip name="ИспользоватьТранзакцииExtendedTooltip" id="304"/>
 							<Events>
@@ -1076,36 +1077,42 @@
 						<CheckBoxField name="ЗагружатьДанныеВРежимеОбмена" id="76">
 							<DataPath>Объект.ЗагружатьДанныеВРежимеОбмена</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЗагружатьДанныеВРежимеОбменаКонтекстноеМеню" id="77"/>
 							<ExtendedTooltip name="ЗагружатьДанныеВРежимеОбменаExtendedTooltip" id="306"/>
 						</CheckBoxField>
 						<CheckBoxField name="ЗаписыватьВИнформационнуюБазуТолькоИзмененныеОбъекты" id="78">
 							<DataPath>Объект.ЗаписыватьВИнформационнуюБазуТолькоИзмененныеОбъекты</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЗаписыватьВИнформационнуюБазуТолькоИзмененныеОбъектыКонтекстноеМеню" id="79"/>
 							<ExtendedTooltip name="ЗаписыватьВИнформационнуюБазуТолькоИзмененныеОбъектыExtendedTooltip" id="307"/>
 						</CheckBoxField>
 						<CheckBoxField name="ОбъектыПоСсылкеЗагружатьБезПометкиУдаления" id="80">
 							<DataPath>Объект.ОбъектыПоСсылкеЗагружатьБезПометкиУдаления</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОбъектыПоСсылкеЗагружатьБезПометкиУдаленияКонтекстноеМеню" id="81"/>
 							<ExtendedTooltip name="ОбъектыПоСсылкеЗагружатьБезПометкиУдаленияExtendedTooltip" id="308"/>
 						</CheckBoxField>
 						<CheckBoxField name="ОптимизированнаяЗаписьОбъектов" id="82">
 							<DataPath>Объект.ОптимизированнаяЗаписьОбъектов</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОптимизированнаяЗаписьОбъектовКонтекстноеМеню" id="83"/>
 							<ExtendedTooltip name="ОптимизированнаяЗаписьОбъектовExtendedTooltip" id="309"/>
 						</CheckBoxField>
 						<CheckBoxField name="ЗаписыватьРегистрыНаборамиЗаписей" id="84">
 							<DataPath>Объект.ЗаписыватьРегистрыНаборамиЗаписей</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ЗаписыватьРегистрыНаборамиЗаписейКонтекстноеМеню" id="85"/>
 							<ExtendedTooltip name="ЗаписыватьРегистрыНаборамиЗаписейExtendedTooltip" id="310"/>
 						</CheckBoxField>
 						<CheckBoxField name="ОбрезатьСтрокиСправа" id="86">
 							<DataPath>Объект.ОбрезатьСтрокиСправа</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОбрезатьСтрокиСправаКонтекстноеМеню" id="87"/>
 							<ExtendedTooltip name="ОбрезатьСтрокиСправаExtendedTooltip" id="311"/>
 						</CheckBoxField>
@@ -1259,6 +1266,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФлагРежимОтладкиОбработчиковЗагрузкиКонтекстноеМеню" id="91"/>
 											<ExtendedTooltip name="ФлагРежимОтладкиОбработчиковЗагрузкиExtendedTooltip" id="322"/>
 											<Events>
@@ -1329,6 +1337,7 @@
 						<CheckBoxField name="БезопасныйРежим" id="404">
 							<TitleLocation>Right</TitleLocation>
 							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="БезопасныйРежимКонтекстноеМеню" id="405"/>
 							<ExtendedTooltip name="БезопасныйРежимРасширеннаяПодсказка" id="406">
 								<Title formatted="true">
@@ -1342,6 +1351,7 @@
 						<CheckBoxField name="ФлагРежимОтладки" id="94">
 							<DataPath>Объект.ФлагРежимОтладки</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ФлагРежимОтладкиКонтекстноеМеню" id="95"/>
 							<ExtendedTooltip name="ФлагРежимОтладкиExtendedTooltip" id="328"/>
 							<Events>
@@ -1351,6 +1361,7 @@
 						<CheckBoxField name="ВыводВОкноСообщенийИнформационныхСообщений" id="96">
 							<DataPath>Объект.ВыводВОкноСообщенийИнформационныхСообщений</DataPath>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ВыводВОкноСообщенийИнформационныхСообщенийКонтекстноеМеню" id="97"/>
 							<ExtendedTooltip name="ВыводВОкноСообщенийИнформационныхСообщенийExtendedTooltip" id="329"/>
 						</CheckBoxField>
@@ -1382,12 +1393,14 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВыполнитьОбменДаннымиВОптимизированномФорматеКонтекстноеМеню" id="102"/>
 									<ExtendedTooltip name="ВыполнитьОбменДаннымиВОптимизированномФорматеExtendedTooltip" id="332"/>
 								</CheckBoxField>
 								<CheckBoxField name="ИспользоватьТранзакцииПриВыгрузкеДляПлановОбмена" id="103">
 									<DataPath>Объект.ИспользоватьТранзакцииПриВыгрузкеДляПлановОбмена</DataPath>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ИспользоватьТранзакцииПриВыгрузкеДляПлановОбменаКонтекстноеМеню" id="104"/>
 									<ExtendedTooltip name="ИспользоватьТранзакцииПриВыгрузкеДляПлановОбменаExtendedTooltip" id="333"/>
 								</CheckBoxField>
@@ -1411,6 +1424,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВыгружатьТолькоРазрешенныеКонтекстноеМеню" id="108"/>
 									<ExtendedTooltip name="ВыгружатьТолькоРазрешенныеExtendedTooltip" id="335"/>
 								</CheckBoxField>
@@ -1423,6 +1437,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВестиДополнительныйКонтрольЗаписиВXMLКонтекстноеМеню" id="110"/>
 									<ExtendedTooltip name="ВестиДополнительныйКонтрольЗаписиВXMLExtendedTooltip" id="336"/>
 								</CheckBoxField>
@@ -1607,18 +1622,21 @@
 								<CheckBoxField name="ДописыватьДанныеВПротоколОбмена" id="118">
 									<DataPath>Объект.ДописыватьДанныеВПротоколОбмена</DataPath>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ДописыватьДанныеВПротоколОбменаКонтекстноеМеню" id="119"/>
 									<ExtendedTooltip name="ДописыватьДанныеВПротоколОбменаExtendedTooltip" id="341"/>
 								</CheckBoxField>
 								<CheckBoxField name="ВыводВПротоколИнформационныхСообщений" id="120">
 									<DataPath>Объект.ВыводВПротоколИнформационныхСообщений</DataPath>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ВыводВПротоколИнформационныхСообщенийКонтекстноеМеню" id="121"/>
 									<ExtendedTooltip name="ВыводВПротоколИнформационныхСообщенийExtendedTooltip" id="342"/>
 								</CheckBoxField>
 								<CheckBoxField name="ОткрыватьПротоколыОбменаПослеВыполненияОпераций" id="122">
 									<DataPath>Объект.ОткрыватьПротоколыОбменаПослеВыполненияОпераций</DataPath>
 									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ОткрыватьПротоколыОбменаПослеВыполненияОперацийКонтекстноеМеню" id="123"/>
 									<ExtendedTooltip name="ОткрыватьПротоколыОбменаПослеВыполненияОперацийExtendedTooltip" id="343"/>
 								</CheckBoxField>
@@ -1654,6 +1672,7 @@
 								</v8:item>
 							</Title>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="УдалятьОбъектыНаКоторыеЕстьПраваДоступаКонтекстноеМеню" id="127"/>
 							<ExtendedTooltip name="УдалятьОбъектыНаКоторыеЕстьПраваДоступаExtendedTooltip" id="346"/>
 						</CheckBoxField>
@@ -1750,7 +1769,7 @@
 											<DataPath>УдаляемыеДанные.Пометка</DataPath>
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="МетаданныеДляУдаленияПометкаКонтекстноеМеню" id="207"/>
 											<ExtendedTooltip name="МетаданныеДляУдаленияПометкаExtendedTooltip" id="353"/>
 										</CheckBoxField>
@@ -1764,7 +1783,6 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="МетаданныеДляУдаленияПредставлениеКонтекстноеМеню" id="210"/>
 											<ExtendedTooltip name="МетаданныеДляУдаленияПредставлениеExtendedTooltip" id="354"/>
 										</InputField>

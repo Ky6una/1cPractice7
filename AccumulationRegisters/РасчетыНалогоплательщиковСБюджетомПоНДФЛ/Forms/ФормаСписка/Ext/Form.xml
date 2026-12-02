@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<ChildItems>
 		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
@@ -19,7 +19,7 @@
 			<Representation>List</Representation>
 			<CommandBarLocation>None</CommandBarLocation>
 			<DefaultItem>true</DefaultItem>
-			<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
 			<InitialTreeView>ExpandTopLevel</InitialTreeView>
 			<EnableStartDrag>true</EnableStartDrag>
 			<FileDragMode>AsFile</FileDragMode>
@@ -154,6 +154,7 @@
 				</LabelField>
 				<CheckBoxField name="РасчетМежрасчетногоПериода" id="61">
 					<DataPath>Список.РасчетМежрасчетногоПериода</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="РасчетМежрасчетногоПериодаКонтекстноеМеню" id="62"/>
 					<ExtendedTooltip name="РасчетМежрасчетногоПериодаРасширеннаяПодсказка" id="63"/>
 				</CheckBoxField>
@@ -174,11 +175,13 @@
 				</LabelField>
 				<CheckBoxField name="ВключатьВДекларациюПоНалогуНаПрибыль" id="64">
 					<DataPath>Список.ВключатьВДекларациюПоНалогуНаПрибыль</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ВключатьВДекларациюПоНалогуНаПрибыльКонтекстноеМеню" id="65"/>
 					<ExtendedTooltip name="ВключатьВДекларациюПоНалогуНаПрибыльРасширеннаяПодсказка" id="66"/>
 				</CheckBoxField>
 				<CheckBoxField name="ДатаПолученияДоходаФиксирована" id="82">
 					<DataPath>Список.ДатаПолученияДоходаФиксирована</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ДатаПолученияДоходаФиксированаКонтекстноеМеню" id="83"/>
 					<ExtendedTooltip name="ДатаПолученияДоходаФиксированаРасширеннаяПодсказка" id="84"/>
 				</CheckBoxField>
@@ -209,11 +212,13 @@
 				</LabelField>
 				<CheckBoxField name="Сторно" id="94">
 					<DataPath>Список.Сторно</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="СторноКонтекстноеМеню" id="95"/>
 					<ExtendedTooltip name="СторноРасширеннаяПодсказка" id="96"/>
 				</CheckBoxField>
 				<CheckBoxField name="УчитыватьВыплаченныйДоходВ6НДФЛ" id="79">
 					<DataPath>Список.УчитыватьВыплаченныйДоходВ6НДФЛ</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="УчитыватьВыплаченныйДоходВ6НДФЛКонтекстноеМеню" id="80"/>
 					<ExtendedTooltip name="УчитыватьВыплаченныйДоходВ6НДФЛРасширеннаяПодсказка" id="81"/>
 				</CheckBoxField>

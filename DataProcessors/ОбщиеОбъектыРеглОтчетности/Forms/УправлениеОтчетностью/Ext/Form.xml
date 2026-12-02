@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -164,6 +164,7 @@
 								</v8:item>
 							</Title>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтборКодИФНСКонтекстноеМеню" id="127"/>
 							<ExtendedTooltip name="ОтборКодИФНСExtendedTooltip" id="488"/>
 							<Events>
@@ -230,6 +231,7 @@
 								</v8:item>
 							</Title>
 							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ОтборПериодКонтекстноеМеню" id="133"/>
 							<ExtendedTooltip name="ОтборПериодExtendedTooltip" id="491"/>
 							<Events>
@@ -992,7 +994,6 @@
 									<DataPath>ДеревоОтчетов.Пометка</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ThreeState>true</ThreeState>
 									<ContextMenu name="ДеревоОтчетовПометкаКонтекстноеМеню" id="8"/>
 									<ExtendedTooltip name="ДеревоОтчетовПометкаExtendedTooltip" id="532"/>
@@ -1004,7 +1005,6 @@
 									<DataPath>ДеревоОтчетов.Наименование</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоОтчетовНаименованиеКонтекстноеМеню" id="10"/>
 									<ExtendedTooltip name="ДеревоОтчетовНаименованиеExtendedTooltip" id="533"/>
 								</InputField>
@@ -1012,7 +1012,6 @@
 									<DataPath>ДеревоОтчетов.ПометкаУдаления</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоОтчетовПометкаУдаленияКонтекстноеМеню" id="12"/>
 									<ExtendedTooltip name="ДеревоОтчетовПометкаУдаленияExtendedTooltip" id="534"/>
 								</InputField>
@@ -1020,7 +1019,6 @@
 									<DataPath>ДеревоОтчетов.ЭтоГруппа</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоОтчетовЭтоГруппаКонтекстноеМеню" id="14"/>
 									<ExtendedTooltip name="ДеревоОтчетовЭтоГруппаExtendedTooltip" id="535"/>
 								</InputField>
@@ -1028,7 +1026,6 @@
 									<DataPath>ДеревоОтчетов.Ссылка</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоОтчетовСсылкаКонтекстноеМеню" id="16"/>
 									<ExtendedTooltip name="ДеревоОтчетовСсылкаExtendedTooltip" id="536"/>
 								</InputField>
@@ -1036,7 +1033,6 @@
 									<DataPath>ДеревоОтчетов.ИсточникОтчета</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоОтчетовИсточникОтчетаКонтекстноеМеню" id="18"/>
 									<ExtendedTooltip name="ДеревоОтчетовИсточникОтчетаExtendedTooltip" id="537"/>
 								</InputField>
@@ -1044,7 +1040,6 @@
 									<DataPath>ДеревоОтчетов.Описание</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ДеревоОтчетовОписаниеКонтекстноеМеню" id="20"/>
 									<ExtendedTooltip name="ДеревоОтчетовОписаниеExtendedTooltip" id="538"/>
 								</InputField>
@@ -1088,7 +1083,7 @@
 							<ChildItems>
 								<Table name="ЖурналОтчетов" id="43">
 									<SelectionMode>SingleRow</SelectionMode>
-									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
 									<EnableStartDrag>true</EnableStartDrag>
 									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>ЖурналОтчетов</DataPath>
@@ -1449,7 +1444,7 @@
 											<ExtendedTooltip name="ГруппаЦиклыОбменаФНСExtendedTooltip" id="573"/>
 											<ChildItems>
 												<Table name="ЦиклыОбменаФНС" id="192">
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>ЦиклыОбменаФНС</DataPath>
@@ -1632,8 +1627,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка1</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -1654,8 +1647,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка2</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -1676,8 +1667,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка3</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -1698,8 +1687,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка5</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -1720,8 +1707,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка6</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -1742,8 +1727,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка7</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -1764,8 +1747,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка8</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -1810,7 +1791,7 @@
 											<ExtendedTooltip name="ГруппаЦиклыОбменаПредставлениеРасширеннаяПодсказка" id="810"/>
 											<ChildItems>
 												<Table name="ЦиклыОбменаПредставление" id="811">
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>ЦиклыОбменаПредставление</DataPath>
@@ -2011,8 +1992,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка1</xr:Ref>
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -2032,8 +2011,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка2</xr:Ref>
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -2053,8 +2030,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка3</xr:Ref>
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -2074,8 +2049,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка4</xr:Ref>
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -2095,8 +2068,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка5</xr:Ref>
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -2116,8 +2087,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка6</xr:Ref>
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -2136,7 +2105,7 @@
 											<ExtendedTooltip name="ГруппаЦиклыОбменаЗаявлениеExtendedTooltip" id="599"/>
 											<ChildItems>
 												<Table name="ЦиклыОбменаЗаявление" id="342">
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>ЦиклыОбменаЗаявление</DataPath>
@@ -2293,8 +2262,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка1</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
 																<xr:Abs>ValuesPicture.bmp</xr:Abs>
@@ -2314,8 +2281,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка2</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
 																<xr:Abs>ValuesPicture.bmp</xr:Abs>
@@ -2335,8 +2300,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка3</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
 																<xr:Abs>ValuesPicture.bmp</xr:Abs>
@@ -2356,8 +2319,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка4</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
 																<xr:Abs>ValuesPicture.bmp</xr:Abs>
@@ -2377,8 +2338,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка5</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
 																<xr:Abs>ValuesPicture.bmp</xr:Abs>
@@ -2398,8 +2357,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка6</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
 																<xr:Abs>ValuesPicture.bmp</xr:Abs>
@@ -2419,8 +2376,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка7</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
 																<xr:Abs>ValuesPicture.bmp</xr:Abs>
@@ -2440,8 +2395,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка8</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
 																<xr:Abs>ValuesPicture.bmp</xr:Abs>
@@ -2462,8 +2415,6 @@
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 																<xr:TransparentPixel x="9" y="9"/>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
 																<xr:Abs>ValuesPicture.bmp</xr:Abs>
@@ -2484,8 +2435,6 @@
 																<xr:LoadTransparent>true</xr:LoadTransparent>
 																<xr:TransparentPixel x="3" y="9"/>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
 																<xr:Abs>ValuesPicture.bmp</xr:Abs>
@@ -2529,7 +2478,7 @@
 											<ExtendedTooltip name="ГруппаЦиклыОбменаПФРExtendedTooltip" id="623"/>
 											<ChildItems>
 												<Table name="ЦиклыОбменаПФР" id="243">
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>ЦиклыОбменаПФР</DataPath>
@@ -2692,8 +2641,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка1</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -2714,8 +2661,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка4</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -2736,8 +2681,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка5</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -2758,8 +2701,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка6</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -2799,7 +2740,7 @@
 											<ChildItems>
 												<Table name="ОтправкиФСС" id="311">
 													<CommandBarLocation>None</CommandBarLocation>
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>ОтправкиФСС</DataPath>
@@ -2925,7 +2866,7 @@
 											<ChildItems>
 												<Table name="ОтправкиФСРАР" id="461">
 													<CommandBarLocation>None</CommandBarLocation>
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>ОтправкиФСРАР</DataPath>
@@ -3051,7 +2992,7 @@
 											<ChildItems>
 												<Table name="ОтправкиРПН" id="691">
 													<CommandBarLocation>None</CommandBarLocation>
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>ОтправкиРПН</DataPath>
@@ -3170,7 +3111,7 @@
 											<ChildItems>
 												<Table name="ОтправкиФТС" id="1019">
 													<CommandBarLocation>None</CommandBarLocation>
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>ОтправкиФТС</DataPath>
@@ -3322,7 +3263,7 @@
 											<ExtendedTooltip name="ГруппаЦиклыОбменаФСГСExtendedTooltip" id="654"/>
 											<ChildItems>
 												<Table name="ЦиклыОбменаФСГС" id="408">
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>ЦиклыОбменаФСГС</DataPath>
@@ -3486,8 +3427,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка1</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -3508,8 +3447,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка2</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -3530,8 +3467,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка3</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -3552,8 +3487,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка4</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -3574,8 +3507,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка5</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -3596,8 +3527,6 @@
 																<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка6</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-															<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 															<Width>2</Width>
 															<Hyperlink>true</Hyperlink>
 															<ValuesPicture>
@@ -3661,6 +3590,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ОтборПоОтчетуКонтекстноеМеню" id="176"/>
 											<ExtendedTooltip name="ОтборПоОтчетуExtendedTooltip" id="675"/>
 											<Events>
@@ -3684,7 +3614,7 @@
 									</ChildItems>
 								</UsualGroup>
 								<Table name="ЖурналВыгрузки" id="82">
-									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
 									<EnableStartDrag>true</EnableStartDrag>
 									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>ЖурналВыгрузки</DataPath>

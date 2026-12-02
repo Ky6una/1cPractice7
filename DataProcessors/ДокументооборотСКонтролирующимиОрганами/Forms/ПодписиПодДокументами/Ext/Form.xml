@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -269,7 +269,6 @@
 						<InputField name="ПодписиПредставлениеЭЦПСертификатПредставление" id="44">
 							<DataPath>ПодписиПредставление.ЭЦПСертификатПредставление</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>25</Width>
 							<TextEdit>false</TextEdit>
 							<ContextMenu name="ПодписиПредставлениеЭЦПСертификатПредставлениеКонтекстноеМеню" id="45"/>
@@ -278,7 +277,6 @@
 						<InputField name="ПодписиПредставлениеИмяФайла" id="46">
 							<DataPath>ПодписиПредставление.ИмяФайла</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>27</Width>
 							<TextEdit>false</TextEdit>
 							<ContextMenu name="ПодписиПредставлениеИмяФайлаКонтекстноеМеню" id="47"/>
@@ -287,7 +285,6 @@
 						<InputField name="ПодписиПредставлениеРазмер" id="48">
 							<DataPath>ПодписиПредставление.Размер</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<ContextMenu name="ПодписиПредставлениеРазмерКонтекстноеМеню" id="49"/>
 							<ExtendedTooltip name="ПодписиПредставлениеРазмерРасширеннаяПодсказка" id="90"/>
@@ -295,7 +292,6 @@
 						<InputField name="ПодписиПредставлениеЭЦПСтатусПроверкиПредставление" id="50">
 							<DataPath>ПодписиПредставление.ЭЦПСтатусПроверкиПредставление</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<ContextMenu name="ПодписиПредставлениеЭЦПСтатусПроверкиПредставлениеКонтекстноеМеню" id="51"/>
 							<ExtendedTooltip name="ПодписиПредставлениеЭЦПСтатусПроверкиПредставлениеРасширеннаяПодсказка" id="91"/>
@@ -303,7 +299,6 @@
 						<InputField name="ПодписиПредставлениеЭЦПИмяПодписанногоФайла" id="54">
 							<DataPath>ПодписиПредставление.ЭЦПИмяПодписанногоФайла</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>23</Width>
 							<ContextMenu name="ПодписиПредставлениеЭЦПИмяПодписанногоФайлаКонтекстноеМеню" id="55"/>
 							<ExtendedTooltip name="ПодписиПредставлениеЭЦПИмяПодписанногоФайлаРасширеннаяПодсказка" id="92"/>
@@ -311,7 +306,7 @@
 						<CheckBoxField name="ПодписиПредставлениеЭЦПЭтоПодписьАбонента" id="56">
 							<DataPath>ПодписиПредставление.ЭЦПЭтоПодписьАбонента</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПодписиПредставлениеЭЦПЭтоПодписьАбонентаКонтекстноеМеню" id="57"/>
 							<ExtendedTooltip name="ПодписиПредставлениеЭЦПЭтоПодписьАбонентаРасширеннаяПодсказка" id="93"/>
 						</CheckBoxField>

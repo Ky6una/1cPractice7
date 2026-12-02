@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Группы продукции ВетИС</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
@@ -76,7 +76,6 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДеревоПродукцииGUIDКонтекстноеМеню" id="27"/>
 					<ExtendedTooltip name="ДеревоПродукцииGUIDРасширеннаяПодсказка" id="28"/>
 				</InputField>
@@ -86,21 +85,18 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДеревоПродукцииUUIDКонтекстноеМеню" id="24"/>
 					<ExtendedTooltip name="ДеревоПродукцииUUIDРасширеннаяПодсказка" id="25"/>
 				</InputField>
 				<InputField name="ДеревоПродукцииНаименование" id="14">
 					<DataPath>ДеревоПродукции.Наименование</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДеревоПродукцииНаименованиеКонтекстноеМеню" id="15"/>
 					<ExtendedTooltip name="ДеревоПродукцииНаименованиеРасширеннаяПодсказка" id="16"/>
 				</InputField>
 				<InputField name="ДеревоПродукцииКодТНВЭД" id="17">
 					<DataPath>ДеревоПродукции.КодТНВЭД</DataPath>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДеревоПродукцииКодТНВЭДКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="ДеревоПродукцииКодТНВЭДРасширеннаяПодсказка" id="19"/>
 				</InputField>
@@ -110,7 +106,6 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДеревоПродукцииДатаСозданияКонтекстноеМеню" id="33"/>
 					<ExtendedTooltip name="ДеревоПродукцииДатаСозданияРасширеннаяПодсказка" id="34"/>
 				</InputField>
@@ -120,7 +115,6 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДеревоПродукцииДатаИзмененияКонтекстноеМеню" id="36"/>
 					<ExtendedTooltip name="ДеревоПродукцииДатаИзмененияРасширеннаяПодсказка" id="37"/>
 				</InputField>
@@ -130,7 +124,7 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ДеревоПродукцииАктивностьКонтекстноеМеню" id="39"/>
 					<ExtendedTooltip name="ДеревоПродукцииАктивностьРасширеннаяПодсказка" id="40"/>
 				</CheckBoxField>
@@ -140,7 +134,7 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ДеревоПродукцииАктуальностьКонтекстноеМеню" id="42"/>
 					<ExtendedTooltip name="ДеревоПродукцииАктуальностьРасширеннаяПодсказка" id="43"/>
 				</CheckBoxField>
@@ -150,7 +144,6 @@
 						<xr:Common>false</xr:Common>
 					</UserVisible>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДеревоПродукцииТипПродукцииКонтекстноеМеню" id="21"/>
 					<ExtendedTooltip name="ДеревоПродукцииТипПродукцииРасширеннаяПодсказка" id="22"/>
 				</InputField>

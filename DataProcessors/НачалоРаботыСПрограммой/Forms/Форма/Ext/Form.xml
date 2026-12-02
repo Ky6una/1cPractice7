@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -10,7 +10,6 @@
 	<Group>AlwaysHorizontal</Group>
 	<CommandBarLocation>Bottom</CommandBarLocation>
 	<CollapseItemsByImportanceVariant>DontUse</CollapseItemsByImportanceVariant>
-	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Center</HorizontalAlign>
 		<Autofill>false</Autofill>
@@ -168,7 +167,6 @@
 											<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 											<TitleLocation>Left</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -186,7 +184,6 @@
 											<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 											<TitleLocation>Left</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<PasswordMode>true</PasswordMode>
@@ -204,7 +201,6 @@
 											<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 											<TitleLocation>Left</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<PasswordMode>true</PasswordMode>
@@ -241,7 +237,6 @@
 											<TitleLocation>Left</TitleLocation>
 											<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="EmailКонтекстноеМеню" id="2"/>
@@ -258,7 +253,6 @@
 											<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 											<TitleLocation>Left</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="ТелефонКонтекстноеМеню" id="8"/>
@@ -275,7 +269,6 @@
 											<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 											<TitleLocation>Left</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<ContextMenu name="СайтКонтекстноеМеню" id="17"/>
@@ -325,7 +318,6 @@
 											<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 											<TitleLocation>Left</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -349,7 +341,6 @@
 											<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 											<TitleLocation>Left</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<InputHint>
@@ -387,7 +378,6 @@
 											<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 											<TitleLocation>Left</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<AutoMarkIncomplete>true</AutoMarkIncomplete>
@@ -411,7 +401,6 @@
 											<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 											<TitleLocation>Left</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>23</Width>
 											<HorizontalStretch>false</HorizontalStretch>
 											<InputHint>
@@ -446,7 +435,7 @@
 					<Group>Vertical</Group>
 					<Behavior>Collapsible</Behavior>
 					<Collapsed>true</Collapsed>
-					<ControlRepresentation>Button</ControlRepresentation>
+					<ControlRepresentation>Picture</ControlRepresentation>
 					<BackColor>#F5F5F5</BackColor>
 					<ThroughAlign>Use</ThroughAlign>
 					<ExtendedTooltip name="ПодключениеИППРасширеннаяПодсказка" id="412"/>
@@ -1281,6 +1270,7 @@
 															</Title>
 															<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 															<TitleLocation>Right</TitleLocation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЕстьУСН1КонтекстноеМеню" id="227"/>
 															<ExtendedTooltip name="ЕстьУСН1РасширеннаяПодсказка" id="228"/>
 															<Events>
@@ -1297,6 +1287,7 @@
 															</Title>
 															<TitleFont ref="style:ШрифтЗаголовкаСреднийУНФ" kind="StyleItem"/>
 															<TitleLocation>Right</TitleLocation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЕстьПатент1КонтекстноеМеню" id="388"/>
 															<ExtendedTooltip name="ЕстьПатент1РасширеннаяПодсказка" id="389"/>
 															<Events>
@@ -1306,6 +1297,7 @@
 														<CheckBoxField name="ЕстьАУСН1" id="480">
 															<DataPath>ЕстьАУСН1</DataPath>
 															<Visible>false</Visible>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЕстьАУСН1КонтекстноеМеню" id="481"/>
 															<ExtendedTooltip name="ЕстьАУСН1РасширеннаяПодсказка" id="482"/>
 															<Events>
@@ -1429,6 +1421,7 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИПИспользуетТрудНаемныхРаботников1КонтекстноеМеню" id="283"/>
 													<ExtendedTooltip name="ИПИспользуетТрудНаемныхРаботников1РасширеннаяПодсказка" id="284"/>
 													<Events>
@@ -1475,7 +1468,6 @@
 											</NonselectedPictureText>
 											<TextColor>style:ЦветТекстаНевыбраннойКартинки</TextColor>
 											<FileDragMode>AsFile</FileDragMode>
-											<PictureColor>style:ЦветТекстаНевыбраннойКартинки</PictureColor>
 											<ContextMenu name="АдресЛоготипа1КонтекстноеМеню" id="292">
 												<ChildItems>
 													<Button name="ДобавитьИзображениеЛоготипа1" id="296">
@@ -1665,6 +1657,7 @@
 									<DataPath>РазрешитьИнтерактивноеОткрытие</DataPath>
 									<TitleLocation>Right</TitleLocation>
 									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РазрешитьИнтерактивноеОткрытиеКонтекстноеМеню" id="393"/>
 									<ExtendedTooltip name="РазрешитьИнтерактивноеОткрытиеРасширеннаяПодсказка" id="394">
 										<AutoMaxWidth>false</AutoMaxWidth>

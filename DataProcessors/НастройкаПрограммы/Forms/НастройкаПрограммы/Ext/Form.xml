@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -10,7 +10,6 @@
 	<Customizable>false</Customizable>
 	<CommandBarLocation>None</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
@@ -92,7 +91,7 @@
 							<HeightControlVariant>UseContentHeight</HeightControlVariant>
 							<RowSelectionMode>Row</RowSelectionMode>
 							<Header>false</Header>
-							<VerticalLinesBWA>false</VerticalLinesBWA>
+							<VerticalLines>false</VerticalLines>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<HorizontalStretch>false</HorizontalStretch>
 							<EnableStartDrag>true</EnableStartDrag>
@@ -158,14 +157,12 @@
 												<InputField name="СписокРазделовПредставление" id="8229">
 													<DataPath>СписокРазделов.Представление</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="СписокРазделовПредставлениеКонтекстноеМеню" id="8230"/>
 													<ExtendedTooltip name="СписокРазделовПредставлениеРасширеннаяПодсказка" id="8231"/>
 												</InputField>
 												<InputField name="СписокРазделовПредставлениеНовинка" id="8955">
 													<DataPath>СписокРазделов.ПредставлениеНовинка</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>3</Width>
 													<TextColor>style:ЦветВиджетаНовинкаУНФ</TextColor>
 													<Font ref="style:ШрифтПолужирныйУНФ" kind="StyleItem"/>
@@ -175,7 +172,6 @@
 												<PictureField name="СписокРазделовНедоступный" id="8958">
 													<DataPath>СписокРазделов.Недоступный</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>2</Width>
 													<ValuesPicture>
 														<xr:Ref>CommonPicture.РазделЗаблокирован</xr:Ref>
@@ -190,7 +186,6 @@
 											<DataPath>СписокРазделов.Подсказка</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<TextColor>style:BorderColor</TextColor>
 											<Font ref="style:NormalTextFont" height="8" kind="StyleItem"/>
 											<ContextMenu name="СписокРазделовПодсказкаКонтекстноеМеню" id="8233"/>
@@ -291,7 +286,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаГлавноеГруппаТоварыРасширеннаяПодсказка" id="8250"/>
 									<ChildItems>
@@ -312,6 +307,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияУчетВРазличныхЕдиницахИзмеренияКонтекстноеМеню" id="105"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияУчетВРазличныхЕдиницахИзмеренияРасширеннаяПодсказка" id="106">
 												<Title formatted="false">
@@ -341,6 +337,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьХарактеристикиКонтекстноеМеню" id="108"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьХарактеристикиРасширеннаяПодсказка" id="109">
 												<Title formatted="false">
@@ -375,6 +372,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьПартииКонтекстноеМеню" id="111"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьПартииРасширеннаяПодсказка" id="112">
 												<Title formatted="false">
@@ -408,6 +406,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьСегментыНоменклатурыКонтекстноеМеню" id="8708"/>
 											<ExtendedTooltip name="ИспользоватьСегментыНоменклатурыРасширеннаяПодсказка" id="8709">
 												<Title formatted="false">
@@ -445,6 +444,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИспользоватьСерииНоменклатурыКонтекстноеМеню" id="477"/>
 													<ExtendedTooltip name="ИспользоватьСерииНоменклатурыРасширеннаяПодсказка" id="478">
 														<Title formatted="false">
@@ -512,6 +512,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="КонтрольОстатковСерийНоменклатурыКонтекстноеМеню" id="480"/>
 																	<ExtendedTooltip name="КонтрольОстатковСерийНоменклатурыРасширеннаяПодсказка" id="481">
 																		<Title formatted="false">
@@ -547,6 +548,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьНеуникальныеШтрихКодыКонтекстноеМеню" id="8151"/>
 											<ExtendedTooltip name="ИспользоватьНеуникальныеШтрихКодыРасширеннаяПодсказка" id="8152">
 												<Title formatted="false">
@@ -608,6 +610,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьНаборыКонтекстноеМеню" id="99"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьНаборыРасширеннаяПодсказка" id="100">
 												<Title formatted="false">
@@ -636,6 +639,7 @@
 											<DataPath>ВестиУчетСредствИндивидуальнойЗащиты</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ВестиУчетСредствИндивидуальнойЗащитыКонтекстноеМеню" id="8656"/>
 											<ExtendedTooltip name="ВестиУчетСредствИндивидуальнойЗащитыРасширеннаяПодсказка" id="8657">
 												<Title formatted="false">
@@ -685,7 +689,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаГлавноеГруппаПечатьРасширеннаяПодсказка" id="8252"/>
 									<ChildItems>
@@ -712,6 +716,7 @@
 												<CheckBoxField name="ДобавитьСловоДоговорВПредставлениеДоговораОснованияПечати" id="8573">
 													<DataPath>ДобавитьСловоДоговорВПредставлениеДоговораОснованияПечати</DataPath>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ДобавитьСловоДоговорВПредставлениеДоговораОснованияПечатиКонтекстноеМеню" id="8574"/>
 													<ExtendedTooltip name="ДобавитьСловоДоговорВПредставлениеДоговораОснованияПечатиРасширеннаяПодсказка" id="8575">
 														<Title formatted="false">
@@ -732,6 +737,7 @@
 													<DataPath>ИспользоватьШтрихкодированиеПечатныхФормОбъектов</DataPath>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИспользоватьШтрихкодированиеПечатныхФормОбъектовКонтекстноеМеню" id="8577"/>
 													<ExtendedTooltip name="ИспользоватьШтрихкодированиеПечатныхФормОбъектовРасширеннаяПодсказка" id="8578">
 														<Title formatted="false">
@@ -926,6 +932,7 @@
 																<CheckBoxField name="ПредставлениеНомераДокументаБезПрефиксаИнформационнойБазы" id="8609">
 																	<DataPath>ПредставлениеНомераДокументаБезПрефиксаИнформационнойБазы</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПредставлениеНомераДокументаБезПрефиксаИнформационнойБазыКонтекстноеМеню" id="8610"/>
 																	<ExtendedTooltip name="ПредставлениеНомераДокументаБезПрефиксаИнформационнойБазыРасширеннаяПодсказка" id="8611"/>
 																	<Events>
@@ -935,6 +942,7 @@
 																<CheckBoxField name="ПредставлениеНомераДокументаБезПрефиксаОрганизации" id="8612">
 																	<DataPath>ПредставлениеНомераДокументаБезПрефиксаОрганизации</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПредставлениеНомераДокументаБезПрефиксаОрганизацииКонтекстноеМеню" id="8613"/>
 																	<ExtendedTooltip name="ПредставлениеНомераДокументаБезПрефиксаОрганизацииРасширеннаяПодсказка" id="8614"/>
 																	<Events>
@@ -944,6 +952,7 @@
 																<CheckBoxField name="ПредставлениеНомераДокументаБезПрефиксаПользователя" id="8615">
 																	<DataPath>ПредставлениеНомераДокументаБезПрефиксаПользователя</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПредставлениеНомераДокументаБезПрефиксаПользователяКонтекстноеМеню" id="8616"/>
 																	<ExtendedTooltip name="ПредставлениеНомераДокументаБезПрефиксаПользователяРасширеннаяПодсказка" id="8617"/>
 																	<Events>
@@ -953,6 +962,7 @@
 																<CheckBoxField name="ПредставлениеНомераДокументаСЛидирующимиНулями" id="8618">
 																	<DataPath>ПредставлениеНомераДокументаСЛидирующимиНулями</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПредставлениеНомераДокументаСЛидирующимиНулямиКонтекстноеМеню" id="8619"/>
 																	<ExtendedTooltip name="ПредставлениеНомераДокументаСЛидирующимиНулямиРасширеннаяПодсказка" id="8620"/>
 																	<Events>
@@ -1004,7 +1014,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаГлавноеГруппаСмТакжеРасширеннаяПодсказка" id="8254"/>
 									<ChildItems>
@@ -1060,7 +1070,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаCRMГруппаCRMРасширеннаяПодсказка" id="8256"/>
 									<ChildItems>
@@ -1212,6 +1222,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьНесколькоВариантовКПКонтекстноеМеню" id="237"/>
 											<ExtendedTooltip name="ИспользоватьНесколькоВариантовКПРасширеннаяПодсказка" id="238">
 												<Title formatted="false">
@@ -1281,7 +1292,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаCRMГруппаКаналыКоммуникацийРасширеннаяПодсказка" id="8258"/>
 									<ChildItems>
@@ -1302,6 +1313,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="РегистрацияВзаимодействияКонтекстноеМеню" id="282"/>
 											<ExtendedTooltip name="РегистрацияВзаимодействияРасширеннаяПодсказка" id="283">
 												<Title formatted="false">
@@ -1352,7 +1364,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаCRMГруппаПланированиеРасширеннаяПодсказка" id="8260"/>
 									<ChildItems>
@@ -1373,6 +1385,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияПланироватьЗагрузкуРесурсовПредприятияЖурналЗаписиКонтекстноеМеню" id="267"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияПланироватьЗагрузкуРесурсовПредприятияЖурналЗаписиРасширеннаяПодсказка" id="268">
 												<Title formatted="false">
@@ -1402,6 +1415,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьЧатботовКонтекстноеМеню" id="324"/>
 											<ExtendedTooltip name="ИспользоватьЧатботовРасширеннаяПодсказка" id="325">
 												<Title formatted="false">
@@ -1435,7 +1449,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаCRMГруппаСмТакжеИнтеграцииРасширеннаяПодсказка" id="8262"/>
 									<ChildItems>
@@ -1468,7 +1482,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаCRMГруппаСмТакжеАдминистрированиеРасширеннаяПодсказка" id="8264"/>
 									<ChildItems>
@@ -1530,7 +1544,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаПродажиГруппаПродажиРасширеннаяПодсказка" id="8266"/>
 									<ChildItems>
@@ -1551,6 +1565,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьСборкуЗаказовКонтекстноеМеню" id="8140"/>
 											<ExtendedTooltip name="ИспользоватьСборкуЗаказовРасширеннаяПодсказка" id="8141">
 												<Title formatted="false">
@@ -1577,6 +1592,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьВидыЗаказовПокупателейКонтекстноеМеню" id="384"/>
 											<ExtendedTooltip name="ИспользоватьВидыЗаказовПокупателейРасширеннаяПодсказка" id="385">
 												<Title formatted="false">
@@ -1657,6 +1673,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияПередачаТоваровНаКомиссиюКонтекстноеМеню" id="72"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияПередачаТоваровНаКомиссиюРасширеннаяПодсказка" id="73">
 												<Title formatted="false">
@@ -1702,6 +1719,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияПриемТоваровНаКомиссиюКонтекстноеМеню" id="75"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияПриемТоваровНаКомиссиюРасширеннаяПодсказка" id="76">
 														<Title formatted="true">
@@ -1752,6 +1770,7 @@
 															<DataPath>ЗапретКомиссионныхПартийБезВладельца</DataPath>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЗапретКомиссионныхПартийБезВладельцаКонтекстноеМеню" id="9079"/>
 															<ExtendedTooltip name="ЗапретКомиссионныхПартийБезВладельцаРасширеннаяПодсказка" id="9080">
 																<Title formatted="false">
@@ -1793,6 +1812,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияИспользоватьАгентскиеУслугиКонтекстноеМеню" id="8209"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьАгентскиеУслугиРасширеннаяПодсказка" id="8210">
 														<Title formatted="false">
@@ -1841,6 +1861,7 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ФункциональнаяОпцияИспользоватьАгентскиеПлатежиИРазделениеВыручкиКонтекстноеМеню" id="8669"/>
 															<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьАгентскиеПлатежиИРазделениеВыручкиРасширеннаяПодсказка" id="8670">
 																<Title formatted="false">
@@ -1868,6 +1889,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьКорректировкиРеализацийКонтекстноеМеню" id="78"/>
 											<ExtendedTooltip name="ИспользоватьКорректировкиРеализацийРасширеннаяПодсказка" id="79">
 												<Title formatted="false">
@@ -1895,6 +1917,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьПланПродажКонтекстноеМеню" id="81"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьПланПродажРасширеннаяПодсказка" id="82">
 												<Title formatted="false">
@@ -1923,6 +1946,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьПечатьЭтикетокИЦенниковКонтекстноеМеню" id="93"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьПечатьЭтикетокИЦенниковРасширеннаяПодсказка" id="94">
 												<Title formatted="false">
@@ -1962,6 +1986,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИспользоватьРемонтыКонтекстноеМеню" id="96"/>
 													<ExtendedTooltip name="ИспользоватьРемонтыРасширеннаяПодсказка" id="97">
 														<Title formatted="false">
@@ -1994,6 +2019,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьМаршрутныеЛистыКонтекстноеМеню" id="9022"/>
 											<ExtendedTooltip name="ИспользоватьМаршрутныеЛистыРасширеннаяПодсказка" id="9023">
 												<Title formatted="false">
@@ -2019,6 +2045,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьСтаруюОбработкуПечатиЦенниковКонтекстноеМеню" id="9027"/>
 											<ExtendedTooltip name="ИспользоватьСтаруюОбработкуПечатиЦенниковРасширеннаяПодсказка" id="8738">
 												<Title formatted="false">
@@ -2044,7 +2071,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаПродажиГруппаРозничныеПродажиРасширеннаяПодсказка" id="8268"/>
 									<ChildItems>
@@ -2083,6 +2110,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>None</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияУчетРозничныхПродажКонтекстноеМеню" id="399"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияУчетРозничныхПродажРасширеннаяПодсказка" id="400">
 														<Title formatted="false">
@@ -2185,6 +2213,7 @@
 																	<DataPath>ФункциональнаяОпцияИспользоватьНовоеРМК</DataPath>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>None</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ФункциональнаяОпцияИспользоватьНовоеРМККонтекстноеМеню" id="8711"/>
 																	<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьНовоеРМКРасширеннаяПодсказка" id="8712">
 																		<Title formatted="false">
@@ -2216,6 +2245,7 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ФункциональнаяОпцияСуммовойУчетВРозницеКонтекстноеМеню" id="9030"/>
 															<ExtendedTooltip name="ФункциональнаяОпцияСуммовойУчетВРозницеРасширеннаяПодсказка" id="9031">
 																<Title formatted="false">
@@ -2241,6 +2271,7 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ФункциональнаяОпцияИспользоватьЗаказыВРозничнойТорговлеДляНастроекКонтекстноеМеню" id="411"/>
 															<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьЗаказыВРозничнойТорговлеДляНастроекРасширеннаяПодсказка" id="412">
 																<Title formatted="false">
@@ -2273,6 +2304,7 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ФункциональнаяОпцияИспользоватьПодсчетПосетителейКонтекстноеМеню" id="9109"/>
 															<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьПодсчетПосетителейРасширеннаяПодсказка" id="9110"/>
 															<Events>
@@ -2306,6 +2338,7 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ФункциональнаяОпцияИспользоватьПредоплатуВЧекахККМКонтекстноеМеню" id="414"/>
 															<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьПредоплатуВЧекахККМРасширеннаяПодсказка" id="415">
 																<Title formatted="false">
@@ -2331,6 +2364,7 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ИспользоватьРассрочкуПлатежаВЧекахККМКонтекстноеМеню" id="8734"/>
 															<ExtendedTooltip name="ИспользоватьРассрочкуПлатежаВЧекахККМРасширеннаяПодсказка" id="8735">
 																<Title formatted="false">
@@ -2360,6 +2394,7 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="АрхивироватьЧекиККМПриЗакрытииКассовойСменыКонтекстноеМеню" id="402"/>
 															<ExtendedTooltip name="АрхивироватьЧекиККМПриЗакрытииКассовойСменыРасширеннаяПодсказка" id="403">
 																<Title formatted="false">
@@ -2387,6 +2422,7 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="УдалятьНепробитыеЧекиПриЗакрытииКассовойСменыКонтекстноеМеню" id="405"/>
 															<ExtendedTooltip name="УдалятьНепробитыеЧекиПриЗакрытииКассовойСменыРасширеннаяПодсказка" id="406">
 																<Title formatted="false">
@@ -2420,6 +2456,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>None</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="КонтролироватьОстаткиПриПробитииЧековККМКонтекстноеМеню" id="408"/>
 																	<ExtendedTooltip name="КонтролироватьОстаткиПриПробитииЧековККМРасширеннаяПодсказка" id="409">
 																		<Title formatted="false">
@@ -2531,6 +2568,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="АвтоматическаяОтправкаЭлектронныхЧековПоРасписаниюКонтекстноеМеню" id="423"/>
 																	<ExtendedTooltip name="АвтоматическаяОтправкаЭлектронныхЧековПоРасписаниюРасширеннаяПодсказка" id="424"/>
 																	<Events>
@@ -2589,7 +2627,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаПродажиГруппаЦеныИСкидкиРасширеннаяПодсказка" id="8270"/>
 									<ChildItems>
@@ -2610,6 +2648,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьРучныеСкидкиНаценкиПродажиКонтекстноеМеню" id="63"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьРучныеСкидкиНаценкиПродажиРасширеннаяПодсказка" id="64">
 												<Title formatted="false">
@@ -2639,6 +2678,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьАвтоматическиеСкидкиНаценкиКонтекстноеМеню" id="351"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьАвтоматическиеСкидкиНаценкиРасширеннаяПодсказка" id="352">
 												<Title formatted="false">
@@ -2668,6 +2708,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьДисконтныеКартыКонтекстноеМеню" id="66"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьДисконтныеКартыРасширеннаяПодсказка" id="67">
 												<Title formatted="false">
@@ -2699,6 +2740,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьБонусныеПрограммыКонтекстноеМеню" id="69"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьБонусныеПрограммыРасширеннаяПодсказка" id="70">
 												<Title formatted="false">
@@ -2728,6 +2770,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьПромокодыКонтекстноеМеню" id="9054"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьПромокодыРасширеннаяПодсказка" id="9055">
 												<Title formatted="false">
@@ -2768,6 +2811,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияИспользоватьПодарочныеСертификатыКонтекстноеМеню" id="366"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьПодарочныеСертификатыРасширеннаяПодсказка" id="367">
 														<Title formatted="false">
@@ -2864,6 +2908,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ФункциональнаяОпцияИспользоватьЧастичноеПогашениеСертификатовКонтекстноеМеню" id="372"/>
 																	<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьЧастичноеПогашениеСертификатовРасширеннаяПодсказка" id="373">
 																		<Title formatted="false">
@@ -2915,6 +2960,7 @@
 															<DataPath>ФункциональнаяОпцияИспользоватьМинимальныеЦены</DataPath>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ФункциональнаяОпцияИспользоватьМинимальныеЦеныКонтекстноеМеню" id="8692"/>
 															<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьМинимальныеЦеныРасширеннаяПодсказка" id="8693">
 																<Title formatted="false">
@@ -2974,6 +3020,7 @@
 													<DataPath>ИспользоватьСерверЛояльностиПоставщикДанных</DataPath>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИспользоватьСерверЛояльностиПоставщикДанныхКонтекстноеМеню" id="8723"/>
 													<ExtendedTooltip name="ИспользоватьСерверЛояльностиПоставщикДанныхРасширеннаяПодсказка" id="8724">
 														<Title formatted="false">
@@ -3063,7 +3110,7 @@
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
 											<Collapsed>true</Collapsed>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="СтраницаПродажиГруппаБиллингРасширеннаяПодсказка" id="8272"/>
 											<ChildItems>
@@ -3084,6 +3131,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИспользоватьБиллингКонтекстноеМеню" id="444"/>
 													<ExtendedTooltip name="ИспользоватьБиллингРасширеннаяПодсказка" id="445">
 														<Title formatted="false">
@@ -3142,6 +3190,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="БиллингВестиУчетРасходовПоДоговорамОбслуживанияКонтекстноеМеню" id="447"/>
 																	<ExtendedTooltip name="БиллингВестиУчетРасходовПоДоговорамОбслуживанияРасширеннаяПодсказка" id="448">
 																		<Title formatted="false">
@@ -3199,7 +3248,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаПродажиГруппаРасчетыСПокупателямиРасширеннаяПодсказка" id="8286"/>
 									<ChildItems>
@@ -3249,6 +3298,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьСверкиВзаиморасчетовКонтекстноеМеню" id="84"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьСверкиВзаиморасчетовРасширеннаяПодсказка" id="85">
 												<Title formatted="false">
@@ -3279,6 +3329,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьКорректировкиДолгаКонтекстноеМеню" id="87"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьКорректировкиДолгаРасширеннаяПодсказка" id="88">
 												<Title formatted="false">
@@ -3311,7 +3362,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаПродажиГруппаСмТакжеАдминистрированиеРасширеннаяПодсказка" id="8288"/>
 									<ChildItems>
@@ -3367,7 +3418,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаЗакупкиГруппаЗакупкиРасширеннаяПодсказка" id="8290"/>
 									<ChildItems>
@@ -3388,6 +3439,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияУчетНоменклатурыПоставщиковКонтекстноеМеню" id="120"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияУчетНоменклатурыПоставщиковРасширеннаяПодсказка" id="121">
 												<Title formatted="false">
@@ -3414,6 +3466,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьКорректировкиПоступленийКонтекстноеМеню" id="135"/>
 											<ExtendedTooltip name="ИспользоватьКорректировкиПоступленийРасширеннаяПодсказка" id="136">
 												<Title formatted="false">
@@ -3454,7 +3507,7 @@
 											</Title>
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="СтраницаЗакупкиГруппаПереработкаРасширеннаяПодсказка" id="8292"/>
 											<ChildItems>
@@ -3475,6 +3528,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияПриемЗапасовНаОтветХранениеКонтекстноеМеню" id="126"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияПриемЗапасовНаОтветХранениеРасширеннаяПодсказка" id="127">
 														<Title formatted="true">
@@ -3512,6 +3566,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияПередачаСырьяВПереработкуКонтекстноеМеню" id="129"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияПередачаСырьяВПереработкуРасширеннаяПодсказка" id="130">
 														<Title formatted="false">
@@ -3546,6 +3601,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияПередачаЗапасовНаОтветХранениеКонтекстноеМеню" id="132"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияПередачаЗапасовНаОтветХранениеРасширеннаяПодсказка" id="133">
 														<Title formatted="false">
@@ -3580,7 +3636,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаЗакупкиГруппаЦеныСкидкиРасширеннаяПодсказка" id="8294"/>
 									<ChildItems>
@@ -3601,6 +3657,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьРучныеСкидкиНаценкиЗакупкиКонтекстноеМеню" id="114"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьРучныеСкидкиНаценкиЗакупкиРасширеннаяПодсказка" id="115">
 												<Title formatted="false">
@@ -3628,6 +3685,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияУчетЦенКонтрагентовКонтекстноеМеню" id="117"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияУчетЦенКонтрагентовРасширеннаяПодсказка" id="118">
 												<Title formatted="false">
@@ -3657,7 +3715,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаЗакупкиГруппаПланированиеРасширеннаяПодсказка" id="8296"/>
 									<ChildItems>
@@ -3678,6 +3736,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьСервисРасчетПотребностейКонтекстноеМеню" id="144"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьСервисРасчетПотребностейРасширеннаяПодсказка" id="145">
 												<Title formatted="false">
@@ -3738,6 +3797,7 @@
 															<DataPath>УчетПотребностиПоСкладам</DataPath>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="УчетПотребностиПоСкладамКонтекстноеМеню" id="8685"/>
 															<ExtendedTooltip name="УчетПотребностиПоСкладамРасширеннаяПодсказка" id="8686">
 																<Title formatted="false">
@@ -3799,7 +3859,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаЗакупкиГруппаИмпортРасширеннаяПодсказка" id="8298"/>
 									<ChildItems>
@@ -3833,6 +3893,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияУчетГТДКонтекстноеМеню" id="492"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияУчетГТДРасширеннаяПодсказка" id="493">
 														<Title formatted="false">
@@ -3891,6 +3952,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="КонтролироватьОстаткиПоНомерамГТДКонтекстноеМеню" id="495"/>
 																	<ExtendedTooltip name="КонтролироватьОстаткиПоНомерамГТДРасширеннаяПодсказка" id="496">
 																		<Title formatted="false">
@@ -3914,6 +3976,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТребоватьЗаполнениеГТДИмпортногоТовараКонтекстноеМеню" id="498"/>
 																	<ExtendedTooltip name="ТребоватьЗаполнениеГТДИмпортногоТовараРасширеннаяПодсказка" id="499">
 																		<Title formatted="false">
@@ -3933,6 +3996,7 @@
 																<CheckBoxField name="АвтоПодборНомеровГТД" id="7879">
 																	<DataPath>АвтоПодборНомеровГТД</DataPath>
 																	<TitleLocation>Right</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="АвтоПодборНомеровГТДКонтекстноеМеню" id="7880"/>
 																	<ExtendedTooltip name="АвтоПодборНомеровГТДРасширеннаяПодсказка" id="7881"/>
 																	<Events>
@@ -3949,6 +4013,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ВестиУчетПрослеживаемыхТоваровКонтекстноеМеню" id="8675"/>
 																	<ExtendedTooltip name="ВестиУчетПрослеживаемыхТоваровРасширеннаяПодсказка" id="8676">
 																		<Title formatted="false">
@@ -3990,6 +4055,7 @@
 																				</v8:item>
 																			</ToolTip>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ИмпортПодакцизныхТоваровКонтекстноеМеню" id="9256"/>
 																			<ExtendedTooltip name="ИмпортПодакцизныхТоваровРасширеннаяПодсказка" id="9257">
 																				<Title formatted="false">
@@ -4090,7 +4156,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаСкладГруппаСкладРасширеннаяПодсказка" id="8302"/>
 									<ChildItems>
@@ -4124,6 +4190,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияУчетПоНесколькимСкладамКонтекстноеМеню" id="462"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияУчетПоНесколькимСкладамРасширеннаяПодсказка" id="463">
 														<Title formatted="false">
@@ -4183,6 +4250,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ФункциональнаяОпцияРазрешитьСкладыВТабличныхЧастяхКонтекстноеМеню" id="465"/>
 																	<ExtendedTooltip name="ФункциональнаяОпцияРазрешитьСкладыВТабличныхЧастяхРасширеннаяПодсказка" id="466">
 																		<Title formatted="false">
@@ -4231,6 +4299,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияУчетПоЯчейкамКонтекстноеМеню" id="141"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияУчетПоЯчейкамРасширеннаяПодсказка" id="142">
 														<Title formatted="false">
@@ -4263,6 +4332,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьОрдерныйСкладКонтекстноеМеню" id="138"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьОрдерныйСкладРасширеннаяПодсказка" id="139">
 												<Title formatted="false">
@@ -4297,6 +4367,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияРезервированиеЗапасовКонтекстноеМеню" id="123"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияРезервированиеЗапасовРасширеннаяПодсказка" id="124">
 												<Title formatted="false">
@@ -4327,6 +4398,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьСборкуЗаказовНаПеремещениеКонтекстноеМеню" id="9043"/>
 											<ExtendedTooltip name="ИспользоватьСборкуЗаказовНаПеремещениеРасширеннаяПодсказка" id="9044">
 												<Title formatted="false">
@@ -4353,6 +4425,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьПечатьЭтикетокИЦенниковСкладКонтекстноеМеню" id="8672"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьПечатьЭтикетокИЦенниковСкладРасширеннаяПодсказка" id="8673">
 												<Title formatted="false">
@@ -4380,6 +4453,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьСтаруюОбработкуПечатиЦенниковСкладКонтекстноеМеню" id="8740"/>
 											<ExtendedTooltip name="ИспользоватьСтаруюОбработкуПечатиЦенниковСкладРасширеннаяПодсказка" id="9028">
 												<Title formatted="false">
@@ -4458,7 +4532,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаРаботыГруппаРаботыРасширеннаяПодсказка" id="8314"/>
 									<ChildItems>
@@ -4479,6 +4553,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьВидыЗаказНарядовКонтекстноеМеню" id="513"/>
 											<ExtendedTooltip name="ИспользоватьВидыЗаказНарядовРасширеннаяПодсказка" id="514">
 												<Title formatted="false">
@@ -4520,6 +4595,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьРемонты2КонтекстноеМеню" id="519"/>
 											<ExtendedTooltip name="ИспользоватьРемонты2РасширеннаяПодсказка" id="520">
 												<Title formatted="false">
@@ -4552,7 +4628,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаРаботыГруппаПланированиеРасширеннаяПодсказка" id="8316"/>
 									<ChildItems>
@@ -4573,6 +4649,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияПланироватьЗагрузкуРесурсовПредприятияРаботыКонтекстноеМеню" id="522"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияПланироватьЗагрузкуРесурсовПредприятияРаботыРасширеннаяПодсказка" id="523">
 												<Title formatted="false">
@@ -4656,7 +4733,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаПроизводствоГруппаПроизводствоРасширеннаяПодсказка" id="8324"/>
 									<ChildItems>
@@ -4763,6 +4840,7 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ФункциональнаяОпцияИспользоватьЭтапыПроизводстваКонтекстноеМеню" id="540"/>
 															<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьЭтапыПроизводстваРасширеннаяПодсказка" id="541">
 																<Title formatted="false">
@@ -4826,6 +4904,7 @@
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ФункциональнаяОпцияВыполнениеЭтаповРазнымиПодразделениямиКонтекстноеМеню" id="543"/>
 																			<ExtendedTooltip name="ФункциональнаяОпцияВыполнениеЭтаповРазнымиПодразделениямиРасширеннаяПодсказка" id="544">
 																				<Title formatted="false">
@@ -4864,6 +4943,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияИспользоватьПараметрическиеСпецификацииКонтекстноеМеню" id="546"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьПараметрическиеСпецификацииРасширеннаяПодсказка" id="547">
 														<Title formatted="false">
@@ -4909,6 +4989,7 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ФункциональнаяОпцияИспользоватьТехоперацииКонтекстноеМеню" id="549"/>
 															<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьТехоперацииРасширеннаяПодсказка" id="550">
 																<Title formatted="false">
@@ -4970,6 +5051,7 @@
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="АвтоматическиПланироватьОперацийЗаказомНаПроизводствоКонтекстноеМеню" id="552"/>
 																			<ExtendedTooltip name="АвтоматическиПланироватьОперацийЗаказомНаПроизводствоРасширеннаяПодсказка" id="553">
 																				<Title formatted="false">
@@ -5099,6 +5181,7 @@
 																</v8:item>
 															</ToolTip>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ПроизводствоПодакцизныхТоваровКонтекстноеМеню" id="9243"/>
 															<ExtendedTooltip name="ПроизводствоПодакцизныхТоваровРасширеннаяПодсказка" id="9244">
 																<Title formatted="false">
@@ -5175,7 +5258,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаПроизводствоГруппаПереработкаРасширеннаяПодсказка" id="8326"/>
 									<ChildItems>
@@ -5196,6 +5279,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияПереработкаДавальческогоСырьяКонтекстноеМеню" id="567"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияПереработкаДавальческогоСырьяРасширеннаяПодсказка" id="568">
 												<Title formatted="true">
@@ -5235,7 +5319,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаПроизводствоГруппаПланированиеРасширеннаяПодсказка" id="8328"/>
 									<ChildItems>
@@ -5256,6 +5340,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияПланироватьЗагрузкуРесурсовПредприятияКонтекстноеМеню" id="570"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияПланироватьЗагрузкуРесурсовПредприятияРасширеннаяПодсказка" id="571">
 												<Title formatted="false">
@@ -5316,7 +5401,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаДеньгиГруппаДеньгиРасширеннаяПодсказка" id="8334"/>
 									<ChildItems>
@@ -5362,6 +5447,7 @@
 															</Title>
 															<TitleLocation>Right</TitleLocation>
 															<ToolTipRepresentation>Button</ToolTipRepresentation>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ФункциональнаяУчетВалютныхОперацийКонтекстноеМеню" id="153"/>
 															<ExtendedTooltip name="ФункциональнаяУчетВалютныхОперацийРасширеннаяПодсказка" id="154">
 																<Title formatted="false">
@@ -5476,6 +5562,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьОплатуКартамиВОптовойТорговлеКонтекстноеМеню" id="165"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьОплатуКартамиВОптовойТорговлеРасширеннаяПодсказка" id="166">
 												<Title formatted="false">
@@ -5506,6 +5593,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьОписьСдаваемыхДенегКонтекстноеМеню" id="8702"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьОписьСдаваемыхДенегРасширеннаяПодсказка" id="8703">
 												<Title formatted="false">
@@ -5702,7 +5790,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаДеньгиГруппаБанкРасширеннаяПодсказка" id="8336"/>
 									<ChildItems>
@@ -5723,6 +5811,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияВестиУчетРасчетовСБанкомЭквайреромКонтекстноеМеню" id="597"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияВестиУчетРасчетовСБанкомЭквайреромРасширеннаяПодсказка" id="598">
 												<Title formatted="false">
@@ -5747,6 +5836,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьСтаруюВерсиюКлиентБанкаУНФКонтекстноеМеню" id="9051"/>
 											<ExtendedTooltip name="ИспользоватьСтаруюВерсиюКлиентБанкаУНФРасширеннаяПодсказка" id="9052">
 												<Title formatted="false">
@@ -5764,6 +5854,7 @@
 											<DataPath>ИспользоватьВыплатыСамозанятым</DataPath>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ИспользоватьВыплатыСамозанятымКонтекстноеМеню" id="9235"/>
 											<ExtendedTooltip name="ИспользоватьВыплатыСамозанятымРасширеннаяПодсказка" id="9236">
 												<Title formatted="false">
@@ -5789,7 +5880,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаДеньгиГруппаКредитыЗаймыРасширеннаяПодсказка" id="8338"/>
 									<ChildItems>
@@ -5822,6 +5913,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияКредитыИЗаймыКонтекстноеМеню" id="168"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияКредитыИЗаймыРасширеннаяПодсказка" id="169">
 														<Title formatted="false">
@@ -5851,6 +5943,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьОплатуКредитомКонтекстноеМеню" id="171"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьОплатуКредитомРасширеннаяПодсказка" id="172">
 												<Title formatted="false">
@@ -5882,7 +5975,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаДеньгиГруппаПланированиеРасширеннаяПодсказка" id="8340"/>
 									<ChildItems>
@@ -5916,6 +6009,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияПлатежныйКалендарьКонтекстноеМеню" id="582"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияПлатежныйКалендарьРасширеннаяПодсказка" id="583">
 														<Title formatted="false">
@@ -5987,6 +6081,7 @@
 																			</Title>
 																			<TitleLocation>Right</TitleLocation>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ФункциональнаяОпцияИспользоватьРезервированиеДенежныхСредствКонтекстноеМеню" id="585"/>
 																			<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьРезервированиеДенежныхСредствРасширеннаяПодсказка" id="586">
 																				<Title formatted="false">
@@ -6028,6 +6123,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияИспользоватьРегулярныеПлатежиКонтекстноеМеню" id="9133"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьРегулярныеПлатежиРасширеннаяПодсказка" id="9134">
 														<Title formatted="false">
@@ -6062,7 +6158,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаДеньгиГруппаСмТакжеИнтеграцииРасширеннаяПодсказка" id="8342"/>
 									<ChildItems>
@@ -6152,7 +6248,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаЗарплатаГруппаКадровыйУчетРасширеннаяПодсказка" id="8346"/>
 									<ChildItems>
@@ -6173,6 +6269,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияВестиШтатноеРасписаниеКонтекстноеМеню" id="657"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияВестиШтатноеРасписаниеРасширеннаяПодсказка" id="658">
 												<Title formatted="false">
@@ -6200,6 +6297,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияИспользоватьСовместительствоКонтекстноеМеню" id="660"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьСовместительствоРасширеннаяПодсказка" id="661">
 												<Title formatted="false">
@@ -6242,7 +6340,7 @@
 											</Title>
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="СтраницаЗарплатаГруппаНалогиРасширеннаяПодсказка" id="8348"/>
 											<ChildItems>
@@ -6263,6 +6361,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияВестиУчетНалогаНаДоходыИВзносовКонтекстноеМеню" id="663"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияВестиУчетНалогаНаДоходыИВзносовРасширеннаяПодсказка" id="664">
 														<Title formatted="false">
@@ -6286,6 +6385,7 @@
 													<DataPath>ФункциональнаяОпцияВыполнятьРасчетНДФЛПоПрогрессивнойШкале</DataPath>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияВыполнятьРасчетНДФЛПоПрогрессивнойШкалеКонтекстноеМеню" id="8206"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияВыполнятьРасчетНДФЛПоПрогрессивнойШкалеРасширеннаяПодсказка" id="8207">
 														<Title formatted="false">
@@ -6318,7 +6418,7 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаЗарплатаГруппаСмТакжеАдминистрированиеРасширеннаяПодсказка" id="8350"/>
 									<ChildItems>
@@ -6468,7 +6568,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаКомпанияГруппаКомпанияРасширеннаяПодсказка" id="8360"/>
 									<ChildItems>
@@ -6502,6 +6602,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИспользоватьНесколькоОрганизацийКонтекстноеМеню" id="12"/>
 													<ExtendedTooltip name="ИспользоватьНесколькоОрганизацийРасширеннаяПодсказка" id="13">
 														<Title formatted="false">
@@ -6560,6 +6661,7 @@
 																	</Title>
 																	<TitleLocation>Right</TitleLocation>
 																	<ToolTipRepresentation>Button</ToolTipRepresentation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="УчетПоКомпанииКонтекстноеМеню" id="15"/>
 																	<ExtendedTooltip name="УчетПоКомпанииРасширеннаяПодсказка" id="16">
 																		<Title formatted="false">
@@ -6619,6 +6721,7 @@
 																			<DataPath>ПередачаТоваровМеждуОрганизациями</DataPath>
 																			<TitleLocation>Right</TitleLocation>
 																			<ToolTipRepresentation>Button</ToolTipRepresentation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПередачаТоваровМеждуОрганизациямиКонтекстноеМеню" id="8187"/>
 																			<ExtendedTooltip name="ПередачаТоваровМеждуОрганизациямиРасширеннаяПодсказка" id="8188">
 																				<Title formatted="false">
@@ -6701,6 +6804,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияКассовыйМетодУчетаДоходовИРасходовКонтекстноеМеню" id="39"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияКассовыйМетодУчетаДоходовИРасходовРасширеннаяПодсказка" id="40">
 														<Title formatted="false">
@@ -6738,6 +6842,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияСебестоимостьБезНДСКонтекстноеМеню" id="9063"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияСебестоимостьБезНДСРасширеннаяПодсказка" id="9064">
 														<Title formatted="true">
@@ -6772,7 +6877,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>NormalSeparation</Representation>
 									<ExtendedTooltip name="СтраницаКомпанияГруппаПодразделенияРасширеннаяПодсказка" id="8358"/>
 									<ChildItems>
@@ -6793,6 +6898,7 @@
 											</Title>
 											<TitleLocation>Right</TitleLocation>
 											<ToolTipRepresentation>Button</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФункциональнаяОпцияУчетПоНесколькимПодразделениямКонтекстноеМеню" id="30"/>
 											<ExtendedTooltip name="ФункциональнаяОпцияУчетПоНесколькимПодразделениямРасширеннаяПодсказка" id="31">
 												<Title formatted="false">
@@ -6832,6 +6938,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияУчетВнеоборотныхАктивовКонтекстноеМеню" id="45"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияУчетВнеоборотныхАктивовРасширеннаяПодсказка" id="46">
 														<Title formatted="false">
@@ -6876,7 +6983,7 @@
 											</Title>
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="СтраницаКомпанияГруппаПроектыРасширеннаяПодсказка" id="8362"/>
 											<ChildItems>
@@ -6897,6 +7004,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияУчетПоНесколькимНаправлениямДеятельностиКонтекстноеМеню" id="33"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияУчетПоНесколькимНаправлениямДеятельностиРасширеннаяПодсказка" id="34">
 														<Title formatted="false">
@@ -6923,6 +7031,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияУчетПоПроектамКонтекстноеМеню" id="90"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияУчетПоПроектамРасширеннаяПодсказка" id="91">
 														<Title formatted="false">
@@ -6971,7 +7080,7 @@
 											</Title>
 											<Group>Vertical</Group>
 											<Behavior>Collapsible</Behavior>
-											<ControlRepresentation>Button</ControlRepresentation>
+											<ControlRepresentation>Picture</ControlRepresentation>
 											<Representation>NormalSeparation</Representation>
 											<ExtendedTooltip name="СтраницаКомпанияГруппаПланированиеРасширеннаяПодсказка" id="8364"/>
 											<ChildItems>
@@ -6992,6 +7101,7 @@
 													</Title>
 													<TitleLocation>Right</TitleLocation>
 													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ФункциональнаяОпцияИспользоватьБюджетированиеКонтекстноеМеню" id="42"/>
 													<ExtendedTooltip name="ФункциональнаяОпцияИспользоватьБюджетированиеРасширеннаяПодсказка" id="43">
 														<Title formatted="false">

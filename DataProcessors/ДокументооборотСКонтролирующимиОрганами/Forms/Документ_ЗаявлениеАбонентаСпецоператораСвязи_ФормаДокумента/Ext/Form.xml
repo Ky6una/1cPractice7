@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -789,6 +789,7 @@
 																			<v8:content>Признак обособленного подразделения</v8:content>
 																		</v8:item>
 																	</ToolTip>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ПризнакОбособленногоПодразделенияКонтекстноеМеню" id="38"/>
 																	<ExtendedTooltip name="ПризнакОбособленногоПодразделенияExtendedTooltip" id="377"/>
 																</CheckBoxField>
@@ -1632,28 +1633,24 @@
 												<LabelField name="ПолучателиНомерСтроки" id="258">
 													<DataPath>Объект.Получатели.LineNumber</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПолучателиНомерСтрокиКонтекстноеМеню" id="259"/>
 													<ExtendedTooltip name="ПолучателиНомерСтрокиExtendedTooltip" id="428"/>
 												</LabelField>
 												<InputField name="ПолучателиТипПолучателя" id="260">
 													<DataPath>Объект.Получатели.ТипПолучателя</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПолучателиТипПолучателяКонтекстноеМеню" id="261"/>
 													<ExtendedTooltip name="ПолучателиТипПолучателяExtendedTooltip" id="429"/>
 												</InputField>
 												<InputField name="ПолучателиКодПолучателя" id="262">
 													<DataPath>Объект.Получатели.КодПолучателя</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПолучателиКодПолучателяКонтекстноеМеню" id="263"/>
 													<ExtendedTooltip name="ПолучателиКодПолучателяExtendedTooltip" id="430"/>
 												</InputField>
 												<InputField name="ПолучателиКПП" id="264">
 													<DataPath>Объект.Получатели.КПП</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПолучателиКППКонтекстноеМеню" id="265"/>
 													<ExtendedTooltip name="ПолучателиКППExtendedTooltip" id="431"/>
 												</InputField>
@@ -1970,6 +1967,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПодатьЗаявкуНаСертификатДляФСРАРКонтекстноеМеню" id="270"/>
 											<ExtendedTooltip name="ПодатьЗаявкуНаСертификатДляФСРАРExtendedTooltip" id="454"/>
 											<Events>
@@ -2025,6 +2023,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПодатьЗаявкуНаПодключениеРПНКонтекстноеМеню" id="482"/>
 											<ExtendedTooltip name="ПодатьЗаявкуНаПодключениеРПНРасширеннаяПодсказка" id="483"/>
 											<Events>
@@ -2050,6 +2049,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПодатьЗаявкуНаПодключениеФТСКонтекстноеМеню" id="581"/>
 											<ExtendedTooltip name="ПодатьЗаявкуНаПодключениеФТСРасширеннаяПодсказка" id="582"/>
 											<Events>
@@ -2265,7 +2265,6 @@
 														<InputField name="ТаблицаДанныхЗаявленияНаПодключениеНазваниеРеквизита" id="322">
 															<DataPath>ТаблицаДанныхЗаявленияНаПодключение.НазваниеРеквизита</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>45</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="ТаблицаДанныхЗаявленияНаПодключениеНазваниеРеквизитаКонтекстноеМеню" id="323"/>
@@ -2274,7 +2273,6 @@
 														<InputField name="ТаблицаДанныхЗаявленияНаПодключениеЗначениеРеквизита" id="324">
 															<DataPath>ТаблицаДанныхЗаявленияНаПодключение.ЗначениеРеквизита</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ТаблицаДанныхЗаявленияНаПодключениеЗначениеРеквизитаКонтекстноеМеню" id="325"/>
 															<ExtendedTooltip name="ТаблицаДанныхЗаявленияНаПодключениеЗначениеРеквизитаExtendedTooltip" id="472"/>
 														</InputField>

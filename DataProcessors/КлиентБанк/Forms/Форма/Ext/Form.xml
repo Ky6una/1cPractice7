@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
@@ -75,7 +75,6 @@
 												<InputField name="БанковскийСчетВыгрузка" id="11">
 													<DataPath>Объект.БанковскийСчет</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="БанковскийСчетВыгрузкаКонтекстноеМеню" id="12"/>
 													<ExtendedTooltip name="БанковскийСчетВыгрузкаExtendedTooltip" id="598"/>
 													<Events>
@@ -87,7 +86,6 @@
 										<InputField name="ОрганизацияВыгрузка" id="5">
 											<DataPath>Объект.Организация</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ОрганизацияВыгрузкаКонтекстноеМеню" id="6"/>
 											<ExtendedTooltip name="ОрганизацияВыгрузкаExtendedTooltip" id="597"/>
 											<Events>
@@ -168,7 +166,6 @@
 										<InputField name="НачПериода" id="1">
 											<DataPath>Объект.НачалоПериода</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="НачПериодаКонтекстноеМеню" id="2"/>
 											<ExtendedTooltip name="НачПериодаExtendedTooltip" id="600"/>
 											<Events>
@@ -191,7 +188,6 @@
 											<DataPath>Объект.КонецПериода</DataPath>
 											<TitleLocation>None</TitleLocation>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="КонПериодаКонтекстноеМеню" id="4"/>
 											<ExtendedTooltip name="КонПериодаExtendedTooltip" id="601"/>
 											<Events>
@@ -381,7 +377,7 @@
 											<Representation>List</Representation>
 											<HeightInTableRows>3</HeightInTableRows>
 											<Footer>true</Footer>
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<InitialListView>Beginning</InitialListView>
 											<FileDragMode>AsFile</FileDragMode>
 											<DataPath>Объект.ПлатежныеДокументы</DataPath>
@@ -547,7 +543,7 @@
 													<DataPath>Объект.ПлатежныеДокументы.Выгружать</DataPath>
 													<EditMode>EnterOnInput</EditMode>
 													<FixingInTable>Left</FixingInTable>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ПлатежныеДокументыВыгружатьКонтекстноеМеню" id="150"/>
 													<ExtendedTooltip name="ПлатежныеДокументыВыгружатьExtendedTooltip" id="621"/>
 													<Events>
@@ -568,7 +564,6 @@
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
 													<FixingInTable>Left</FixingInTable>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>3</Width>
 													<ContextMenu name="ПлатежныеДокументыНомерСтрокиКонтекстноеМеню" id="30"/>
 													<ExtendedTooltip name="ПлатежныеДокументыНомерСтрокиExtendedTooltip" id="623"/>
@@ -578,7 +573,6 @@
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
 													<FixingInTable>Left</FixingInTable>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>8</Width>
 													<ContextMenu name="ПлатежныеДокументыДатаКонтекстноеМеню" id="32"/>
 													<ExtendedTooltip name="ПлатежныеДокументыДатаExtendedTooltip" id="624"/>
@@ -589,7 +583,6 @@
 													<HorizontalAlign>Right</HorizontalAlign>
 													<EditMode>EnterOnInput</EditMode>
 													<FixingInTable>Left</FixingInTable>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>11</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<ContextMenu name="ПлатежныеДокументыНомерКонтекстноеМеню" id="34"/>
@@ -613,7 +606,6 @@
 													<EditMode>EnterOnInput</EditMode>
 													<FooterDataPath>Объект.ПлатежныеДокументы.TotalСуммаДокумента</FooterDataPath>
 													<FooterHorizontalAlign>Right</FooterHorizontalAlign>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>11</Width>
 													<ContextMenu name="ПлатежныеДокументыСуммаДокументаКонтекстноеМеню" id="36"/>
 													<ExtendedTooltip name="ПлатежныеДокументыСуммаДокументаExtendedTooltip" id="626"/>
@@ -622,7 +614,6 @@
 													<DataPath>Объект.ПлатежныеДокументы.Контрагент</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>35</Width>
 													<ContextMenu name="ПлатежныеДокументыКонтрагентКонтекстноеМеню" id="38"/>
 													<ExtendedTooltip name="ПлатежныеДокументыКонтрагентExtendedTooltip" id="627"/>
@@ -630,7 +621,6 @@
 												<InputField name="ПлатежныеДокументыСостояние" id="934">
 													<DataPath>Объект.ПлатежныеДокументы.Состояние</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПлатежныеДокументыСостояниеКонтекстноеМеню" id="935"/>
 													<ExtendedTooltip name="ПлатежныеДокументыСостояниеРасширеннаяПодсказка" id="936"/>
 												</InputField>
@@ -638,7 +628,6 @@
 													<DataPath>Объект.ПлатежныеДокументы.КонтрагентНомерСчета</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>22</Width>
 													<ContextMenu name="ПлатежныеДокументыКонтрагентНомерСчетаКонтекстноеМеню" id="40"/>
 													<ExtendedTooltip name="ПлатежныеДокументыКонтрагентНомерСчетаExtendedTooltip" id="628"/>
@@ -647,7 +636,6 @@
 													<DataPath>Объект.ПлатежныеДокументы.НазначениеПлатежа</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>40</Width>
 													<Height>1</Height>
 													<VerticalStretch>false</VerticalStretch>
@@ -661,7 +649,6 @@
 													</UserVisible>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<ContextMenu name="ПлатежныеДокументыВидДокументаКонтекстноеМеню" id="44"/>
 													<ExtendedTooltip name="ПлатежныеДокументыВидДокументаExtendedTooltip" id="632"/>
@@ -678,7 +665,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПлатежныеДокументыВидОперацииКонтекстноеМеню" id="976"/>
 													<ExtendedTooltip name="ПлатежныеДокументыВидОперацииРасширеннаяПодсказка" id="977"/>
 												</InputField>
@@ -688,7 +674,6 @@
 														<xr:Common>false</xr:Common>
 													</UserVisible>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПлатежныеДокументыДокументКонтекстноеМеню" id="973"/>
 													<ExtendedTooltip name="ПлатежныеДокументыДокументРасширеннаяПодсказка" id="974"/>
 												</InputField>
@@ -698,7 +683,6 @@
 														<xr:Common>false</xr:Common>
 													</UserVisible>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ПлатежныеДокументыОписаниеОшибокКонтекстноеМеню" id="868"/>
 													<ExtendedTooltip name="ПлатежныеДокументыОписаниеОшибокРасширеннаяПодсказка" id="869"/>
 												</InputField>
@@ -870,7 +854,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ChoiceButton>true</ChoiceButton>
 													<ContextMenu name="ФайлВыгрузкиКонтекстноеМеню" id="8"/>
 													<ExtendedTooltip name="ФайлВыгрузкиExtendedTooltip" id="643"/>
@@ -1088,7 +1071,6 @@
 										<InputField name="БанковскийСчетЗагрузкаФайл" id="587">
 											<DataPath>Объект.БанковскийСчет</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ClearButton>true</ClearButton>
 											<OpenButton>false</OpenButton>
 											<InputHint>
@@ -1107,7 +1089,6 @@
 										<InputField name="ОрганизацияЗагрузкаФайл" id="574">
 											<DataPath>Объект.Организация</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<OpenButton>false</OpenButton>
 											<ContextMenu name="ОрганизацияЗагрузкаФайлКонтекстноеМеню" id="575"/>
 											<ExtendedTooltip name="ОрганизацияЗагрузкаФайлExtendedTooltip" id="665"/>
@@ -1136,7 +1117,6 @@
 										<InputField name="БанкПрямойОбмен" id="1042">
 											<DataPath>Банк</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<OpenButton>false</OpenButton>
 											<CreateButton>false</CreateButton>
 											<QuickChoice>true</QuickChoice>
@@ -1156,7 +1136,6 @@
 										<InputField name="ОрганизацияПрямойОбмен" id="1045">
 											<DataPath>Объект.Организация</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<OpenButton>false</OpenButton>
 											<ContextMenu name="ОрганизацияПрямойОбменКонтекстноеМеню" id="1046"/>
 											<ExtendedTooltip name="ОрганизацияПрямойОбменРасширеннаяПодсказка" id="1047"/>
@@ -1305,7 +1284,6 @@
 														<InputField name="НачПериодаЗагрузки" id="556">
 															<DataPath>Объект.НачалоПериода</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="НачПериодаЗагрузкиКонтекстноеМеню" id="557"/>
 															<ExtendedTooltip name="НачПериодаЗагрузкиExtendedTooltip" id="688"/>
 															<Events>
@@ -1328,7 +1306,6 @@
 															<DataPath>Объект.КонецПериода</DataPath>
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="КонПериодаЗагрузкиКонтекстноеМеню" id="559"/>
 															<ExtendedTooltip name="КонПериодаЗагрузкиExtendedTooltip" id="689"/>
 															<Events>
@@ -1443,7 +1420,7 @@
 								<Table name="ДокументыКИмпорту" id="19">
 									<ChangeRowSet>false</ChangeRowSet>
 									<Footer>true</Footer>
-									<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+									<UseAlternationRowColor>true</UseAlternationRowColor>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
 									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>ДокументыКИмпорту</DataPath>
@@ -1695,7 +1672,7 @@
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
 															<FixingInTable>Left</FixingInTable>
-															<AutoEditMode>true</AutoEditMode>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ДокументыКИмпортуЗагружатьКонтекстноеМеню" id="245"/>
 															<ExtendedTooltip name="ДокументыКИмпортуЗагружатьExtendedTooltip" id="717"/>
 															<Events>
@@ -1717,7 +1694,6 @@
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
 															<FixingInTable>Left</FixingInTable>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>2</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="ДокументыКИмпортуНомерСтрокиКонтекстноеМеню" id="249"/>
@@ -1728,7 +1704,6 @@
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
 															<FixingInTable>Left</FixingInTable>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>8</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="ДокументыКИмпортуДатаПроведенияКонтекстноеМеню" id="289"/>
@@ -1739,7 +1714,6 @@
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
 															<FixingInTable>Left</FixingInTable>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>11</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="ДокументыКИмпортуНомерДокКонтекстноеМеню" id="251"/>
@@ -1761,9 +1735,6 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<CellHyperlink>true</CellHyperlink>
 																	<ShowInHeader>false</ShowInHeader>
-																	<AutoEditMode>true</AutoEditMode>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Width>30</Width>
 																	<ContextMenu name="ДокументыКИмпортуДокументКонтекстноеМеню" id="409"/>
 																	<ExtendedTooltip name="ДокументыКИмпортуДокументExtendedTooltip" id="718"/>
@@ -1773,7 +1744,6 @@
 																	<ReadOnly>true</ReadOnly>
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>30</Width>
 																	<ContextMenu name="ДокументыКИмпортуДокументНеЗагруженКонтекстноеМеню" id="830"/>
 																	<ExtendedTooltip name="ДокументыКИмпортуДокументНеЗагруженРасширеннаяПодсказка" id="831"/>
@@ -1785,7 +1755,6 @@
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
 															<FooterHorizontalAlign>Right</FooterHorizontalAlign>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="ДокументыКИмпортуСуммаПоступилоКонтекстноеМеню" id="267"/>
@@ -1796,7 +1765,6 @@
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
 															<FooterHorizontalAlign>Right</FooterHorizontalAlign>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="ДокументыКИмпортуСуммаСписаноКонтекстноеМеню" id="265"/>
@@ -1805,7 +1773,6 @@
 														<InputField name="ДокументыКИмпортуКонтрагент" id="270">
 															<DataPath>ДокументыКИмпорту.Контрагент</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>30</Width>
 															<ChoiceButton>true</ChoiceButton>
 															<ChooseType>false</ChooseType>
@@ -1821,7 +1788,6 @@
 														<InputField name="ДокументыКИмпортуСчетКонтрагента" id="272">
 															<DataPath>ДокументыКИмпорту.СчетКонтрагента</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ChoiceButton>true</ChoiceButton>
 															<ChooseType>false</ChooseType>
 															<ChoiceParameterLinks>
@@ -1847,7 +1813,6 @@
 															<DataPath>ДокументыКИмпорту.НазначениеПлатежа</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>30</Width>
 															<Height>1</Height>
 															<ContextMenu name="ДокументыКИмпортуНазначениеПлатежаКонтекстноеМеню" id="373"/>
@@ -1856,7 +1821,6 @@
 														<InputField name="ДокументыКИмпортуВидОперации" id="424">
 															<DataPath>ДокументыКИмпорту.ВидОперации</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ChooseType>false</ChooseType>
 															<ChoiceParameterLinks>
 																<xr:Link>
@@ -1879,7 +1843,6 @@
 														<InputField name="ДокументыКИмпортуДоговор" id="428">
 															<DataPath>ДокументыКИмпорту.Договор</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ChoiceButton>true</ChoiceButton>
 															<ChooseType>false</ChooseType>
 															<ChoiceParameterLinks>
@@ -1916,7 +1879,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДокументыКИмпортуСпособЗачетаКонтекстноеМеню" id="997"/>
 															<ExtendedTooltip name="ДокументыКИмпортуСпособЗачетаРасширеннаяПодсказка" id="998"/>
 															<Events>
@@ -1927,7 +1889,6 @@
 															<DataPath>ДокументыКИмпорту.БанковскийСчетОрганизации</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="ДокументыКИмпортуБанковскийСчетКонтекстноеМеню" id="901"/>
 															<ExtendedTooltip name="ДокументыКИмпортуБанковскийСчетРасширеннаяПодсказка" id="902"/>
 															<Events>
@@ -1955,7 +1916,6 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ДокументыКИмпортуСтатьяДДСКонтекстноеМеню" id="415"/>
 																	<ExtendedTooltip name="ДокументыКИмпортуСтатьяДДСExtendedTooltip" id="730"/>
 																	<Events>
@@ -1967,7 +1927,6 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ДокументыКИмпортуКорреспонденцияКонтекстноеМеню" id="981"/>
 																	<ExtendedTooltip name="ДокументыКИмпортуКорреспонденцияРасширеннаяПодсказка" id="982"/>
 																	<Events>
@@ -1991,7 +1950,6 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ДокументыКИмпортуПроектКонтекстноеМеню" id="988"/>
 																	<ExtendedTooltip name="ДокументыКИмпортуПроектРасширеннаяПодсказка" id="989"/>
 																	<Events>
@@ -2003,7 +1961,6 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ДокументыКИмпортуПодразделениеКонтекстноеМеню" id="991"/>
 																	<ExtendedTooltip name="ДокументыКИмпортуПодразделениеРасширеннаяПодсказка" id="992"/>
 																	<Events>
@@ -2027,7 +1984,6 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ChoiceParameterLinks>
 																		<xr:Link>
 																			<xr:Name>Отбор.Договор</xr:Name>
@@ -2051,7 +2007,6 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ChoiceParameterLinks>
 																		<xr:Link>
 																			<xr:Name>Отбор.Договор</xr:Name>
@@ -2087,7 +2042,6 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ДокументыКИмпортуПлатежноеПоручениеКонтекстноеМеню" id="1015"/>
 																	<ExtendedTooltip name="ДокументыКИмпортуПлатежноеПоручениеРасширеннаяПодсказка" id="1016"/>
 																	<Events>
@@ -2099,7 +2053,6 @@
 																	<EditMode>EnterOnInput</EditMode>
 																	<ShowInHeader>false</ShowInHeader>
 																	<ShowInFooter>false</ShowInFooter>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="ДокументыКИмпортуДокументРасчетовКонтекстноеМеню" id="1018"/>
 																	<ExtendedTooltip name="ДокументыКИмпортуДокументРасчетовРасширеннаяПодсказка" id="1019"/>
 																	<Events>
@@ -2120,7 +2073,7 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ДокументыКИмпортуПризнакАвансаКонтекстноеМеню" id="994"/>
 															<ExtendedTooltip name="ДокументыКИмпортуПризнакАвансаРасширеннаяПодсказка" id="995"/>
 															<Events>
@@ -2133,7 +2086,6 @@
 																<xr:Common>false</xr:Common>
 															</UserVisible>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<ContextMenu name="ДокументыКИмпортуВидНалогаКонтекстноеМеню" id="1021"/>
 															<ExtendedTooltip name="ДокументыКИмпортуВидНалогаРасширеннаяПодсказка" id="1022"/>
@@ -2147,7 +2099,6 @@
 																<xr:Common>false</xr:Common>
 															</UserVisible>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>10</Width>
 															<ContextMenu name="ДокументыКИмпортуКассаКонтекстноеМеню" id="1012"/>
 															<ExtendedTooltip name="ДокументыКИмпортуКассаРасширеннаяПодсказка" id="1013"/>
@@ -2160,7 +2111,6 @@
 															<ReadOnly>true</ReadOnly>
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>1</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<ContextMenu name="ДокументыКИмпортуПолеОтступКонтекстноеМеню" id="888"/>
@@ -2184,7 +2134,6 @@
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
 															<ShowInFooter>false</ShowInFooter>
-															<AutoEditMode>true</AutoEditMode>
 															<VerticalStretch>true</VerticalStretch>
 															<ContextMenu name="ДокументыКИмпортуОписаниеОшибокКонтекстноеМеню" id="527"/>
 															<ExtendedTooltip name="ДокументыКИмпортуОписаниеОшибокExtendedTooltip" id="810"/>

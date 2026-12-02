@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
 			<Button name="ФормаПеренести" id="27">
@@ -417,7 +417,7 @@
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<TitleLocation>None</TitleLocation>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ДанныеИсточникаИспользоватьКонтекстноеМеню" id="166"/>
 													<ExtendedTooltip name="ДанныеИсточникаИспользоватьРасширеннаяПодсказка" id="167"/>
 												</CheckBoxField>
@@ -426,7 +426,6 @@
 													<ReadOnly>true</ReadOnly>
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДанныеИсточникаИсходныйПериодКонтекстноеМеню" id="214"/>
 													<ExtendedTooltip name="ДанныеИсточникаИсходныйПериодРасширеннаяПодсказка" id="215"/>
 												</InputField>
@@ -434,7 +433,6 @@
 													<DataPath>ДанныеИсточника.Период</DataPath>
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДанныеИсточникаПериодКонтекстноеМеню" id="169"/>
 													<ExtendedTooltip name="ДанныеИсточникаПериодРасширеннаяПодсказка" id="170"/>
 													<Events>
@@ -446,7 +444,6 @@
 													<ReadOnly>true</ReadOnly>
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДанныеИсточникаСценарийПланированияКонтекстноеМеню" id="178"/>
 													<ExtendedTooltip name="ДанныеИсточникаСценарийПланированияРасширеннаяПодсказка" id="179"/>
 												</InputField>
@@ -467,7 +464,6 @@
 															<TitleBackColor>style:FormBackColor</TitleBackColor>
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<BorderColor>style:BorderColor</BorderColor>
 															<ContextMenu name="ДанныеИсточникаКартинкаКонтекстноеМеню" id="181"/>
 															<ExtendedTooltip name="ДанныеИсточникаКартинкаРасширеннаяПодсказка" id="182"/>
@@ -476,7 +472,6 @@
 															<DataPath>ДанныеИсточника.Показатель</DataPath>
 															<TitleBackColor>style:FormBackColor</TitleBackColor>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<DropListButton>false</DropListButton>
 															<ChoiceButton>false</ChoiceButton>
 															<ClearButton>false</ClearButton>
@@ -502,7 +497,6 @@
 													<ReadOnly>true</ReadOnly>
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДанныеИсточникаИсходнаяСуммаКонтекстноеМеню" id="217"/>
 													<ExtendedTooltip name="ДанныеИсточникаИсходнаяСуммаРасширеннаяПодсказка" id="218"/>
 												</InputField>
@@ -510,7 +504,6 @@
 													<DataPath>ДанныеИсточника.Сумма</DataPath>
 													<TitleBackColor>style:FormBackColor</TitleBackColor>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ДанныеИсточникаСуммаКонтекстноеМеню" id="175"/>
 													<ExtendedTooltip name="ДанныеИсточникаСуммаРасширеннаяПодсказка" id="176"/>
 												</InputField>

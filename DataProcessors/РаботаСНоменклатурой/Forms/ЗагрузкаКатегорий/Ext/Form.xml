@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -288,6 +288,7 @@
 													<DataPath>ТолькоКатегорииНациональногоКаталога</DataPath>
 													<TitleTextColor>style:ПоясняющийТекст</TitleTextColor>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ТолькоКатегорииНациональногоКаталогаКонтекстноеМеню" id="131"/>
 													<ExtendedTooltip name="ТолькоКатегорииНациональногоКаталогаРасширеннаяПодсказка" id="132"/>
 													<Events>
@@ -299,6 +300,7 @@
 													<Visible>false</Visible>
 													<TitleTextColor>style:ПоясняющийТекст</TitleTextColor>
 													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ТолькоКатегорииТоварнойГруппыКонтекстноеМеню" id="136"/>
 													<ExtendedTooltip name="ТолькоКатегорииТоварнойГруппыРасширеннаяПодсказка" id="137"/>
 													<Events>
@@ -330,7 +332,7 @@
 															<Representation>Tree</Representation>
 															<AutoMaxHeight>false</AutoMaxHeight>
 															<Header>false</Header>
-															<HorizontalLinesBWA>false</HorizontalLinesBWA>
+															<HorizontalLines>false</HorizontalLines>
 															<AutoInsertNewRow>true</AutoInsertNewRow>
 															<InitialTreeView>ExpandTopLevel</InitialTreeView>
 															<FileDragMode>AsFile</FileDragMode>
@@ -418,7 +420,6 @@
 																			<DataPath>Категории.Пометка</DataPath>
 																			<TitleLocation>None</TitleLocation>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ThreeState>true</ThreeState>
 																			<ContextMenu name="КатегорииПометкаКонтекстноеМеню" id="72"/>
 																			<ExtendedTooltip name="КатегорииПометкаРасширеннаяПодсказка" id="73"/>
@@ -436,7 +437,6 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="КатегорииНаименованиеКонтекстноеМеню" id="63"/>
 																			<ExtendedTooltip name="КатегорииНаименованиеРасширеннаяПодсказка" id="64"/>
 																		</InputField>
@@ -446,7 +446,7 @@
 																	<DataPath>Категории.Загружена</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="КатегорииЗагруженаКонтекстноеМеню" id="75"/>
 																	<ExtendedTooltip name="КатегорииЗагруженаРасширеннаяПодсказка" id="76"/>
 																</CheckBoxField>
@@ -454,7 +454,6 @@
 																	<DataPath>Категории.Идентификатор</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="КатегорииИдентификаторКатегорииКонтекстноеМеню" id="66"/>
 																	<ExtendedTooltip name="КатегорииИдентификаторКатегорииРасширеннаяПодсказка" id="67"/>
 																</InputField>
@@ -462,7 +461,6 @@
 																	<DataPath>Категории.ИндексКартинки</DataPath>
 																	<Visible>false</Visible>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<ContextMenu name="КатегорииИндексКартинкиКонтекстноеМеню" id="69"/>
 																	<ExtendedTooltip name="КатегорииИндексКартинкиРасширеннаяПодсказка" id="70"/>
 																</InputField>
@@ -499,7 +497,6 @@
 																<v8ui:style xsi:type="v8ui:ControlBorderType">Single</v8ui:style>
 															</Border>
 															<FileDragMode>AsFile</FileDragMode>
-															<PictureColor>style:НедоступныеДанныеЭДЦвет</PictureColor>
 															<ContextMenu name="ДекорацияПустойРубрикаторКонтекстноеМеню" id="128"/>
 															<ExtendedTooltip name="ДекорацияПустойРубрикаторРасширеннаяПодсказка" id="129"/>
 														</PictureDecoration>

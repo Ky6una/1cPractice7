@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<ChildItems>
 		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
@@ -19,7 +19,7 @@
 			<Representation>List</Representation>
 			<CommandBarLocation>None</CommandBarLocation>
 			<DefaultItem>true</DefaultItem>
-			<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
 			<InitialTreeView>ExpandTopLevel</InitialTreeView>
 			<EnableStartDrag>true</EnableStartDrag>
 			<DataPath>Список</DataPath>
@@ -209,6 +209,7 @@
 				<CheckBoxField name="ОбъединяетсяВОднуКарточку" id="82">
 					<DataPath>Список.ОбъединяетсяВОднуКарточку</DataPath>
 					<DefaultItem>true</DefaultItem>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОбъединяетсяВОднуКарточкуКонтекстноеМеню" id="83"/>
 					<ExtendedTooltip name="ОбъединяетсяВОднуКарточкуРасширеннаяПодсказка" id="84"/>
 				</CheckBoxField>
@@ -220,16 +221,19 @@
 				</LabelField>
 				<CheckBoxField name="ВыгружатьОписаниеТовара" id="148">
 					<DataPath>Список.ВыгружатьОписаниеТовара</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ВыгружатьОписаниеТовараКонтекстноеМеню" id="149"/>
 					<ExtendedTooltip name="ВыгружатьОписаниеТовараРасширеннаяПодсказка" id="150"/>
 				</CheckBoxField>
 				<CheckBoxField name="ВыгружатьЦены" id="145">
 					<DataPath>Список.ВыгружатьЦены</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ВыгружатьЦеныКонтекстноеМеню" id="146"/>
 					<ExtendedTooltip name="ВыгружатьЦеныРасширеннаяПодсказка" id="147"/>
 				</CheckBoxField>
 				<CheckBoxField name="ВыгружатьОстатки" id="142">
 					<DataPath>Список.ВыгружатьОстатки</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ВыгружатьОстаткиКонтекстноеМеню" id="143"/>
 					<ExtendedTooltip name="ВыгружатьОстаткиРасширеннаяПодсказка" id="144"/>
 				</CheckBoxField>
@@ -332,6 +336,7 @@
 				<CheckBoxField name="ИзмененыРеквизиты" id="136">
 					<DataPath>Список.ИзмененыРеквизиты</DataPath>
 					<DefaultItem>true</DefaultItem>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ИзмененыРеквизитыКонтекстноеМеню" id="137"/>
 					<ExtendedTooltip name="ИзмененыРеквизитыРасширеннаяПодсказка" id="138"/>
 				</CheckBoxField>

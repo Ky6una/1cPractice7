@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -8,7 +8,6 @@
 	</Title>
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>Top</CommandBarLocation>
-	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -620,6 +619,7 @@
 					<DataPath>ВсеОтчеты.Пометка</DataPath>
 					<TitleLocation>None</TitleLocation>
 					<EditMode>Directly</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
 					<ContextMenu name="ОтчетыПометкаКонтекстноеМеню" id="247"/>
 					<ExtendedTooltip name="ОтчетыПометкаРасширеннаяПодсказка" id="248"/>
 					<Events>
@@ -648,7 +648,6 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>1</Width>
 							<ValuesPicture>
 								<xr:Ref>CommonPicture.ПиктограммыРеглОтчетов</xr:Ref>
@@ -661,7 +660,6 @@
 							<DataPath>ВсеОтчеты.НаименованиеОтчета</DataPath>
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>20</Width>
 							<ContextMenu name="ОтчетыНаименованиеКонтекстноеМеню" id="199"/>
 							<ExtendedTooltip name="ОтчетыНаименованиеРасширеннаяПодсказка" id="200"/>
@@ -680,7 +678,6 @@
 					<HorizontalAlign>Left</HorizontalAlign>
 					<EditMode>EnterOnInput</EditMode>
 					<ShowInFooter>false</ShowInFooter>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>12</Width>
 					<ContextMenu name="ОтчетыПорядокКонтекстноеМеню" id="255"/>
 					<ExtendedTooltip name="ОтчетыПорядокРасширеннаяПодсказка" id="256"/>
@@ -689,7 +686,6 @@
 					<DataPath>ВсеОтчеты.ВариантОтчета</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>1</Width>
 					<ContextMenu name="ОтчетыВидКонтекстноеМеню" id="208"/>
 					<ExtendedTooltip name="ОтчетыВидРасширеннаяПодсказка" id="209"/>
@@ -698,7 +694,6 @@
 					<DataPath>ВсеОтчеты.Организация</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>20</Width>
 					<ContextMenu name="ОтчетыОрганизацияКонтекстноеМеню" id="190"/>
 					<ExtendedTooltip name="ОтчетыОрганизацияРасширеннаяПодсказка" id="191"/>
@@ -707,7 +702,6 @@
 					<DataPath>ВсеОтчеты.Комментарий</DataPath>
 					<ReadOnly>true</ReadOnly>
 					<EditMode>EnterOnInput</EditMode>
-					<AutoEditMode>true</AutoEditMode>
 					<Width>10</Width>
 					<ContextMenu name="ОтчетыКомментарийКонтекстноеМеню" id="232"/>
 					<ExtendedTooltip name="ОтчетыКомментарийРасширеннаяПодсказка" id="233"/>
@@ -738,9 +732,6 @@
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
 							<CellHyperlink>true</CellHyperlink>
-							<AutoEditMode>true</AutoEditMode>
-							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<Width>10</Width>
 							<ContextMenu name="ОтчетыСтатусКонтекстноеМеню" id="196"/>
 							<ExtendedTooltip name="ОтчетыСтатусРасширеннаяПодсказка" id="197"/>
@@ -756,7 +747,6 @@
 							</Title>
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="ОтчетыГосОрганКонтекстноеМеню" id="229"/>
 							<ExtendedTooltip name="ОтчетыГосОрганРасширеннаяПодсказка" id="230"/>
@@ -786,7 +776,6 @@
 							<EditMode>EnterOnInput</EditMode>
 							<ShowInHeader>false</ShowInHeader>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>10</Width>
 							<ContextMenu name="РезультатСтрокойКонтекстноеМеню" id="244"/>
 							<ExtendedTooltip name="РезультатСтрокойРасширеннаяПодсказка" id="245"/>
@@ -798,9 +787,6 @@
 							<CellHyperlink>true</CellHyperlink>
 							<ShowInHeader>false</ShowInHeader>
 							<ShowInFooter>false</ShowInFooter>
-							<AutoEditMode>true</AutoEditMode>
-							<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-							<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 							<Width>10</Width>
 							<TextColor>style:ЦветОшибкиОтправкиБРО</TextColor>
 							<ContextMenu name="РезультатГипессылкойКонтекстноеМеню" id="250"/>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -10,7 +10,6 @@
 	<AutoTitle>false</AutoTitle>
 	<Customizable>false</Customizable>
 	<CommandBarLocation>None</CommandBarLocation>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 	</AutoCommandBar>
@@ -628,7 +627,7 @@
 														</v8:item>
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИтогиИспользоватьИтогиКонтекстноеМеню" id="15"/>
 													<ExtendedTooltip name="ИтогиИспользоватьИтогиExtendedTooltip" id="373"/>
 												</CheckBoxField>
@@ -651,7 +650,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="ИтогиНаименованиеКонтекстноеМеню" id="13"/>
 															<ExtendedTooltip name="ИтогиНаименованиеExtendedTooltip" id="372"/>
@@ -674,7 +672,6 @@
 															<HorizontalAlign>Left</HorizontalAlign>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<TextColor>style:ПоясняющийТекст</TextColor>
 															<ContextMenu name="ИтогиАгрегатыИтогиКонтекстноеМеню" id="72"/>
@@ -697,7 +694,6 @@
 														</v8:item>
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>9</Width>
 													<HorizontalStretch>false</HorizontalStretch>
 													<Wrap>false</Wrap>
@@ -719,7 +715,7 @@
 														</v8:item>
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИтогиИспользоватьТекущиеИтогиКонтекстноеМеню" id="17"/>
 													<ExtendedTooltip name="ИтогиИспользоватьТекущиеИтогиExtendedTooltip" id="374"/>
 												</CheckBoxField>
@@ -739,7 +735,7 @@
 														</v8:item>
 													</ToolTip>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ИтогиРазделениеИтоговКонтекстноеМеню" id="186"/>
 													<ExtendedTooltip name="ИтогиРазделениеИтоговExtendedTooltip" id="376"/>
 												</CheckBoxField>
@@ -758,6 +754,7 @@
 												</v8:item>
 											</Title>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ПрерыватьПриОшибкеКонтекстноеМеню" id="265"/>
 											<ExtendedTooltip name="ПрерыватьПриОшибкеExtendedTooltip" id="378"/>
 										</CheckBoxField>
@@ -1045,7 +1042,7 @@
 														<xr:Ref>CommonPicture.Успешно</xr:Ref>
 														<xr:LoadTransparent>false</xr:LoadTransparent>
 													</HeaderPicture>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="АгрегатыПоРегистрамИспользованиеАгрегатовКонтекстноеМеню" id="64"/>
 													<ExtendedTooltip name="АгрегатыПоРегистрамИспользованиеАгрегатовРасширеннаяПодсказка" id="399"/>
 												</CheckBoxField>
@@ -1068,7 +1065,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="АгрегатыПоРегистрамНаименованиеКонтекстноеМеню" id="60"/>
 															<ExtendedTooltip name="АгрегатыПоРегистрамНаименованиеРасширеннаяПодсказка" id="397"/>
@@ -1084,7 +1080,6 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<Format>
 																<v8:item>
@@ -1123,7 +1118,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>13</Width>
 															<Wrap>false</Wrap>
 															<ContextMenu name="АгрегатыПоРегистрамДатаПостроенияКонтекстноеМеню" id="70"/>
@@ -1145,7 +1139,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="АгрегатыПоРегистрамЭффектКонтекстноеМеню" id="92"/>
 															<ExtendedTooltip name="АгрегатыПоРегистрамЭффектРасширеннаяПодсказка" id="401"/>
@@ -1177,7 +1170,6 @@
 																</v8:item>
 															</ToolTip>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Wrap>false</Wrap>
 															<ContextMenu name="АгрегатыПоРегистрамРазмерКонтекстноеМеню" id="90"/>
 															<ExtendedTooltip name="АгрегатыПоРегистрамРазмерРасширеннаяПодсказка" id="402"/>
@@ -1192,7 +1184,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>17</Width>
 															<Wrap>false</Wrap>
 															<ContextMenu name="АгрегатыПоРегистрамОграничениеРазмераКонтекстноеМеню" id="108"/>
@@ -1286,7 +1277,7 @@
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
 															<ShowInHeader>false</ShowInHeader>
-															<AutoEditMode>true</AutoEditMode>
+															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="СписокАгрегатовИспользованиеКонтекстноеМеню" id="98"/>
 															<ExtendedTooltip name="СписокАгрегатовИспользованиеРасширеннаяПодсказка" id="405"/>
 														</CheckBoxField>
@@ -1299,7 +1290,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>15</Width>
 															<Wrap>false</Wrap>
 															<ContextMenu name="СписокАгрегатовПериодичностьКонтекстноеМеню" id="323"/>
@@ -1316,7 +1306,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>15</Width>
 													<Wrap>false</Wrap>
 													<ContextMenu name="СписокАгрегатовИзмеренияКонтекстноеМеню" id="96"/>
@@ -1331,7 +1320,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<Wrap>false</Wrap>
 													<ContextMenu name="СписокАгрегатовНачалоПериодаКонтекстноеМеню" id="102"/>
@@ -1346,7 +1334,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<Wrap>false</Wrap>
 													<ContextMenu name="СписокАгрегатовКонецПериодаКонтекстноеМеню" id="100"/>
@@ -1361,7 +1348,6 @@
 														</v8:item>
 													</Title>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>10</Width>
 													<Wrap>false</Wrap>
 													<ContextMenu name="СписокАгрегатовРазмерКонтекстноеМеню" id="106"/>

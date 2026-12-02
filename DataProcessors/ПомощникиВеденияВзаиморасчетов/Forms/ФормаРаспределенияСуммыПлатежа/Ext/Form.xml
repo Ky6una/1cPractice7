@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -896,7 +896,6 @@
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
 																					<ShowInFooter>false</ShowInFooter>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>1</Width>
 																					<HorizontalStretch>false</HorizontalStretch>
 																					<Hyperlink>true</Hyperlink>
@@ -913,7 +912,7 @@
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
 																					<ShowInFooter>false</ShowInFooter>
-																					<AutoEditMode>true</AutoEditMode>
+																					<CheckBoxType>Auto</CheckBoxType>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаВыбранКонтекстноеМеню" id="132"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаВыбранРасширеннаяПодсказка" id="133"/>
 																					<Events>
@@ -924,7 +923,6 @@
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.Объект</DataPath>
 																					<ReadOnly>true</ReadOnly>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>1</Width>
 																					<MaxWidth>43</MaxWidth>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаОбъектКонтекстноеМеню" id="126"/>
@@ -935,7 +933,6 @@
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
 																					<ShowInFooter>false</ShowInFooter>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>1</Width>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаСостояниеЗаказаКонтекстноеМеню" id="558"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаСостояниеЗаказаРасширеннаяПодсказка" id="559"/>
@@ -945,7 +942,6 @@
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
 																					<ShowInFooter>false</ShowInFooter>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>1</Width>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаВалютаРасчетовПредставлениеКонтекстноеМеню" id="359"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаВалютаРасчетовПредставлениеРасширеннаяПодсказка" id="360"/>
@@ -955,7 +951,6 @@
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
 																					<ShowInFooter>false</ShowInFooter>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>1</Width>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаСпособЗачетаКонтекстноеМеню" id="1175"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаСпособЗачетаРасширеннаяПодсказка" id="1176"/>
@@ -965,7 +960,6 @@
 																		<InputField name="ДеревоРаспределенияСуммыПлатежаСчетНаОплату" id="233">
 																			<DataPath>ДеревоРаспределенияСуммыПлатежа.СчетНаОплату</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<Width>27</Width>
 																			<DropListButton>true</DropListButton>
 																			<ChoiceButton>true</ChoiceButton>
@@ -1001,7 +995,6 @@
 																				<InputField name="ДеревоРаспределенияСуммыПлатежаОстатокКОплатеВалРасчетов" id="146">
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.ОстатокКОплатеВалРасчетов</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаОстатокКОплатеВалРасчетовКонтекстноеМеню" id="147"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаОстатокКОплатеВалРасчетовРасширеннаяПодсказка" id="148"/>
 																				</InputField>
@@ -1010,7 +1003,6 @@
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
 																					<ShowInFooter>false</ShowInFooter>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>1</Width>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаВалютаРасчетовСимвольноеПредставлениеКонтекстноеМеню" id="156"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаВалютаРасчетовСимвольноеПредставлениеРасширеннаяПодсказка" id="157"/>
@@ -1023,7 +1015,6 @@
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДеревоРаспределенияСуммыПлатежаСуммаДокументаКонтекстноеМеню" id="418"/>
 																			<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаСуммаДокументаРасширеннаяПодсказка" id="419"/>
 																		</InputField>
@@ -1038,7 +1029,6 @@
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
 																			<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
-																			<AutoEditMode>true</AutoEditMode>
 																			<Width>14</Width>
 																			<ContextMenu name="ДеревоРаспределенияСуммыПлатежаОжидаетОплатыКонтекстноеМеню" id="138"/>
 																			<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаОжидаетОплатыРасширеннаяПодсказка" id="139"/>
@@ -1063,7 +1053,6 @@
 																					</Title>
 																					<EditMode>EnterOnInput</EditMode>
 																					<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>10</Width>
 																					<AutoMaxWidth>false</AutoMaxWidth>
 																					<DropListButton>true</DropListButton>
@@ -1082,7 +1071,6 @@
 																			<DataPath>ДеревоРаспределенияСуммыПлатежа.Курс</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
 																			<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДеревоРаспределенияСуммыПлатежаКурсКонтекстноеМеню" id="393"/>
 																			<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаКурсРасширеннаяПодсказка" id="394"/>
 																			<Events>
@@ -1102,7 +1090,6 @@
 																				<InputField name="ДеревоРаспределенияСуммыПлатежаСуммаРасчетов" id="395">
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.СуммаРасчетов</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>9</Width>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаСуммаРасчетовКонтекстноеМеню" id="396"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаСуммаРасчетовРасширеннаяПодсказка" id="397"/>
@@ -1118,7 +1105,6 @@
 																					<EditMode>EnterOnInput</EditMode>
 																					<ShowInHeader>false</ShowInHeader>
 																					<ShowInFooter>false</ShowInFooter>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>1</Width>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаВалютаРасчетовКонтекстноеМеню" id="356"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаВалютаРасчетовРасширеннаяПодсказка" id="357"/>
@@ -1134,7 +1120,6 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<Width>12</Width>
 																			<ContextMenu name="ДеревоРаспределенияСуммыПлатежаСуммаПлатежаПредоплатыКонтекстноеМеню" id="667"/>
 																			<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаСуммаПлатежаПредоплатыРасширеннаяПодсказка" id="668"/>
@@ -1144,9 +1129,6 @@
 																			<ReadOnly>true</ReadOnly>
 																			<EditMode>EnterOnInput</EditMode>
 																			<CellHyperlink>true</CellHyperlink>
-																			<AutoEditMode>true</AutoEditMode>
-																			<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																			<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																			<Width>40</Width>
 																			<Hiperlink>true</Hiperlink>
 																			<TextColor>style:ЦветШрифтаСеройПодсказки</TextColor>
@@ -1169,14 +1151,12 @@
 																				<InputField name="ДеревоРаспределенияСуммыПлатежаСтатьяДДС" id="400">
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.СтатьяДДС</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаСтатьяДДСКонтекстноеМеню" id="401"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаСтатьяДДСРасширеннаяПодсказка" id="402"/>
 																				</InputField>
 																				<InputField name="ДеревоРаспределенияСуммыПлатежаДокументПланирования" id="403">
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.ДокументПланирования</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>25</Width>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаДокументПланированияКонтекстноеМеню" id="404"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаДокументПланированияРасширеннаяПодсказка" id="405"/>
@@ -1199,14 +1179,12 @@
 																				<InputField name="ДеревоРаспределенияСуммыПлатежаДоговор" id="236">
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.Договор</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаДоговорКонтекстноеМеню" id="237"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаДоговорРасширеннаяПодсказка" id="238"/>
 																				</InputField>
 																				<InputField name="ДеревоРаспределенияСуммыПлатежаЗаказ" id="227">
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.Заказ</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<DropListButton>false</DropListButton>
 																					<ChoiceButton>true</ChoiceButton>
 																					<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
@@ -1216,14 +1194,12 @@
 																				<InputField name="ДеревоРаспределенияСуммыПлатежаДокумент" id="230">
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.Документ</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаДокументКонтекстноеМеню" id="231"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаДокументРасширеннаяПодсказка" id="232"/>
 																				</InputField>
 																				<InputField name="ДеревоРаспределенияСуммыПлатежаОстатокДолгаПоЗаказу" id="485">
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.ОстатокДолгаПоЗаказуВалРасчетов</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаОстатокДолгаПоЗаказуКонтекстноеМеню" id="486"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаОстатокДолгаПоЗаказуРасширеннаяПодсказка" id="487"/>
 																				</InputField>
@@ -1245,14 +1221,12 @@
 																				<InputField name="ДеревоРаспределенияСуммыПлатежаСтавкаНДС" id="408">
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.СтавкаНДС</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаСтавкаНДСКонтекстноеМеню" id="409"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаСтавкаНДСРасширеннаяПодсказка" id="410"/>
 																				</InputField>
 																				<InputField name="ДеревоРаспределенияСуммыПлатежаСуммаНДС" id="411">
 																					<DataPath>ДеревоРаспределенияСуммыПлатежа.СуммаНДС</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<ContextMenu name="ДеревоРаспределенияСуммыПлатежаСуммаНДСКонтекстноеМеню" id="412"/>
 																					<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаСуммаНДСРасширеннаяПодсказка" id="413"/>
 																				</InputField>
@@ -1264,7 +1238,6 @@
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДеревоРаспределенияСуммыПлатежаАвторКонтекстноеМеню" id="596"/>
 																			<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаАвторРасширеннаяПодсказка" id="597"/>
 																		</InputField>
@@ -1274,14 +1247,12 @@
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДеревоРаспределенияСуммыПлатежаОтветственныйКонтекстноеМеню" id="599"/>
 																			<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаОтветственныйРасширеннаяПодсказка" id="600"/>
 																		</InputField>
 																		<InputField name="ДеревоРаспределенияСуммыПлатежаОрганизация" id="632">
 																			<DataPath>ДеревоРаспределенияСуммыПлатежа.Организация</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДеревоРаспределенияСуммыПлатежаОрганизацияКонтекстноеМеню" id="633"/>
 																			<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаОрганизацияРасширеннаяПодсказка" id="634"/>
 																		</InputField>
@@ -1291,7 +1262,6 @@
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДеревоРаспределенияСуммыПлатежаДатаОбъектаКонтекстноеМеню" id="636"/>
 																			<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаДатаОбъектаРасширеннаяПодсказка" id="637"/>
 																		</InputField>
@@ -1301,7 +1271,6 @@
 																				<xr:Common>false</xr:Common>
 																			</UserVisible>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДеревоРаспределенияСуммыПлатежаСуммаПлатежаВПодчиненныхСтрокахКонтекстноеМеню" id="645"/>
 																			<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаСуммаПлатежаВПодчиненныхСтрокахРасширеннаяПодсказка" id="646"/>
 																		</InputField>
@@ -1310,7 +1279,6 @@
 																			<EditMode>EnterOnInput</EditMode>
 																			<ShowInHeader>false</ShowInHeader>
 																			<ShowInFooter>false</ShowInFooter>
-																			<AutoEditMode>true</AutoEditMode>
 																			<ContextMenu name="ДеревоРаспределенияСуммыПлатежаОтступСправаКонтекстноеМеню" id="221"/>
 																			<ExtendedTooltip name="ДеревоРаспределенияСуммыПлатежаОтступСправаРасширеннаяПодсказка" id="222"/>
 																		</InputField>
@@ -1685,7 +1653,7 @@
 																	<Group>Vertical</Group>
 																	<VerticalSpacing>Single</VerticalSpacing>
 																	<Behavior>Usual</Behavior>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<Representation>None</Representation>
 																	<United>false</United>
 																	<ShowTitle>false</ShowTitle>
@@ -1746,7 +1714,7 @@
 																	<VerticalSpacing>Single</VerticalSpacing>
 																	<Behavior>Collapsible</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<ExtendedTooltip name="ГруппаСтрокиРасширеннаяПодсказка" id="84"/>
 																	<ChildItems>
 																		<Table name="ТаблицаНастроекПравойПанели" id="85">
@@ -1755,8 +1723,8 @@
 																			<Header>false</Header>
 																			<HorizontalScrollBar>DontUse</HorizontalScrollBar>
 																			<VerticalScrollBar>DontUse</VerticalScrollBar>
-																			<HorizontalLinesBWA>false</HorizontalLinesBWA>
-																			<VerticalLinesBWA>false</VerticalLinesBWA>
+																			<HorizontalLines>false</HorizontalLines>
+																			<VerticalLines>false</VerticalLines>
 																			<AutoInsertNewRow>true</AutoInsertNewRow>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
@@ -1830,7 +1798,7 @@
 																						<CheckBoxField name="ТаблицаНастроекПравойПанелиВыбран" id="158">
 																							<DataPath>ТаблицаГруппировокПравойПанели.Выбран</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
+																							<CheckBoxType>Auto</CheckBoxType>
 																							<ContextMenu name="ТаблицаНастроекПравойПанелиВыбранКонтекстноеМеню" id="159"/>
 																							<ExtendedTooltip name="ТаблицаНастроекПравойПанелиВыбранРасширеннаяПодсказка" id="160"/>
 																							<Events>
@@ -1840,7 +1808,6 @@
 																						<InputField name="ТаблицаНастроекПравойПанелиГруппировка" id="161">
 																							<DataPath>ТаблицаГруппировокПравойПанели.Группировка</DataPath>
 																							<EditMode>EnterOnInput</EditMode>
-																							<AutoEditMode>true</AutoEditMode>
 																							<Width>16</Width>
 																							<ContextMenu name="ТаблицаНастроекПравойПанелиГруппировкаКонтекстноеМеню" id="162"/>
 																							<ExtendedTooltip name="ТаблицаНастроекПравойПанелиГруппировкаРасширеннаяПодсказка" id="163"/>
@@ -1850,7 +1817,6 @@
 																				<PictureField name="ТаблицаНастроекПравойПанелиПереместитьВверх" id="164">
 																					<DataPath>ТаблицаГруппировокПравойПанели.ПереместитьВверх</DataPath>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>1</Width>
 																					<Hyperlink>true</Hyperlink>
 																					<ValuesPicture>
@@ -1865,7 +1831,6 @@
 																					<DataPath>ТаблицаГруппировокПравойПанели.ПереместитьВниз</DataPath>
 																					<ReadOnly>true</ReadOnly>
 																					<EditMode>EnterOnInput</EditMode>
-																					<AutoEditMode>true</AutoEditMode>
 																					<Width>1</Width>
 																					<Hyperlink>true</Hyperlink>
 																					<ValuesPicture>
@@ -1891,7 +1856,7 @@
 																	<VerticalSpacing>Single</VerticalSpacing>
 																	<Behavior>Collapsible</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<ExtendedTooltip name="ГруппаКолонкиРасширеннаяПодсказка" id="215"/>
 																</UsualGroup>
 																<UsualGroup name="ГруппаФильтры" id="216">
@@ -1910,7 +1875,7 @@
 																	<Group>Vertical</Group>
 																	<VerticalSpacing>Single</VerticalSpacing>
 																	<Behavior>Collapsible</Behavior>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<ExtendedTooltip name="ГруппаФильтрыРасширеннаяПодсказка" id="217"/>
 																	<ChildItems>
 																		<LabelField name="ПредставлениеПериода" id="472">
@@ -2183,13 +2148,14 @@
 																	<Group>Vertical</Group>
 																	<VerticalSpacing>Single</VerticalSpacing>
 																	<Behavior>Collapsible</Behavior>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<ExtendedTooltip name="ГруппаНастройкиРасширеннаяПодсказка" id="648"/>
 																	<ChildItems>
 																		<CheckBoxField name="ПоказыватьСоставДокумента" id="649">
 																			<DataPath>ПоказыватьСоставДокумента</DataPath>
 																			<TitleTextColor>style:ЦветТекстаПравойПанелиОтборов</TitleTextColor>
 																			<TitleLocation>Right</TitleLocation>
+																			<CheckBoxType>Auto</CheckBoxType>
 																			<ContextMenu name="ПоказыватьСоставДокументаКонтекстноеМеню" id="650"/>
 																			<ExtendedTooltip name="ПоказыватьСоставДокументаРасширеннаяПодсказка" id="651"/>
 																			<Events>
@@ -2212,7 +2178,7 @@
 																	<VerticalSpacing>Single</VerticalSpacing>
 																	<Behavior>Collapsible</Behavior>
 																	<Collapsed>true</Collapsed>
-																	<ControlRepresentation>Button</ControlRepresentation>
+																	<ControlRepresentation>Picture</ControlRepresentation>
 																	<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="567"/>
 																	<ChildItems>
 																		<UsualGroup name="Группа14" id="604">

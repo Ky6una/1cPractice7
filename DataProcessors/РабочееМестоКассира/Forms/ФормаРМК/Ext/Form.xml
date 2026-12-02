@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -34,7 +34,6 @@
 	<ShowTitle>false</ShowTitle>
 	<ShowCloseButton>false</ShowCloseButton>
 	<CollapseItemsByImportanceVariant>DontUse</CollapseItemsByImportanceVariant>
-	<ShowCommandBar>false</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
@@ -3258,8 +3257,8 @@
 																															<RowSelectionMode>Row</RowSelectionMode>
 																															<Header>false</Header>
 																															<HorizontalScrollBar>DontUse</HorizontalScrollBar>
-																															<HorizontalLinesBWA>false</HorizontalLinesBWA>
-																															<VerticalLinesBWA>false</VerticalLinesBWA>
+																															<HorizontalLines>false</HorizontalLines>
+																															<VerticalLines>false</VerticalLines>
 																															<DataPath>Объект.Товары</DataPath>
 																															<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
 																															<CommandSet>
@@ -3336,7 +3335,6 @@
 																																		<PictureField name="ТоварыИндексКартинки" id="2069">
 																																			<DataPath>Объект.Товары.ИндексКартинки</DataPath>
 																																			<EditMode>EnterOnInput</EditMode>
-																																			<AutoEditMode>true</AutoEditMode>
 																																			<Width>1</Width>
 																																			<AutoMaxWidth>false</AutoMaxWidth>
 																																			<MaxWidth>1</MaxWidth>
@@ -3352,7 +3350,6 @@
 																																			<DataPath>Объект.Товары.LineNumber</DataPath>
 																																			<HorizontalAlign>Left</HorizontalAlign>
 																																			<EditMode>EnterOnInput</EditMode>
-																																			<AutoEditMode>true</AutoEditMode>
 																																			<Width>2</Width>
 																																			<ContextMenu name="ТоварыНомерСтрокиКонтекстноеМеню" id="3790"/>
 																																			<ExtendedTooltip name="ТоварыНомерСтрокиРасширеннаяПодсказка" id="3791"/>
@@ -3369,7 +3366,6 @@
 																																				<LabelField name="ТоварыПредставлениеНоменклатураХарактеристика" id="203">
 																																					<DataPath>Объект.Товары.ПредставлениеНоменклатураХарактеристика</DataPath>
 																																					<EditMode>EnterOnInput</EditMode>
-																																					<AutoEditMode>true</AutoEditMode>
 																																					<AutoMaxWidth>false</AutoMaxWidth>
 																																					<MaxWidth>25</MaxWidth>
 																																					<HorizontalStretch>true</HorizontalStretch>
@@ -3380,7 +3376,6 @@
 																																					<DataPath>Объект.Товары.ПредставлениеКодАртикул</DataPath>
 																																					<ReadOnly>true</ReadOnly>
 																																					<EditMode>EnterOnInput</EditMode>
-																																					<AutoEditMode>true</AutoEditMode>
 																																					<AutoMaxWidth>false</AutoMaxWidth>
 																																					<Font ref="style:NormalTextFont" height="10" bold="false" italic="true" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
 																																					<ContextMenu name="ТоварыПредставлениеКодАртикулКонтекстноеМеню" id="5112"/>
@@ -3392,7 +3387,6 @@
 																																			<DataPath>Объект.Товары.Цена</DataPath>
 																																			<ReadOnly>true</ReadOnly>
 																																			<EditMode>EnterOnInput</EditMode>
-																																			<AutoEditMode>true</AutoEditMode>
 																																			<AutoMaxWidth>false</AutoMaxWidth>
 																																			<MaxWidth>10</MaxWidth>
 																																			<HorizontalStretch>false</HorizontalStretch>
@@ -3413,7 +3407,6 @@
 																																					<DataPath>Объект.Товары.Количество</DataPath>
 																																					<ReadOnly>true</ReadOnly>
 																																					<EditMode>EnterOnInput</EditMode>
-																																					<AutoEditMode>true</AutoEditMode>
 																																					<AutoMaxWidth>false</AutoMaxWidth>
 																																					<MaxWidth>5</MaxWidth>
 																																					<HorizontalStretch>false</HorizontalStretch>
@@ -3436,7 +3429,6 @@
 																																					<DataPath>Объект.Товары.ПредставлениеЕдиницыИзмерения</DataPath>
 																																					<ReadOnly>true</ReadOnly>
 																																					<EditMode>EnterOnInput</EditMode>
-																																					<AutoEditMode>true</AutoEditMode>
 																																					<AutoMaxWidth>false</AutoMaxWidth>
 																																					<MaxWidth>4</MaxWidth>
 																																					<HorizontalStretch>false</HorizontalStretch>
@@ -3465,7 +3457,6 @@
 																																							<DataPath>Объект.Товары.ПроцентСкидкиОбщий</DataPath>
 																																							<ReadOnly>true</ReadOnly>
 																																							<EditMode>EnterOnInput</EditMode>
-																																							<AutoEditMode>true</AutoEditMode>
 																																							<AutoMaxWidth>false</AutoMaxWidth>
 																																							<MaxWidth>4</MaxWidth>
 																																							<HorizontalStretch>false</HorizontalStretch>
@@ -3475,7 +3466,6 @@
 																																						<PictureField name="ТоварыИндексКартинкиПроцентов" id="5225">
 																																							<DataPath>Объект.Товары.ИндексКартинкиПроцентов</DataPath>
 																																							<EditMode>EnterOnInput</EditMode>
-																																							<AutoEditMode>true</AutoEditMode>
 																																							<ValuesPicture>
 																																								<xr:Ref>CommonPicture.SaleBlack</xr:Ref>
 																																								<xr:LoadTransparent>true</xr:LoadTransparent>
@@ -3500,7 +3490,6 @@
 																																							<DataPath>Объект.Товары.СуммаСкидокОбщая</DataPath>
 																																							<ReadOnly>true</ReadOnly>
 																																							<EditMode>EnterOnInput</EditMode>
-																																							<AutoEditMode>true</AutoEditMode>
 																																							<AutoMaxWidth>false</AutoMaxWidth>
 																																							<MaxWidth>6</MaxWidth>
 																																							<HorizontalStretch>false</HorizontalStretch>
@@ -3516,7 +3505,6 @@
 																																			<DataPath>Объект.Товары.Сумма</DataPath>
 																																			<ReadOnly>true</ReadOnly>
 																																			<EditMode>EnterOnInput</EditMode>
-																																			<AutoEditMode>true</AutoEditMode>
 																																			<AutoMaxWidth>false</AutoMaxWidth>
 																																			<MaxWidth>10</MaxWidth>
 																																			<HorizontalStretch>false</HorizontalStretch>
@@ -3529,7 +3517,6 @@
 																																			<Visible>false</Visible>
 																																			<ReadOnly>true</ReadOnly>
 																																			<EditMode>EnterOnInput</EditMode>
-																																			<AutoEditMode>true</AutoEditMode>
 																																			<HorizontalStretch>true</HorizontalStretch>
 																																			<ContextMenu name="ТоварыСтавкаНДСКонтекстноеМеню" id="992"/>
 																																			<ExtendedTooltip name="ТоварыСтавкаНДСРасширеннаяПодсказка" id="993"/>
@@ -3538,7 +3525,7 @@
 																																			<DataPath>Объект.Товары.Оплачена</DataPath>
 																																			<Visible>false</Visible>
 																																			<EditMode>EnterOnInput</EditMode>
-																																			<AutoEditMode>true</AutoEditMode>
+																																			<CheckBoxType>Auto</CheckBoxType>
 																																			<ContextMenu name="ТоварыОплаченаКонтекстноеМеню" id="1286"/>
 																																			<ExtendedTooltip name="ТоварыОплаченаРасширеннаяПодсказка" id="1287"/>
 																																		</CheckBoxField>
@@ -3546,7 +3533,7 @@
 																																			<DataPath>Объект.Товары.ТоварКЗамене</DataPath>
 																																			<Visible>false</Visible>
 																																			<EditMode>EnterOnInput</EditMode>
-																																			<AutoEditMode>true</AutoEditMode>
+																																			<CheckBoxType>Auto</CheckBoxType>
 																																			<ContextMenu name="ТоварыТоварКЗаменеКонтекстноеМеню" id="1646"/>
 																																			<ExtendedTooltip name="ТоварыТоварКЗаменеРасширеннаяПодсказка" id="1647"/>
 																																		</CheckBoxField>
@@ -3554,7 +3541,7 @@
 																																			<DataPath>Объект.Товары.ОплатаНедоступна</DataPath>
 																																			<Visible>false</Visible>
 																																			<EditMode>EnterOnInput</EditMode>
-																																			<AutoEditMode>true</AutoEditMode>
+																																			<CheckBoxType>Auto</CheckBoxType>
 																																			<ContextMenu name="ТоварыОплатаНедоступнаКонтекстноеМеню" id="1728"/>
 																																			<ExtendedTooltip name="ТоварыОплатаНедоступнаРасширеннаяПодсказка" id="1729"/>
 																																		</CheckBoxField>
@@ -3562,7 +3549,7 @@
 																																			<DataPath>Объект.Товары.ЗапретитьВводДробногоКоличества</DataPath>
 																																			<Visible>false</Visible>
 																																			<EditMode>EnterOnInput</EditMode>
-																																			<AutoEditMode>true</AutoEditMode>
+																																			<CheckBoxType>Auto</CheckBoxType>
 																																			<ContextMenu name="ТоварыЗапретитьВводДробногоКоличестваКонтекстноеМеню" id="2134"/>
 																																			<ExtendedTooltip name="ТоварыЗапретитьВводДробногоКоличестваРасширеннаяПодсказка" id="2135"/>
 																																		</CheckBoxField>
@@ -3602,7 +3589,6 @@
 																																							<DataPath>Объект.Товары.ПредставлениеНоменклатураХарактеристика</DataPath>
 																																							<EditMode>EnterOnInput</EditMode>
 																																							<AutoCellHeight>true</AutoCellHeight>
-																																							<AutoEditMode>true</AutoEditMode>
 																																							<Width>6</Width>
 																																							<AutoMaxHeight>false</AutoMaxHeight>
 																																							<MaxHeight>1</MaxHeight>
@@ -3614,7 +3600,6 @@
 																																							<DataPath>Объект.Товары.Количество</DataPath>
 																																							<ReadOnly>true</ReadOnly>
 																																							<EditMode>EnterOnInput</EditMode>
-																																							<AutoEditMode>true</AutoEditMode>
 																																							<Width>5</Width>
 																																							<VerticalStretch>false</VerticalStretch>
 																																							<Format>
@@ -3632,7 +3617,6 @@
 																																					<DataPath>Объект.Товары.ПредставлениеКодАртикул</DataPath>
 																																					<EditMode>EnterOnInput</EditMode>
 																																					<AutoCellHeight>true</AutoCellHeight>
-																																					<AutoEditMode>true</AutoEditMode>
 																																					<AutoMaxHeight>false</AutoMaxHeight>
 																																					<MaxHeight>1</MaxHeight>
 																																					<VerticalStretch>false</VerticalStretch>
@@ -3668,8 +3652,8 @@
 																															<ChangeRowOrder>false</ChangeRowOrder>
 																															<RowSelectionMode>Row</RowSelectionMode>
 																															<HorizontalScrollBar>DontUse</HorizontalScrollBar>
-																															<HorizontalLinesBWA>false</HorizontalLinesBWA>
-																															<VerticalLinesBWA>false</VerticalLinesBWA>
+																															<HorizontalLines>false</HorizontalLines>
+																															<VerticalLines>false</VerticalLines>
 																															<DataPath>ТаблицаОстатков</DataPath>
 																															<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
 																															<TitleFont ref="style:NormalTextFont" height="14" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
@@ -3716,7 +3700,6 @@
 																																	<DataPath>ТаблицаОстатков.МестоХранения</DataPath>
 																																	<TitleFont ref="style:LargeTextFont" kind="StyleItem"/>
 																																	<EditMode>EnterOnInput</EditMode>
-																																	<AutoEditMode>true</AutoEditMode>
 																																	<AutoMaxWidth>false</AutoMaxWidth>
 																																	<MaxWidth>25</MaxWidth>
 																																	<HorizontalStretch>true</HorizontalStretch>
@@ -3727,7 +3710,6 @@
 																																	<DataPath>ТаблицаОстатков.Характеристика</DataPath>
 																																	<TitleFont ref="style:LargeTextFont" kind="StyleItem"/>
 																																	<EditMode>EnterOnInput</EditMode>
-																																	<AutoEditMode>true</AutoEditMode>
 																																	<AutoMaxWidth>false</AutoMaxWidth>
 																																	<MaxWidth>25</MaxWidth>
 																																	<HorizontalStretch>true</HorizontalStretch>
@@ -3738,7 +3720,6 @@
 																																	<DataPath>ТаблицаОстатков.Остаток</DataPath>
 																																	<TitleFont ref="style:LargeTextFont" kind="StyleItem"/>
 																																	<EditMode>EnterOnInput</EditMode>
-																																	<AutoEditMode>true</AutoEditMode>
 																																	<AutoMaxWidth>false</AutoMaxWidth>
 																																	<MaxWidth>10</MaxWidth>
 																																	<ContextMenu name="ТаблицаОстатковОстатокКонтекстноеМеню" id="2211"/>
@@ -3748,7 +3729,6 @@
 																																	<DataPath>ТаблицаОстатков.ВРезерве</DataPath>
 																																	<TitleFont ref="style:LargeTextFont" kind="StyleItem"/>
 																																	<EditMode>EnterOnInput</EditMode>
-																																	<AutoEditMode>true</AutoEditMode>
 																																	<AutoMaxWidth>false</AutoMaxWidth>
 																																	<MaxWidth>10</MaxWidth>
 																																	<ContextMenu name="ТаблицаОстатковВРезервеКонтекстноеМеню" id="2214"/>
@@ -3758,7 +3738,6 @@
 																																	<DataPath>ТаблицаОстатков.Свободно</DataPath>
 																																	<TitleFont ref="style:LargeTextFont" kind="StyleItem"/>
 																																	<EditMode>EnterOnInput</EditMode>
-																																	<AutoEditMode>true</AutoEditMode>
 																																	<AutoMaxWidth>false</AutoMaxWidth>
 																																	<MaxWidth>10</MaxWidth>
 																																	<ContextMenu name="ТаблицаОстатковСвободноКонтекстноеМеню" id="2217"/>
@@ -3899,7 +3878,6 @@
 																																										<PictureField name="ТаблицаВыборУправляемыхСкидокОтметкаКартинка" id="4050">
 																																											<DataPath>ТаблицаВыборУправляемыхСкидок.ОтметкаКартинка</DataPath>
 																																											<EditMode>EnterOnInput</EditMode>
-																																											<AutoEditMode>true</AutoEditMode>
 																																											<ContextMenu name="ТаблицаВыборУправляемыхСкидокОтметкаКартинкаКонтекстноеМеню" id="4051"/>
 																																											<ExtendedTooltip name="ТаблицаВыборУправляемыхСкидокОтметкаКартинкаРасширеннаяПодсказка" id="4052"/>
 																																										</PictureField>
@@ -3907,7 +3885,7 @@
 																																											<DataPath>ТаблицаВыборУправляемыхСкидок.Отметка</DataPath>
 																																											<Visible>false</Visible>
 																																											<EditMode>EnterOnInput</EditMode>
-																																											<AutoEditMode>true</AutoEditMode>
+																																											<CheckBoxType>Auto</CheckBoxType>
 																																											<ContextMenu name="ТаблицаВыборУправляемыхСкидокОтметкаКонтекстноеМеню" id="4054"/>
 																																											<ExtendedTooltip name="ТаблицаВыборУправляемыхСкидокОтметкаРасширеннаяПодсказка" id="4055"/>
 																																										</CheckBoxField>
@@ -3920,7 +3898,6 @@
 																																												</v8:item>
 																																											</Title>
 																																											<EditMode>EnterOnInput</EditMode>
-																																											<AutoEditMode>true</AutoEditMode>
 																																											<AutoMaxWidth>false</AutoMaxWidth>
 																																											<MaxWidth>5</MaxWidth>
 																																											<ContextMenu name="ТаблицаВыборУправляемыхСкидокЗначениеСкидкиКонтекстноеМеню" id="3869"/>
@@ -3935,7 +3912,6 @@
 																																												</v8:item>
 																																											</Title>
 																																											<EditMode>EnterOnInput</EditMode>
-																																											<AutoEditMode>true</AutoEditMode>
 																																											<ContextMenu name="ТаблицаВыборУправляемыхСкидокПредставлениеКонтекстноеМеню" id="4197"/>
 																																											<ExtendedTooltip name="ТаблицаВыборУправляемыхСкидокПредставлениеРасширеннаяПодсказка" id="4198"/>
 																																										</InputField>
@@ -4013,7 +3989,6 @@
 																																										<PictureField name="ДеревоПодарковОтметкаКартинка" id="4289">
 																																											<DataPath>ДеревоПодарков.ОтметкаКартинка</DataPath>
 																																											<EditMode>EnterOnInput</EditMode>
-																																											<AutoEditMode>true</AutoEditMode>
 																																											<AutoMaxWidth>false</AutoMaxWidth>
 																																											<MaxWidth>1</MaxWidth>
 																																											<ContextMenu name="ДеревоПодарковОтметкаКартинкаКонтекстноеМеню" id="4290"/>
@@ -4022,7 +3997,6 @@
 																																										<InputField name="ДеревоПодарковСкидкаНоменклатура" id="4250">
 																																											<DataPath>ДеревоПодарков.СкидкаНоменклатура</DataPath>
 																																											<EditMode>EnterOnInput</EditMode>
-																																											<AutoEditMode>true</AutoEditMode>
 																																											<AutoMaxWidth>false</AutoMaxWidth>
 																																											<MaxWidth>10</MaxWidth>
 																																											<ContextMenu name="ДеревоПодарковСкидкаНоменклатураКонтекстноеМеню" id="4251"/>
@@ -4031,7 +4005,6 @@
 																																										<InputField name="ДеревоПодарковХарактеристика" id="4268">
 																																											<DataPath>ДеревоПодарков.Характеристика</DataPath>
 																																											<EditMode>EnterOnInput</EditMode>
-																																											<AutoEditMode>true</AutoEditMode>
 																																											<AutoMaxWidth>false</AutoMaxWidth>
 																																											<MaxWidth>10</MaxWidth>
 																																											<ContextMenu name="ДеревоПодарковХарактеристикаКонтекстноеМеню" id="4269"/>
@@ -4040,7 +4013,6 @@
 																																										<InputField name="ДеревоПодарковКоличество" id="4256">
 																																											<DataPath>ДеревоПодарков.Количество</DataPath>
 																																											<EditMode>EnterOnInput</EditMode>
-																																											<AutoEditMode>true</AutoEditMode>
 																																											<AutoMaxWidth>false</AutoMaxWidth>
 																																											<MaxWidth>5</MaxWidth>
 																																											<ContextMenu name="ДеревоПодарковКоличествоКонтекстноеМеню" id="4257"/>
@@ -4050,7 +4022,6 @@
 																																											<DataPath>ДеревоПодарков.Уровень</DataPath>
 																																											<Visible>false</Visible>
 																																											<EditMode>EnterOnInput</EditMode>
-																																											<AutoEditMode>true</AutoEditMode>
 																																											<ContextMenu name="ДеревоПодарковУровеньКонтекстноеМеню" id="4293"/>
 																																											<ExtendedTooltip name="ДеревоПодарковУровеньРасширеннаяПодсказка" id="4294"/>
 																																										</InputField>
@@ -4115,8 +4086,8 @@
 																																							<Representation>Tree</Representation>
 																																							<ReadOnly>true</ReadOnly>
 																																							<Header>false</Header>
-																																							<HorizontalLinesBWA>false</HorizontalLinesBWA>
-																																							<VerticalLinesBWA>false</VerticalLinesBWA>
+																																							<HorizontalLines>false</HorizontalLines>
+																																							<VerticalLines>false</VerticalLines>
 																																							<AutoInsertNewRow>true</AutoInsertNewRow>
 																																							<EnableStartDrag>true</EnableStartDrag>
 																																							<EnableDrag>true</EnableDrag>
@@ -4161,7 +4132,6 @@
 																																								<InputField name="ДеревоСкидокНоменклатура" id="3904">
 																																									<DataPath>ДеревоСкидок.НоменклатураПредставление</DataPath>
 																																									<EditMode>EnterOnInput</EditMode>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<AutoMaxWidth>false</AutoMaxWidth>
 																																									<MaxWidth>7</MaxWidth>
 																																									<ContextMenu name="ДеревоСкидокНоменклатураКонтекстноеМеню" id="3905"/>
@@ -4170,7 +4140,6 @@
 																																								<InputField name="ДеревоСкидокСумма" id="3913">
 																																									<DataPath>ДеревоСкидок.Сумма</DataPath>
 																																									<EditMode>EnterOnInput</EditMode>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<AutoMaxWidth>false</AutoMaxWidth>
 																																									<MaxWidth>5</MaxWidth>
 																																									<ContextMenu name="ДеревоСкидокСуммаКонтекстноеМеню" id="3914"/>
@@ -4179,7 +4148,6 @@
 																																								<InputField name="ДеревоСкидокВалютаСуммы" id="4047">
 																																									<DataPath>ДеревоСкидок.ВалютаСуммы</DataPath>
 																																									<EditMode>EnterOnInput</EditMode>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<AutoMaxWidth>false</AutoMaxWidth>
 																																									<MaxWidth>4</MaxWidth>
 																																									<ContextMenu name="ДеревоСкидокВалютаСуммыКонтекстноеМеню" id="4048"/>
@@ -4188,7 +4156,6 @@
 																																								<InputField name="ДеревоСкидокЗначениеСкидкиНаценки" id="3916">
 																																									<DataPath>ДеревоСкидок.ЗначениеСкидкиНаценки</DataPath>
 																																									<EditMode>EnterOnInput</EditMode>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<AutoMaxWidth>false</AutoMaxWidth>
 																																									<MaxWidth>5</MaxWidth>
 																																									<ContextMenu name="ДеревоСкидокЗначениеСкидкиНаценкиКонтекстноеМеню" id="3917"/>
@@ -4198,7 +4165,6 @@
 																																									<DataPath>ДеревоСкидок.ОбозначениеСкидки</DataPath>
 																																									<EditMode>EnterOnInput</EditMode>
 																																									<ShowInHeader>false</ShowInHeader>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<Width>3</Width>
 																																									<ContextMenu name="ДеревоСкидокОбозначениеСкидкиКонтекстноеМеню" id="3920"/>
 																																									<ExtendedTooltip name="ДеревоСкидокОбозначениеСкидкиРасширеннаяПодсказка" id="3921"/>
@@ -4207,7 +4173,6 @@
 																																									<DataPath>ДеревоСкидок.Уровень</DataPath>
 																																									<Visible>false</Visible>
 																																									<EditMode>EnterOnInput</EditMode>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<ContextMenu name="ДеревоСкидокУровеньКонтекстноеМеню" id="3931"/>
 																																									<ExtendedTooltip name="ДеревоСкидокУровеньРасширеннаяПодсказка" id="3932"/>
 																																								</InputField>
@@ -4246,8 +4211,8 @@
 																																							<Representation>List</Representation>
 																																							<ReadOnly>true</ReadOnly>
 																																							<Header>false</Header>
-																																							<HorizontalLinesBWA>false</HorizontalLinesBWA>
-																																							<VerticalLinesBWA>false</VerticalLinesBWA>
+																																							<HorizontalLines>false</HorizontalLines>
+																																							<VerticalLines>false</VerticalLines>
 																																							<AutoInsertNewRow>true</AutoInsertNewRow>
 																																							<EnableStartDrag>true</EnableStartDrag>
 																																							<EnableDrag>true</EnableDrag>
@@ -4296,7 +4261,6 @@
 																																									<DataPath>ТаблицаРассчитанныеСкидки.Сумма</DataPath>
 																																									<HorizontalAlign>Right</HorizontalAlign>
 																																									<EditMode>EnterOnInput</EditMode>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<AutoMaxWidth>false</AutoMaxWidth>
 																																									<MaxWidth>5</MaxWidth>
 																																									<Format>
@@ -4317,7 +4281,6 @@
 																																								<InputField name="ТаблицаРассчитанныеСкидкиВалютаСуммы" id="4044">
 																																									<DataPath>ТаблицаРассчитанныеСкидки.ВалютаСуммы</DataPath>
 																																									<EditMode>EnterOnInput</EditMode>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<AutoMaxWidth>false</AutoMaxWidth>
 																																									<MaxWidth>4</MaxWidth>
 																																									<ContextMenu name="ТаблицаРассчитанныеСкидкиВалютаСуммыКонтекстноеМеню" id="4045"/>
@@ -4333,7 +4296,6 @@
 																																									</Title>
 																																									<HorizontalAlign>Right</HorizontalAlign>
 																																									<EditMode>EnterOnInput</EditMode>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<AutoMaxWidth>false</AutoMaxWidth>
 																																									<MaxWidth>5</MaxWidth>
 																																									<ContextMenu name="ТаблицаРассчитанныеСкидкиЗначениеСкидкиНаценкиКонтекстноеМеню" id="3836"/>
@@ -4348,7 +4310,6 @@
 																																										</v8:item>
 																																									</Title>
 																																									<EditMode>EnterOnInput</EditMode>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<AutoMaxWidth>false</AutoMaxWidth>
 																																									<MaxWidth>10</MaxWidth>
 																																									<HorizontalStretch>true</HorizontalStretch>
@@ -4360,7 +4321,6 @@
 																																									<ToolTipRepresentation>Balloon</ToolTipRepresentation>
 																																									<EditMode>EnterOnInput</EditMode>
 																																									<ShowInHeader>false</ShowInHeader>
-																																									<AutoEditMode>true</AutoEditMode>
 																																									<Border width="1">
 																																										<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
 																																									</Border>
@@ -4453,21 +4413,18 @@
 																																				<PictureField name="ДеревоДействующихСкидокКартинкаОбозначение" id="4328">
 																																					<DataPath>ДеревоДействующихСкидок.КартинкаОбозначение</DataPath>
 																																					<EditMode>EnterOnInput</EditMode>
-																																					<AutoEditMode>true</AutoEditMode>
 																																					<ContextMenu name="ДеревоДействующихСкидокКартинкаОбозначениеКонтекстноеМеню" id="4329"/>
 																																					<ExtendedTooltip name="ДеревоДействующихСкидокКартинкаОбозначениеРасширеннаяПодсказка" id="4330"/>
 																																				</PictureField>
 																																				<InputField name="ДеревоДействующихСкидокСкидкаНаценкаПредставление" id="4323">
 																																					<DataPath>ДеревоДействующихСкидок.СкидкаНаценкаПредставление</DataPath>
 																																					<EditMode>EnterOnInput</EditMode>
-																																					<AutoEditMode>true</AutoEditMode>
 																																					<ContextMenu name="ДеревоДействующихСкидокСкидкаНаценкаПредставлениеКонтекстноеМеню" id="4324"/>
 																																					<ExtendedTooltip name="ДеревоДействующихСкидокСкидкаНаценкаПредставлениеРасширеннаяПодсказка" id="4325"/>
 																																				</InputField>
 																																				<InputField name="ДеревоДействующихСкидокЗначениеСкидкиНаценки" id="4317">
 																																					<DataPath>ДеревоДействующихСкидок.ЗначениеСкидкиНаценки</DataPath>
 																																					<EditMode>EnterOnInput</EditMode>
-																																					<AutoEditMode>true</AutoEditMode>
 																																					<ContextMenu name="ДеревоДействующихСкидокЗначениеСкидкиНаценкиКонтекстноеМеню" id="4318"/>
 																																					<ExtendedTooltip name="ДеревоДействующихСкидокЗначениеСкидкиНаценкиРасширеннаяПодсказка" id="4319"/>
 																																				</InputField>
@@ -4475,7 +4432,6 @@
 																																					<DataPath>ДеревоДействующихСкидок.Уровень</DataPath>
 																																					<Visible>false</Visible>
 																																					<EditMode>EnterOnInput</EditMode>
-																																					<AutoEditMode>true</AutoEditMode>
 																																					<ContextMenu name="ДеревоДействующихСкидокУровеньКонтекстноеМеню" id="4337"/>
 																																					<ExtendedTooltip name="ДеревоДействующихСкидокУровеньРасширеннаяПодсказка" id="4338"/>
 																																				</InputField>
@@ -4511,7 +4467,7 @@
 																															</Title>
 																															<Behavior>Collapsible</Behavior>
 																															<Collapsed>true</Collapsed>
-																															<ControlRepresentation>Button</ControlRepresentation>
+																															<ControlRepresentation>Picture</ControlRepresentation>
 																															<ExtendedTooltip name="ПанельИзбранныхТоваровРасширеннаяПодсказка" id="933"/>
 																															<ChildItems>
 																																<UsualGroup name="ГруппаРядовКнопокБыстрыхТоваров" id="934">
@@ -9970,7 +9926,6 @@
 																																	<Border width="1">
 																																		<v8ui:style xsi:type="v8ui:ControlBorderType">Single</v8ui:style>
 																																	</Border>
-																																	<PictureColor>web:Black</PictureColor>
 																																	<ContextMenu name="ДекорацияХочуБумажныйЧекФлагКонтекстноеМеню" id="4554"/>
 																																	<ExtendedTooltip name="ДекорацияХочуБумажныйЧекФлагРасширеннаяПодсказка" id="4555"/>
 																																	<Events>
@@ -10421,6 +10376,7 @@
 																															<DataPath>ОтправлятьРассылкиПоПочте</DataPath>
 																															<Visible>false</Visible>
 																															<TitleLocation>Right</TitleLocation>
+																															<CheckBoxType>Auto</CheckBoxType>
 																															<ContextMenu name="ОтправлятьРассылкиПоПочтеКонтекстноеМеню" id="2830"/>
 																															<ExtendedTooltip name="ОтправлятьРассылкиПоПочтеРасширеннаяПодсказка" id="2831"/>
 																														</CheckBoxField>
@@ -17516,8 +17472,8 @@ QR-код фискального чека или
 													<Width>7</Width>
 													<SelectionMode>SingleRow</SelectionMode>
 													<RowSelectionMode>Row</RowSelectionMode>
-													<HorizontalLinesBWA>false</HorizontalLinesBWA>
-													<VerticalLinesBWA>false</VerticalLinesBWA>
+													<HorizontalLines>false</HorizontalLines>
+													<VerticalLines>false</VerticalLines>
 													<DataPath>СписокТоваров</DataPath>
 													<RowPictureDataPath>~СписокТоваров.DefaultPicture</RowPictureDataPath>
 													<TitleFont ref="style:NormalTextFont" height="14" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
@@ -17787,8 +17743,8 @@ QR-код фискального чека или
 																	<SelectionMode>SingleRow</SelectionMode>
 																	<RowSelectionMode>Row</RowSelectionMode>
 																	<Header>false</Header>
-																	<HorizontalLinesBWA>false</HorizontalLinesBWA>
-																	<VerticalLinesBWA>false</VerticalLinesBWA>
+																	<HorizontalLines>false</HorizontalLines>
+																	<VerticalLines>false</VerticalLines>
 																	<InitialTreeView>ExpandTopLevel</InitialTreeView>
 																	<DataPath>ОтборКатегория</DataPath>
 																	<RowPictureDataPath>~ОтборКатегория.DefaultPicture</RowPictureDataPath>
@@ -17886,8 +17842,8 @@ QR-код фискального чека или
 																	<SelectionMode>SingleRow</SelectionMode>
 																	<RowSelectionMode>Row</RowSelectionMode>
 																	<Header>false</Header>
-																	<HorizontalLinesBWA>false</HorizontalLinesBWA>
-																	<VerticalLinesBWA>false</VerticalLinesBWA>
+																	<HorizontalLines>false</HorizontalLines>
+																	<VerticalLines>false</VerticalLines>
 																	<InitialTreeView>ExpandTopLevel</InitialTreeView>
 																	<DataPath>ОтборГруппа</DataPath>
 																	<RowPictureDataPath>~ОтборГруппа.DefaultPicture</RowPictureDataPath>
@@ -18016,8 +17972,8 @@ QR-код фискального чека или
 											<ChangeRowOrder>false</ChangeRowOrder>
 											<SelectionMode>SingleRow</SelectionMode>
 											<RowSelectionMode>Row</RowSelectionMode>
-											<HorizontalLinesBWA>false</HorizontalLinesBWA>
-											<VerticalLinesBWA>false</VerticalLinesBWA>
+											<HorizontalLines>false</HorizontalLines>
+											<VerticalLines>false</VerticalLines>
 											<DataPath>СписокТоваров</DataPath>
 											<RowPictureDataPath>~СписокТоваров.DefaultPicture</RowPictureDataPath>
 											<TitleFont ref="style:NormalTextFont" height="14" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
@@ -18290,7 +18246,6 @@ QR-код фискального чека или
 													</Title>
 													<TitleFont ref="style:LargeTextFont" kind="StyleItem"/>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаПодаркиНаВыборНоменклатураКонтекстноеМеню" id="5065"/>
 													<ExtendedTooltip name="ТаблицаПодаркиНаВыборНоменклатураРасширеннаяПодсказка" id="5066"/>
 												</InputField>
@@ -18298,7 +18253,6 @@ QR-код фискального чека или
 													<DataPath>ТаблицаПодаркиНаВыбор.Характеристика</DataPath>
 													<TitleFont ref="style:LargeTextFont" kind="StyleItem"/>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаПодаркиНаВыборХарактеристикаКонтекстноеМеню" id="5080"/>
 													<ExtendedTooltip name="ТаблицаПодаркиНаВыборХарактеристикаРасширеннаяПодсказка" id="5081"/>
 												</InputField>
@@ -18306,7 +18260,6 @@ QR-код фискального чека или
 													<DataPath>ТаблицаПодаркиНаВыбор.Количество</DataPath>
 													<TitleFont ref="style:LargeTextFont" kind="StyleItem"/>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаПодаркиНаВыборКоличествоКонтекстноеМеню" id="5068"/>
 													<ExtendedTooltip name="ТаблицаПодаркиНаВыборКоличествоРасширеннаяПодсказка" id="5069"/>
 												</InputField>
@@ -18314,7 +18267,6 @@ QR-код фискального чека или
 													<DataPath>ТаблицаПодаркиНаВыбор.Цена</DataPath>
 													<TitleFont ref="style:LargeTextFont" kind="StyleItem"/>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<ContextMenu name="ТаблицаПодаркиНаВыборЦенаКонтекстноеМеню" id="5074"/>
 													<ExtendedTooltip name="ТаблицаПодаркиНаВыборЦенаРасширеннаяПодсказка" id="5075"/>
 												</InputField>

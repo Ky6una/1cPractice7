@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -7,7 +7,7 @@
 		</v8:item>
 	</Title>
 	<Width>90</Width>
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
@@ -97,7 +97,6 @@
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
 									<AutoCellHeight>true</AutoCellHeight>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ОшибкиКодОшибкиКонтекстноеМеню" id="8"/>
 									<ExtendedTooltip name="ОшибкиКодОшибкиРасширеннаяПодсказка" id="98"/>
 								</LabelField>
@@ -105,7 +104,6 @@
 									<DataPath>Ошибки.Описание</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<AutoCellHeight>true</AutoCellHeight>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>15</Width>
 									<Height>10</Height>
 									<ContextMenu name="ОшибкиОписаниеКонтекстноеМеню" id="10"/>
@@ -166,7 +164,6 @@
 									<DataPath>ВыявлНарФайл.КодОшибки</DataPath>
 									<Visible>false</Visible>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыявлНарФайлКодОшибкиКонтекстноеМеню" id="82"/>
 									<ExtendedTooltip name="ВыявлНарФайлКодОшибкиРасширеннаяПодсказка" id="110"/>
 								</LabelField>
@@ -174,7 +171,6 @@
 									<DataPath>ВыявлНарФайл.Описание</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<AutoCellHeight>true</AutoCellHeight>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ВыявлНарФайлОписаниеКонтекстноеМеню" id="84"/>
 									<ExtendedTooltip name="ВыявлНарФайлОписаниеРасширеннаяПодсказка" id="111"/>
 								</LabelField>
@@ -229,14 +225,12 @@
 								<InputField name="СвИдФЛИмяФайла" id="212">
 									<DataPath>СвИдФЛ.ИмяФайла</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СвИдФЛИмяФайлаКонтекстноеМеню" id="213"/>
 									<ExtendedTooltip name="СвИдФЛИмяФайлаРасширеннаяПодсказка" id="214"/>
 								</InputField>
 								<InputField name="СвИдФЛСНИЛС" id="215">
 									<DataPath>СвИдФЛ.СНИЛС</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>15</Width>
 									<ContextMenu name="СвИдФЛСНИЛСКонтекстноеМеню" id="216"/>
 									<ExtendedTooltip name="СвИдФЛСНИЛСРасширеннаяПодсказка" id="217"/>
@@ -244,7 +238,6 @@
 								<InputField name="СвИдФЛИННФЛ" id="218">
 									<DataPath>СвИдФЛ.ИННФЛ</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>13</Width>
 									<ContextMenu name="СвИдФЛИННФЛКонтекстноеМеню" id="219"/>
 									<ExtendedTooltip name="СвИдФЛИННФЛРасширеннаяПодсказка" id="220"/>
@@ -252,14 +245,12 @@
 								<InputField name="СвИдФЛФИО" id="221">
 									<DataPath>СвИдФЛ.ФИО</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СвИдФЛФИОКонтекстноеМеню" id="222"/>
 									<ExtendedTooltip name="СвИдФЛФИОРасширеннаяПодсказка" id="223"/>
 								</InputField>
 								<InputField name="СвИдФЛЗначОшЭл" id="224">
 									<DataPath>СвИдФЛ.ЗначОшЭл</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="СвИдФЛЗначОшЭлКонтекстноеМеню" id="225"/>
 									<ExtendedTooltip name="СвИдФЛЗначОшЭлРасширеннаяПодсказка" id="226"/>
 								</InputField>
@@ -317,8 +308,8 @@
 									<CommandBarLocation>None</CommandBarLocation>
 									<Height>3</Height>
 									<Header>false</Header>
-									<HorizontalLinesBWA>false</HorizontalLinesBWA>
-									<VerticalLinesBWA>false</VerticalLinesBWA>
+									<HorizontalLines>false</HorizontalLines>
+									<VerticalLines>false</VerticalLines>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
 									<VerticalStretch>false</VerticalStretch>
 									<FileDragMode>AsFile</FileDragMode>
@@ -358,7 +349,6 @@
 										<InputField name="СписокОбработанныхФайловЗначение" id="196">
 											<DataPath>СписокОбработанныхФайлов.Value</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="СписокОбработанныхФайловЗначениеКонтекстноеМеню" id="197"/>
 											<ExtendedTooltip name="СписокОбработанныхФайловЗначениеРасширеннаяПодсказка" id="198"/>
 										</InputField>

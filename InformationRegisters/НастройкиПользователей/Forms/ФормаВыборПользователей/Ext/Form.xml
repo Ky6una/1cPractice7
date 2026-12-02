@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Выбор пользователей для копирования настроек</v8:content>
 		</v8:item>
 	</Title>
-	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
 	<AutoTitle>false</AutoTitle>
 	<CommandSet>
@@ -103,8 +103,8 @@
 					<ChangeRowSet>false</ChangeRowSet>
 					<ChangeRowOrder>false</ChangeRowOrder>
 					<Header>false</Header>
-					<HorizontalLinesBWA>false</HorizontalLinesBWA>
-					<VerticalLinesBWA>false</VerticalLinesBWA>
+					<HorizontalLines>false</HorizontalLines>
+					<VerticalLines>false</VerticalLines>
 					<AutoInsertNewRow>true</AutoInsertNewRow>
 					<InitialListView>Beginning</InitialListView>
 					<EnableStartDrag>true</EnableStartDrag>
@@ -203,7 +203,6 @@
 									<DataPath>ГруппыПользователей.Группа</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ExtendedEdit>false</ExtendedEdit>
 									<ChooseType>false</ChooseType>
 									<TextEdit>false</TextEdit>
@@ -214,7 +213,6 @@
 								<PictureField name="ГруппыПользователейКартинка" id="18">
 									<DataPath>ГруппыПользователей.Картинка</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<FileDragMode>AsFile</FileDragMode>
 									<ContextMenu name="ГруппыПользователейКартинкаКонтекстноеМеню" id="19"/>
 									<ExtendedTooltip name="ГруппыПользователейКартинкаExtendedTooltip" id="66"/>
@@ -228,8 +226,8 @@
 					<ChangeRowSet>false</ChangeRowSet>
 					<ChangeRowOrder>false</ChangeRowOrder>
 					<Header>false</Header>
-					<HorizontalLinesBWA>false</HorizontalLinesBWA>
-					<VerticalLinesBWA>false</VerticalLinesBWA>
+					<HorizontalLines>false</HorizontalLines>
+					<VerticalLines>false</VerticalLines>
 					<FileDragMode>AsFile</FileDragMode>
 					<DataPath>СписокПользователей</DataPath>
 					<Title>
@@ -316,7 +314,7 @@
 									<DataPath>СписокПользователей.Пометка</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="ПользователиФлажокКонтекстноеМеню" id="7"/>
 									<ExtendedTooltip name="ПользователиФлажокExtendedTooltip" id="72"/>
 									<Events>
@@ -327,7 +325,6 @@
 									<DataPath>СписокПользователей.Пользователь</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПользователиКонтекстноеМеню" id="5"/>
 									<ExtendedTooltip name="ПользователиExtendedTooltip" id="73"/>
 								</LabelField>
@@ -371,6 +368,7 @@
 									<v8:content>Отображать в списке пользователей выбранной группы пользователей дочерних групп</v8:content>
 								</v8:item>
 							</ToolTip>
+							<CheckBoxType>Auto</CheckBoxType>
 							<ContextMenu name="ПоказыватьПользователейДочернихГруппКонтекстноеМеню" id="26"/>
 							<ExtendedTooltip name="ПоказыватьПользователейДочернихГруппExtendedTooltip" id="76"/>
 							<Events>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Group>Horizontal</Group>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<MobileDeviceCommandBarContent>
@@ -237,7 +237,7 @@
 												<CheckBoxField name="СписокДоговорыОбслуживанияФормироватьСчет" id="705" DisplayImportance="VeryHigh">
 													<DataPath>СписокДоговорыОбслуживания.ФормироватьСчет</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СписокДоговорыОбслуживанияФормироватьСчетКонтекстноеМеню" id="706"/>
 													<ExtendedTooltip name="СписокДоговорыОбслуживанияФормироватьСчетРасширеннаяПодсказка" id="707"/>
 													<Events>
@@ -247,7 +247,7 @@
 												<CheckBoxField name="СписокДоговорыОбслуживанияФормироватьАкт" id="708" DisplayImportance="VeryHigh">
 													<DataPath>СписокДоговорыОбслуживания.ФормироватьАкт</DataPath>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
+													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="СписокДоговорыОбслуживанияФормироватьАктКонтекстноеМеню" id="709"/>
 													<ExtendedTooltip name="СписокДоговорыОбслуживанияФормироватьАктРасширеннаяПодсказка" id="710"/>
 													<Events>
@@ -279,7 +279,6 @@
 																<xr:Ref>CommonPicture.НапоминаниеОВыставленииДокументов</xr:Ref>
 																<xr:LoadTransparent>false</xr:LoadTransparent>
 															</HeaderPicture>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>2</Width>
 															<HorizontalStretch>false</HorizontalStretch>
 															<VerticalStretch>false</VerticalStretch>
@@ -296,7 +295,6 @@
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
 															<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>7</Width>
 															<ContextMenu name="СписокДоговорыОбслуживанияДатаВыставленияДокументовКонтекстноеМеню" id="1072"/>
 															<ExtendedTooltip name="СписокДоговорыОбслуживанияДатаВыставленияДокументовРасширеннаяПодсказка" id="1073"/>
@@ -307,7 +305,6 @@
 													<DataPath>СписокДоговорыОбслуживания.Контрагент</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<ContextMenu name="СписокДоговорыОбслуживанияКонтрагентКонтекстноеМеню" id="712"/>
 													<ExtendedTooltip name="СписокДоговорыОбслуживанияКонтрагентРасширеннаяПодсказка" id="713"/>
@@ -316,7 +313,6 @@
 													<DataPath>СписокДоговорыОбслуживания.Договор</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>20</Width>
 													<ContextMenu name="СписокДоговорыОбслуживанияДоговорКонтекстноеМеню" id="715"/>
 													<ExtendedTooltip name="СписокДоговорыОбслуживанияДоговорРасширеннаяПодсказка" id="716"/>
@@ -325,7 +321,6 @@
 													<DataPath>СписокДоговорыОбслуживания.ТарифныйПлан</DataPath>
 													<ReadOnly>true</ReadOnly>
 													<EditMode>EnterOnInput</EditMode>
-													<AutoEditMode>true</AutoEditMode>
 													<Width>15</Width>
 													<ContextMenu name="СписокДоговорыОбслуживанияТарифныйПланКонтекстноеМеню" id="718"/>
 													<ExtendedTooltip name="СписокДоговорыОбслуживанияТарифныйПланРасширеннаяПодсказка" id="719"/>
@@ -344,7 +339,6 @@
 															<DataPath>СписокДоговорыОбслуживания.Сумма</DataPath>
 															<ReadOnly>true</ReadOnly>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>9</Width>
 															<ContextMenu name="СписокДоговорыОбслуживанияСуммаКонтекстноеМеню" id="824"/>
 															<ExtendedTooltip name="СписокДоговорыОбслуживанияСуммаРасширеннаяПодсказка" id="825"/>
@@ -353,7 +347,6 @@
 															<DataPath>СписокДоговорыОбслуживания.ВалютаРасчетовСимвольноеПредставление</DataPath>
 															<TitleLocation>None</TitleLocation>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>3</Width>
 															<ContextMenu name="СписокДоговорыОбслуживанияВалютаДокументаСимвольноеПредставлениеКонтекстноеМеню" id="1044"/>
 															<ExtendedTooltip name="СписокДоговорыОбслуживанияВалютаДокументаСимвольноеПредставлениеРасширеннаяПодсказка" id="1045"/>
@@ -459,7 +452,6 @@
 																</v8:item>
 															</Title>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<Width>20</Width>
 															<ContextMenu name="СписокРасшифровкаДоговораОбслуживанияНоменклатураКонтекстноеМеню" id="795"/>
 															<ExtendedTooltip name="СписокРасшифровкаДоговораОбслуживанияНоменклатураРасширеннаяПодсказка" id="796"/>
@@ -467,7 +459,6 @@
 														<InputField name="СписокРасшифровкаДоговораОбслуживанияХарактеристика" id="876">
 															<DataPath>СписокРасшифровкаДоговораОбслуживания.Характеристика</DataPath>
 															<EditMode>EnterOnInput</EditMode>
-															<AutoEditMode>true</AutoEditMode>
 															<ContextMenu name="СписокРасшифровкаДоговораОбслуживанияХарактеристикаКонтекстноеМеню" id="877"/>
 															<ExtendedTooltip name="СписокРасшифровкаДоговораОбслуживанияХарактеристикаРасширеннаяПодсказка" id="878"/>
 														</InputField>
@@ -502,7 +493,6 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<Width>7</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="СписокРасшифровкаДоговораОбслуживанияКоличествоОказаноСЦенойКонтекстноеМеню" id="798"/>
@@ -511,7 +501,6 @@
 																		<InputField name="СписокРасшифровкаДоговораОбслуживанияСуммаОказаноСЦеной" id="800">
 																			<DataPath>СписокРасшифровкаДоговораОбслуживания.СуммаОказаноСЦеной</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<Width>9</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="СписокРасшифровкаДоговораОбслуживанияСуммаОказаноСЦенойКонтекстноеМеню" id="801"/>
@@ -540,7 +529,6 @@
 																				</v8:item>
 																			</Title>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<Width>7</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="СписокРасшифровкаДоговораОбслуживанияКоличествоОказаноБезЦеныКонтекстноеМеню" id="804"/>
@@ -549,7 +537,6 @@
 																		<InputField name="СписокРасшифровкаДоговораОбслуживанияСуммаОказаноБезЦены" id="806">
 																			<DataPath>СписокРасшифровкаДоговораОбслуживания.СуммаОказаноБезЦены</DataPath>
 																			<EditMode>EnterOnInput</EditMode>
-																			<AutoEditMode>true</AutoEditMode>
 																			<Width>9</Width>
 																			<HorizontalStretch>false</HorizontalStretch>
 																			<ContextMenu name="СписокРасшифровкаДоговораОбслуживанияСуммаОказаноБезЦеныКонтекстноеМеню" id="807"/>
@@ -580,7 +567,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>7</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="СписокРасшифровкаДоговораОбслуживанияКоличествоВыставленоКонтекстноеМеню" id="812"/>
@@ -589,7 +575,6 @@
 																<InputField name="СписокРасшифровкаДоговораОбслуживанияСуммаВыставлено" id="814">
 																	<DataPath>СписокРасшифровкаДоговораОбслуживания.СуммаВыставлено</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>9</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="СписокРасшифровкаДоговораОбслуживанияСуммаВыставленоКонтекстноеМеню" id="815"/>
@@ -618,7 +603,6 @@
 																		</v8:item>
 																	</Title>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>7</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="СписокРасшифровкаДоговораОбслуживанияКоличествоКВыставлениюКонтекстноеМеню" id="818"/>
@@ -627,7 +611,6 @@
 																<InputField name="СписокРасшифровкаДоговораОбслуживанияСуммаКВыставлению" id="820">
 																	<DataPath>СписокРасшифровкаДоговораОбслуживания.СуммаКВыставлению</DataPath>
 																	<EditMode>EnterOnInput</EditMode>
-																	<AutoEditMode>true</AutoEditMode>
 																	<Width>9</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="СписокРасшифровкаДоговораОбслуживанияСуммаКВыставлениюКонтекстноеМеню" id="821"/>
@@ -652,7 +635,7 @@
 													<CommandBarLocation>None</CommandBarLocation>
 													<AutoMaxHeight>false</AutoMaxHeight>
 													<MaxHeight>7</MaxHeight>
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<VerticalStretch>false</VerticalStretch>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
@@ -768,7 +751,7 @@
 													<CommandBarLocation>None</CommandBarLocation>
 													<AutoMaxHeight>false</AutoMaxHeight>
 													<MaxHeight>7</MaxHeight>
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<VerticalStretch>false</VerticalStretch>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
@@ -957,7 +940,7 @@
 													<CommandBarLocation>None</CommandBarLocation>
 													<AutoMaxHeight>false</AutoMaxHeight>
 													<MaxHeight>7</MaxHeight>
-													<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+													<UseAlternationRowColor>true</UseAlternationRowColor>
 													<VerticalStretch>false</VerticalStretch>
 													<EnableStartDrag>true</EnableStartDrag>
 													<FileDragMode>AsFile</FileDragMode>
@@ -1197,7 +1180,7 @@
 									<Group>Horizontal</Group>
 									<HorizontalSpacing>Half</HorizontalSpacing>
 									<Behavior>Usual</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<Representation>None</Representation>
 									<ShowLeftMargin>false</ShowLeftMargin>
 									<ShowTitle>false</ShowTitle>
@@ -1252,13 +1235,14 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<ShowLeftMargin>false</ShowLeftMargin>
 									<ExtendedTooltip name="ГруппаКолонкиРасширеннаяПодсказка" id="342"/>
 									<ChildItems>
 										<CheckBoxField name="ФормаПоказыватьКолонкуДата" id="1074">
 											<DataPath>ФормаПоказыватьКолонкуДата</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормаПоказыватьКолонкуДатаКонтекстноеМеню" id="1075"/>
 											<ExtendedTooltip name="ФормаПоказыватьКолонкуДатаРасширеннаяПодсказка" id="1076"/>
 											<Events>
@@ -1268,6 +1252,7 @@
 										<CheckBoxField name="ФормаПоказыватьКолонкуДоговоры" id="335">
 											<DataPath>ФормаПоказыватьКолонкуДоговоры</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормаПоказыватьКолонкуДоговорыКонтекстноеМеню" id="336"/>
 											<ExtendedTooltip name="ФормаПоказыватьКолонкуДоговорыРасширеннаяПодсказка" id="337"/>
 											<Events>
@@ -1277,6 +1262,7 @@
 										<CheckBoxField name="ФормаПоказыватьКолонкуТарифы" id="338">
 											<DataPath>ФормаПоказыватьКолонкуТарифы</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормаПоказыватьКолонкуТарифыКонтекстноеМеню" id="339"/>
 											<ExtendedTooltip name="ФормаПоказыватьКолонкуТарифыРасширеннаяПодсказка" id="340"/>
 											<Events>
@@ -1294,7 +1280,7 @@
 									</Title>
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<ShowLeftMargin>false</ShowLeftMargin>
 									<ExtendedTooltip name="ГруппаДатаФормированияДокументовРасширеннаяПодсказка" id="1111"/>
 									<ChildItems>
@@ -1356,13 +1342,14 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<ShowLeftMargin>false</ShowLeftMargin>
 									<ExtendedTooltip name="ГруппаФормированиеСчетовРасширеннаяПодсказка" id="344"/>
 									<ChildItems>
 										<CheckBoxField name="ФормированиеСчетовОтправлятьПоПочте" id="596">
 											<DataPath>ФормированиеСчетовОтправлятьПоПочте</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормированиеСчетовОтправлятьПоПочтеКонтекстноеМеню" id="597"/>
 											<ExtendedTooltip name="ФормированиеСчетовОтправлятьПоПочтеРасширеннаяПодсказка" id="598"/>
 											<Events>
@@ -1372,6 +1359,7 @@
 										<CheckBoxField name="ФормированиеСчетовПечатать" id="599">
 											<DataPath>ФормированиеСчетовПечатать</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормированиеСчетовПечататьКонтекстноеМеню" id="600"/>
 											<ExtendedTooltip name="ФормированиеСчетовПечататьРасширеннаяПодсказка" id="601"/>
 											<Events>
@@ -1401,13 +1389,14 @@
 									<Group>Vertical</Group>
 									<Behavior>Collapsible</Behavior>
 									<Collapsed>true</Collapsed>
-									<ControlRepresentation>Button</ControlRepresentation>
+									<ControlRepresentation>Picture</ControlRepresentation>
 									<ShowLeftMargin>false</ShowLeftMargin>
 									<ExtendedTooltip name="ГруппаФормированиеАктовРасширеннаяПодсказка" id="389"/>
 									<ChildItems>
 										<CheckBoxField name="ФормированиеАктов" id="623">
 											<DataPath>ФормированиеАктов</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормированиеАктовКонтекстноеМеню" id="624"/>
 											<ExtendedTooltip name="ФормированиеАктовРасширеннаяПодсказка" id="625"/>
 											<Events>
@@ -1417,6 +1406,7 @@
 										<CheckBoxField name="ФормированиеАктовПроводить" id="608">
 											<DataPath>ФормированиеАктовПроводить</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормированиеАктовПроводитьКонтекстноеМеню" id="609"/>
 											<ExtendedTooltip name="ФормированиеАктовПроводитьРасширеннаяПодсказка" id="610"/>
 											<Events>
@@ -1426,12 +1416,14 @@
 										<CheckBoxField name="ФормированиеАктовФормироватьСчетаФактуры" id="1023">
 											<DataPath>ФормированиеАктовФормироватьСчетаФактуры</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормированиеАктовФормироватьСчетаФактурыКонтекстноеМеню" id="1024"/>
 											<ExtendedTooltip name="ФормированиеАктовФормироватьСчетаФактурыРасширеннаяПодсказка" id="1025"/>
 										</CheckBoxField>
 										<CheckBoxField name="ФормированиеАктовОтправлятьПоПочте" id="1020">
 											<DataPath>ФормированиеАктовОтправлятьПоПочте</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормированиеАктовОтправлятьПоПочтеКонтекстноеМеню" id="1021"/>
 											<ExtendedTooltip name="ФормированиеАктовОтправлятьПоПочтеРасширеннаяПодсказка" id="1022"/>
 											<Events>
@@ -1441,6 +1433,7 @@
 										<CheckBoxField name="ФормированиеАктовПечатать" id="605">
 											<DataPath>ФормированиеАктовПечатать</DataPath>
 											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
 											<ContextMenu name="ФормированиеАктовПечататьКонтекстноеМеню" id="606"/>
 											<ExtendedTooltip name="ФормированиеАктовПечататьРасширеннаяПодсказка" id="607"/>
 											<Events>

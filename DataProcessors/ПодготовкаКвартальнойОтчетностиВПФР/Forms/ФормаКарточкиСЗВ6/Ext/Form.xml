@@ -1,9 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<AutoTitle>false</AutoTitle>
 	<CommandBarLocation>Bottom</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
-	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<HorizontalAlign>Right</HorizontalAlign>
 		<ChildItems>
@@ -207,7 +206,6 @@
 							<ReadOnly>true</ReadOnly>
 							<EditMode>EnterOnInput</EditMode>
 							<FixingInTable>Left</FixingInTable>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>9</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="СведенияОЗаработкеМесяцКонтекстноеМеню" id="20"/>
@@ -216,7 +214,6 @@
 						<InputField name="СведенияОЗаработкеЗаработок" id="21">
 							<DataPath>СведенияОЗаработке.Заработок</DataPath>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<Width>12</Width>
 							<HorizontalStretch>false</HorizontalStretch>
 							<ContextMenu name="СведенияОЗаработкеЗаработокКонтекстноеМеню" id="22"/>
@@ -226,7 +223,6 @@
 							<DataPath>СведенияОЗаработке.ОблагаетсяВзносами</DataPath>
 							<Visible>false</Visible>
 							<EditMode>EnterOnInput</EditMode>
-							<AutoEditMode>true</AutoEditMode>
 							<ContextMenu name="СведенияОЗаработкеОблагаетсяВзносамиКонтекстноеМеню" id="24"/>
 							<ExtendedTooltip name="СведенияОЗаработкеОблагаетсяВзносамиExtendedTooltip" id="181"/>
 						</InputField>
@@ -250,7 +246,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>10</Width>
 									<Format>
 										<v8:item>
@@ -276,7 +271,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<Format>
 										<v8:item>
@@ -315,7 +309,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<Format>
 										<v8:item>
@@ -341,7 +334,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>12</Width>
 									<Format>
 										<v8:item>
@@ -619,11 +611,13 @@
 							<ChildItems>
 								<CheckBoxField name="НачисленоНаОПС" id="254">
 									<DataPath>НачисленоНаОПС</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НачисленоНаОПСКонтекстноеМеню" id="255"/>
 									<ExtendedTooltip name="НачисленоНаОПСРасширеннаяПодсказка" id="256"/>
 								</CheckBoxField>
 								<CheckBoxField name="НачисленоПоДополнительнымТарифам" id="257">
 									<DataPath>НачисленоПоДополнительнымТарифам</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="НачисленоПоДополнительнымТарифамКонтекстноеМеню" id="258"/>
 									<ExtendedTooltip name="НачисленоПоДополнительнымТарифамРасширеннаяПодсказка" id="259"/>
 								</CheckBoxField>
@@ -747,7 +741,6 @@
 									<DataPath>ЗаписиОСтаже.НомерОсновнойЗаписи</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ЗаписиОСтажеНомерОсновнойЗаписиКонтекстноеМеню" id="123"/>
 									<ExtendedTooltip name="ЗаписиОСтажеНомерОсновнойЗаписиExtendedTooltip" id="211"/>
@@ -756,7 +749,6 @@
 									<DataPath>ЗаписиОСтаже.НомерДополнительнойЗаписи</DataPath>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗаписиОСтажеНомерДополнительнойЗаписиКонтекстноеМеню" id="125"/>
 									<ExtendedTooltip name="ЗаписиОСтажеНомерДополнительнойЗаписиExtendedTooltip" id="212"/>
 								</InputField>
@@ -782,7 +774,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗаписиОСтажеДатаНачалаПериодаКонтекстноеМеню" id="127"/>
 									<ExtendedTooltip name="ЗаписиОСтажеДатаНачалаПериодаExtendedTooltip" id="214"/>
 								</InputField>
@@ -796,7 +787,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗаписиОСтажеДатаОкончанияПериодаКонтекстноеМеню" id="129"/>
 									<ExtendedTooltip name="ЗаписиОСтажеДатаОкончанияПериодаExtendedTooltip" id="215"/>
 								</InputField>
@@ -822,7 +812,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<DropListButton>false</DropListButton>
 									<ChoiceButton>true</ChoiceButton>
 									<ChoiceButtonRepresentation>ShowInInputField</ChoiceButtonRepresentation>
@@ -839,7 +828,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ЗаписиОСтажеПараметрТерриториальныхУсловийКонтекстноеМеню" id="133"/>
 									<ExtendedTooltip name="ЗаписиОСтажеПараметрТерриториальныхУсловийExtendedTooltip" id="218"/>
 								</InputField>
@@ -865,7 +853,6 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>11</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеОсобыеУсловияТрудаКонтекстноеМеню" id="135"/>
@@ -874,7 +861,6 @@
 								<InputField name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеКодПозицииСписка" id="136">
 									<DataPath>ЗаписиОСтаже.КодПозицииСписка</DataPath>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<Width>15</Width>
 									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеКодПозицииСпискаКонтекстноеМеню" id="137"/>
@@ -902,7 +888,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеОснованиеИсчисляемогоСтажаКонтекстноеМеню" id="139"/>
 									<ExtendedTooltip name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеОснованиеИсчисляемогоСтажаExtendedTooltip" id="223"/>
 								</InputField>
@@ -916,7 +901,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеТретийПараметрИсчисляемогоСтажаКонтекстноеМеню" id="141"/>
 									<ExtendedTooltip name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеТретийПараметрИсчисляемогоСтажаExtendedTooltip" id="224"/>
 								</InputField>
@@ -952,7 +936,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<Width>8</Width>
 											<ContextMenu name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеОснованиеВыслугиЛетКонтекстноеМеню" id="143"/>
 											<ExtendedTooltip name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеОснованиеВыслугиЛетExtendedTooltip" id="226"/>
@@ -967,7 +950,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеПервыйПараметрВыслугиЛетКонтекстноеМеню" id="145"/>
 											<ExtendedTooltip name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеПервыйПараметрВыслугиЛетExtendedTooltip" id="227"/>
 										</InputField>
@@ -992,7 +974,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеВторойПараметрВыслугиЛетКонтекстноеМеню" id="147"/>
 											<ExtendedTooltip name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеВторойПараметрВыслугиЛетExtendedTooltip" id="228"/>
 										</InputField>
@@ -1006,7 +987,6 @@
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
-											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеТретийПараметрВыслугиЛетКонтекстноеМеню" id="149"/>
 											<ExtendedTooltip name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеТретийПараметрВыслугиЛетExtendedTooltip" id="229"/>
 										</InputField>
@@ -1034,7 +1014,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеПервыйПараметрИсчисляемогоСтажаКонтекстноеМеню" id="151"/>
 									<ExtendedTooltip name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеПервыйПараметрИсчисляемогоСтажаExtendedTooltip" id="231"/>
 								</InputField>
@@ -1048,7 +1027,6 @@
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
 									<ShowInHeader>false</ShowInHeader>
-									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеВторойПараметрИсчисляемогоСтажаКонтекстноеМеню" id="153"/>
 									<ExtendedTooltip name="ПачкаСЗВ_6_4ОбъектЗаписиОСтажеВторойПараметрИсчисляемогоСтажаExtendedTooltip" id="232"/>
 								</InputField>

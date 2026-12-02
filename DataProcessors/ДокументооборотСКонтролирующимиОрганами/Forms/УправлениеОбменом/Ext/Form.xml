@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -99,7 +99,7 @@
 							<ChangeRowSet>false</ChangeRowSet>
 							<SelectionMode>SingleRow</SelectionMode>
 							<Header>false</Header>
-							<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
 							<EnableStartDrag>true</EnableStartDrag>
 							<FileDragMode>AsFile</FileDragMode>
 							<DataPath>УчетныеЗаписи</DataPath>
@@ -179,6 +179,7 @@
 								<CheckBoxField name="УчетныеЗаписиПометка" id="33">
 									<DataPath>УчетныеЗаписи.Пометка</DataPath>
 									<TitleLocation>None</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="УчетныеЗаписиПометкаКонтекстноеМеню" id="34"/>
 									<ExtendedTooltip name="УчетныеЗаписиПометкаExtendedTooltip" id="2795"/>
 								</CheckBoxField>
@@ -186,7 +187,6 @@
 									<DataPath>УчетныеЗаписи.Объект</DataPath>
 									<ReadOnly>true</ReadOnly>
 									<EditMode>EnterOnInput</EditMode>
-									<AutoEditMode>true</AutoEditMode>
 									<ChoiceButton>false</ChoiceButton>
 									<ClearButton>false</ClearButton>
 									<SpinButton>false</SpinButton>
@@ -582,6 +582,7 @@
 																	<DataPath>ЦиклыОбменаОтчетностьФНС.Пометка</DataPath>
 																	<Visible>false</Visible>
 																	<TitleLocation>None</TitleLocation>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаОтчетностьФНСПометкаКонтекстноеМеню" id="1468"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаОтчетностьФНСПометкаExtendedTooltip" id="2827"/>
 																</CheckBoxField>
@@ -656,8 +657,6 @@
 																		<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка1</xr:Ref>
 																		<xr:LoadTransparent>false</xr:LoadTransparent>
 																	</HeaderPicture>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<ValuesPicture>
 																		<xr:Ref>CommonPicture.СтатусЦикловОбмена</xr:Ref>
 																		<xr:LoadTransparent>false</xr:LoadTransparent>
@@ -1010,7 +1009,7 @@
 															<Representation>List</Representation>
 															<Visible>false</Visible>
 															<SelectionMode>SingleRow</SelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаЗаявление</DataPath>
@@ -1067,6 +1066,7 @@
 																<CheckBoxField name="ТаблицаЦиклыОбменаЗаявлениеПометка" id="1867">
 																	<DataPath>ЦиклыОбменаЗаявление.Пометка</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаЗаявлениеПометкаКонтекстноеМеню" id="1868"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаЗаявлениеПометкаExtendedTooltip" id="2864"/>
 																</CheckBoxField>
@@ -1332,7 +1332,7 @@
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>Требования</DataPath>
@@ -1471,8 +1471,6 @@
 																	</Title>
 																	<HorizontalAlign>Left</HorizontalAlign>
 																	<CellHyperlink>true</CellHyperlink>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Width>12</Width>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<ContextMenu name="ТаблицаТребованияОтветыКонтекстноеМеню" id="2248"/>
@@ -1485,7 +1483,7 @@
 															<ReadOnly>true</ReadOnly>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаТребования</DataPath>
@@ -1817,7 +1815,7 @@
 														<Table name="ТаблицаПредставления" id="2181">
 															<Visible>false</Visible>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>Представления</DataPath>
@@ -1922,7 +1920,7 @@
 															<ReadOnly>true</ReadOnly>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаПредставления</DataPath>
@@ -2143,7 +2141,7 @@
 														<Table name="ТаблицаУведомления" id="2354">
 															<Visible>false</Visible>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>Уведомления</DataPath>
@@ -2562,7 +2560,7 @@
 															<ReadOnly>true</ReadOnly>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаУведомления</DataPath>
@@ -2784,7 +2782,7 @@
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ИсходящиеДокументыФНС</DataPath>
@@ -2949,7 +2947,7 @@
 															<ReadOnly>true</ReadOnly>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаИсходящиеФНС</DataPath>
@@ -3146,12 +3144,14 @@
 																<CheckBoxField name="ТаблицаЦиклыОбменаИсходящиеФНСПротоколСОшибкойУведомлением" id="1644">
 																	<DataPath>ЦиклыОбменаИсходящиеФНС.ПротоколСОшибкойУведомлением</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаИсходящиеФНСПротоколСОшибкойУведомлениемКонтекстноеМеню" id="1645"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаИсходящиеФНСПротоколСОшибкойУведомлениемExtendedTooltip" id="2985"/>
 																</CheckBoxField>
 																<CheckBoxField name="ТаблицаЦиклыОбменаИсходящиеФНСПротоколСУведомлениемОшибкой" id="1841">
 																	<DataPath>ЦиклыОбменаИсходящиеФНС.ПротоколСУведомлениемОшибкой</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаИсходящиеФНСПротоколСУведомлениемОшибкойКонтекстноеМеню" id="1842"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаИсходящиеФНСПротоколСУведомлениемОшибкойExtendedTooltip" id="2986"/>
 																</CheckBoxField>
@@ -3188,7 +3188,7 @@
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ВходящиеДокументыФНС</DataPath>
@@ -3325,7 +3325,7 @@
 															<ReadOnly>true</ReadOnly>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаВходящиеФНС</DataPath>
@@ -3462,6 +3462,7 @@
 																<CheckBoxField name="ТаблицаЦиклыОбменаВходящиеФНСПротоколСОшибкойУведомлением" id="1658">
 																	<DataPath>ЦиклыОбменаВходящиеФНС.ПротоколСОшибкойУведомлением</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаВходящиеФНСПротоколСОшибкойУведомлениемКонтекстноеМеню" id="1659"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаВходящиеФНСПротоколСОшибкойУведомлениемExtendedTooltip" id="3008"/>
 																</CheckBoxField>
@@ -3498,7 +3499,7 @@
 															<Representation>List</Representation>
 															<Visible>false</Visible>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЗапросНаИнформационноеОбслуживаниеНалогоплательщика</DataPath>
@@ -3609,8 +3610,6 @@
 																<LabelField name="ТаблицаЗапросыИОНОтвет" id="1602">
 																	<DataPath>ЗапросНаИнформационноеОбслуживаниеНалогоплательщика.Ответ</DataPath>
 																	<CellHyperlink>true</CellHyperlink>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Hiperlink>true</Hiperlink>
 																	<ContextMenu name="ТаблицаЗапросыИОНОтветКонтекстноеМеню" id="1603"/>
 																	<ExtendedTooltip name="ТаблицаЗапросыИОНОтветExtendedTooltip" id="3021"/>
@@ -3627,7 +3626,7 @@
 															<ReadOnly>true</ReadOnly>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаЗапросыИОН</DataPath>
@@ -4092,7 +4091,7 @@
 														<Table name="ТаблицаЦиклыОбменаОтчетностьФСГС" id="1982">
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаОтчетностьФСГС</DataPath>
@@ -4149,6 +4148,7 @@
 																<CheckBoxField name="ТаблицаЦиклыОбменаОтчетностьФСГСПометка" id="2121">
 																	<DataPath>ЦиклыОбменаОтчетностьФСГС.Пометка</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаОтчетностьФСГСПометкаКонтекстноеМеню" id="2122"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаОтчетностьФСГСПометкаExtendedTooltip" id="3151"/>
 																</CheckBoxField>
@@ -4297,12 +4297,14 @@
 																<CheckBoxField name="ТаблицаЦиклыОбменаОтчетностьФСГСПротоколСОшибкойУведомлением" id="2125">
 																	<DataPath>ЦиклыОбменаОтчетностьФСГС.ПротоколСОшибкойУведомлением</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаОтчетностьФСГСПротоколСОшибкойУведомлениемКонтекстноеМеню" id="2126"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаОтчетностьФСГСПротоколСОшибкойУведомлениемExtendedTooltip" id="3163"/>
 																</CheckBoxField>
 																<CheckBoxField name="ТаблицаЦиклыОбменаОтчетностьФСГСПротоколСУведомлениемОшибкой" id="2127">
 																	<DataPath>ЦиклыОбменаОтчетностьФСГС.ПротоколСУведомлениемОшибкой</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаОтчетностьФСГСПротоколСУведомлениемОшибкойКонтекстноеМеню" id="2128"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаОтчетностьФСГСПротоколСУведомлениемОшибкойExtendedTooltip" id="3164"/>
 																</CheckBoxField>
@@ -4346,7 +4348,7 @@
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ИсходящиеДокументыФСГС</DataPath>
@@ -4499,7 +4501,7 @@
 															<ReadOnly>true</ReadOnly>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаИсходящиеФСГС</DataPath>
@@ -4675,7 +4677,7 @@
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ВходящиеДокументыФСГС</DataPath>
@@ -4813,7 +4815,7 @@
 															<ReadOnly>true</ReadOnly>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаВходящиеФСГС</DataPath>
@@ -5167,7 +5169,7 @@
 														<Table name="ТаблицаЦиклыОбменаОтчетностьПФР" id="342">
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаОтчетностьПФР</DataPath>
@@ -5224,6 +5226,7 @@
 																<CheckBoxField name="ТаблицаЦиклыОбменаОтчетностьПФРПометка" id="1491">
 																	<DataPath>ЦиклыОбменаОтчетностьПФР.Пометка</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаОтчетностьПФРПометкаКонтекстноеМеню" id="1492"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаОтчетностьПФРПометкаExtendedTooltip" id="3056"/>
 																</CheckBoxField>
@@ -5338,12 +5341,14 @@
 																<CheckBoxField name="ТаблицаЦиклыОбменаОтчетностьПФРПротоколСОшибкойУведомлением" id="1493">
 																	<DataPath>ЦиклыОбменаОтчетностьПФР.ПротоколСОшибкойУведомлением</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаОтчетностьПФРПротоколСОшибкойУведомлениемКонтекстноеМеню" id="1494"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаОтчетностьПФРПротоколСОшибкойУведомлениемExtendedTooltip" id="3066"/>
 																</CheckBoxField>
 																<CheckBoxField name="ТаблицаЦиклыОбменаОтчетностьПФРПротоколСУведомлениемОшибкой" id="1759">
 																	<DataPath>ЦиклыОбменаОтчетностьПФР.ПротоколСУведомлениемОшибкой</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаОтчетностьПФРПротоколСУведомлениемОшибкойКонтекстноеМеню" id="1760"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаОтчетностьПФРПротоколСУведомлениемОшибкойExtendedTooltip" id="3067"/>
 																</CheckBoxField>
@@ -5391,7 +5396,7 @@
 														<Table name="ТаблицаИсходящиеДокументыПФР" id="385">
 															<ChangeRowSet>false</ChangeRowSet>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ИсходящиеДокументыПФР</DataPath>
@@ -5581,7 +5586,7 @@
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаИсходящиеПФР</DataPath>
@@ -5760,7 +5765,7 @@
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ВходящиеДокументыПФР</DataPath>
@@ -5904,7 +5909,7 @@
 															<ReadOnly>true</ReadOnly>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаВходящиеПФР</DataPath>
@@ -6063,7 +6068,7 @@
 															<Representation>List</Representation>
 															<Visible>false</Visible>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЗапросНаИнформационноеОбслуживаниеСтрахователя</DataPath>
@@ -6162,8 +6167,6 @@
 																<LabelField name="ТаблицаЗапросыИОСОтвет" id="2293">
 																	<DataPath>ЗапросНаИнформационноеОбслуживаниеСтрахователя.Ответ</DataPath>
 																	<CellHyperlink>true</CellHyperlink>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Hiperlink>true</Hiperlink>
 																	<ContextMenu name="ТаблицаЗапросыИОСОтветКонтекстноеМеню" id="2294"/>
 																	<ExtendedTooltip name="ТаблицаЗапросыИОСОтветExtendedTooltip" id="3120"/>
@@ -6175,7 +6178,7 @@
 															<ReadOnly>true</ReadOnly>
 															<ChangeRowSet>false</ChangeRowSet>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаЗапросыИОС</DataPath>
@@ -6592,7 +6595,7 @@
 														<Table name="ТаблицаОтправкиОтчетностьФСС" id="2312">
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ОтправкиОтчетностьФСС</DataPath>
@@ -6712,8 +6715,6 @@
 																		<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка1</xr:Ref>
 																		<xr:LoadTransparent>false</xr:LoadTransparent>
 																	</HeaderPicture>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Hyperlink>true</Hyperlink>
 																	<ValuesPicture>
@@ -6732,8 +6733,6 @@
 																		<xr:Ref>CommonPicture.ПисьмоПодтверждениеПолучено</xr:Ref>
 																		<xr:LoadTransparent>false</xr:LoadTransparent>
 																	</HeaderPicture>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Hyperlink>true</Hyperlink>
 																	<ValuesPicture>
@@ -6995,7 +6994,7 @@
 														<Table name="ТаблицаОтправкиОтчетностьФСРАР" id="2464">
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ОтправкиОтчетностьФСРАР</DataPath>
@@ -7115,8 +7114,6 @@
 																		<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка1</xr:Ref>
 																		<xr:LoadTransparent>false</xr:LoadTransparent>
 																	</HeaderPicture>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Hyperlink>true</Hyperlink>
 																	<ValuesPicture>
@@ -7135,8 +7132,6 @@
 																		<xr:Ref>CommonPicture.ПисьмоПодтверждениеПолучено</xr:Ref>
 																		<xr:LoadTransparent>false</xr:LoadTransparent>
 																	</HeaderPicture>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<HorizontalStretch>false</HorizontalStretch>
 																	<Hyperlink>true</Hyperlink>
 																	<ValuesPicture>
@@ -7353,7 +7348,7 @@
 														<Table name="ТаблицаОтправкиОтчетностьРПН" id="3357">
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ОтправкиОтчетностьРПН</DataPath>
@@ -7471,8 +7466,6 @@
 																		<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка1</xr:Ref>
 																		<xr:LoadTransparent>true</xr:LoadTransparent>
 																	</HeaderPicture>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Hyperlink>true</Hyperlink>
 																	<ValuesPicture>
 																		<xr:Ref>CommonPicture.СтатусЦикловОбмена</xr:Ref>
@@ -7490,8 +7483,6 @@
 																		<xr:Ref>CommonPicture.ПисьмоПодтверждениеПолучено</xr:Ref>
 																		<xr:LoadTransparent>true</xr:LoadTransparent>
 																	</HeaderPicture>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Hyperlink>true</Hyperlink>
 																	<ValuesPicture>
 																		<xr:Ref>CommonPicture.СтатусЦикловОбмена</xr:Ref>
@@ -7545,7 +7536,7 @@
 														<Table name="ТаблицаОтправкиУведомленияРПН" id="4207">
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ОтправкиУведомленияРПН</DataPath>
@@ -7834,7 +7825,7 @@
 														<Table name="ТаблицаОтправкиОтчетностьФТС" id="4092">
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ОтправкиОтчетностьФТС</DataPath>
@@ -7952,8 +7943,6 @@
 																		<xr:Ref>CommonPicture.СписокЦикловОбменаКолонка1</xr:Ref>
 																		<xr:LoadTransparent>true</xr:LoadTransparent>
 																	</HeaderPicture>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Hyperlink>true</Hyperlink>
 																	<ValuesPicture>
 																		<xr:Ref>CommonPicture.СтатусЦикловОбмена</xr:Ref>
@@ -7971,8 +7960,6 @@
 																		<xr:Ref>CommonPicture.ПисьмоПодтверждениеПолучено</xr:Ref>
 																		<xr:LoadTransparent>true</xr:LoadTransparent>
 																	</HeaderPicture>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Hyperlink>true</Hyperlink>
 																	<ValuesPicture>
 																		<xr:Ref>CommonPicture.СтатусЦикловОбмена</xr:Ref>
@@ -7990,8 +7977,6 @@
 																		<xr:Ref>CommonPicture.РегламентированныйОтчетНеПринят</xr:Ref>
 																		<xr:LoadTransparent>true</xr:LoadTransparent>
 																	</HeaderPicture>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Hyperlink>true</Hyperlink>
 																	<ValuesPicture>
 																		<xr:Ref>CommonPicture.СтатусЦикловОбмена</xr:Ref>
@@ -8219,7 +8204,7 @@
 															<Visible>false</Visible>
 															<ChangeRowSet>false</ChangeRowSet>
 															<SelectionMode>SingleRow</SelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаОтчетностьЦБ</DataPath>
@@ -8277,6 +8262,7 @@
 																<CheckBoxField name="ТаблицаЦиклыОбменаОтчетностьЦБПометка" id="4361">
 																	<DataPath>ЦиклыОбменаОтчетностьЦБ.Пометка</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЦиклыОбменаОтчетностьЦБПометкаКонтекстноеМеню" id="4362"/>
 																	<ExtendedTooltip name="ТаблицаЦиклыОбменаОтчетностьЦБПометкаРасширеннаяПодсказка" id="4363"/>
 																</CheckBoxField>
@@ -8459,7 +8445,7 @@
 														<Table name="ТаблицаЗапросыЕГР" id="2546">
 															<Visible>false</Visible>
 															<RowSelectionMode>Row</RowSelectionMode>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЗапросыНаВыпискуИзЕГРЮЛ_ЕГРИП</DataPath>
@@ -8563,8 +8549,6 @@
 																<LabelField name="ЗапросыНаВыпискуИзЕГРЮЛ_ЕГРИПОтвет" id="2553">
 																	<DataPath>ЗапросыНаВыпискуИзЕГРЮЛ_ЕГРИП.Ответ</DataPath>
 																	<CellHyperlink>true</CellHyperlink>
-																	<CellHyperlinkRepresentation>Show</CellHyperlinkRepresentation>
-																	<CellHyperlinkDisplayVariant>Always</CellHyperlinkDisplayVariant>
 																	<Hiperlink>true</Hiperlink>
 																	<ContextMenu name="ЗапросыНаВыпискуИзЕГРЮЛ_ЕГРИПОтветКонтекстноеМеню" id="2554"/>
 																	<ExtendedTooltip name="ЗапросыНаВыпискуИзЕГРЮЛ_ЕГРИПОтветExtendedTooltip" id="3283"/>
@@ -8572,6 +8556,7 @@
 																<CheckBoxField name="ТаблицаЗапросыЕГРНаличиеОтвета" id="2580">
 																	<DataPath>ЗапросыНаВыпискуИзЕГРЮЛ_ЕГРИП.НаличиеОтвета</DataPath>
 																	<Visible>false</Visible>
+																	<CheckBoxType>Auto</CheckBoxType>
 																	<ContextMenu name="ТаблицаЗапросыЕГРНаличиеОтветаКонтекстноеМеню" id="2581"/>
 																	<ExtendedTooltip name="ТаблицаЗапросыЕГРНаличиеОтветаExtendedTooltip" id="3284"/>
 																</CheckBoxField>
@@ -8587,7 +8572,7 @@
 															<Visible>false</Visible>
 															<ReadOnly>true</ReadOnly>
 															<Height>7</Height>
-															<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+															<UseAlternationRowColor>true</UseAlternationRowColor>
 															<EnableStartDrag>true</EnableStartDrag>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>ЦиклыОбменаЗапросыЕГР</DataPath>
@@ -8742,7 +8727,7 @@
 										<Table name="ТранспортноеСообщение" id="305">
 											<Visible>false</Visible>
 											<ChangeRowSet>false</ChangeRowSet>
-											<UseAlternationRowColorBWA>true</UseAlternationRowColorBWA>
+											<UseAlternationRowColor>true</UseAlternationRowColor>
 											<EnableStartDrag>true</EnableStartDrag>
 											<FileDragMode>AsFile</FileDragMode>
 											<DataPath>ТранспортноеСообщение</DataPath>
