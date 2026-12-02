@@ -7577,6 +7577,7 @@
 			<CommonModule>ЯндексДоставка</CommonModule>
 			<CommonModule>ЯндексДоставкаКлиентСервер</CommonModule>
 			<CommonModule>ЯндексПереводчик</CommonModule>
+			<CommonModule>_ПодпискиНаСобытия</CommonModule>
 			<CommonAttribute>КомментарийЯзык1</CommonAttribute>
 			<CommonAttribute>КомментарийЯзык2</CommonAttribute>
 			<CommonAttribute>НаименованиеЯзык1</CommonAttribute>
@@ -8479,6 +8480,7 @@
 			<EventSubscription>ФункциональностьПриложенияПриИзмененииПередЗаписью</EventSubscription>
 			<EventSubscription>ЦенообразованиеДобавитьЗаписиОчередиЦен</EventSubscription>
 			<EventSubscription>ЦенообразованиеПриИзмененииКурсаВалюты</EventSubscription>
+			<EventSubscription>_КонтрольСкладаПриЗаписи</EventSubscription>
 			<ScheduledJob>АвтоматическоеНачислениеИСписаниеБонусныхБаллов</ScheduledJob>
 			<ScheduledJob>ВсеОбновленияНовостей</ScheduledJob>
 			<ScheduledJob>ВсеОбновленияНовостейДляОбластиДанных</ScheduledJob>
